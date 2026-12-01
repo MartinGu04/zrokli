@@ -14,12 +14,14 @@
     "difficulty": 1,
     "kind": "fact",
     "year": 2024,
-    "question": "כמה תושבים מנתה מדינת ישראל בסוף 2024?",
+    "question": "כמה תושבים היו בישראל בסוף 2024?",
     "unit": "תושבים",
     "answer": 10000000,
-    "explanation": "כ-10 מיליון תושבים, לפי הלמ״ס. כשהמדינה קמה ב-1948 היו כאן כ-800 אלף. כלומר, גדלנו פי 12 – והפקקים בהתאם.",
+    "explanation": "כ-10 מיליון, לפי הלמ״ס. ב-1948 היו כאן כ-800 אלף – גדלנו פי 12. הפקקים, בהתאם.",
     "id": "israel-001",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -31,7 +33,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 1,
     "kind": "fact",
@@ -41,7 +43,9 @@
     "answer": 1050000,
     "explanation": "יותר ממיליון – כ-1.05 מיליון ב-2024. ירושלים גדולה מתל אביב ביותר מפי שניים. אבל אל תגידו את זה בקול בתל אביב.",
     "id": "israel-002",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -57,12 +61,14 @@
     "category": "israel",
     "difficulty": 1,
     "kind": "fact",
-    "question": "כמה תושבים יש בעיר תל אביב-יפו?",
+    "question": "כמה תושבים גרים בעיר תל אביב-יפו עצמה?",
     "unit": "תושבים",
     "answer": 495000,
-    "explanation": "כ-495 אלף בלבד. רוב מה שאנשים מכנים 'תל אביב' הוא בעצם גוש דן, שבו גרים מיליונים. העיר עצמה קטנה ממה שהיא מרגישה.",
+    "explanation": "כ-495 אלף בלבד – פחות מחצי מירושלים. מה שכולם קוראים לו ״תל אביב״ זה בעצם כל גוש דן.",
     "id": "israel-003",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -79,12 +85,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 2024,
-    "question": "כמה מטרים מתחת לפני הים היה מפלס ים המלח באוגוסט 2024?",
+    "question": "כמה מטר מתחת לפני הים היה ים המלח באוגוסט 2024?",
     "unit": "מטרים",
     "answer": 439,
-    "explanation": "כ-439 מטר מתחת לפני הים – הנקודה היבשתית הנמוכה בעולם. והיא ממשיכה לרדת בערך מטר בשנה.",
+    "explanation": "כ-439 מטר – המקום היבשתי הנמוך בעולם. והוא ממשיך לרדת בערך מטר בכל שנה.",
     "id": "israel-004",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -104,9 +112,11 @@
     "question": "פי כמה ים המלח מלוח יותר מהאוקיינוס?",
     "unit": "פי",
     "answer": 9.6,
-    "explanation": "פי 9.6! מליחות של כ-34%, ולכן צפים בו בלי מאמץ. וגם שורף בכל שריטה שלא ידעתם שיש לכם.",
+    "explanation": "פי 9.6! לכן צפים בו בלי מאמץ, וגם מגלים כל שריטה שלא ידעתם שיש לכם.",
     "id": "israel-005",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -118,7 +128,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 1,
     "kind": "fact",
@@ -127,7 +137,9 @@
     "answer": 2814,
     "explanation": "2,814 מטר. החלק שבשליטת ישראל מגיע לכ-2,236 מטר, ושם גם אתר הסקי היחיד בארץ. שלג בישראל – זה לא מיתוס.",
     "id": "israel-006",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -139,7 +151,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 1,
     "kind": "fact",
@@ -148,7 +160,9 @@
     "answer": 166,
     "explanation": "כ-166 קמ״ר. את כל הכנרת אפשר להקיף בכ-53 ק״מ – רכיבת אופניים של יום אחד. אבל אל תשכחו כובע.",
     "id": "israel-007",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -160,7 +174,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
@@ -169,7 +183,9 @@
     "answer": 40,
     "explanation": "כ-40 ק״מ אורך, עד 10 ק״מ רוחב ו-500 מטר עומק. המכתש הגדול בעולם מהסוג הזה – ואנחנו נותנים לו לגור ליד מצפה רמון בשקט.",
     "id": "israel-008",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -181,7 +197,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 1,
     "kind": "fact",
@@ -190,7 +206,9 @@
     "answer": 120,
     "explanation": "120, כמו מספר חברי הכנסת הגדולה בימי בית שני. נשמע הרבה? תנסו לגרום להם להסכים על משהו.",
     "id": "israel-009",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -202,7 +220,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
@@ -211,7 +229,9 @@
     "answer": 251,
     "explanation": "כ-251 ק״מ. נהר עם חשיבות היסטורית ודתית עצומה – ועם ספיקה שהייתה מביכה אפילו נחל קטן באירופה.",
     "id": "israel-010",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -223,7 +243,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
@@ -232,7 +252,9 @@
     "answer": 273,
     "explanation": "כ-273 ק״מ (כולל החוף בים סוף). מספיק בשביל שכל ישראלי יוכל להתלונן על חניה בחוף אחר בכל סוף שבוע.",
     "id": "israel-011",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -248,12 +270,14 @@
     "category": "israel",
     "difficulty": 1,
     "kind": "fact",
-    "question": "איזה אחוז משוק החטיפים בישראל מחזיקה הבמבה?",
+    "question": "איזה חלק משוק החטיפים בישראל שייך לבמבה, באחוזים?",
     "unit": "אחוזים",
     "answer": 25,
-    "explanation": "רבע משוק החטיפים! הבמבה הושקה ב-1964, ומחקרים אפילו קושרים אותה לשיעור הנמוך של אלרגיה לבוטנים אצל ילדים ישראלים.",
+    "explanation": "בערך רבע מהשוק! הבמבה בשוק מאז 1964, ומחקרים אפילו קושרים אותה לשיעור הנמוך של אלרגיה לבוטנים אצל ילדים בישראל.",
     "id": "israel-012",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -269,12 +293,14 @@
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה עצים נטעה קק\"ל בישראל לאורך השנים?",
+    "question": "כמה עצים נטעה קק״ל בישראל לאורך השנים?",
     "unit": "עצים",
     "answer": 240000000,
-    "explanation": "יותר מ-240 מיליון עצים. ישראל היא מהמדינות הבודדות שנכנסו למאה ה-21 עם יותר עצים ממה שהיו בה בתחילת המאה ה-20.",
+    "explanation": "יותר מ-240 מיליון. ישראל היא מהמדינות היחידות שנכנסו למאה ה-21 עם יותר עצים ממה שהיו בה בתחילת המאה ה-20.",
     "id": "israel-013",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -291,12 +317,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 2025,
-    "question": "כמה נוסעים עברו בנמל התעופה בן גוריון ב-2025?",
+    "question": "כמה נוסעים עברו בנתב״ג ב-2025?",
     "unit": "נוסעים",
     "answer": 19200000,
-    "explanation": "כ-19.2 מיליון נוסעים – כמעט פעמיים אוכלוסיית המדינה. וכולם, כמובן, הגיעו לטרמינל שלוש שעות מראש.",
+    "explanation": "כ-19.2 מיליון – כמעט פעמיים כל אוכלוסיית המדינה. וכולם הגיעו שלוש שעות לפני הטיסה.",
     "id": "israel-014",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -308,7 +336,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
@@ -318,7 +346,9 @@
     "answer": 270,
     "explanation": "270 קיבוצים, עם כ-126 אלף תושבים. הראשון, דגניה, נוסד ב-1910 – ומאז הקיבוץ הפך לאחד הסמלים המזוהים ביותר עם ישראל.",
     "id": "israel-015",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -330,7 +360,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 1,
     "kind": "fact",
@@ -339,7 +369,9 @@
     "answer": 4,
     "explanation": "ארבע פעמים: 1978, 1979, 1998 ו-2018. ובכל פעם מחדש כל המדינה הופכת למומחית למוזיקה אירופית לשבוע.",
     "id": "israel-016",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -356,12 +388,14 @@
     "difficulty": 3,
     "kind": "fact",
     "year": 1942,
-    "question": "מה הטמפרטורה הגבוהה ביותר שנמדדה אי פעם בטירת צבי, במעלות צלזיוס?",
+    "question": "כמה מעלות נמדדו בטירת צבי ביום הכי חם שתועד שם?",
     "unit": "מעלות צלזיוס",
     "answer": 54.4,
-    "explanation": "54.4 מעלות ב-21 ביוני 1942 – שיא החום של כל אסיה (אם כי יש ויכוח על אמינות המדידה). מזגן? עוד לא המציאו.",
+    "explanation": "54.4 מעלות, ביוני 1942 – שיא החום של כל אסיה (גם אם יש ויכוח על אמינות המדידה). מזגן? עוד לא המציאו.",
     "id": "israel-017",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -387,9 +421,11 @@
     "question": "כמה ישראלים חוגגים יום הולדת בכל יום, בממוצע?",
     "unit": "אנשים",
     "answer": 27000,
-    "explanation": "בערך 27 אלף – אצטדיון בלומפילד מלא, כל יום, עם עוגה. ובממוצע גם כמה מאות תינוקות שנולדים באותו יום בדיוק.",
+    "explanation": "בערך 27 אלף – בלומפילד מלא, כל יום, עם עוגה ונרות. מזל טוב לכולם.",
     "id": "israel-018",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -420,12 +456,14 @@
     "category": "israel",
     "difficulty": 2,
     "kind": "estimate",
-    "question": "כמה פעמים נכנסת הכנרת בשטח של מדינת ישראל?",
+    "question": "כמה כנרות נכנסות בשטח של מדינת ישראל?",
     "unit": "פעמים",
     "answer": 133,
-    "explanation": "בערך 133 כנרות. וגם ככה מצליחים לריב על כל מיליליטר בה.",
+    "explanation": "בערך 133 כנרות. ועדיין רבים על כל סנטימטר במפלס.",
     "id": "israel-019",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -437,7 +475,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 1,
     "kind": "fact",
@@ -446,7 +484,9 @@
     "answer": 204,
     "explanation": "כ-204 ק״מ. הדרך המהירה ביותר לחצות את המדינה – בתנאי שאתם לא חוצים אותה בדיוק בשש בערב ביום חמישי.",
     "id": "israel-020",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -463,12 +503,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 2025,
-    "question": "כמה נוסעים הסיעה רכבת ישראל ב-2025?",
+    "question": "כמה נסיעות היו ברכבת ישראל ב-2025?",
     "unit": "נוסעים",
     "answer": 71800000,
-    "explanation": "כ-71.8 מיליון נסיעות – בממוצע יותר משבע נסיעות לכל תושב. רובן, כמובן, כללו הודעה על 'עיכוב קל' ברמקול.",
+    "explanation": "כ-71.8 מיליון – יותר משבע לכל תושב. רובן כללו את המשפט ״הרכבת תגיע באיחור קל״.",
     "id": "israel-021",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -480,7 +522,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 1,
     "kind": "fact",
@@ -489,7 +531,9 @@
     "answer": 24,
     "explanation": "כ-24 ק״מ, מפתח תקווה לבת ים – חלקו מתחת לאדמה. אחרי שנים של עבודות, האנשים בגוש דן כבר שכחו איך נראה רחוב בלי גדר פח.",
     "id": "israel-022",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -501,7 +545,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
@@ -510,7 +554,9 @@
     "answer": 4018,
     "explanation": "4,018 מטר, עם גובה ממוצע של 12 מטר. את החומות הנוכחיות בנה הסולטן העות'מאני סולימאן המפואר במאה ה-16.",
     "id": "israel-023",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -526,12 +572,14 @@
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה אחוזים (לפחות) משטח ישראל מכסה הנגב?",
+    "question": "כמה אחוז משטח ישראל הוא הנגב, לפחות?",
     "unit": "אחוזים",
     "answer": 55,
-    "explanation": "לפחות 55% – יותר ממחצית המדינה, כ-13,000 קמ״ר. ורק כ-10% מהאוכלוסייה גרים בו. מקום יש, מים פחות.",
+    "explanation": "לפחות 55% – יותר מחצי מדינה, וגרים בו רק כ-10% מהתושבים. מקום יש. מים פחות.",
     "id": "israel-024",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -543,7 +591,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
@@ -552,7 +600,9 @@
     "answer": 1204,
     "explanation": "כ-1,204 מטר – ההר הגבוה ביותר בתחומי הקו הירוק. ובימים בהירים רואים ממנו גם את הכנרת וגם את הים התיכון.",
     "id": "israel-025",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -568,12 +618,14 @@
     "category": "israel",
     "difficulty": 1,
     "kind": "fact",
-    "question": "כמה מדליות זהב אולימפיות זכתה ישראל במשחקי הקיץ?",
+    "question": "כמה מדליות זהב אולימפיות יש לישראל במשחקי הקיץ?",
     "unit": "מדליות זהב",
     "answer": 4,
-    "explanation": "ארבע: גל פרידמן (2004), ארטיום דולגופיאט ולינוי אשרם (2020) ותום ראובני (2024). סה״כ 20 מדליות בכל ההיסטוריה.",
+    "explanation": "ארבע: גל פרידמן, ארטיום דולגופיאט, לינוי אשרם ותום ראובני. כל אחת מהן עצרה את המדינה לכמה דקות.",
     "id": "israel-026",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -585,7 +637,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 1,
     "kind": "fact",
@@ -595,7 +647,9 @@
     "answer": 297000,
     "explanation": "כ-297 אלף תושבים ב-2024 – העיר השלישית בגודלה. והיחידה בארץ שיש בה רכבל, כרמלית, נמל, אוניברסיטה וגנים בהאיים באותה עיר.",
     "id": "israel-027",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -612,12 +666,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 2024,
-    "question": "כמה תושבים יש בקמ\"ר אחד בבני ברק?",
+    "question": "כמה אנשים גרים בכל קילומטר רבוע בבני ברק?",
     "unit": "תושבים לקמ\"ר",
     "answer": 32450,
-    "explanation": "כ-32,450 תושבים לקמ״ר – מהערים הצפופות בעולם. בשטח של 7 קמ״ר גרים כמעט 230 אלף איש. לשם השוואה, בניו יורק כ-11 אלף לקמ״ר.",
+    "explanation": "כ-32,450 – מהערים הצפופות בעולם. בניו יורק, לשם השוואה, בערך שליש מזה.",
     "id": "israel-028",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -629,7 +685,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
@@ -639,7 +695,9 @@
     "answer": 230000,
     "explanation": "כמעט 230 אלף תושבים, על שטח של כ-7 קמ״ר בלבד. בכל בניין יש בערך כמו בכפר קטן.",
     "id": "israel-029",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -655,12 +713,14 @@
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה אנשים בעולם מדברים עברית מודרנית?",
+    "question": "כמה אנשים בעולם מדברים עברית?",
     "unit": "דוברים",
     "answer": 9000000,
-    "explanation": "כ-9 מיליון, מתוכם כ-5 מיליון דוברי עברית כשפת אם. שפה שלפני 150 שנה כמעט לא דיברו בה בבית – הסיפור של אליעזר בן־יהודה עבד.",
+    "explanation": "כ-9 מיליון, כ-5 מיליון מהם כשפת אם. לפני 150 שנה כמעט אף אחד לא דיבר עברית בבית.",
     "id": "israel-030",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -677,12 +737,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 2013,
-    "question": "בכמה דולר רכשה גוגל את וייז ב-2013?",
+    "question": "בכמה דולר קנתה גוגל את וייז ב-2013?",
     "unit": "דולר",
     "answer": 1300000000,
-    "explanation": "כ-1.3 מיליארד דולר. אפליקציה ישראלית שהתחילה כפרויקט קהילתי למיפוי פקקים – כי כאן, לא חסרים פקקים למפות.",
+    "explanation": "כ-1.3 מיליארד דולר. אפליקציה שנולדה כי פה, תודה לאל, אף פעם לא חסרים פקקים.",
     "id": "israel-031",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -694,7 +756,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
@@ -703,7 +765,9 @@
     "answer": 605,
     "explanation": "כ-605 קמ״ר. המפלס ירד בעשרות מטרים, והאגן הדרומי כבר מזמן הפך לבריכות אידוי של מפעלי ים המלח.",
     "id": "israel-032",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -722,7 +786,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 1,
     "kind": "fact",
@@ -731,7 +795,9 @@
     "answer": 43,
     "explanation": "כ-43 מטר (משתנה עם המפלס), ועומק ממוצע של כ-25 מטר. הכנרת היא אגם המים המתוקים הנמוך בעולם.",
     "id": "israel-033",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -747,12 +813,14 @@
     "category": "israel",
     "difficulty": 1,
     "kind": "fact",
-    "question": "מה שטחה של העיר העתיקה בירושלים, בקמ\"ר?",
+    "question": "מה השטח של העיר העתיקה בירושלים, בקמ״ר?",
     "unit": "קמ\"ר",
     "answer": 0.9,
-    "explanation": "0.9 קמ״ר בלבד – פחות מקילומטר רבוע! ובשטח הזה: ארבעה רובעים, מקומות קדושים לשלוש דתות, ותור ארוך לפלאפל.",
+    "explanation": "0.9 קמ״ר – פחות מקילומטר רבוע! ובתוכו ארבעה רובעים, מקומות קדושים לשלוש דתות ותור לפלאפל.",
     "id": "israel-034",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -768,12 +836,14 @@
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
-    "question": "מה האורך הכולל של הכותל המערבי (כולל החלקים הנסתרים), במטרים?",
+    "question": "כמה מטר אורכו של הכותל המערבי כולו, כולל החלקים שמתחת לבתים?",
     "unit": "מטרים",
     "answer": 488,
-    "explanation": "488 מטר, אבל רק כ-60 מטר חשופים ברחבת הכותל. השאר ממשיך מתחת לבתים, ואפשר לראות חלק ממנו במנהרות הכותל.",
+    "explanation": "488 מטר, אבל רק כ-60 מטר רואים ברחבה. כל השאר מסתתר, ואפשר לראות אותו במנהרות הכותל.",
     "id": "israel-035",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -785,7 +855,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 1,
     "kind": "fact",
@@ -794,7 +864,9 @@
     "answer": 575,
     "explanation": "575 מטר – לא גבוה במיוחד, אבל הוא בולט לבדו מעל עמק יזרעאל, ולכן נראה מרשים מכל כיוון.",
     "id": "israel-036",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -806,7 +878,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
@@ -815,7 +887,9 @@
     "answer": 27.5,
     "explanation": "27.5 ק״מ, מראש העין ועד הים בתל אביב. ולאורכו נמצא פארק הירקון, הריאה הירוקה של גוש דן.",
     "id": "israel-037",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -827,7 +901,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
@@ -837,7 +911,9 @@
     "answer": 223600,
     "explanation": "כ-223,600 תושבים ב-2024 – 'בירת הנגב'. גם העיר עם צפיפות נמוכה יחסית, כ-1,900 לקמ״ר. פי 17 פחות מבני ברק.",
     "id": "israel-038",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -849,7 +925,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 1,
     "kind": "fact",
@@ -858,7 +934,9 @@
     "answer": 22,
     "explanation": "22 אותיות, בלי אותיות גדולות וקטנות. חמש מהן מקבלות צורה אחרת בסוף מילה (מנצפ״ך). ובכל זאת, ההקלדה בטלפון תמיד מצליחה לבלבל.",
     "id": "israel-039",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -874,12 +952,14 @@
     "category": "israel",
     "difficulty": 3,
     "kind": "fact",
-    "question": "כמה אותיות יש בספר התורה?",
+    "question": "כמה אותיות יש בספר תורה?",
     "unit": "אותיות",
     "answer": 304805,
-    "explanation": "304,805 אותיות – וטעות של אות אחת פוסלת את כל הספר. סופר סת״ם צריך שנה בערך כדי לכתוב ספר תורה שלם. בלי Backspace.",
+    "explanation": "304,805 – ואות אחת שגויה פוסלת את כל הספר. בלי מחק, בלי Ctrl+Z.",
     "id": "israel-040",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -901,12 +981,14 @@
     "category": "israel",
     "difficulty": 2,
     "kind": "estimate",
-    "question": "כמה ימים ייקח לקרוא את כל אותיות ספר התורה, אות אחת בכל שנייה, בלי הפסקה?",
+    "question": "כמה ימים ייקח לקרוא בקול את כל אותיות ספר התורה, אות בשנייה, בלי הפסקה?",
     "unit": "ימים",
     "answer": 3.5,
-    "explanation": "כ-3.5 ימים – פחות משבוע. אבל לכתוב אותו? לסופר סת״ם זה לוקח הרבה יותר. ואסור לטעות אפילו באות אחת.",
+    "explanation": "כ-3.5 ימים, בלי לישון. כלומר, אם מתחילים ביום ראשון – מסיימים ביום רביעי, צרודים.",
     "id": "israel-041",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -935,12 +1017,14 @@
     "category": "israel",
     "difficulty": 2,
     "kind": "estimate",
-    "question": "כמה דקות הייתה לוקחת נסיעה לאורך כל כביש 6 ברכבת המגלב המהירה בעולם?",
+    "question": "כמה דקות הייתה נמשכת נסיעה לאורך כל כביש 6 ברכבת המגנטית המהירה בעולם?",
     "unit": "דקות",
     "answer": 20,
-    "explanation": "כ-20 דקות מקצה לקצה! לעומת כשעתיים במכונית בלי פקקים. ובשעת עומס? אל תשאלו.",
+    "explanation": "כ-20 דקות מקצה לקצה! במכונית בלי פקקים זה בערך שעתיים. בשש בערב – אל תשאלו.",
     "id": "israel-042",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -956,12 +1040,14 @@
     "category": "israel",
     "difficulty": 1,
     "kind": "fact",
-    "question": "כמה ציפורים נודדות עוברות בעמק החולה בכל שנה, לפי ההערכה?",
+    "question": "כמה ציפורים נודדות עוברות בעמק החולה בכל שנה?",
     "unit": "ציפורים",
     "answer": 500000000,
-    "explanation": "כחצי מיליארד ציפורים בשנה! ישראל יושבת על צומת הנדידה בין אירופה, אסיה ואפריקה. אין פלא שבסתיו החולה נראית כמו שדה תעופה בינלאומי לעגורים.",
+    "explanation": "כחצי מיליארד! ישראל יושבת בדיוק על הצומת בין אירופה, אסיה ואפריקה. כביש 6 של הציפורים.",
     "id": "israel-043",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -973,7 +1059,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
@@ -982,7 +1068,9 @@
     "answer": 23000,
     "explanation": "כ-23 אלף סטודנטים. בין מייסדיה ומנהליה הראשונים היו אלברט איינשטיין וזיגמונד פרויד, ואיינשטיין גם הוריש לה את הארכיון שלו.",
     "id": "israel-044",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -994,7 +1082,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
@@ -1004,7 +1092,9 @@
     "answer": 1700,
     "explanation": "כ-1,700 סטודנטים, כולם לתארים מתקדמים בלבד. קטן, אבל מוביל עולמית במחקר. איכות על פני כמות.",
     "id": "israel-045",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1016,7 +1106,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
@@ -1026,7 +1116,9 @@
     "answer": 259000,
     "explanation": "כ-259 אלף תושבים ב-2024 – העיר הרביעית בגודלה בישראל. ויקב כרמל-ראשון שבה הוא מהוותיקים בארץ.",
     "id": "israel-046",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1038,7 +1130,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 1,
     "kind": "fact",
@@ -1047,7 +1139,9 @@
     "answer": 850,
     "explanation": "כ-850 מטר – מהערים הגבוהות בישראל. לכן גם בקיץ יש שם ערבים נעימים, ובחורף – לפעמים שלג על הסמטאות העתיקות.",
     "id": "israel-047",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1059,7 +1153,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
@@ -1068,7 +1162,9 @@
     "answer": 525,
     "explanation": "כ-525 מטר. ומחיפה זה נראה הרבה יותר גבוה – כי העיר נבנתה ממש על המדרון ועד לים.",
     "id": "israel-048",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1085,12 +1181,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 2021,
-    "question": "כמה פריטים יש באוסף של מוזיאון ישראל בירושלים?",
+    "question": "כמה פריטים יש באוסף של מוזיאון ישראל?",
     "unit": "פריטים",
     "answer": 500000,
-    "explanation": "כחצי מיליון פריטים, ממגילות ים המלח ועד אמנות עכשווית. אם תתעכבו 10 שניות על כל פריט, תצטרכו כחודשיים בלי הפסקה.",
+    "explanation": "כחצי מיליון, ממגילות ים המלח ועד אמנות עכשווית. עשר שניות לכל פריט – וזה כבר יותר מחודשיים של צפייה בלי הפסקה.",
     "id": "israel-049",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1102,7 +1200,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
@@ -1112,7 +1210,9 @@
     "answer": 925000,
     "explanation": "כ-925 אלף מבקרים בשנה – מהאתרים המתוירים בישראל. מנהיגים מכל העולם עוברים בו כחלק מכל ביקור רשמי.",
     "id": "israel-050",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1124,7 +1224,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 1,
     "kind": "fact",
@@ -1133,7 +1233,9 @@
     "answer": 21,
     "explanation": "כ-21 ק״מ אורך ו-13 ק״מ רוחב. במילים אחרות: אפשר לראות את הגדה השנייה, אבל לשחות אליה זה כבר סיפור אחר.",
     "id": "israel-051",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1145,7 +1247,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
@@ -1154,7 +1256,9 @@
     "answer": 1.24,
     "explanation": "1.24 ק״ג לליטר – לכן צפים בו כמו פקק. לעומת מים מתוקים (1.0), כל ליטר כבד בכרבע. העיתון על הבטן הוא לא קישוט – הוא פיזיקה.",
     "id": "israel-052",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1166,7 +1270,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
@@ -1175,7 +1279,9 @@
     "answer": 34,
     "explanation": "בין 24 ל-34 חודשים, תלוי בתפקיד ובמגדר. כלומר, עד כמעט שלוש שנים – שמספיקות כדי ללמוד לישון בכל מקום, בכל תנוחה.",
     "id": "israel-053",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1200,16 +1306,19 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 1,
     "kind": "estimate",
-    "question": "כמה שניות לוקח לתחנת החלל לחלוף מעל הכנרת לכל אורכה?",
+    "question": "כמה שניות לוקח לתחנת החלל הבינלאומית לחלוף מעל כל הכנרת לאורכה?",
     "unit": "שניות",
     "answer": 2.7,
-    "explanation": "פחות משלוש שניות. בזמן שלוקח לכם לומר 'תראה, הכנרת!', היא כבר מעל הגולן.",
+    "explanation": "פחות משלוש שניות. עד שאמרתם ״תראה, הכנרת!״ – היא כבר מעל הגולן.",
     "id": "israel-054",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1238,12 +1347,14 @@
     "category": "israel",
     "difficulty": 1,
     "kind": "estimate",
-    "question": "כמה מגרשי כדורגל נכנסים בשטח העיר העתיקה בירושלים?",
+    "question": "כמה מגרשי כדורגל נכנסים בעיר העתיקה בירושלים?",
     "unit": "מגרשים",
     "answer": 126,
-    "explanation": "כ-126 מגרשים. בשטח הזה מצטופפים ארבעה רובעים, אלפי שנות היסטוריה ושלוש דתות. ואין מקום לאף מגרש אחד.",
+    "explanation": "כ-126 מגרשים. בשטח הזה נדחסו אלפי שנות היסטוריה, ואין אף מגרש כדורגל אחד.",
     "id": "israel-055",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1274,12 +1385,14 @@
     "difficulty": 2,
     "kind": "estimate",
     "year": 2024,
-    "question": "כמה ליטרים של מים יש בכנרת על כל תושב ישראל?",
+    "question": "כמה ליטר מים יש בכנרת לכל תושב ישראל?",
     "unit": "ליטר",
     "answer": 400000,
-    "explanation": "כ-400 אלף ליטר לכל אחד – בערך 2,700 אמבטיות. מה שאומר שכל ישראלי יכול להתרחץ באמבטיה מלאה כל יום במשך 7 שנים. אבל אל תנסו.",
+    "explanation": "כ-400 אלף ליטר לכל אחד – בערך 2,700 אמבטיות. ובכל זאת, כל קיץ מבקשים לחסוך במים.",
     "id": "israel-056",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1304,7 +1417,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 1,
     "kind": "estimate",
@@ -1314,7 +1427,9 @@
     "answer": 24,
     "explanation": "כ-24 עצים לכל תושב. אז אם שאלתם את עצמכם איפה העץ שנטעתם בט״ו בשבט בכיתה ב' – יש לו עוד 23 חברים.",
     "id": "israel-057",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1339,7 +1454,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "estimate",
@@ -1348,7 +1463,9 @@
     "answer": 50,
     "explanation": "כ-50 ציפורים לכל ישראלי בשנה. אם כל אחד היה מאמץ את ה'מנה' שלו, היה לכם להקה קטנה בחצר.",
     "id": "israel-058",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1366,7 +1483,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 1,
     "kind": "estimate",
@@ -1376,7 +1493,9 @@
     "answer": 52500,
     "explanation": "כ-52,500 נוסעים ביום – עיר בינונית שלמה, כל יום, עם מזוודות. ובתור לבידוק – כולם ביחד.",
     "id": "israel-059",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1388,7 +1507,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
@@ -1398,7 +1517,9 @@
     "answer": 15285,
     "explanation": "15,285 סטודנטים לתואר ראשון, ועוד כ-11 אלף לתארים מתקדמים. האוניברסיטה הגדולה בישראל – והקפיטריה בהתאם.",
     "id": "israel-060",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1410,7 +1531,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 1,
     "kind": "fact",
@@ -1419,7 +1540,9 @@
     "answer": 19,
     "explanation": "כ-19 מטר חשופים מעל הרחבה – ועוד שורות רבות של אבנים מתחת לפני הקרקע. חלק מהאבנים שוקלות עשרות טונות.",
     "id": "israel-061",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1431,7 +1554,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
@@ -1440,7 +1563,9 @@
     "answer": 12,
     "explanation": "כ-12 מטר גובה ו-2.5 מטר עובי בממוצע. בימי הביניים זה היה מבצר. היום – בעיקר נוף מצוין לסלפי.",
     "id": "israel-062",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1452,7 +1577,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 3,
     "kind": "fact",
@@ -1461,7 +1586,9 @@
     "answer": 298,
     "explanation": "כ-298 מטר, כשהנקודה העמוקה ביותר נמצאת כ-728 מטר מתחת לפני הים. מקום נמוך במיוחד – גם בלי לצלול.",
     "id": "israel-063",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1473,7 +1600,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
@@ -1482,7 +1609,9 @@
     "answer": 84789,
     "explanation": "כ-84,800 דונם (כ-85 קמ״ר). רובו מדבר והרים, וחלק קטן ממנו – החוף הקצר שבו כל ישראל מנסה לשבת באוגוסט.",
     "id": "israel-064",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1499,12 +1628,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 1870,
-    "question": "כמה תפוזים ייצאו מיפו ב-1870?",
+    "question": "כמה תפוזים יצאו מנמל יפו בשנת 1870?",
     "unit": "תפוזים",
     "answer": 38000000,
-    "explanation": "38 מיליון תפוזים ב-1870, לעומת 200 אלף בלבד ב-1845. 'תפוז יפו' הפך למותג עולמי הרבה לפני שהיה כאן הייטק.",
+    "explanation": "38 מיליון! ב-1845 היו רק 200 אלף. תפוז יפו היה מותג עולמי הרבה לפני שהמציאו כאן את ההייטק.",
     "id": "israel-065",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1524,7 +1655,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "estimate",
@@ -1534,7 +1665,9 @@
     "answer": 190,
     "explanation": "פי 190 ב-25 שנה! סטארט-אפ הדרים של המאה ה-19. אקזיט? ההיסטוריה לא מספרת.",
     "id": "israel-066",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1550,12 +1683,14 @@
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
-    "question": "איזה אחוז מהתפוקה התעשייתית של ישראל מגיע מהקיבוצים?",
+    "question": "כמה אחוז מהתעשייה בישראל מגיע מהקיבוצים?",
     "unit": "אחוזים",
     "answer": 9,
-    "explanation": "כ-9% מהתעשייה (ו-40% מהחקלאות!) – למרות שבקיבוצים גרים פחות מ-2% מהאוכלוסייה. השוויון אולי השתנה, היעילות לא.",
+    "explanation": "כ-9% מהתעשייה – ו-40% מהחקלאות! – אף שבקיבוצים גרים פחות מ-2% מהתושבים.",
     "id": "israel-067",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1586,12 +1721,14 @@
     "category": "israel",
     "difficulty": 1,
     "kind": "estimate",
-    "question": "כמה ימים ייקח ללכת את כל שביל ישראל, בקצב של 10,000 צעדים ביום?",
+    "question": "כמה ימים ייקח ללכת את כל שביל ישראל, אם הולכים 10,000 צעדים ביום?",
     "unit": "ימים",
     "answer": 135,
-    "explanation": "כ-135 ימים – יותר מארבעה חודשים. רוב ההולכים עושים את השביל בכחודשיים, כלומר הם צועדים כמו מכונה. או לוקחים טרמפים.",
+    "explanation": "כ-135 ימים – יותר מארבעה חודשים. רוב המטיילים עושים את זה בחודשיים, כלומר הולכים פי שניים מהשעון החכם.",
     "id": "israel-068",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1617,7 +1754,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "estimate",
@@ -1626,7 +1763,9 @@
     "answer": 1350000,
     "explanation": "כ-1.35 מיליון צעדים. אפליקציית הכושר שלכם תצטרך מסך גדול יותר.",
     "id": "israel-069",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1656,12 +1795,14 @@
     "category": "israel",
     "difficulty": 2,
     "kind": "estimate",
-    "question": "כמה מגדלי פצאל (המגדל הגבוה במצודת דוד) צריך לערום כדי להגיע לגובה החרמון?",
+    "question": "כמה מגדלי דוד צריך לערום אחד על השני כדי להגיע לפסגת החרמון?",
     "unit": "מגדלים",
     "answer": 64,
-    "explanation": "כ-64 מגדלים. הורדוס בנה גבוה – אבל הטבע עדיין מנצח בנוקאאוט.",
+    "explanation": "כ-64 מגדלים. הורדוס בנה גבוה, אבל הטבע עדיין מנצח בנוקאאוט.",
     "id": "israel-070",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1691,12 +1832,14 @@
     "category": "israel",
     "difficulty": 2,
     "kind": "estimate",
-    "question": "כמה דקות לוקח לקול לעבור את כל אורכו של כביש 6?",
+    "question": "כמה דקות לוקח לצעקה לעבור את כל כביש 6?",
     "unit": "דקות",
     "answer": 9.9,
-    "explanation": "קצת פחות מ-10 דקות. אם תצעקו 'פקק!' בקצה הצפוני, הנהגים בדרום ישמעו אחרי 10 דקות. אבל הם כבר יודעים.",
+    "explanation": "קצת פחות מ-10 דקות. אם תצעקו ״פקק!״ בצפון, הנהגים בדרום ישמעו כעבור 10 דקות. אבל הם כבר יודעים.",
     "id": "israel-071",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1708,7 +1851,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
@@ -1718,7 +1861,9 @@
     "answer": 10135,
     "explanation": "כ-10 אלף לקמ״ר – צפוף, אבל עדיין פי שלושה פחות מבני ברק. ובחולון, כאמור, יש גם מוזיאון הילדים ופארק פרס.",
     "id": "israel-072",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1745,7 +1890,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "estimate",
@@ -1755,7 +1900,9 @@
     "answer": 3.2,
     "explanation": "פי 3.2 בערך. חולון צפופה – בני ברק פשוט ברמה אחרת לגמרי.",
     "id": "israel-073",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1767,7 +1914,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
@@ -1776,7 +1923,9 @@
     "answer": 25.6,
     "explanation": "כ-25.6 מטר בממוצע (וכ-43 מטר בנקודה העמוקה). רדודה יותר ממה שנדמה – אבל עדיין לא מומלץ לחצות ברגל.",
     "id": "israel-074",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1788,7 +1937,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 3,
     "kind": "fact",
@@ -1797,7 +1946,9 @@
     "answer": 188.4,
     "explanation": "כ-188 מטר בממוצע. כלומר, ים המלח עמוק פי שבעה בערך מהכנרת. ועדיין לא תטבעו בו – אבל גם לא תצללו.",
     "id": "israel-075",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1828,12 +1979,14 @@
     "category": "israel",
     "difficulty": 2,
     "kind": "estimate",
-    "question": "כמה כנרות נכנסות בנפח המים של ים המלח?",
+    "question": "כמה כנרות נכנסות בכל המים של ים המלח?",
     "unit": "כנרות",
     "answer": 28.5,
-    "explanation": "כ-28 וחצי כנרות. ים המלח קטן בשטח, אבל עמוק ועתיר מים. ובכל זאת, אף אחד לא יכול לשתות ממנו.",
+    "explanation": "כ-28 וחצי כנרות. ים המלח קטן בשטח אבל עמוק מאוד – ואף טיפה ממנו לא ראויה לשתייה.",
     "id": "israel-076",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1858,7 +2011,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 1,
     "kind": "estimate",
@@ -1868,7 +2021,9 @@
     "answer": 60,
     "explanation": "כ-60 ספרים לכל ישראלי. אם כולם היו מגיעים לכאן – הייתם צריכים ספרייה שלמה רק לקוסמים.",
     "id": "israel-077",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1884,12 +2039,14 @@
     "category": "israel",
     "difficulty": 1,
     "kind": "fact",
-    "question": "כמה קרמבו נמכרים בישראל בכל עונה (שנה)?",
+    "question": "כמה קרמבו נמכרים בישראל בכל עונה?",
     "unit": "קרמבו",
     "answer": 50000000,
-    "explanation": "יותר מ-50 מיליון – בממוצע 9 לכל אדם. וכל אחד מהם מעורר את אותה שאלה פילוסופית: מאיפה מתחילים לאכול?",
+    "explanation": "יותר מ-50 מיליון – בערך 9 לכל אחד. וכל אחד מהם מעורר את אותה שאלה: מאיפה מתחילים?",
     "id": "israel-078",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1906,12 +2063,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 2010,
-    "question": "כמה קילוגרמים חומוס הוגשו בצלחת שקבעה את שיא גינס ב-2010?",
+    "question": "כמה קילו חומוס היו בצלחת ששברה את שיא גינס ב-2010?",
     "unit": "ק\"ג",
     "answer": 10452,
-    "explanation": "10,452 ק״ג חומוס על צלחת בקוטר 7 מטרים – שיא שנקבע בלבנון אחרי 'מלחמת החומוס' עם אבו גוש. למחרת הגישו על אותה צלחת גם פלאפל במשקל 5 טון.",
+    "explanation": "10,452 ק״ג, בצלחת ברוחב 7 מטר – בלבנון, אחרי ״מלחמת החומוס״ עם אבו גוש. כמה פיתות צריך לזה? אף אחד לא יודע.",
     "id": "israel-079",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1928,12 +2087,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 2010,
-    "question": "כמה קילוגרמים שקלה מנת הפלאפל הענקית שהוגשה למחרת על צלחת שיא החומוס?",
+    "question": "ולמחרת – כמה קילו פלאפל הוגשו על אותה צלחת ענקית?",
     "unit": "ק\"ג",
     "answer": 5173,
-    "explanation": "5,173 ק״ג פלאפל! כלומר: שניים ביום אחד. השאלה האמיתית היא כמה פיתות צריך בשביל זה.",
+    "explanation": "5,173 ק״ג פלאפל! שני שיאים בשני ימים. רק החמוצים לא קיבלו שיא משלהם.",
     "id": "israel-080",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1950,12 +2111,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 2015,
-    "question": "בכמה שקלים נקנסה אסם בגלל אריזת ביסלי מוקטנת של 55 גרם?",
+    "question": "כמה שקלים קנס קיבלה אסם על ביסלי שהשקית שלו התכווצה ל-55 גרם?",
     "unit": "ש\"ח",
     "answer": 1296000,
-    "explanation": "כ-1.3 מיליון ש״ח, על ידי הרשות להגנת הצרכן. 'מתיחת' אריזות היא ספורט ישראלי עתיק – והפעם הוא עלה ביוקר.",
+    "explanation": "כ-1.3 מיליון ש״ח, מהרשות להגנת הצרכן. כיווץ אריזות זה ספורט ישראלי – והפעם מישהו שרק.",
     "id": "israel-081",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1972,12 +2135,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 2026,
-    "question": "כמה מטרים מתחת לפני הים עמד מפלס הכנרת ב-1 בדצמבר 2026?",
+    "question": "כמה מטר מתחת לפני הים עמד מפלס הכנרת ב-1 בדצמבר 2026?",
     "unit": "מטרים",
     "answer": 213.73,
-    "explanation": "213.73 מטר מתחת לפני הים. כל סנטימטר עלייה מדווח בחדשות כאילו מדובר בבורסה. במדד הזה, ישראלים הם מומחים.",
+    "explanation": "213.73 מטר מתחת לפני הים. אצלנו מדווחים על כל סנטימטר בכנרת כמו על הבורסה.",
     "id": "israel-082",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1993,12 +2158,14 @@
     "category": "israel",
     "difficulty": 1,
     "kind": "fact",
-    "question": "מה אורכו של כביש 90, הכביש הארוך בישראל, בקילומטרים?",
+    "question": "כמה קילומטר אורכו של כביש 90, הכביש הארוך בישראל?",
     "unit": "ק\"מ",
     "answer": 478.7,
-    "explanation": "478.7 ק״מ – ממטולה ועד אילת, דרך הבקעה, ים המלח והערבה. נסיעה אחת ורואים כמעט את כל המדינה. כולל כמה גמלים.",
+    "explanation": "478.7 ק״מ – ממטולה ועד אילת, דרך הבקעה, ים המלח והערבה. כמעט כל המדינה בנסיעה אחת.",
     "id": "israel-083",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -2010,7 +2177,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
@@ -2019,7 +2186,9 @@
     "answer": 144,
     "explanation": "כ-144 דונם בלבד – בערך 20 מגרשי כדורגל. השטח הקטן הזה הוא כנראה הנדל״ן המסובך ביותר בעולם.",
     "id": "israel-084",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -2031,7 +2200,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 1,
     "kind": "fact",
@@ -2040,7 +2209,9 @@
     "answer": 3750,
     "explanation": "כ-3,750 דונם – גדול יותר מהעיר העתיקה בירושלים פי ארבעה. ובשבת בבוקר, נראה שכל גוש דן נמצא בו באותו זמן.",
     "id": "israel-085",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -2052,7 +2223,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 1,
     "kind": "fact",
@@ -2061,7 +2232,9 @@
     "answer": 14,
     "explanation": "כ-14 ק״מ של חוף. ובאוגוסט, כ-14 ק״מ של חיפוש אחר צל, חניה ושמשייה פנויה.",
     "id": "israel-086",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -2077,12 +2250,14 @@
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה כלי רכב עוברים ביום בקטע המרכזי של נתיבי איילון?",
+    "question": "כמה מכוניות עוברות ביום בקטע המרכזי של נתיבי איילון?",
     "unit": "כלי רכב",
     "answer": 750000,
-    "explanation": "כ-750 אלף ביום. אם כולם היו עומדים בפקק אחד – והם עומדים – הוא היה מגיע מתל אביב לאילת ובחזרה. בערך.",
+    "explanation": "כ-750 אלף ביום – בערך 9 בכל שנייה, מסביב לשעון. ובשעת העומס זה מרגיש כמו 9 בשעה.",
     "id": "israel-087",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -2100,7 +2275,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "estimate",
@@ -2109,7 +2284,9 @@
     "answer": 521,
     "explanation": "כ-521 בכל דקה, כ-9 בכל שנייה – בממוצע על פני יממה. בשעת העומס, כמובן, זה נראה כמו 0.",
     "id": "israel-088",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -2121,7 +2298,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 1,
     "kind": "fact",
@@ -2130,7 +2307,9 @@
     "answer": 187,
     "explanation": "187 מטר ו-49 קומות. המגדל המשולש (169 מ') והמרובע (154 מ') מסדרים יחד שיעור בגאומטריה לכל מי שנוסע באיילון.",
     "id": "israel-089",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -2155,7 +2334,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "estimate",
@@ -2164,7 +2343,9 @@
     "answer": 15,
     "explanation": "15 מגדלים. ומלמעלה, סוף סוף, יהיה אפשר לראות את סוף הפקק באיילון.",
     "id": "israel-090",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -2180,12 +2361,14 @@
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה בעלי חיים חיים בספארי ברמת גן, בערך?",
+    "question": "כמה בעלי חיים חיים בספארי ברמת גן?",
     "unit": "בעלי חיים",
     "answer": 1550,
-    "explanation": "כ-1,550 בעלי חיים מכ-200 מינים. בין השאר – להקת הפילים המפורסמת, שיש לה כנראה יותר עוקבים מכמה פוליטיקאים.",
+    "explanation": "כ-1,550 מכ-200 מינים. ללהקת הפילים יש כנראה יותר מעריצים מלכמה פוליטיקאים.",
     "id": "israel-091",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -2197,7 +2380,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
@@ -2206,7 +2389,9 @@
     "answer": 200,
     "explanation": "כ-200 מינים, על פני כ-1,000 דונם. אפשר לעבור באוטו בין הזברות והג'ירפות ולהרגיש לרגע בסוואנה. עד שמגיעים חזרה לכביש 4.",
     "id": "israel-092",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -2232,7 +2417,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "estimate",
@@ -2241,7 +2426,9 @@
     "answer": 20,
     "explanation": "כ-20 מגרשים. ועל כל סנטימטר רבוע בהם יש יותר היסטוריה, פוליטיקה ותפילות מאשר ברוב היבשות.",
     "id": "israel-093",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -2266,9 +2453,11 @@
     "question": "כמה קרמבו אוכל ישראלי ממוצע במשך 80 שנה?",
     "unit": "קרמבו",
     "answer": 720,
-    "explanation": "כ-720 קרמבו בחיים. בהנחה שאתם מהסוג שאוכל קודם את הקצף – אלה כ-720 החלטות קשות.",
+    "explanation": "כ-720 קרמבו בחיים. כלומר 720 פעמים שבהן צריך להחליט: קודם הקצף או קודם הביסקוויט.",
     "id": "israel-094",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -2298,12 +2487,14 @@
     "difficulty": 2,
     "kind": "estimate",
     "year": 2018,
-    "question": "כמה ימים ייקח לכל תושבי ישראל לעבור בתחנת שינג'וקו בטוקיו, בקצב התנועה היומי שלה?",
+    "question": "כמה ימים ייקח לכל תושבי ישראל לעבור בתחנת שינג׳וקו בטוקיו, בקצב שהתחנה רגילה אליו?",
     "unit": "ימים",
     "answer": 2.8,
-    "explanation": "פחות משלושה ימים! כל המדינה, בתחנת רכבת אחת. והיפנים בכל זאת יגיעו בזמן לעבודה.",
+    "explanation": "פחות משלושה ימים! כל המדינה, בתחנת רכבת אחת. והיפנים בכלל לא היו שמים לב.",
     "id": "israel-095",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -2320,12 +2511,14 @@
     "difficulty": 1,
     "kind": "fact",
     "year": 2011,
-    "question": "לכמה שקלים העלתה תנובה את מחיר הקוטג', מה שהצית את 'מחאת הקוטג'' ב-2011?",
+    "question": "כמה שקלים עלה גביע קוטג׳ כשפרצה ״מחאת הקוטג׳״ ב-2011?",
     "unit": "ש\"ח",
     "answer": 8,
-    "explanation": "כ-8 ש״ח לגביע. פוסט בפייסבוק הפך לחרם ארצי, ומשם למחאת יוקר המחיה הגדולה בתולדות המדינה. הכול התחיל בגביע לבן אחד.",
+    "explanation": "כ-8 ש״ח. פוסט אחד בפייסבוק הפך לחרם ארצי, ומשם למחאת יוקר המחיה הגדולה בתולדות המדינה. כשהמחיר בפיקוח הוא היה 4.82 ש״ח.",
     "id": "israel-096",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -2337,7 +2530,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
@@ -2346,7 +2539,9 @@
     "answer": 4.82,
     "explanation": "4.82 ש״ח. הפיקוח הוסר כדי 'לעודד תחרות' – והמחיר עלה בתוך כמה שנים בכ-65%. כלכלה, הקורס המעשי.",
     "id": "israel-097",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -2366,7 +2561,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "estimate",
@@ -2376,7 +2571,9 @@
     "answer": 66,
     "explanation": "כ-66%. בשביל גבינה לבנה בגביע, זה הספיק להוציא עשרות אלפים לרחובות. אל תתעסקו עם הקוטג'.",
     "id": "israel-098",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -2393,13 +2590,15 @@
     "difficulty": 1,
     "kind": "fact",
     "year": 2021,
-    "question": "כמה חתולי רחוב חיים בישראל, לפי ההערכה (2021)?",
+    "question": "כמה חתולי רחוב חיים בישראל?",
     "unit": "חתולים",
     "answer": 1000000,
-    "explanation": "יותר ממיליון – כחתול לכל עשרה תושבים. ורובם, כך נראה, מתאספים בדיוק ליד פחי האשפה של השכונה שלכם.",
+    "explanation": "יותר ממיליון – בערך חתול לכל עשרה אנשים. ורובם, כנראה, ליד הפח של הבניין שלכם.",
     "id": "israel-099",
     "origin": "editorial",
-    "manualCheck": "Source (he): \"מוערך בלמעלה ממיליון\" = more than 1,000,000 street cats."
+    "manualCheck": "Source (he): \"מוערך בלמעלה ממיליון\" = more than 1,000,000 street cats.",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -2411,7 +2610,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
@@ -2421,7 +2620,9 @@
     "answer": 1070000,
     "explanation": "כ-1.07 מיליון מכולות בשנה. אם תעמידו אותן בשורה, תקבלו קיר פלדה מחיפה כמעט עד אילת – בערך.",
     "id": "israel-100",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -2433,7 +2634,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "fact",
@@ -2443,7 +2644,9 @@
     "answer": 14240000,
     "explanation": "כ-14.2 מיליון טונות מטען. חלק נכבד ממה שיש בבית שלכם – מהטלוויזיה ועד המכונית – כנראה עבר מתישהו דרך מנוף בנמל.",
     "id": "israel-101",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -2468,7 +2671,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "estimate",
@@ -2478,6 +2681,8 @@
     "answer": 10,
     "explanation": "כ-10 תושבים לכל חתול. אז אם אתם מרגישים שחתול מסתכל עליכם בכל פינה – זה סטטיסטית נכון.",
     "id": "israel-102",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   }
 ]

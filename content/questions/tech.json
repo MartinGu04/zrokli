@@ -9,7 +9,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 1,
     "kind": "fact",
@@ -19,7 +19,9 @@
     "answer": 6000000000,
     "explanation": "כ-6 מיליארד – 74% מאוכלוסיית העולם. וזה אומר שעדיין יש כ-2.2 מיליארד אנשים שמעולם לא ראו סרטון של חתול. מסכנים? או שאולי ברי מזל.",
     "id": "tech-001",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -31,7 +33,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 2,
     "kind": "fact",
@@ -41,7 +43,9 @@
     "answer": 3500000000,
     "explanation": "יותר מ-3.5 מיליארד חיפושים ביום כבר ב-2012 – ומאז זה רק גדל. חלק מכובד מהם, אפשר להניח, היה 'איך מקפלים סדין עם גומי'.",
     "id": "tech-002",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -58,12 +62,14 @@
     "difficulty": 1,
     "kind": "fact",
     "year": 2025,
-    "question": "כמה מכשירי אייפון נמכרו מאז ההשקה ב-2007 ועד יולי 2025?",
+    "question": "כמה אייפונים נמכרו מאז 2007 ועד יולי 2025?",
     "unit": "מכשירים",
     "answer": 3000000000,
-    "explanation": "יותר מ-3 מיליארד אייפונים עד יולי 2025. אם נערום את כולם, נקבל מגדל בגובה של עשרות אלפי קילומטרים. וכולם עם סדק במסך.",
+    "explanation": "יותר מ-3 מיליארד. בערימה אחת הם היו מגיעים לגובה של יותר מ-20 אלף ק״מ. וכולם עם סדק קטן בפינה.",
     "id": "tech-003",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -80,12 +86,14 @@
     "difficulty": 3,
     "kind": "fact",
     "year": 2025,
-    "question": "כמה טרנזיסטורים יש בשבב Apple M3 Ultra?",
+    "question": "כמה טרנזיסטורים יש בשבב Apple M3 Ultra אחד?",
     "unit": "טרנזיסטורים",
     "answer": 184000000000,
-    "explanation": "184 מיליארד טרנזיסטורים בשבב אחד – יותר מפי 20 ממספר בני האדם בעולם. כל אחד מהם קטן מוירוס.",
+    "explanation": "184 מיליארד – יותר מפי 20 ממספר בני האדם בעולם. ובשבב בגודל של בול דואר.",
     "id": "tech-004",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -101,12 +109,14 @@
     "category": "tech",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה טונות שקל ENIAC, אחד המחשבים האלקטרוניים הראשונים?",
+    "question": "כמה טונות שקל ENIAC, מהמחשבים האלקטרוניים הראשונים?",
     "unit": "טונות",
     "answer": 27,
-    "explanation": "כ-27 טון, שלושה מטרים גובה, ו-5 מיליון חיבורי הלחמה ביד. היום יש בשעון חכם פי מיליונים יותר כוח חישוב.",
+    "explanation": "כ-27 טון, עם כ-5 מיליון הלחמות שנעשו ביד. בשעון חכם של היום יש פי מיליונים יותר כוח חישוב.",
     "id": "tech-005",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -123,12 +133,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 1956,
-    "question": "כמה מגה-בייט יכול היה לאחסן הכונן הקשיח הראשון, IBM 350, מ-1956?",
+    "question": "כמה מגה-בייט החזיק הכונן הקשיח הראשון, של IBM מ-1956?",
     "unit": "מגה-בייט",
     "answer": 3.75,
-    "explanation": "3.75 מגה-בייט – על חמישים דיסקים בקוטר 61 ס״מ, בארון בגודל של שני מקררים. היום זו תמונה אחת מהטלפון. לא באיכות גבוהה.",
+    "explanation": "3.75 מגה-בייט, על 50 דיסקים ענקיים בארון בגודל של שני מקררים. היום זו תמונה אחת מהטלפון.",
     "id": "tech-006",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -144,12 +156,14 @@
     "category": "tech",
     "difficulty": 3,
     "kind": "fact",
-    "question": "כמה מילים של זיכרון RAM היו במחשב ההנחיה של אפולו, שהנחית אדם על הירח?",
+    "question": "כמה ״מילים״ של זיכרון RAM היו במחשב שהנחית את אפולו על הירח?",
     "unit": "מילים",
     "answer": 2048,
-    "explanation": "2,048 מילים בלבד (16 ביט כל אחת) – בערך 4 קילובייט. מחשבון כיס היום חזק ממנו. ובכל זאת, הוא הנחית בני אדם על הירח.",
+    "explanation": "2,048 מילים בלבד – בערך 4 קילובייט. מחשבון כיס של היום חזק ממנו. ובכל זאת – ירח.",
     "id": "tech-007",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -161,7 +175,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 2,
     "kind": "fact",
@@ -171,7 +185,9 @@
     "answer": 7000000,
     "explanation": "שבעה מיליון ערכים – אבן דרך שהושגה ב-28 במאי 2025. ועדיין לא נמצא ערך אחד שמסביר למה תמיד נשאר בורג אחד אחרי הרכבה של רהיט.",
     "id": "tech-008",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -188,12 +204,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 2022,
-    "question": "כמה צפיות היו לסרטון 'Baby Shark' כשהפך לראשון שחצה את רף הצפיות העגול?",
+    "question": "כמה צפיות היו ל״בייבי שארק״ כשהפך לסרטון הראשון שחצה רף עגול ענק ביוטיוב?",
     "unit": "צפיות",
     "answer": 10000000000,
-    "explanation": "10 מיליארד צפיות – יותר מאוכלוסיית כדור הארץ. כל מי שגידל ילד קטן ב-2018–2022 תרם לזה לפחות אלף צפיות. דו דו דו דו דו דו.",
+    "explanation": "10 מיליארד צפיות – יותר מכל בני האדם בעולם. כל הורה לפעוטות תרם לפחות אלף. דו דו דו דו דו דו.",
     "id": "tech-009",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -213,9 +231,11 @@
     "question": "כמה עותקים של טטריס נמכרו?",
     "unit": "עותקים",
     "answer": 520000000,
-    "explanation": "520 מיליון עותקים נכון ל-2022 – כולל הגרסאות לטלפונים. המשחק נוצר ב-1984 בברית המועצות, והקוביות עדיין לא נופלות בדיוק למקום שרציתם.",
+    "explanation": "520 מיליון (נכון ל-2022), כולל בטלפונים. המשחק נולד ב-1984 בברית המועצות, והקוביות עדיין לא נופלות איפה שרציתם.",
     "id": "tech-010",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -234,9 +254,11 @@
     "question": "כמה עותקים של מיינקראפט נמכרו?",
     "unit": "עותקים",
     "answer": 425000000,
-    "explanation": "יותר מ-425 מיליון עותקים – משחק הווידאו הנמכר ביותר בכל הזמנים. כל זה, עם גרפיקה של קוביות. תזכורת שרעיון טוב מנצח פיקסלים.",
+    "explanation": "יותר מ-425 מיליון – משחק המחשב הנמכר בכל הזמנים. עם גרפיקה של קוביות. רעיון טוב מנצח פיקסלים.",
     "id": "tech-011",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -252,12 +274,14 @@
     "category": "tech",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה פוקימונים יש בפוקדקס הלאומי?",
+    "question": "כמה פוקימונים יש היום בפוקדקס?",
     "unit": "פוקימונים",
     "answer": 1025,
-    "explanation": "1,025 פוקימונים! מ-151 המקוריים של 1996. בקצב הזה, 'תפוס את כולם' זו כבר עבודה במשרה מלאה.",
+    "explanation": "1,025! בהתחלה, ב-1996, היו 151. ״תפוס את כולם״ זו כבר עבודה במשרה מלאה.",
     "id": "tech-012",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -269,7 +293,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 3,
     "kind": "fact",
@@ -278,7 +302,9 @@
     "answer": 172808,
     "explanation": "172,808 תווים מ-175 מערכות כתב – כולל עברית, הירוגליפים מצריים, ואלפי אימוג'ים. ועדיין אין אימוג'י של חומוס. עוול.",
     "id": "tech-013",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -290,7 +316,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 2,
     "kind": "fact",
@@ -299,7 +325,9 @@
     "answer": 21000000,
     "explanation": "21 מיליון, לא אחד יותר. הקוד מבטיח את זה. ההערכות הן שמיליונים מהם כבר אבדו לנצח בארנקים שסיסמתם נשכחה.",
     "id": "tech-014",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -311,7 +339,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 2,
     "kind": "fact",
@@ -321,7 +349,9 @@
     "answer": 1400000000,
     "explanation": "כ-1.4 מיליארד משתמשי מייל, ששלחו כ-50 מיליארד מיילים שאינם ספאם ביום. ואם תוסיפו ספאם, המספרים הופכים לבדיחה.",
     "id": "tech-015",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -333,7 +363,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 2,
     "kind": "fact",
@@ -343,7 +373,9 @@
     "answer": 3070000000,
     "explanation": "כ-3.07 מיליארד – יותר משליש מהאנושות. והרבה מהם נכנסים בעיקר כדי לראות מי חוגג יום הולדת.",
     "id": "tech-016",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -355,7 +387,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 2,
     "kind": "fact",
@@ -364,7 +396,9 @@
     "answer": 788000000,
     "explanation": "יותר מ-788 מיליון משתמשים, מתוכם כ-306 מיליון מנויים משלמים. וכולם, כמובן, בטוחים שיש להם את הטעם המוזיקלי הכי טוב.",
     "id": "tech-017",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -376,7 +410,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 1,
     "kind": "fact",
@@ -386,7 +420,9 @@
     "answer": 325000000,
     "explanation": "כ-325 מיליון מנויים ביותר מ-190 מדינות. ובכל בית יש לפחות שלושה אנשים שמשתמשים באותה סיסמה.",
     "id": "tech-018",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -398,7 +434,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 2,
     "kind": "fact",
@@ -407,7 +443,9 @@
     "answer": 15000000,
     "explanation": "כ-15 מיליון עריכות בחודש – בערך חמש בכל שנייה. רובן תיקוני פסיקים, וחלקן ויכוחים של שנים על נושאים שאיש לא שמע עליהם.",
     "id": "tech-019",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -419,7 +457,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 2,
     "kind": "fact",
@@ -429,7 +467,9 @@
     "answer": 340000000,
     "explanation": "340 מיליון ציוצים ביום מ-100 מיליון משתמשים. בממוצע 3.4 ציוצים לאדם ביום. רובם, כנראה, תלונות על מזג האוויר.",
     "id": "tech-020",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -441,7 +481,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 1,
     "kind": "fact",
@@ -451,7 +491,9 @@
     "answer": 1540000000,
     "explanation": "1.54 מיליארד בשנה אחת – כ-4 מיליון ביום. וכמעט כולם יגיעו למגירת 'הטלפונים הישנים שאולי נצטרך'.",
     "id": "tech-021",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -467,12 +509,14 @@
     "category": "tech",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה ספרות (מספרים בלבד) אפשר לקודד בקוד QR אחד בגודל המרבי?",
+    "question": "כמה ספרות אפשר להכניס בקוד QR אחד, בגודל הכי גדול?",
     "unit": "ספרות",
     "answer": 7089,
-    "explanation": "עד 7,089 ספרות! או 4,296 תווים אלפאנומריים. מספיק לכתוב סיפור קצר ולהדביק על הדלת.",
+    "explanation": "עד 7,089 ספרות! מספיק בשביל להדביק על המקרר את כל מספרי הטלפון של המשפחה המורחבת. ועוד הרבה.",
     "id": "tech-022",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -488,12 +532,14 @@
     "category": "tech",
     "difficulty": 1,
     "kind": "fact",
-    "question": "כמה דקות של שמע מכיל בדרך כלל תקליטור (CD) רגיל?",
+    "question": "כמה דקות של מוזיקה נכנסות בדיסק CD רגיל?",
     "unit": "דקות",
     "answer": 74,
-    "explanation": "עד 74 דקות, לפי השמועה כדי שתיכנס הסימפוניה התשיעית של בטהובן. בתקליטור יש כ-650 מגה-בייט – פחות מסרטון אחד בטיקטוק באיכות גבוהה.",
+    "explanation": "עד 74 דקות – לפי האגדה, כדי שתיכנס הסימפוניה התשיעית של בטהובן. כ-650 מגה-בייט, פחות מסרט אחד באיכות HD.",
     "id": "tech-023",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -505,7 +551,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 2,
     "kind": "fact",
@@ -514,7 +560,9 @@
     "answer": 58000000,
     "explanation": "יותר מ-58 מיליון עותקים. השרברב האיטלקי הציל את תעשיית משחקי הווידאו אחרי המשבר של 1983. והנסיכה עדיין בטירה אחרת.",
     "id": "tech-024",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -530,12 +578,14 @@
     "category": "tech",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה דולר הכניס GTA V בשלושת הימים הראשונים למכירתו?",
+    "question": "כמה דולר הכניס המשחק GTA V בשלושת הימים הראשונים שלו?",
     "unit": "דולר",
     "answer": 1000000000,
-    "explanation": "מיליארד דולר בשלושה ימים – מוצר הבידור הנמכר ביותר בהיסטוריה עד אז. 800 מיליון כבר ביום הראשון.",
+    "explanation": "מיליארד דולר בשלושה ימים – מוצר הבידור שנמכר הכי מהר בהיסטוריה עד אז. 800 מיליון מזה כבר ביום הראשון.",
     "id": "tech-025",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -551,12 +601,14 @@
     "category": "tech",
     "difficulty": 1,
     "kind": "fact",
-    "question": "כמה מכשירי נוקיה 3310 נמכרו?",
+    "question": "כמה טלפונים מדגם נוקיה 3310 נמכרו?",
     "unit": "מכשירים",
     "answer": 126000000,
-    "explanation": "126 מיליון יחידות! הטלפון שאי אפשר לשבור, עם סוללה לשבוע ומשחק נחש. יש אנשים שעדיין מחפשים את המטען שלו.",
+    "explanation": "126 מיליון! הטלפון שאי אפשר לשבור, עם סוללה לשבוע ומשחק סנייק. יש אנשים שעוד מחפשים את המטען שלו.",
     "id": "tech-026",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -568,7 +620,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 1,
     "kind": "fact",
@@ -577,7 +629,9 @@
     "answer": 160000000,
     "explanation": "160 מיליון יחידות – כמעט פי שלושה מכל המתחרות של אותו דור ביחד. והרבה מהן עדיין עובדות במחסנים של הורים.",
     "id": "tech-027",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -594,12 +648,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 2024,
-    "question": "כמה קוביות הונגריות נמכרו בעולם (נכון לינואר 2024)?",
+    "question": "כמה קוביות הונגריות נמכרו בעולם?",
     "unit": "קוביות",
     "answer": 500000000,
-    "explanation": "כ-500 מיליון קוביות – משחק הפאזל הנמכר בעולם. ורובן, סטטיסטית, נפתרו פעם אחת: כשהוציאו אותן מהאריזה.",
+    "explanation": "כ-500 מיליון (נכון ל-2024) – הפאזל הנמכר בעולם. רובן נפתרו בדיוק פעם אחת: כשהוציאו אותן מהאריזה.",
     "id": "tech-028",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -611,7 +667,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 2,
     "kind": "fact",
@@ -620,7 +676,9 @@
     "answer": 2,
     "explanation": "בערך כל שנתיים – תחזית מ-1965 שמחזיקה מעמד עשרות שנים. לכן הטלפון שלכם חזק יותר מכל המחשבים של נאס״א בזמן הנחיתה על הירח.",
     "id": "tech-029",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -632,7 +690,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 2,
     "kind": "fact",
@@ -641,7 +699,9 @@
     "answer": 59890000,
     "explanation": "כמעט 60 מיליון. עם מסך ירקרק, ארבע סוללות AA, וטטריס – זה היה הטלפון החכם של שנות ה-90.",
     "id": "tech-030",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -653,7 +713,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 1,
     "kind": "fact",
@@ -662,7 +722,9 @@
     "answer": 321,
     "explanation": "ב-321 שפות! כולל עברית, יידיש, לטינית ואפילו אספרנטו. וכל אחת נכתבת ונערכת בידי מתנדבים.",
     "id": "tech-031",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -678,12 +740,14 @@
     "category": "tech",
     "difficulty": 2,
     "kind": "fact",
-    "question": "מה מהירות השיא של רכבת המגלב היפנית SCMaglev, בקמ\"ש?",
+    "question": "מה מהירות השיא של הרכבת המגנטית היפנית, בקמ״ש?",
     "unit": "קמ\"ש",
     "answer": 603,
-    "explanation": "603 קמ״ש – הרכבת המאוישת המהירה בעולם. הרכבת מרחפת מעל הפסים בעזרת מגנטים. רכבת ישראל, אם אתם קוראים – רק לידיעה.",
+    "explanation": "603 קמ״ש – הרכבת המאוישת המהירה בעולם. היא מרחפת מעל המסילה בעזרת מגנטים. רכבת ישראל, רק לידיעתך.",
     "id": "tech-032",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -695,7 +759,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 2,
     "kind": "fact",
@@ -704,7 +768,9 @@
     "answer": 2.02,
     "explanation": "מאך 2.02 – יותר מפי שניים ממהירות הקול. הטיסה מלונדון לניו יורק לקחה כשלוש וחצי שעות, ולפי השעון המקומי נחתתם לפני שהמראתם.",
     "id": "tech-033",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -716,7 +782,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 1,
     "kind": "fact",
@@ -725,7 +791,9 @@
     "answer": 420,
     "explanation": "420 קמ״ש – מוגבלת אלקטרונית, כי הצמיגים לא בטוחים מעבר לזה. מ-0 ל-100 בכ-2.4 שניות. ובכביש 1 בשעת עומס – בערך 7 קמ״ש.",
     "id": "tech-034",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -737,7 +805,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 1,
     "kind": "fact",
@@ -747,7 +815,9 @@
     "answer": 1000000000,
     "explanation": "יותר ממיליארד משתמשים פעילים בחודש, נכון למרץ 2025. ורבים מהם בעשרות ערוצים שהם לא זוכרים שהצטרפו אליהם.",
     "id": "tech-035",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -764,12 +834,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 2020,
-    "question": "כמה משתתפי פגישות ביום היו לזום באפריל 2020, בשיא הסגרים?",
+    "question": "כמה אנשים השתתפו בפגישות זום בכל יום, באפריל 2020?",
     "unit": "משתתפים",
     "answer": 300000000,
-    "explanation": "יותר מ-300 מיליון משתתפים בפגישות ביום. 'אתה על מיוט' הפך למשפט הנאמר ביותר בעולם. (טוב, לא באמת נמדד.)",
+    "explanation": "יותר מ-300 מיליון ביום. ובכל אחת מהן לפחות פעם אחת: ״אתה על מיוט!״",
     "id": "tech-036",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -786,12 +858,14 @@
     "difficulty": 1,
     "kind": "fact",
     "year": 2026,
-    "question": "כמה משתמשים פעילים בשבוע היו ל-ChatGPT בפברואר 2026?",
+    "question": "כמה משתמשים בשבוע היו ל-ChatGPT בפברואר 2026?",
     "unit": "משתמשים",
     "answer": 900000000,
-    "explanation": "כ-900 מיליון בשבוע. וחלק מכובד מהם, ככל הנראה, ביקשו ממנו לנחש תשובות לשאלות כמו אלה. אנחנו לא שופטים.",
+    "explanation": "כ-900 מיליון בשבוע. חלקם, כנראה, ניסו לנחש בעזרתו תשובות לשאלות כמו זו. אנחנו לא שופטים.",
     "id": "tech-037",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -811,9 +885,11 @@
     "question": "כמה לוויינים של סטארלינק היו במסלול ב-2026?",
     "unit": "לוויינים",
     "answer": 11150,
-    "explanation": "כ-11,150 לוויינים – רשת הלוויינים הגדולה בהיסטוריה. בלילה חשוך אפשר לראות 'רכבת' שלהם חוצה את השמיים.",
+    "explanation": "כ-11,150 – רשת הלוויינים הגדולה בהיסטוריה. בלילה חשוך אפשר לראות ״רכבת״ שלהם חוצה את השמיים.",
     "id": "tech-038",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -825,7 +901,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 2,
     "kind": "fact",
@@ -834,7 +910,9 @@
     "answer": 31,
     "explanation": "31 לוויינים פעילים (המערכת צריכה לפחות 24). כדי לדעת איפה אתם, הטלפון צריך לשמוע לפחות ארבעה מהם בו בזמן.",
     "id": "tech-039",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -846,7 +924,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 1,
     "kind": "fact",
@@ -856,7 +934,9 @@
     "answer": 7000000000,
     "explanation": "יותר משבעה מיליארד – כמעט כמו מספר בני האדם בעולם אז. כי לחלק מאיתנו יש שני מכשירים. ולחלק – אף אחד.",
     "id": "tech-040",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -873,12 +953,14 @@
     "difficulty": 1,
     "kind": "fact",
     "year": 2025,
-    "question": "כמה טמגוצ'י נמכרו בעולם?",
+    "question": "כמה טמגוצ׳י נמכרו בעולם?",
     "unit": "יחידות",
     "answer": 98000000,
-    "explanation": "יותר מ-98 מיליון. דור שלם למד לראשונה מה זו אחריות – ואז שכח להאכיל אותו במהלך שיעור מתמטיקה.",
+    "explanation": "יותר מ-98 מיליון. דור שלם למד מה זו אחריות – ואז שכח להאכיל אותו בשיעור מתמטיקה.",
     "id": "tech-041",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -895,12 +977,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 2014,
-    "question": "כמה הורדות הגיעו למשחקי סדרת 'אנגרי בירדס' עד ינואר 2014?",
+    "question": "כמה הורדות היו למשחקי ״אנגרי בירדס״ עד 2014?",
     "unit": "הורדות",
     "answer": 4000000000,
-    "explanation": "4 מיליארד הורדות! בערך הורדה לכל שני בני אדם בעולם. והחזירים עדיין לא למדו לבנות מבנים יציבים יותר.",
+    "explanation": "4 מיליארד! בערך הורדה לכל שני אנשים בעולם. והחזירים עדיין לא למדו לבנות יציב.",
     "id": "tech-042",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -929,12 +1013,14 @@
     "category": "tech",
     "difficulty": 2,
     "kind": "estimate",
-    "question": "כמה שעות ייקח לרכבת המגלב היפנית להקיף את כדור הארץ במהירות השיא?",
+    "question": "כמה שעות ייקח לרכבת המגנטית היפנית להקיף את כדור הארץ, במהירות השיא?",
     "unit": "שעות",
     "answer": 66.5,
-    "explanation": "כ-66.5 שעות – פחות משלושה ימים. עם רכבת ישראל זה לוקח בערך… אל תשאלו.",
+    "explanation": "כ-66.5 שעות – פחות משלושה ימים. ברכבת ישראל זה לוקח… עזבו.",
     "id": "tech-043",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -953,7 +1039,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 2,
     "kind": "estimate",
@@ -962,7 +1048,9 @@
     "answer": 3860,
     "explanation": "כ-3,860 דולר בשנייה, במשך שלושה ימים רצופים. בזמן שקראתם את התשובה, הוא כבר הכניס שכר חודשי.",
     "id": "tech-044",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -992,12 +1080,14 @@
     "difficulty": 2,
     "kind": "estimate",
     "year": 2025,
-    "question": "כמה טרנזיסטורים יש בשבב Apple M3 Ultra על כל נוירון במוח האנושי?",
+    "question": "כמה טרנזיסטורים יש בשבב M3 Ultra על כל תא עצב במוח שלכם?",
     "unit": "טרנזיסטורים",
     "answer": 2.1,
-    "explanation": "כ-2 טרנזיסטורים לכל נוירון. במספרים השבב מנצח. בכתיבת שירים – עדיין לא.",
+    "explanation": "כ-2 לכל תא עצב. במספרים השבב מנצח. בכתיבת שירים – עדיין לא.",
     "id": "tech-045",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1024,9 +1114,11 @@
     "question": "כמה דקות של וידאו עולות ליוטיוב בכל שנייה?",
     "unit": "דקות",
     "answer": 500,
-    "explanation": "500 דקות בכל שנייה – יותר משמונה שעות וידאו בכל תקתוק של השעון. ונשאר רק לבחור מה לראות.",
+    "explanation": "500 דקות בכל שנייה – יותר משמונה שעות וידאו בכל תקתוק של השעון. בהצלחה עם ״לראות הכול״.",
     "id": "tech-046",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1051,7 +1143,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 1,
     "kind": "estimate",
@@ -1061,7 +1153,9 @@
     "answer": 1.25,
     "explanation": "יותר מצפייה אחת לכל אדם על כדור הארץ. ובבתים עם פעוטות, כנראה כמה מאות.",
     "id": "tech-047",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1073,7 +1167,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 2,
     "kind": "fact",
@@ -1082,7 +1176,9 @@
     "answer": 306000000,
     "explanation": "כ-306 מיליון מנויים משלמים מתוך כ-788 מיליון משתמשים. השאר מקשיבים לפרסומות בין שיר לשיר. אוי.",
     "id": "tech-048",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1094,7 +1190,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 2,
     "kind": "fact",
@@ -1103,7 +1199,9 @@
     "answer": 2000000000,
     "explanation": "יותר מ-2 מיליארד מכשירים בחודש. ובכל רגע, מישהו בעולם קורא ערך שהתחיל ממשהו אחר לגמרי.",
     "id": "tech-049",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1133,12 +1231,14 @@
     "category": "tech",
     "difficulty": 2,
     "kind": "estimate",
-    "question": "כמה פעמים נכנס הכונן הקשיח הראשון בעולם (IBM 350) בתקליטור רגיל?",
+    "question": "כמה כוננים כמו הכונן הקשיח הראשון בעולם נכנסים בדיסק CD אחד?",
     "unit": "פעמים",
     "answer": 173,
-    "explanation": "כ-173 פעמים. כונן במשקל של טון, מול דיסק פלסטיק בכף היד. ההתקדמות של 40 שנה במספר אחד.",
+    "explanation": "כ-173. כונן במשקל של כטון, מול דיסק פלסטיק בכף היד. ארבעים שנות התקדמות במספר אחד.",
     "id": "tech-050",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1169,12 +1269,14 @@
     "difficulty": 1,
     "kind": "estimate",
     "year": 2019,
-    "question": "כמה דקות של יוטיוב צופה אדם ממוצע בעולם ביום, אם מחלקים את כל הצפייה שווה?",
+    "question": "אם מחלקים את כל הצפייה ביוטיוב שווה בין כל בני האדם, כמה דקות ביום יוצא לכל אחד?",
     "unit": "דקות",
     "answer": 7,
-    "explanation": "כ-7 דקות לאדם ביום. כלומר, מישהו צופה בחלק שלכם – או שאתם צופים בחלק של עשרה אנשים אחרים.",
+    "explanation": "כ-7 דקות ביום. כלומר מישהו צופה בחלק שלכם – או שאתם צופים בחלק של עשרה אחרים.",
     "id": "tech-051",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1186,7 +1288,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 3,
     "kind": "fact",
@@ -1195,7 +1297,9 @@
     "answer": 1.809,
     "explanation": "כ-1.8 אקסה-פלופס – כ-1.8 מיליארד מיליארד פעולות בשנייה. אם כל בני האדם היו מחשבים פעולה בשנייה, היה לוקח להם כשבע שנים לעשות את מה שהוא עושה בשנייה אחת.",
     "id": "tech-052",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1207,7 +1311,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 1,
     "kind": "fact",
@@ -1216,7 +1320,9 @@
     "answer": 3000000000,
     "explanation": "יותר משלושה מיליארד – מערכת ההפעלה הנפוצה בעולם, בכל המכשירים. iPhone? פופולרי, אבל במיעוט עולמי.",
     "id": "tech-053",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1228,7 +1334,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 2,
     "kind": "fact",
@@ -1238,7 +1344,9 @@
     "answer": 14000000,
     "explanation": "14 מיליון בו זמנית – כמעט כמו ישראל ופורטוגל ביחד, כולם מול המסך באותו רגע. ההורים קראו לארוחת ערב כמה פעמים.",
     "id": "tech-054",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1250,7 +1358,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 2,
     "kind": "fact",
@@ -1259,7 +1367,9 @@
     "answer": 85300000,
     "explanation": "כ-85.3 מיליון ביום. רובם, ככל הנראה, צעירים ממשלם המיסים הממוצע. ואחראים לחלק מכובד מהכסף בכרטיסי האשראי של ההורים.",
     "id": "tech-055",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1271,7 +1381,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 2,
     "kind": "fact",
@@ -1280,7 +1390,9 @@
     "answer": 157200000,
     "explanation": "כ-157 מיליון – מהקונסולות הנמכרות בהיסטוריה. כמעט כמו הפלייסטיישן 2, שעד היום מחזיק בכתר בקושי.",
     "id": "tech-056",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1310,12 +1422,14 @@
     "category": "tech",
     "difficulty": 3,
     "kind": "estimate",
-    "question": "כמה שנים ייקח לכל בני האדם בעולם, בחישוב אחד לשנייה כל אחד, לעשות מה שמחשב-העל El Capitan עושה בשנייה אחת?",
+    "question": "כמה שנים ייקח לכל האנושות, חישוב אחד לשנייה כל אחד, לעשות מה שמחשב-העל El Capitan עושה בשנייה אחת?",
     "unit": "שנים",
     "answer": 6.9,
-    "explanation": "כ-7 שנים של כל האנושות, בלי שינה ובלי טעויות. והמחשב? כבר סיים, ומחכה לשאלה הבאה.",
+    "explanation": "כ-7 שנים, בלי לישון ובלי טעויות. והמחשב? כבר סיים ומחכה לשאלה הבאה.",
     "id": "tech-057",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1332,12 +1446,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 2009,
-    "question": "כמה צפיות יש לקליפ 'Never Gonna Give You Up' של ריק אסטלי ביוטיוב?",
+    "question": "כמה צפיות יש ביוטיוב לשיר Never Gonna Give You Up של ריק אסטלי?",
     "unit": "צפיות",
     "answer": 1700000000,
-    "explanation": "יותר מ-1.7 מיליארד צפיות – ורובן, כנראה, של אנשים שלחצו על קישור שהבטיח משהו אחר לגמרי. Rickroll'd.",
+    "explanation": "יותר מ-1.7 מיליארד – רובן של אנשים שלחצו על קישור שהבטיח משהו אחר לגמרי.",
     "id": "tech-058",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1349,7 +1465,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 1,
     "kind": "fact",
@@ -1358,7 +1474,9 @@
     "answer": 8000000000,
     "explanation": "8 מיליארד צפיות – יותר מצפייה לכל אדם על כדור הארץ. ואם השיר עכשיו תקוע לכם בראש: סליחה.",
     "id": "tech-059",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1375,12 +1493,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 2021,
-    "question": "בכמה דולר נמכר ה-NFT של המם 'דוג'' (כלב השיבה אינו) ב-2021?",
+    "question": "בכמה דולר נמכר ב-2021 ה-NFT של המם ״דוג׳״ – הכלב המבולבל?",
     "unit": "דולר",
     "answer": 4000000,
-    "explanation": "4 מיליון דולר על תמונה של כלב מבולבל. so money. very nft. wow.",
+    "explanation": "4 מיליון דולר על תמונה של כלב שמסתכל הצידה. wow. very money.",
     "id": "tech-060",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1396,12 +1516,14 @@
     "category": "tech",
     "difficulty": 3,
     "kind": "fact",
-    "question": "כמה דולר (לכל היותר, לפי ההערכה) היה עולה לתקן את 'באג 2000'?",
+    "question": "כמה דולר, לפי ההערכה הגבוהה, עלה לעולם לתקן את ״באג 2000״?",
     "unit": "דולר",
     "answer": 600000000000,
-    "explanation": "עד 600 מיליארד דולר, לפי ההערכה המצוטטת. בסוף, ב-1 בינואר 2000, כמעט שום דבר לא קרה – בעיקר בזכות העבודה הזו.",
+    "explanation": "עד 600 מיליארד דולר. ב-1 בינואר 2000 כמעט שום דבר לא קרה – בדיוק בגלל העבודה הזאת.",
     "id": "tech-061",
     "origin": "editorial",
-    "year": 2000
+    "year": 2000,
+    "style": "other",
+    "reviewed": "v1.1-he"
   }
 ]

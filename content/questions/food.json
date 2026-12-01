@@ -16,9 +16,11 @@
     "question": "כמה קלוריות יש בביג מק אחד?",
     "unit": "קלוריות",
     "answer": 580,
-    "explanation": "כ-580 קלוריות ב-220 גרם. כדי לשרוף אותן תצטרכו ללכת כ-8 ק״מ. או לרוץ אחרי האוטובוס בערך 90 פעם.",
+    "explanation": "כ-580 קלוריות. כדי לשרוף אותן צריך ללכת בערך 8 קילומטר. או לוותר על הצ׳יפס, שזה הרבה פחות הליכה.",
     "id": "food-001",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -34,12 +36,14 @@
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה גרם סוכר יש בפחית קוקה-קולה רגילה (355 מ\"ל)?",
+    "question": "כמה גרם סוכר יש בפחית קולה רגילה?",
     "unit": "גרם",
     "answer": 39,
-    "explanation": "39 גרם – כמעט 10 כפיות סוכר בפחית אחת. בערך כל המנה היומית המומלצת למבוגר, בשלוש דקות של שתייה.",
+    "explanation": "39 גרם – כמעט 10 כפיות סוכר. בערך כל הסוכר שממליצים לאכול ביום שלם, בפחית אחת.",
     "id": "food-002",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -55,12 +59,14 @@
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה מיליגרם קפאין יש בפחית קוקה-קולה רגילה (355 מ\"ל)?",
+    "question": "כמה מיליגרם קפאין יש בפחית קולה?",
     "unit": "מ\"ג",
     "answer": 34,
-    "explanation": "34 מ״ג בלבד – פחות משליש ממה שיש בכוס קפה רגילה. אז אם הקולה מעירה אתכם, זה כנראה בעיקר הסוכר.",
+    "explanation": "34 מ״ג בלבד, פחות משליש מכוס קפה. אם קולה מעירה אתכם, זה בעיקר הסוכר.",
     "id": "food-003",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -76,12 +82,14 @@
     "category": "food",
     "difficulty": 3,
     "kind": "fact",
-    "question": "כמה פרחי כרכום צריך לקטוף כדי לייצר קילוגרם אחד של זעפרן?",
+    "question": "כמה פרחים צריך לקטוף ביד בשביל קילו זעפרן אחד?",
     "unit": "פרחים",
     "answer": 150000,
-    "explanation": "כ-150 אלף פרחים, כל אחד נקטף ביד, ועוד 40 שעות עבודה. לכן הזעפרן הוא אחד התבלינים היקרים בעולם, יקר יותר מחלק מהמתכות.",
+    "explanation": "כ-150 אלף פרחים, ועוד כ-40 שעות של קטיפה ביד. לכן כל חוט זעפרן באורז שלכם הוא קטן ויקר.",
     "id": "food-004",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -93,7 +101,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 1,
     "kind": "fact",
@@ -102,7 +110,9 @@
     "answer": 300,
     "explanation": "יותר מ-300 ביצים בשנה – כמעט ביצה ביום. לשם השוואה, תרנגולות בר מטילות רק כמה עשרות. אז כן, החביתה שלכם היא תוצר של הנדסה גנטית עתיקה.",
     "id": "food-005",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -114,7 +124,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
@@ -124,7 +134,9 @@
     "explanation": "כ-41,800 סניפים ביותר מ-100 מדינות, שמגישים ל-68 מיליון לקוחות ביום. זה בערך כמו להאכיל את כל צרפת כל יום.",
     "id": "food-006",
     "origin": "editorial",
-    "year": 2023
+    "year": 2023,
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -140,12 +152,14 @@
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה לקוחות מגיעים למקדונלד'ס בעולם בכל יום?",
+    "question": "כמה לקוחות נכנסים למקדונלד׳ס בעולם בכל יום?",
     "unit": "לקוחות",
     "answer": 68000000,
-    "explanation": "68 מיליון לקוחות ביום – כמעט פי 7 מאוכלוסיית ישראל. רובם, סטטיסטית, הזמינו צ'יפס גדול 'רק הפעם'.",
+    "explanation": "כ-68 מיליון ביום – פי 7 מכל תושבי ישראל. ורובם אמרו לעצמם ״רק הפעם״.",
     "id": "food-007",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -157,7 +171,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
@@ -167,7 +181,9 @@
     "answer": 800000000,
     "explanation": "כ-800 מיליון טונות, רק אחרי קני סוכר ותירס. זה יותר מ-100 ק״ג לכל אדם על כדור הארץ. אז מי שעוד לא אכל את שלו – יש לו קצת השלמות.",
     "id": "food-008",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -179,7 +195,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
@@ -189,7 +205,9 @@
     "answer": 192000000,
     "explanation": "כ-192 מיליון טונות, יותר משליש מהן בסין לבדה. וויכוח האם עגבנייה היא פרי או ירק עדיין לא נפתר בשום ארוחה משפחתית.",
     "id": "food-009",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -205,12 +223,14 @@
     "category": "food",
     "difficulty": 1,
     "kind": "fact",
-    "question": "כמה אחוזים מהמלפפון הם מים?",
+    "question": "כמה אחוז מהמלפפון הם מים?",
     "unit": "אחוזים",
     "answer": 95,
-    "explanation": "95% מים! לכן הוא כל כך מרענן – ולכן גם קשה להשביע בו מישהו. מלפפון הוא בעצם בקבוק מים עם קליפה.",
+    "explanation": "95%! מלפפון הוא בעצם בקבוק מים עם קליפה ירוקה.",
     "id": "food-010",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -226,12 +246,14 @@
     "category": "food",
     "difficulty": 3,
     "kind": "fact",
-    "question": "כמה יחידות סקוביל (חריפות) יש בממוצע בפלפל X, הפלפל החריף בעולם?",
+    "question": "כמה יחידות חריפות (סקוביל) יש בפלפל X, החריף בעולם?",
     "unit": "יחידות סקוביל",
     "answer": 2693000,
-    "explanation": "כ-2.7 מיליון יחידות סקוביל. לשם השוואה, ג'לפניו נמצא באזור של כמה אלפים בלבד. מי שאוכל את זה בשביל הכיף – יש לנו כמה שאלות.",
+    "explanation": "כ-2.7 מיליון. ג׳לפניו, לשם השוואה, מגיע לכמה אלפים. מי שאוכל את זה בכיף – צריך לדבר עם מישהו.",
     "id": "food-011",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -243,7 +265,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 3,
     "kind": "fact",
@@ -252,7 +274,9 @@
     "answer": 1641183,
     "explanation": "כ-1.64 מיליון יחידות סקוביל. הוא החזיק בתואר 'הפלפל החריף בעולם' במשך עשור, עד שהגיע פלפל X של אותו מגדל בדיוק.",
     "id": "food-012",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -268,12 +292,14 @@
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
-    "question": "מה המספר המקסימלי של זרעים שנמצא ברימון אחד?",
+    "question": "כמה גרעינים יכולים להיות ברימון אחד, לכל היותר?",
     "unit": "זרעים",
     "answer": 1400,
-    "explanation": "בין 200 לכ-1,400 זרעים. אז המסורת של 613 זרעים ברימון? יפה, אבל בממוצע לא ממש מדויקת.",
+    "explanation": "עד כ-1,400. יש רימונים עם 200 בלבד – כך ש-613 גרעינים זו מסורת יפה, לא סטטיסטיקה.",
     "id": "food-013",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -285,7 +311,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
@@ -295,7 +321,9 @@
     "answer": 5800000,
     "explanation": "כ-5.8 מיליון טונות, 38% מהם בחוף השנהב. בפעם הבאה שאתם שוברים קוביית שוקולד – יש מאחוריה שרשרת אספקה בינלאומית שלמה.",
     "id": "food-014",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -307,7 +335,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
@@ -316,7 +344,9 @@
     "answer": 11200000,
     "explanation": "כ-11.2 מיליון טונות, רבע מהם במקסיקו. וכל מי שקנה אבוקדו 'בשל' שהתברר כאבן יודע שזה לא אומר כלום על האיכות.",
     "id": "food-015",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -332,12 +362,14 @@
     "category": "food",
     "difficulty": 3,
     "kind": "fact",
-    "question": "כמה קילוגרמים יכולה לשקול דלעת ענק גדולה במיוחד?",
+    "question": "כמה קילו יכולה לשקול דלעת ענק של תחרויות?",
     "unit": "ק\"ג",
     "answer": 910,
-    "explanation": "דלעות ענק שוקלות בדרך כלל בין 68 ליותר מ-910 ק״ג. זה יותר מפרה! מה עושים איתה אחר כך? בעיקר מצטלמים.",
+    "explanation": "יותר מ-900 ק״ג – יותר מפרה! ומה עושים איתה אחרי התחרות? בעיקר מצטלמים.",
     "id": "food-016",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -353,12 +385,14 @@
     "category": "food",
     "difficulty": 1,
     "kind": "fact",
-    "question": "כמה קילוגרם דבש מייצרת כוורת ממוצעת בשנה?",
+    "question": "כמה קילו דבש מוציאים מכוורת אחת בשנה?",
     "unit": "ק\"ג",
     "answer": 29,
-    "explanation": "כ-29 ק״ג בשנה. כל דבורה תורמת לאורך חייה רק כמות זעירה, אז בכל צנצנת יש עבודה של אלפי דבורים. תחשבו על זה כשאתם מטבלים תפוח בראש השנה.",
+    "explanation": "כ-29 ק״ג. כל דבורה תורמת לזה טיפה זעירה, אז בכל צנצנת יש עבודה של אלפי דבורים.",
     "id": "food-017",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -370,7 +404,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
@@ -380,7 +414,9 @@
     "answer": 179000000,
     "explanation": "כ-179 מיליון טונות. הבננה היא אחד הפירות הנאכלים בעולם, והזן הנפוץ (קוונדיש) הוא בעצם שיבוט אחד ענק. כל הבננות בסופר הן תאומות.",
     "id": "food-018",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -392,7 +428,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
@@ -402,7 +438,9 @@
     "answer": 1900000000,
     "explanation": "1.9 מיליארד טונות – הגידול החקלאי הגדול בעולם לפי כמות, 40% מזה בברזיל. חלק גדול הולך לדלק ביולוגי. וחלק לקולה שלכם.",
     "id": "food-019",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -414,7 +452,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
@@ -424,7 +462,9 @@
     "answer": 1100000000,
     "explanation": "1.1 מיליארד טונות – יותר מכל דגן אחר. רוב התירס בכלל לא נאכל ישירות על ידי בני אדם אלא הולך למספוא ולדלק.",
     "id": "food-020",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -436,7 +476,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
@@ -446,7 +486,9 @@
     "answer": 94800000,
     "explanation": "כ-94.8 מיליון טונות – היצרנית הגדולה בעולם. אם מחלקים לכל תושב, יוצא כ-67 ק״ג. זה הרבה צ'יפס.",
     "id": "food-021",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -462,12 +504,14 @@
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה קילוגרם שקל האבטיח הכבד ביותר שתועד?",
+    "question": "כמה שקל האבטיח הכבד ביותר שנשקל אי פעם?",
     "unit": "ק\"ג",
     "answer": 159,
-    "explanation": "159 ק״ג – כמו שני גברים בוגרים. הזן נקרא 'קרולינה קרוס'. בקיץ הישראלי הוא היה מספיק לכל המשפחה המורחבת, ועוד היה נשאר.",
+    "explanation": "159 ק״ג – כמו שני גברים מבוגרים. מספיק לכל המשפחה המורחבת בשבת, ועוד היה נשאר.",
     "id": "food-022",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -487,9 +531,11 @@
     "question": "כמה מנות של משקאות קוקה-קולה שותים בעולם בכל יום?",
     "unit": "מנות",
     "answer": 1800000000,
-    "explanation": "יותר מ-1.8 מיליארד מנות ביום, ביותר מ-200 מדינות וטריטוריות. זה בערך מנה לכל ארבעה בני אדם, כל יום.",
+    "explanation": "יותר מ-1.8 מיליארד ביום. בערך מנה אחת לכל ארבעה אנשים על הפלנטה, כל יום.",
     "id": "food-023",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -501,7 +547,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
@@ -511,7 +557,9 @@
     "answer": 128000000000,
     "explanation": "כ-128 מיליארד דולר. רק בארה״ב היו 76 אלף פיצריות. ולא, פיצה עם אננס לא נספרת. (סתם, היא כן.)",
     "id": "food-024",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -523,7 +571,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
@@ -533,7 +581,9 @@
     "answer": 730000000,
     "explanation": "כ-730 מיליון טונות, מ-260 מיליון פרות. בממוצע כ-2.8 טון חלב לפרה בשנה. מספיק לכמה מיליארדי קפוצ'ינו.",
     "id": "food-025",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -545,7 +595,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
@@ -555,7 +605,9 @@
     "answer": 260000000,
     "explanation": "כ-260 מיליון פרות חלב. ביחד הן מייצרות מאות מיליוני טונות חלב בשנה. ויש להן מעט מאוד ימי חופש.",
     "id": "food-026",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -567,7 +619,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
@@ -576,7 +628,9 @@
     "answer": 54000000,
     "explanation": "כ-54 מיליון טונות, יותר משליש בסין. ובישראל, כמובן, חלק מכובד מהם הופך לבמבה.",
     "id": "food-027",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -588,7 +642,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 1,
     "kind": "fact",
@@ -597,7 +651,9 @@
     "answer": 5000,
     "explanation": "בין 2,500 ל-5,000 יחידות סקוביל – חריף-בינוני. לעומת פלפל X עם 2.7 מיליון, טבסקו הוא בעצם מיץ עגבניות עם עצבים.",
     "id": "food-028",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -609,7 +665,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 3,
     "kind": "fact",
@@ -619,7 +675,9 @@
     "answer": 9410000000,
     "explanation": "9.41 מיליארד ביצים בחודש אחד! כמעט 30 ביצים לכל אמריקאי. וזה רק ינואר.",
     "id": "food-029",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -635,12 +693,14 @@
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה כרומוזומים יש בתפוח האדמה המתורבת הנפוץ?",
+    "question": "כמה כרומוזומים יש לתפוח אדמה?",
     "unit": "כרומוזומים",
     "answer": 48,
-    "explanation": "48 – שניים יותר מלבני אדם (46)! לא, זה לא אומר שתפוח אדמה חכם יותר מכם. כנראה.",
+    "explanation": "48 – שניים יותר מלבני אדם (46). לא, זה לא אומר שהוא חכם יותר מכם. כנראה.",
     "id": "food-030",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -652,7 +712,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
@@ -662,7 +722,9 @@
     "answer": 11000000,
     "explanation": "כ-11 מיליון טונות, 31% מהם בברזיל. בהנחה של כ-10 גרם לכוס, זה מספיק לטריליון כוסות. ועדיין, ביום ראשון בבוקר זה מרגיש מעט.",
     "id": "food-031",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -681,7 +743,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
@@ -691,7 +753,9 @@
     "answer": 14530000,
     "explanation": "כ-14.5 מיליון טונות – הרבה יותר מכל מדינה אחרת (הודו שנייה, עם כ-6). אחרי מים, תה הוא המשקה הנצרך ביותר בעולם.",
     "id": "food-032",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -703,7 +767,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
@@ -713,7 +777,9 @@
     "answer": 133000000000,
     "explanation": "יותר מ-133 מיליארד ליטר בשנה – בערך 20 ליטר לכל אדם בעולם. כמובן, הממוצע הזה לא מתחלק שווה בין מדינות.",
     "id": "food-033",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -725,7 +791,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
@@ -735,7 +801,9 @@
     "answer": 16500000,
     "explanation": "כ-16.5 מיליון טונות, 75% מהם בהודו. וכמה מזה הגיע לצלחת שלכם בשבת? לפי הקצב – לא מספיק.",
     "id": "food-034",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -747,7 +815,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 3,
     "kind": "fact",
@@ -757,7 +825,9 @@
     "answer": 6700000,
     "explanation": "כ-6.7 מיליון טונות. רובו מהודו, מיאנמר וסודן. הטחינה הישראלית היא בעצם תוצר של שרשרת אספקה אפריקאית-אסייתית.",
     "id": "food-035",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -769,7 +839,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 1,
     "kind": "fact",
@@ -779,7 +849,9 @@
     "answer": 67000000,
     "explanation": "כ-67 מיליון טונות. 'תפוזי יפו' היו פעם מותג עולמי – היום ברזיל היא המלכה הבלתי מעורערת.",
     "id": "food-036",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -791,7 +863,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 1,
     "kind": "fact",
@@ -801,7 +873,9 @@
     "answer": 98000000,
     "explanation": "כ-98 מיליון טונות, יותר מחצי בסין. תפוח ביום מרחיק את הרופא – אבל צריך הרבה תפוחים כדי להרחיק 8 מיליארד רופאים.",
     "id": "food-037",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -813,7 +887,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
@@ -822,7 +896,9 @@
     "answer": 300000000,
     "explanation": "כ-300 מיליון טונות – ורק חלק קטן ממנו מגיע לשולחן. רובו הולך לתעשייה הכימית ולפיזור על כבישים מושלגים.",
     "id": "food-038",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -839,12 +915,14 @@
     "difficulty": 1,
     "kind": "fact",
     "year": 2018,
-    "question": "כמה מנות נודלס אינסטנט נאכלות בעולם בשנה?",
+    "question": "כמה מנות נודלס אינסטנט אוכלים בעולם בשנה?",
     "unit": "מנות",
     "answer": 103000000000,
-    "explanation": "כ-103 מיליארד מנות בשנה – כ-13 לכל אדם. ארוחת הסטודנטים הלאומית של כוכב הלכת.",
+    "explanation": "כ-103 מיליארד מנות – בערך 13 לכל אדם. ארוחת הסטודנטים הרשמית של כדור הארץ.",
     "id": "food-039",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -860,12 +938,14 @@
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה חודשים (הגבול העליון) לוקח לצמח האננס לגדול עד שמתחילה להיווצר הפרי?",
+    "question": "כמה חודשים, לכל היותר, לוקח לצמח אננס עד שהוא מתחיל לפרוח?",
     "unit": "חודשים",
     "answer": 20,
-    "explanation": "12–20 חודשים עד שהתפרחת מופיעה, ועוד כמה חודשים עד שהפרי מבשיל. וכל צמח מייצר בדרך כלל פרי אחד בכל פעם. סבלנות טרופית.",
+    "explanation": "עד 20 חודשים, ועוד כמה חודשים עד שהפרי מבשיל. וכל צמח נותן בדרך כלל אננס אחד בכל פעם. סבלנות.",
     "id": "food-040",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -877,7 +957,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
@@ -887,7 +967,9 @@
     "answer": 30000000,
     "explanation": "כ-30 מיליון טונות, 73% מהם בסין. מספיק כדי להרחיק את כל הערפדים בגלקסיה. ואת כל המשתתפים בפגישה שאחרי ארוחת הצהריים.",
     "id": "food-041",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -899,7 +981,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
@@ -908,7 +990,9 @@
     "answer": 100000000000,
     "explanation": "יותר מ-100 מיליארד פחיות. 'רד בול נותן לך כנפיים' – אבל אף אחד עוד לא המריא באמת. בדקנו.",
     "id": "food-042",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -935,9 +1019,11 @@
     "question": "כמה פחיות רד בול נמכרו בממוצע בכל שנייה מאז שהמשקה הושק?",
     "unit": "פחיות",
     "answer": 83,
-    "explanation": "כ-83 פחיות בשנייה, בממוצע, כבר כמעט 40 שנה. כשאתם קוראים את המשפט הזה, נפתחו בעולם עוד כמה מאות.",
+    "explanation": "כ-83 פחיות בשנייה, כבר כמעט 40 שנה. עד שסיימתם לקרוא את זה – עוד כמה מאות.",
     "id": "food-043",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -956,7 +1042,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "estimate",
@@ -966,7 +1052,9 @@
     "answer": 1600,
     "explanation": "כ-1,600 לקוחות לסניף ביום. כלומר, יותר ממאה בכל שעה, גם בשעות הקטנות של הלילה. ההמבורגר אף פעם לא ישן.",
     "id": "food-044",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -978,7 +1066,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 1,
     "kind": "fact",
@@ -988,7 +1076,9 @@
     "answer": 31,
     "explanation": "31% – כמעט כל כוס שלישית בעולם. בברזיל יש חוות קפה בגודל של ערים קטנות.",
     "id": "food-045",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1000,7 +1090,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
@@ -1009,7 +1099,9 @@
     "answer": 25,
     "explanation": "רבע מהאבוקדו בעולם. ואם אתם תוהים למה הגוואקמולי במסעדה כל כך יקר – זה כנראה לא בגלל מקסיקו.",
     "id": "food-046",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1026,12 +1118,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 2023,
-    "question": "איזה אחוז מגרגירי החומוס בעולם מגדלת הודו?",
+    "question": "כמה אחוז מהחומוס (הגרגירים) בעולם מגדלת הודו?",
     "unit": "אחוזים",
     "answer": 75,
-    "explanation": "75%! רוב החומוס בעולם הוא הודי, ושם מכינים ממנו בעיקר תבשילים. הצלחת שלכם, עם טחינה ושמן זית, היא בעצם מיעוט עולמי.",
+    "explanation": "75%! ושם מבשלים ממנו בעיקר תבשילים. צלחת חומוס עם טחינה היא בעצם מיעוט עולמי.",
     "id": "food-047",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1043,7 +1137,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
@@ -1053,7 +1147,9 @@
     "answer": 73,
     "explanation": "כמעט שלושה רבעים מהשום בעולם. כנראה שגם השום בשקית בסופר שלכם עשה דרך ארוכה מאוד.",
     "id": "food-048",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1065,7 +1161,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 1,
     "kind": "fact",
@@ -1075,7 +1171,9 @@
     "answer": 52,
     "explanation": "יותר ממחצית – 52%. אז 'תפוח ביום' זה בעיקר סיפור סיני.",
     "id": "food-049",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1106,12 +1204,14 @@
     "difficulty": 2,
     "kind": "estimate",
     "year": 2023,
-    "question": "כמה קילוגרם אורז מיוצרים בעולם בשנה על כל בן אדם?",
+    "question": "כמה קילו אורז מגדל העולם בשנה לכל בן אדם?",
     "unit": "ק\"ג",
     "answer": 96,
-    "explanation": "כ-96 ק״ג לאדם בשנה – יותר מ-250 גרם ביום. מי שאוכל רק פסטה – מישהו אחר אוכל את המנה שלו.",
+    "explanation": "כ-96 ק״ג לאדם – יותר מרבע קילו ביום. אם אתם לא אוכלים את שלכם, מישהו אחר אוכל בשבילכם.",
     "id": "food-050",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1137,17 +1237,20 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 1,
     "kind": "estimate",
     "year": 2022,
-    "question": "כמה קילוגרם בננות (כולל פלנטיין) מיוצרים בשנה על כל אדם בעולם?",
+    "question": "כמה קילו בננות מגדל העולם בשנה לכל בן אדם?",
     "unit": "ק\"ג",
     "answer": 21.6,
-    "explanation": "כ-21.6 ק״ג לאדם – בערך 150 בננות לכל אחד. קופים בכל העולם כבר מגישים עתירה.",
+    "explanation": "כ-21.6 ק״ג לאדם, בערך 150 בננות לכל אחד. הקופים כבר הגישו עתירה.",
     "id": "food-051",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "retiredReason": "v1.1 editorial: template duplicate of food-050"
   },
   {
     "calculation": [
@@ -1179,12 +1282,14 @@
     "difficulty": 3,
     "kind": "estimate",
     "year": 2023,
-    "question": "כמה כוסות קפה בשנה אפשר להכין מכל הקפה שמיוצר בעולם, לכל אדם?",
+    "question": "כמה כוסות קפה בשנה יוצאות מכל הקפה בעולם, לכל אדם?",
     "unit": "כוסות",
     "answer": 133,
-    "explanation": "כ-133 כוסות לאדם בשנה – בערך כוס כל שלושה ימים. אז אם אתם שותים שלוש ביום, מישהו בעולם מוותר בשבילכם.",
+    "explanation": "כ-133 כוסות לאדם בשנה – כוס כל שלושה ימים. אם אתם שותים שלוש ביום, מישהו בעולם מוותר בשבילכם.",
     "id": "food-052",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1196,7 +1301,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 1,
     "kind": "fact",
@@ -1205,7 +1310,9 @@
     "answer": 140,
     "explanation": "140 קלוריות – כמעט כולן מסוכר. כדי לשרוף אותן צריך בערך חצי שעה של הליכה מהירה. או שלוש פחיות דיאט.",
     "id": "food-053",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1217,7 +1324,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
@@ -1226,7 +1333,9 @@
     "answer": 220,
     "explanation": "כ-220 גרם – פחות ממה שנראה בפרסומת. סוד מקצועי: את ההמבורגרים בצילומים מכינים סטייליסטים של אוכל, לא טבחים.",
     "id": "food-054",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1238,7 +1347,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
@@ -1247,7 +1356,9 @@
     "answer": 40,
     "explanation": "כ-40 שעות של קטיפה ביד – שבוע עבודה שלם, בשביל קילו תבלין. מעכשיו, כל חוט זעפרן באורז מקבל כבוד.",
     "id": "food-055",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1277,12 +1388,14 @@
     "category": "food",
     "difficulty": 1,
     "kind": "estimate",
-    "question": "כמה פחיות קולה מכילות יחד את הקלוריות של ביג מק אחד?",
+    "question": "כמה פחיות קולה צריך לשתות כדי לקבל את הקלוריות של ביג מק?",
     "unit": "פחיות",
     "answer": 4.1,
-    "explanation": "כ-4 פחיות. אז ביג מק עם קולה גדולה זה בערך כמו לשתות חמש פחיות. בתיאבון.",
+    "explanation": "בערך 4 פחיות. כלומר ארוחה עם קולה גדולה שווה בערך לחמש פחיות. בתיאבון.",
     "id": "food-056",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1308,7 +1421,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "estimate",
@@ -1318,7 +1431,9 @@
     "answer": 3.6,
     "explanation": "כ-3.6 ק״ג שום לאדם בשנה – בערך 70 ראשי שום. הערפדים בהחלט בצרות.",
     "id": "food-057",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1338,9 +1453,11 @@
     "question": "כמה נקניקיות אכל טאקרו קובאיאשי בתחרות הראשונה שלו, ב-2001?",
     "unit": "נקניקיות",
     "answer": 50,
-    "explanation": "50 נקניקיות ב-12 דקות – יותר מפי שניים מהשיא הקודם. הקהל לא האמין, והתחרות לא נראתה אותו דבר מאז.",
+    "explanation": "50 נקניקיות ב-12 דקות – יותר מפי שניים מהשיא הקודם. התחרות לא הייתה אותו דבר מאז.",
     "id": "food-058",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1356,12 +1473,14 @@
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
-    "question": "איזה אחוז מתפוקת סירופ המייפל העולמית מגיע ממחוז קוויבק בלבד?",
+    "question": "כמה אחוז מסירופ המייפל בעולם מגיע ממחוז קוויבק בלבד?",
     "unit": "אחוזים",
     "answer": 72,
-    "explanation": "72%! מחוז אחד בקנדה מחזיק את רוב הסירופ בעולם – ויש לו אפילו 'עתודה אסטרטגית' של סירופ. כן, זה דבר אמיתי.",
+    "explanation": "72%! ויש להם אפילו ״עתודה אסטרטגית״ של סירופ מייפל. כן, זה אמיתי.",
     "id": "food-059",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1377,12 +1496,14 @@
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה עוגיות אוראו נמכרו בעולם מאז שהומצאו, לפי הנתון המצוטט?",
+    "question": "כמה עוגיות אוראו נמכרו בעולם מאז שהומצאו?",
     "unit": "עוגיות",
     "answer": 450000000000,
-    "explanation": "יותר מ-450 מיליארד – מספיק כדי להגיע לירח וחזרה כמה פעמים, בערימה. רובן, כמובן, פורקו לשני חצאים לפני האכילה.",
+    "explanation": "יותר מ-450 מיליארד. רובן, כמובן, פורקו לשני חצאים לפני האכילה.",
     "id": "food-060",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1398,13 +1519,15 @@
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה אחוזים מייצור הבננות העולמי היוו בננות 'קוונדיש' (1998–2000)?",
+    "question": "כמה אחוז מהבננות בעולם היו מזן אחד – קוונדיש?",
     "unit": "אחוזים",
     "answer": 47,
-    "explanation": "47% – כמעט חצי מכל הבננות בעולם הן אותו זן, וכולן שיבוטים גנטיים. לכן מחלה אחת יכולה לאיים על כל הבננות בסופר.",
+    "explanation": "47% (בסוף שנות ה-90) – כמעט חצי, וכולן שיבוטים זהים. לכן מחלה אחת יכולה לאיים על כל הבננות בסופר.",
     "id": "food-061",
     "origin": "editorial",
-    "year": 2000
+    "year": 2000,
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1416,7 +1539,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
@@ -1426,7 +1549,9 @@
     "answer": 799000000,
     "explanation": "כ-799 מיליון טונות – הגידול השני בעולם אחרי תירס. רוב הלחם, הפיתות והבורקס של העולם מתחילים כאן.",
     "id": "food-062",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1443,12 +1568,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 2022,
-    "question": "כמה סניפים היו לסטארבקס בעולם בנובמבר 2022?",
+    "question": "כמה סניפים היו לסטארבקס בעולם ב-2022?",
     "unit": "סניפים",
     "answer": 35711,
-    "explanation": "35,711 סניפים ב-80 מדינות. בישראל, לעומת זאת, הרשת סגרה את כל הסניפים ב-2003. הישראלים לא ויתרו על ה'הפוך' שלהם.",
+    "explanation": "35,711 סניפים ב-80 מדינות. בישראל הרשת סגרה הכול כבר ב-2003. ההפוך שלנו ניצח.",
     "id": "food-063",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1460,7 +1587,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 1,
     "kind": "fact",
@@ -1470,7 +1597,9 @@
     "answer": 37000,
     "explanation": "יותר מ-37 אלף סניפים ביותר מ-100 מדינות – בתקופות מסוימות יותר מכל רשת אוכל אחרת. בכל סניף, כנראה, מישהו מתלבט על סוג הלחם.",
     "id": "food-064",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1487,13 +1616,15 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 1959,
-    "question": "כמה פחיות ספאם נמכרו עד שנת 1959?",
+    "question": "כמה פחיות ספאם נמכרו עד 1959?",
     "unit": "פחיות",
     "answer": 1000000000,
-    "explanation": "מיליארד פחיות כבר ב-1959! הבשר המשומר הזה האכיל צבאות שלמים במלחמת העולם השנייה – ונתן את השם לדואר הזבל.",
+    "explanation": "מיליארד פחיות! הבשר המשומר הזה האכיל צבאות שלמים – ונתן את השם לדואר הזבל.",
     "id": "food-065",
     "origin": "editorial",
-    "manualCheck": "Source: \"the billionth can of spam was sold in 1959\" = 1,000,000,000 cans by 1959."
+    "manualCheck": "Source: \"the billionth can of spam was sold in 1959\" = 1,000,000,000 cans by 1959.",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1518,7 +1649,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "estimate",
@@ -1527,7 +1658,9 @@
     "answer": 54,
     "explanation": "כ-54 עוגיות לאדם. אם לא אכלתם את שלכם – מישהו כנראה פירק אותן בשבילכם.",
     "id": "food-066",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1543,12 +1676,14 @@
     "category": "food",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה חטיפי קיט-קט בשנה מייצר מפעל נסטלה ביורק, אנגליה?",
+    "question": "כמה חטיפי קיט-קט מייצר בשנה מפעל אחד בעיר יורק שבאנגליה?",
     "unit": "חטיפים",
     "answer": 1000000000,
-    "explanation": "יותר ממיליארד חטיפים בשנה, ממפעל אחד. כל אחד מהם נשבר באותה צורה בדיוק – זה חלק מהקסם.",
+    "explanation": "יותר ממיליארד חטיפים בשנה, ממפעל אחד. וכל אחד נשבר בדיוק באותה צורה.",
     "id": "food-067",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1565,11 +1700,13 @@
     "difficulty": 3,
     "kind": "fact",
     "year": 2001,
-    "question": "כמה דולר לקילוגרם (הגבול העליון) עלו כמהין לבנות איטלקיות ב-2001?",
+    "question": "כמה דולר עלה קילו כמהין לבנות איטלקיות, במחיר הגבוה, ב-2001?",
     "unit": "דולר לק\"ג",
     "answer": 4800,
-    "explanation": "עד 4,800 דולר לקילו! הן גדלות מתחת לאדמה, נמצאות רק בעזרת כלבים מאומנים, וריחן חזק. ופרוסה דקה על פסטה מקפיצה את החשבון.",
+    "explanation": "עד 4,800 דולר לקילו! מוצאים אותן מתחת לאדמה רק בעזרת כלבים מאומנים. פרוסה דקה על פסטה מקפיצה את החשבון.",
     "id": "food-068",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   }
 ]

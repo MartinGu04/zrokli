@@ -9,7 +9,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 1,
     "kind": "fact",
@@ -18,7 +18,9 @@
     "answer": 384399,
     "explanation": "כ-384 אלף ק״מ. נשמע רחוק, אבל אפשר להכניס ביניהם את כל כוכבי הלכת של מערכת השמש, עם קצת מקום פנוי.",
     "id": "space-001",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -34,12 +36,14 @@
     "category": "space",
     "difficulty": 1,
     "kind": "fact",
-    "question": "כמה דקות לוקח לאור של השמש להגיע לכדור הארץ?",
+    "question": "כמה דקות לוקח לאור מהשמש להגיע אלינו?",
     "unit": "דקות",
     "answer": 8.3,
-    "explanation": "כ-8.3 דקות. כלומר, כשאתם מסתכלים על השמש (אל תסתכלו על השמש), אתם רואים אותה כפי שהייתה לפני 8 דקות.",
+    "explanation": "כ-8.3 דקות. כלומר, השמש שאתם רואים (אל תסתכלו עליה!) היא השמש של לפני 8 דקות.",
     "id": "space-002",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -62,12 +66,14 @@
     "category": "space",
     "difficulty": 2,
     "kind": "estimate",
-    "question": "כמה כדורי ארץ אפשר להכניס בתוך השמש?",
+    "question": "כמה כדורי ארץ נכנסים בתוך השמש?",
     "unit": "כדורי ארץ",
     "answer": 1300000,
-    "explanation": "בערך 1.3 מיליון. הקוטר של השמש גדול פי 109 משל כדור הארץ, והנפח עולה בחזקה שלישית. ועדיין זה כוכב בגודל ממוצע לגמרי.",
+    "explanation": "בערך 1.3 מיליון. הקוטר שלה גדול פי 109, והנפח גדל בחזקה שלישית. וזה כוכב ממוצע לגמרי.",
     "id": "space-003",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -79,7 +85,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
@@ -88,7 +94,9 @@
     "answer": 330000,
     "explanation": "פי 330 אלף בערך. השמש מחזיקה 99.86% מכל המסה של מערכת השמש. כל השאר, כולל אנחנו, זה בעצם פירורים.",
     "id": "space-004",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -100,7 +108,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
@@ -109,7 +117,9 @@
     "answer": 9460000000000,
     "explanation": "כ-9.46 טריליון ק״מ. וגם הכוכב הקרוב אלינו (אחרי השמש) נמצא במרחק של יותר מ-4 שנות אור. אז לא, לא נגיע לשם בחופשה הבאה.",
     "id": "space-005",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -125,12 +135,14 @@
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה כוכבים יש בגלקסיית שביל החלב, לפי ההערכות?",
+    "question": "כמה כוכבים יש בשביל החלב?",
     "unit": "כוכבים",
     "answer": 200000000000,
-    "explanation": "בין 100 ל-400 מיליארד כוכבים, ולפחות אותו מספר של כוכבי לכת. אחד מהם – כוכב בגודל בינוני לגמרי – זה השמש שלנו.",
+    "explanation": "בין 100 ל-400 מיליארד, ולפחות אותו מספר של כוכבי לכת. השמש שלנו היא אחד מהם – בינונית לגמרי.",
     "id": "space-006",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -146,12 +158,14 @@
     "category": "space",
     "difficulty": 3,
     "kind": "fact",
-    "question": "כמה גלקסיות יש ביקום הנצפה, לפי הערכה מקובלת?",
+    "question": "כמה גלקסיות יש ביקום הנצפה?",
     "unit": "גלקסיות",
     "answer": 2000000000000,
-    "explanation": "עד כ-2 טריליון גלקסיות, ובהן אולי 10²⁴ כוכבים – יותר מגרגירי החול בכל החופים בעולם. תרגישו קטנים בכיף.",
+    "explanation": "עד כ-2 טריליון, ובהן אולי 10²⁴ כוכבים – יותר מכל גרגירי החול בכל החופים בעולם. מרגישים קטנים? יופי.",
     "id": "space-007",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -167,12 +181,14 @@
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה פעמים ביממה מקיפה תחנת החלל הבינלאומית את כדור הארץ?",
+    "question": "כמה פעמים ביום מקיפה תחנת החלל את כדור הארץ?",
     "unit": "הקפות",
     "answer": 15.5,
-    "explanation": "15.5 הקפות ביום – כל אחת לוקחת קצת יותר משעה וחצי. האסטרונאוטים רואים 16 זריחות ושקיעות ביום, ועדיין צריכים להתעורר בבוקר.",
+    "explanation": "15.5 פעמים ביום, קצת יותר משעה וחצי להקפה. האסטרונאוטים רואים 16 זריחות ביום, ועדיין צריכים לקום בבוקר.",
     "id": "space-008",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -184,7 +200,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
@@ -193,7 +209,9 @@
     "answer": 27600,
     "explanation": "כ-27,600 קמ״ש – 7.67 ק״מ בכל שנייה. מתל אביב לאילת בפחות מ-40 שניות.",
     "id": "space-009",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -205,7 +223,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 1,
     "kind": "fact",
@@ -214,7 +232,9 @@
     "answer": 13.8,
     "explanation": "13.8 מיליארד שנה. אם כל ההיסטוריה של היקום הייתה שנה אחת, בני האדם הופיעו בשעה 23:52 בערב השנה החדשה.",
     "id": "space-010",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -226,7 +246,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 1,
     "kind": "fact",
@@ -235,7 +255,9 @@
     "answer": 4.54,
     "explanation": "כ-4.54 מיליארד שנה. הגיל נקבע בעיקר לפי בידוד רדיואקטיבי של מטאוריטים וסלעים עתיקים. מחזיק מעמד לא רע לגילו.",
     "id": "space-011",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -247,7 +269,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 3,
     "kind": "fact",
@@ -256,7 +278,9 @@
     "answer": 15700000,
     "explanation": "כ-15.7 מיליון מעלות. בפני השטח 'רק' כ-5,800. ובקיץ בתל אביב זה מרגיש איפשהו באמצע.",
     "id": "space-012",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -268,7 +292,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
@@ -277,7 +301,9 @@
     "answer": 5772,
     "explanation": "5,772 קלווין – כ-5,500 מעלות צלזיוס. מספיק חם כדי להתיך כל חומר שאנחנו מכירים, ועדיין 'קר' לעומת הליבה.",
     "id": "space-013",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -293,12 +319,14 @@
     "category": "space",
     "difficulty": 3,
     "kind": "fact",
-    "question": "כמה ימי כדור ארץ נמשך סיבוב אחד של נוגה סביב צירה?",
+    "question": "כמה ימים שלנו נמשך סיבוב אחד של נוגה סביב עצמו?",
     "unit": "ימים",
     "answer": 243,
-    "explanation": "243 ימים – יותר מהשנה של נוגה עצמה (224.7 ימים)! כלומר, על נוגה היום ארוך יותר מהשנה. נסו להסביר את זה למעסיק.",
+    "explanation": "243 ימים – יותר מהשנה של נוגה (224.7 ימים)! שם היום ארוך מהשנה. נסו להסביר את זה בעבודה.",
     "id": "space-014",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -314,12 +342,14 @@
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה שנות כדור ארץ לוקח לנפטון להשלים הקפה אחת סביב השמש?",
+    "question": "כמה שנים לוקח לנפטון להקיף את השמש פעם אחת?",
     "unit": "שנים",
     "answer": 164.8,
-    "explanation": "כמעט 165 שנה. מאז שגילו אותו ב-1846, הוא השלים בדיוק הקפה אחת (ב-2011). יום הולדת ראשון שמח, נפטון.",
+    "explanation": "כמעט 165 שנה. גילו אותו ב-1846, והוא השלים הקפה אחת רק ב-2011. יום הולדת ראשון שמח, נפטון.",
     "id": "space-015",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -338,9 +368,11 @@
     "question": "כמה בני אדם הלכו על הירח?",
     "unit": "אנשים",
     "answer": 12,
-    "explanation": "12 אנשים, כולם אמריקאים, כולם בין 1969 ל-1972. מאז – אף אחד. כנראה ששמעו על המחירים.",
+    "explanation": "12, כולם אמריקאים, כולם בין 1969 ל-1972. מאז – אף אחד. כנראה שמעו על המחירים.",
     "id": "space-016",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -352,7 +384,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
@@ -361,7 +393,9 @@
     "answer": 4.25,
     "explanation": "4.25 שנות אור – כ-40 טריליון ק״מ. בחללית המהירה ביותר שבנינו, הנסיעה הייתה לוקחת אלפי שנים.",
     "id": "space-017",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -377,12 +411,14 @@
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
-    "question": "באיזו מהירות מסתובב כדור הארץ סביב צירו בקו המשווה, בקמ\"ש?",
+    "question": "באיזו מהירות מסתובב כדור הארץ סביב עצמו בקו המשווה, בקמ״ש?",
     "unit": "קמ\"ש",
     "answer": 1675,
-    "explanation": "כ-1,675 קמ״ש – מהר יותר ממטוס נוסעים. ובכל זאת הקפה על השולחן לא נשפכת. פיזיקה, אחי.",
+    "explanation": "כ-1,675 קמ״ש – מהר יותר ממטוס נוסעים. ובכל זאת הקפה על השולחן לא נשפך.",
     "id": "space-018",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -394,7 +430,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
@@ -403,7 +439,9 @@
     "answer": 107000,
     "explanation": "כ-107 אלף קמ״ש (29.78 ק״מ בשנייה). בזמן שקראתם את המשפט הזה, עברתם בערך 150 ק״מ. בלי לזוז מהספה.",
     "id": "space-019",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -419,12 +457,14 @@
     "category": "space",
     "difficulty": 3,
     "kind": "fact",
-    "question": "כמה קילוגרמים שוקלת כפית אחת של חומר מכוכב נייטרונים?",
+    "question": "כמה שוקלת כפית אחת של חומר מכוכב נייטרונים, בקילוגרם?",
     "unit": "ק\"ג",
     "answer": 5500000000000,
-    "explanation": "יותר מ-5.5 טריליון ק״ג – בערך פי 900 ממסת הפירמידה הגדולה בגיזה. בכפית אחת. אל תנסו לערבב עם זה סוכר.",
+    "explanation": "יותר מ-5.5 טריליון ק״ג – פי 900 בערך מהפירמידה הגדולה. בכפית אחת. סוכר לא מומלץ.",
     "id": "space-020",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -440,12 +480,14 @@
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה פעמים בשנייה מכה ברק במקום כלשהו על כדור הארץ?",
+    "question": "כמה ברקים מכים בכדור הארץ בכל שנייה?",
     "unit": "פעמים בשנייה",
     "answer": 44,
-    "explanation": "בערך 44 פעמים בכל שנייה – כמעט 1.4 מיליארד ברקים בשנה. רובם בכלל לא מגיעים לקרקע.",
+    "explanation": "בערך 44 בשנייה – כמעט 1.4 מיליארד בשנה. רובם בכלל לא מגיעים לקרקע.",
     "id": "space-021",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -461,12 +503,14 @@
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
-    "question": "לאיזו טמפרטורה מתחמם האוויר בערוץ של ברק, במעלות צלזיוס?",
+    "question": "לכמה מעלות מתחמם האוויר בתוך ברק?",
     "unit": "מעלות צלזיוס",
     "answer": 30000,
-    "explanation": "כ-30 אלף מעלות – חם פי חמישה מפני השמש. ההתחממות הפתאומית הזאת מרחיבה את האוויר בפיצוץ, וזה הרעם.",
+    "explanation": "כ-30 אלף מעלות – פי חמישה מפני השמש. האוויר מתרחב בבת אחת, וזה הרעם ששומעים.",
     "id": "space-022",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -478,7 +522,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 1,
     "kind": "fact",
@@ -487,7 +531,9 @@
     "answer": 343,
     "explanation": "343 מטר בשנייה – כקילומטר בשלוש שניות. ככה יודעים כמה רחוק הברק: סופרים שניות עד הרעם ומחלקים ב-3.",
     "id": "space-023",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -499,7 +545,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 1,
     "kind": "fact",
@@ -508,7 +554,9 @@
     "answer": 118,
     "explanation": "118 יסודות, והשורה השביעית הושלמה ב-2010. רק כ-90 מהם מופיעים בטבע, השאר נוצרו במעבדה – חלקם לשברירי שנייה.",
     "id": "space-024",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -520,7 +568,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
@@ -529,7 +577,9 @@
     "answer": 1321,
     "explanation": "כ-1,321. וכל זה בעיקר מימן והליום – צדק כמעט נהיה כוכב בעצמו. כמעט.",
     "id": "space-025",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -541,7 +591,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
@@ -550,7 +600,9 @@
     "answer": 687,
     "explanation": "כ-687 ימים – כמעט שנתיים שלנו. כלומר, ילד בן 10 על כדור הארץ היה חוגג על מאדים רק יום הולדת חמישי. חסכון רציני בעוגות.",
     "id": "space-026",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -566,12 +618,14 @@
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
-    "question": "מה הצפיפות של שבתאי, בגרם לסמ\"ק?",
+    "question": "מה הצפיפות של שבתאי, בגרם לסמ״ק?",
     "unit": "גרם לסמ\"ק",
     "answer": 0.687,
-    "explanation": "כ-0.69 גרם לסמ״ק – פחות מצפיפות המים. כלומר, אם הייתה אמבטיה גדולה מספיק, שבתאי היה צף בה. רק תחשבו על הניקיון אחר כך.",
+    "explanation": "כ-0.69 – פחות ממים. באמבטיה גדולה מספיק, שבתאי היה צף. הניקיון אחר כך זה כבר סיפור אחר.",
     "id": "space-027",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -587,12 +641,14 @@
     "category": "space",
     "difficulty": 3,
     "kind": "fact",
-    "question": "מה העובי המקומי (המינימלי, לפי ההערכה) של הטבעות של שבתאי, במטרים?",
+    "question": "כמה מטר עובי הטבעות של שבתאי, במקומות הדקים ביותר?",
     "unit": "מטרים",
     "answer": 10,
-    "explanation": "כ-10 מטרים בלבד בחלקים מסוימים, לעומת רוחב של עשרות אלפי קילומטרים. ביחס, הטבעות דקות יותר מדף נייר בגודל של מגרש כדורגל.",
+    "explanation": "כ-10 מטר בלבד, לעומת רוחב של עשרות אלפי קילומטרים. ביחס, זה כמו דף נייר ברוחב של כ-3 מטרים.",
     "id": "space-028",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -608,12 +664,14 @@
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה אחוזים מהמסה של מערכת השמש נמצאים בשמש עצמה?",
+    "question": "כמה אחוז מכל המסה במערכת השמש נמצאים בשמש עצמה?",
     "unit": "אחוזים",
     "answer": 99.86,
-    "explanation": "99.86%! כל כוכבי הלכת, הירחים, האסטרואידים והשביטים – הכל ביחד – הם פחות מ-0.15%. אנחנו בעצם העשן של המדורה.",
+    "explanation": "99.86%! כל כוכבי הלכת, הירחים והאסטרואידים ביחד הם פחות מ-0.15%. אנחנו בעצם פירורים.",
     "id": "space-029",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -629,12 +687,14 @@
     "category": "space",
     "difficulty": 3,
     "kind": "fact",
-    "question": "כמה פיסות פסולת חלל גדולות מ-10 ס\"מ מקיפות את כדור הארץ, לפי ההערכה?",
+    "question": "כמה חלקי פסולת גדולים מ-10 ס״מ חגים סביב כדור הארץ?",
     "unit": "פיסות",
     "answer": 34000,
-    "explanation": "כ-34,000 פיסות גדולות מ-10 ס״מ, ועוד כ-900 אלף בגודל 1–10 ס״מ. במהירויות של מסלול, גם בורג קטן הוא קליע.",
+    "explanation": "כ-34,000, ועוד כ-900 אלף בגודל 1–10 ס״מ. במהירות של מסלול, גם בורג קטן הוא קליע.",
     "id": "space-030",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -646,7 +706,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 3,
     "kind": "fact",
@@ -655,7 +715,9 @@
     "answer": 5000000000,
     "explanation": "כ-5 מיליארד מסות שמש, לפי המדידות המוקדמות (מדידות מאוחרות יותר הגיעו אף ל-6.5 מיליארד). זה החור השחור הראשון שצולם אי פעם, ב-2019.",
     "id": "space-031",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -667,7 +729,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
@@ -676,7 +738,9 @@
     "answer": 2500000,
     "explanation": "כ-2.5 מיליון שנות אור. האור שאתם רואים ממנה בלילה חשוך יצא לדרך כשאבות האדם עוד הסתובבו באפריקה. היא האובייקט הרחוק ביותר שרואים בעין.",
     "id": "space-032",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -688,7 +752,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
@@ -697,7 +761,9 @@
     "answer": 76,
     "explanation": "כל 74–79 שנה. רוב בני האדם רואים אותו לכל היותר פעם אחת בחיים. ביקורו הבא צפוי ב-2061 – תרשמו ביומן.",
     "id": "space-033",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -713,12 +779,14 @@
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה דקות נמשכה הטיסה המקיפה של יורי גגארין, האדם הראשון בחלל?",
+    "question": "כמה דקות נמשכה הטיסה של יורי גגארין, האדם הראשון בחלל?",
     "unit": "דקות",
     "answer": 106,
-    "explanation": "106 דקות, לא 108 כפי שדווח במשך 50 שנה. בפחות משעתיים הוא הקיף את כל כדור הארץ – וחזר לבשר שהוא עגול באמת.",
+    "explanation": "106 דקות (ולא 108, כמו שדווח במשך 50 שנה). פחות משעתיים, הקפה שלמה של העולם, וחזרה הביתה.",
     "id": "space-034",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -734,12 +802,14 @@
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה קילוגרמים של סלעים ואדמה החזירה משימת אפולו 11 מהירח?",
+    "question": "כמה קילו סלעים מהירח הביאה איתה אפולו 11?",
     "unit": "ק\"ג",
     "answer": 21.55,
-    "explanation": "21.55 ק״ג של ירח. היום חתיכות זעירות ממנו שוות הון – ואסור לאזרחים פרטיים להחזיק אותן בכלל.",
+    "explanation": "21.55 ק״ג של ירח. היום כל פירור מהם שווה הון – ואסור לאנשים פרטיים בכלל להחזיק אותם.",
     "id": "space-035",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -755,12 +825,14 @@
     "category": "space",
     "difficulty": 1,
     "kind": "fact",
-    "question": "בכמה קילומטרים בערך מתחיל 'החלל', לפי קו קרמן המקובל?",
+    "question": "בכמה קילומטר מעלינו מתחיל ״החלל״, לפי ההגדרה המקובלת?",
     "unit": "ק\"מ",
     "answer": 100,
-    "explanation": "100 ק״מ – פחות מהמרחק מתל אביב לחיפה, רק כלפי מעלה. אם הייתה מעלית, הייתם מגיעים לחלל בפחות משעה.",
+    "explanation": "100 ק״מ – פחות מתל אביב–חיפה, רק למעלה. במעלית מהירה הייתם מגיעים בפחות משעה.",
     "id": "space-036",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -772,7 +844,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 3,
     "kind": "fact",
@@ -781,7 +853,9 @@
     "answer": 900000,
     "explanation": "כ-900 אלף פיסות בגודל 1–10 ס״מ – גדולות מספיק לפגוע בלוויין, קטנות מכדי לעקוב אחרי כולן. החלל סביבנו הוא קצת מגרש גרוטאות.",
     "id": "space-037",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -793,7 +867,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
@@ -802,7 +876,9 @@
     "answer": 3390,
     "explanation": "כ-3,390 ק״מ – בערך חצי מכדור הארץ. ובכל זאת, השטח היבשתי שלו דומה לכל היבשות שלנו ביחד, כי אין לו אוקיינוסים.",
     "id": "space-038",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -818,12 +894,14 @@
     "category": "space",
     "difficulty": 3,
     "kind": "fact",
-    "question": "כמה ימי כדור ארץ נמשך 'יום סולארי' אחד על כוכב חמה (מזריחה לזריחה)?",
+    "question": "כמה ימים שלנו נמשך יום אחד על כוכב חמה, מזריחה לזריחה?",
     "unit": "ימים",
     "answer": 176,
-    "explanation": "כ-176 ימים – יום שנמשך כמו שתי שנים של כוכב חמה עצמו. אם יש לכם משמרת לילה שם, תביאו הרבה קפה.",
+    "explanation": "כ-176 ימים – שתי שנים שלמות של כוכב חמה. משמרת לילה שם דורשת הרבה קפה.",
     "id": "space-039",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -835,7 +913,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 1,
     "kind": "fact",
@@ -844,7 +922,9 @@
     "answer": 70.8,
     "explanation": "כ-70.8%. לכן קוראים לו 'הכוכב הכחול', ולכן כנראה גם היה צריך לקרוא לו 'מים' ולא 'ארץ'.",
     "id": "space-040",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -860,12 +940,14 @@
     "category": "space",
     "difficulty": 3,
     "kind": "fact",
-    "question": "מה הטמפרטורה המשוערת על פני הגלעין הפנימי של כדור הארץ, במעלות צלזיוס?",
+    "question": "כמה מעלות חם במרכז כדור הארץ, על פני הגלעין הפנימי?",
     "unit": "מעלות צלזיוס",
     "answer": 5430,
-    "explanation": "כ-5,430 מעלות – בערך כמו פני השמש! ממש מתחת לרגליים שלכם, במרחק של כ-5,000 ק״מ, יש שמש קטנה מברזל.",
+    "explanation": "כ-5,430 מעלות – בערך כמו פני השמש! כ-5,000 ק״מ מתחת לרגליים שלכם יש כדור ברזל לוהט.",
     "id": "space-041",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -877,7 +959,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
@@ -886,7 +968,9 @@
     "answer": 19.3,
     "explanation": "19.3 – פי 19 ממים. מטיל זהב סטנדרטי שוקל כ-12.4 ק״ג, וזה בגודל של לבנה קטנה. לכן בסרטי שוד הם תמיד מתנשפים.",
     "id": "space-042",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -898,7 +982,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
@@ -907,7 +991,9 @@
     "answer": 1538,
     "explanation": "1,538 מעלות. לכן היה צריך אלפי שנות התפתחות כדי לעבור מתקופת הברונזה לתקופת הברזל: פשוט לא היה תנור מספיק חם.",
     "id": "space-043",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -919,7 +1005,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 3,
     "kind": "fact",
@@ -928,7 +1014,9 @@
     "answer": 3422,
     "explanation": "3,422 מעלות! לכן השתמשו בו לחוטי להט בנורות. הוא מחזיק מעמד גם כשהחוט זוהר בלבן.",
     "id": "space-044",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -940,7 +1028,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 3,
     "kind": "fact",
@@ -950,7 +1038,9 @@
     "explanation": "כ-6.022×10²³. אם תיקחו מול של גרגירי פופקורן, הם יכסו את ארה״ב בשכבה בעובי של קילומטרים. ובכל זאת, מול של מים הוא רק 18 מ״ל.",
     "id": "space-045",
     "origin": "editorial",
-    "manualCheck": "Source: exact value 6.022140 76 × 10^23 mol⁻¹."
+    "manualCheck": "Source: exact value 6.022140 76 × 10^23 mol⁻¹.",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -962,7 +1052,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
@@ -971,7 +1061,9 @@
     "answer": 17,
     "explanation": "כ-17 ק״מ בשנייה. היא שוגרה ב-1977 והיא העצם האנושי הרחוק ביותר. על הסיפון: תקליט זהב עם ברכות בעשרות שפות, למקרה שמישהו ימצא.",
     "id": "space-046",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -987,12 +1079,14 @@
     "category": "space",
     "difficulty": 3,
     "kind": "fact",
-    "question": "באיזו מהירות נע מערכת השמש סביב מרכז שביל החלב, בקמ\"ש?",
+    "question": "באיזו מהירות טסה מערכת השמש סביב מרכז שביל החלב, בקמ״ש?",
     "unit": "קמ\"ש",
     "answer": 828000,
-    "explanation": "כ-828 אלף קמ״ש! ועדיין לוקח כ-230 מיליון שנה להשלים סיבוב אחד. בפעם האחרונה שהיינו כאן, הדינוזאורים רק התחילו.",
+    "explanation": "כ-828 אלף קמ״ש! ועדיין, סיבוב אחד לוקח כ-230 מיליון שנה. בפעם האחרונה שהיינו כאן, הדינוזאורים רק התחילו.",
     "id": "space-047",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1017,7 +1111,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 1,
     "kind": "estimate",
@@ -1026,7 +1120,9 @@
     "answer": 1.28,
     "explanation": "כ-1.28 שניות. כשהאסטרונאוטים דיברו עם מרכז הבקרה, כל תשובה הגיעה באיחור של כ-2.6 שניות הלוך-חזור. כמו שיחת זום עם סבתא.",
     "id": "space-048",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1056,12 +1152,14 @@
     "category": "space",
     "difficulty": 2,
     "kind": "estimate",
-    "question": "כמה כוכבים יש בשביל החלב על כל אדם בכדור הארץ?",
+    "question": "אם מחלקים את כוכבי שביל החלב בין כל בני האדם, כמה כוכבים יקבל כל אחד?",
     "unit": "כוכבים",
     "answer": 24,
-    "explanation": "כ-24 כוכבים לכל אחד – אז אם רציתם לקרוא לכוכב על שמכם, יש מספיק. אפילו עם רזרבות.",
+    "explanation": "כ-24 כוכבים לכל אחד. אז אם רציתם לקרוא לכוכב על שמכם – יש מספיק, ועוד נשאר לרזרבה.",
     "id": "space-049",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1086,7 +1184,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 2,
     "kind": "estimate",
@@ -1095,7 +1193,9 @@
     "answer": 240,
     "explanation": "כ-240 גלקסיות לכל אחד – כל אחת עם מיליארדי כוכבים. ויש עדיין אנשים שמתווכחים על מקום חניה.",
     "id": "space-050",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1117,12 +1217,14 @@
     "category": "space",
     "difficulty": 2,
     "kind": "estimate",
-    "question": "כמה קילומטרים עוברת תחנת החלל הבינלאומית ביממה אחת?",
+    "question": "כמה קילומטר עוברת תחנת החלל ביום אחד?",
     "unit": "ק\"מ",
     "answer": 662000,
-    "explanation": "כ-662 אלף ק״מ ביום – כמעט כמו נסיעה לירח וחזרה, כל יום. ובכל זאת, האסטרונאוטים מתלוננים שאין להם לאן לצאת.",
+    "explanation": "כ-662 אלף ק״מ ביום – כמעט נסיעה לירח וחזרה, כל יום. ועדיין אין לאסטרונאוטים לאן לצאת בערב.",
     "id": "space-051",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1144,12 +1246,14 @@
     "category": "space",
     "difficulty": 2,
     "kind": "estimate",
-    "question": "כמה קילומטרים עובר כדור הארץ במסלולו סביב השמש ביממה אחת?",
+    "question": "כמה קילומטר עובר כדור הארץ סביב השמש ביום אחד?",
     "unit": "ק\"מ",
     "answer": 2570000,
-    "explanation": "כ-2.57 מיליון ק״מ ביום! גם ביום שבו לא יצאתם מהמיטה, עברתם מרחק של יותר משש נסיעות לירח.",
+    "explanation": "כ-2.57 מיליון ק״מ! גם ביום שלא קמתם מהמיטה, עשיתם יותר משש נסיעות לירח.",
     "id": "space-052",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1178,12 +1282,14 @@
     "category": "space",
     "difficulty": 3,
     "kind": "estimate",
-    "question": "כמה מילישניות לוקח לאור לחצות את ישראל מצפון לדרום?",
+    "question": "כמה אלפיות שנייה לוקח לאור לחצות את ישראל מצפון לדרום?",
     "unit": "מילישניות",
     "answer": 1.4,
-    "explanation": "כ-1.4 מילישניות – אלפית וחצי השנייה. הרכבת מנהריה לאילת לוקחת קצת יותר. (טוב, אין רכבת לאילת.)",
+    "explanation": "כ-1.4 אלפיות שנייה. הרכבת מנהריה לאילת לוקחת קצת יותר. (טוב, אין רכבת לאילת.)",
     "id": "space-053",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1195,7 +1301,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 1,
     "kind": "fact",
@@ -1204,7 +1310,9 @@
     "answer": 299792,
     "explanation": "כ-299,792 ק״מ בשנייה – בשנייה אחת אור מקיף את כדור הארץ כ-7.5 פעמים. ובכל זאת, אין מה למהר: הוא כבר הגיע.",
     "id": "space-054",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1220,12 +1328,14 @@
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
-    "question": "מה גובהו של הר האולימפוס במאדים, ההר הגבוה במערכת השמש, בקילומטרים?",
+    "question": "כמה קילומטר גובהו של הר אולימפוס במאדים, ההר הגבוה במערכת השמש?",
     "unit": "ק\"מ",
     "answer": 21.9,
-    "explanation": "כ-21.9 ק״מ לפי אחת המדידות – פי 2.5 מהאוורסט. הבסיס שלו בשטח של מדינה אירופית בינונית, כך שאם תעמדו עליו, לא תשימו לב שאתם על הר בכלל.",
+    "explanation": "כ-21.9 ק״מ לפי אחת המדידות – פי 2.5 מהאוורסט. והבסיס שלו כל כך רחב, שמי שעומד עליו לא שם לב שהוא על הר.",
     "id": "space-055",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1241,13 +1351,15 @@
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה שעות נמשך יום (סולארי) אחד על מאדים?",
+    "question": "כמה שעות נמשך יום אחד על מאדים?",
     "unit": "שעות",
     "answer": 24.66,
-    "explanation": "24 שעות ו-39 דקות – כמעט כמו אצלנו! לכן צוותי הרובוטים של נאס״א עבדו לפי 'זמן מאדים' ופשוט הגיעו לעבודה 40 דקות מאוחר יותר כל יום.",
+    "explanation": "24 שעות ו-39 דקות – כמעט כמו אצלנו! צוותים בנאס״א שעבדו ״לפי שעון מאדים״ הגיעו כל יום 40 דקות מאוחר יותר.",
     "id": "space-056",
     "origin": "editorial",
-    "manualCheck": "Source infobox: solar day 24 h 39 min 36 s = 24.66 hours."
+    "manualCheck": "Source infobox: solar day 24 h 39 min 36 s = 24.66 hours.",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1277,12 +1389,14 @@
     "category": "space",
     "difficulty": 2,
     "kind": "estimate",
-    "question": "כמה שעות לוקח לחללית וויאג'ר 1 לעבור את המרחק מכדור הארץ לירח?",
+    "question": "כמה שעות לוקח לחללית וויאג׳ר 1 לעבור את המרחק מכאן לירח?",
     "unit": "שעות",
     "answer": 6.3,
-    "explanation": "כ-6.3 שעות! אפולו 11 עשה את זה בשלושה ימים. וויאג'ר פשוט לא עוצרת לתדלק.",
+    "explanation": "כ-6.3 שעות! לאפולו 11 זה לקח שלושה ימים. וויאג׳ר פשוט לא עוצרת לתדלק.",
     "id": "space-057",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1320,12 +1434,14 @@
     "category": "space",
     "difficulty": 3,
     "kind": "estimate",
-    "question": "כמה שנים ייקח לוויאג'ר 1 להגיע לכוכב הקרוב, פרוקסימה קנטאורי, במהירותה הנוכחית?",
+    "question": "כמה שנים ייקח לוויאג׳ר 1 להגיע לכוכב הקרוב אלינו, במהירות שלה היום?",
     "unit": "שנים",
     "answer": 75000,
-    "explanation": "כ-75 אלף שנה. גם החללית המהירה ביותר שבנינו צריכה זמן ארוך מכל ההיסטוריה האנושית הכתובה. סבלנות, בבקשה.",
+    "explanation": "כ-75 אלף שנה. גם החללית המהירה שבנינו צריכה יותר זמן מכל ההיסטוריה האנושית. סבלנות.",
     "id": "space-058",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1350,7 +1466,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 2,
     "kind": "estimate",
@@ -1359,7 +1475,9 @@
     "answer": 17200,
     "explanation": "כ-17,200 הקפות. בכל אחת מהן הוא ראה זריחה ושקיעה. כ-34 אלף זריחות – יותר מכל אדם אחר בהיסטוריה.",
     "id": "space-059",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1389,12 +1507,14 @@
     "category": "space",
     "difficulty": 3,
     "kind": "estimate",
-    "question": "כמה קילומטרים 'נסע' אולג קוננקו במסלול סביב כדור הארץ במשך כל ימיו בחלל?",
+    "question": "כמה קילומטר ״נסע״ האסטרונאוט אולג קוננקו בכל הימים שלו בחלל?",
     "unit": "ק\"מ",
     "answer": 735000000,
-    "explanation": "כ-735 מיליון ק״מ – בערך חמש פעמים המרחק לשמש. כל זה, בלי לצאת מהמעגל.",
+    "explanation": "כ-735 מיליון ק״מ – בערך חמש פעמים המרחק לשמש. ובלי לצאת מהמעגל.",
     "id": "space-060",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1410,12 +1530,14 @@
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
-    "question": "לשטח של כמה מטרים רבועים אפשר לרדד גרם אחד של זהב?",
+    "question": "כמה מטר רבוע אפשר לרדד מגרם אחד של זהב?",
     "unit": "מ\"ר",
     "answer": 1,
-    "explanation": "מטר רבוע שלם מגרם אחד! הזהב כל כך גמיש שאפשר להפוך אותו לדף שקוף כמעט. טבעת נישואין אחת יכולה לכסות שולחן אוכל גדול.",
+    "explanation": "מטר רבוע שלם! הזהב כל כך גמיש שאפשר להפוך אותו לדף כמעט שקוף. מטבעת נישואין אחת אפשר לכסות שולחן אוכל.",
     "id": "space-061",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1427,7 +1549,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 1,
     "kind": "fact",
@@ -1436,7 +1558,9 @@
     "answer": 1440,
     "explanation": "1,440 הקפות, במשך שלושה חודשים, עד שנשרף באטמוספרה. כל מה שהוא עשה זה לצפצף – וזה הספיק כדי להתחיל את מרוץ החלל.",
     "id": "space-062",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1448,7 +1572,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 1,
     "kind": "fact",
@@ -1457,7 +1581,9 @@
     "answer": 135,
     "explanation": "135 שיגורים בין 1981 ל-2011. המעבורת הייתה החללית הראשונה שאפשר היה להשתמש בה שוב ושוב – כמו מונית, רק יקרה הרבה יותר.",
     "id": "space-063",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1487,12 +1613,14 @@
     "category": "space",
     "difficulty": 3,
     "kind": "estimate",
-    "question": "כמה שנים ייקח לשחפית קוטב לעוף את המרחק מכדור הארץ לשמש?",
+    "question": "כמה שנים ייקח לשחפית קוטב לעוף מכדור הארץ לשמש, בקצב הנדידה השנתי שלה?",
     "unit": "שנים",
     "answer": 2110,
-    "explanation": "כ-2,110 שנה בקצב הנדידה השנתי שלה. אז אם שחפית יצאה לדרך בזמן הבית השני – היא בדיוק מגיעה.",
+    "explanation": "כ-2,110 שנה. שחפית שיצאה לדרך בימי בית שני – בדיוק מגיעה עכשיו.",
     "id": "space-064",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1508,12 +1636,14 @@
     "category": "space",
     "difficulty": 3,
     "kind": "fact",
-    "question": "כמה פעמים בשנייה מסתובב PSR J1748−2446ad, כוכב הנייטרונים המהיר ביותר שידוע?",
+    "question": "כמה פעמים בשנייה מסתובב כוכב הנייטרונים המהיר ביותר שידוע?",
     "unit": "סיבובים בשנייה",
     "answer": 716,
-    "explanation": "כ-716 פעמים בשנייה! כדור בגודל עיר, כבד יותר מהשמש, מסתובב מהר יותר ממנוע של בלנדר. הפיזיקה כאן לא צוחקת.",
+    "explanation": "כ-716 פעמים בשנייה! כדור בגודל של עיר, כבד מהשמש, מסתובב מהר יותר מבלנדר.",
     "id": "space-065",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1529,11 +1659,13 @@
     "category": "space",
     "difficulty": 2,
     "kind": "fact",
-    "question": "מה הטמפרטורה הממוצעת על פני נוגה, בקלווין?",
+    "question": "כמה מעלות קלווין יש על פני נוגה, בממוצע?",
     "unit": "קלווין",
     "answer": 737,
-    "explanation": "כ-737 קלווין – כ-464 מעלות צלזיוס, חם מספיק להתיך עופרת. וזה למרות שנוגה רחוק מהשמש יותר מכוכב חמה. אשמת אפקט החממה.",
+    "explanation": "כ-737 קלווין – כ-464 מעלות צלזיוס, מספיק להתיך עופרת. ונוגה רחוק מהשמש יותר מכוכב חמה. אשמת אפקט החממה.",
     "id": "space-066",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   }
 ]

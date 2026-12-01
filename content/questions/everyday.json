@@ -13,12 +13,14 @@
     "category": "everyday",
     "difficulty": 1,
     "kind": "fact",
-    "question": "כמה צעדים ביום ממליצים לעשות לפי היעד המפורסם של מד הצעדים?",
+    "question": "כמה צעדים ביום הוא היעד המפורסם – שבכלל נולד מפרסומת?",
     "unit": "צעדים",
     "answer": 10000,
-    "explanation": "10,000 צעדים – כ-8 ק״מ. המספר העגול הזה בכלל נולד כקמפיין שיווקי יפני של מד צעדים בשנות ה-60. ובכל זאת, ללכת זה טוב.",
+    "explanation": "10,000 צעדים, כ-8 ק״מ. המספר העגול נולד בקמפיין יפני של מד צעדים בשנות ה-60. ובכל זאת, ללכת זה טוב.",
     "id": "everyday-001",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -34,12 +36,14 @@
     "category": "everyday",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה מילים בדקה מדבר מכרז פומבי מקצועי, בערך?",
+    "question": "כמה מילים בדקה מדבר כרוז במכירה פומבית?",
     "unit": "מילים בדקה",
     "answer": 250,
-    "explanation": "כ-250 מילים בדקה. דיבור נוח רגיל הוא בסביבות 100–125. ויש מתדיינים בתחרויות ויכוח שמגיעים ליותר מ-500. אף אחד לא מבין אותם, אבל זה כבר לא העניין.",
+    "explanation": "כ-250 – פי שניים מדיבור רגיל. מכרתי, מכרתי… כבר נמכר.",
     "id": "everyday-002",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -51,7 +55,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "everyday",
     "difficulty": 1,
     "kind": "fact",
@@ -60,7 +64,9 @@
     "answer": 1000,
     "explanation": "כ-1,000 שעות בלבד – לכן היא נעלמת מהמדפים. נורת LED מחזיקה פי עשרות יותר וצורכת חלק קטן מהחשמל.",
     "id": "everyday-003",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -76,12 +82,14 @@
     "category": "everyday",
     "difficulty": 2,
     "kind": "fact",
-    "question": "מה העובי של כרטיס אשראי, במילימטרים?",
+    "question": "כמה מילימטרים עובי של כרטיס אשראי?",
     "unit": "מ\"מ",
     "answer": 0.76,
-    "explanation": "0.76 מ״מ, לפי תקן ISO בינלאומי. כל הכרטיסים בארנק שלכם באותו עובי בדיוק – גם זה של המועדון שאף פעם לא השתמשתם בו.",
+    "explanation": "0.76 מ״מ, לפי תקן בינלאומי. כל הכרטיסים בארנק באותו עובי בדיוק – גם זה של המועדון ששכחתם.",
     "id": "everyday-004",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -98,12 +106,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 2006,
-    "question": "כמה עטי ביק קריסטל נמכרו עד ספטמבר 2006?",
+    "question": "כמה עטי ביק קלאסיים נמכרו עד 2006?",
     "unit": "עטים",
     "answer": 100000000000,
-    "explanation": "100 מיליארד עטים! העט הנמכר בעולם. ובכל זאת, אף אחד לא מצליח למצוא עט אחד כשצריך לחתום על משהו.",
+    "explanation": "100 מיליארד! ובכל זאת אף פעם אין עט כשצריך לחתום על משהו.",
     "id": "everyday-005",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -115,7 +125,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "everyday",
     "difficulty": 1,
     "kind": "fact",
@@ -124,7 +134,9 @@
     "answer": 20,
     "explanation": "לפחות 20 שניות – בערך פעמיים 'יום הולדת שמח'. לפי התחושה, רוב האנשים מסתפקים בשלוש.",
     "id": "everyday-006",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -136,7 +148,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "everyday",
     "difficulty": 2,
     "kind": "fact",
@@ -145,7 +157,9 @@
     "answer": 4,
     "explanation": "4 ליטר ביום, כולל המים שבאוכל. לנשים ההמלצה מעט נמוכה יותר. ובקיץ הישראלי – כנראה תוסיפו.",
     "id": "everyday-007",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -157,7 +171,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "everyday",
     "difficulty": 1,
     "kind": "fact",
@@ -166,7 +180,9 @@
     "answer": 88,
     "explanation": "88 קלידים: 52 לבנים ו-36 שחורים, שבע אוקטבות ועוד קצת. ועדיין הילדים של השכנים מצליחים לנגן רק שלושה מהם.",
     "id": "everyday-008",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -178,7 +194,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "everyday",
     "difficulty": 2,
     "kind": "fact",
@@ -188,7 +204,9 @@
     "answer": 1600000000,
     "explanation": "יותר מ-1.6 מיליארד מכוניות, נכון ל-2025. ונראה שחצי מהן מנסות למצוא חניה בתל אביב ברגע זה.",
     "id": "everyday-009",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -200,7 +218,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "everyday",
     "difficulty": 2,
     "kind": "fact",
@@ -209,7 +227,9 @@
     "answer": 1000000,
     "explanation": "יותר ממיליון בני אדם בשנה – בערך אחד כל חצי דקה. שאלה פחות מצחיקה, אבל כדאי לזכור אותה בפעם הבאה שבא לכם לבדוק את הטלפון בנהיגה.",
     "id": "everyday-010",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -221,7 +241,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "everyday",
     "difficulty": 2,
     "kind": "fact",
@@ -231,7 +251,9 @@
     "answer": 4100000000,
     "explanation": "4.1 מיליארד נוסעים בכ-42 מיליון טיסות. זה יותר ממחצית האנושות – אבל רוב הנוסעים הם בעצם אותם אנשים שטסים שוב ושוב.",
     "id": "everyday-011",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -250,7 +272,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "everyday",
     "difficulty": 1,
     "kind": "estimate",
@@ -259,7 +281,9 @@
     "answer": 24,
     "explanation": "בערך 24 שעות – יממה שלמה בשנה עם מברשת בפה. ולאורך החיים: כמעט שלושה חודשים.",
     "id": "everyday-012",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -275,12 +299,14 @@
     "category": "everyday",
     "difficulty": 2,
     "kind": "fact",
-    "question": "באיזה תדר, בג'יגה-הרץ, פועל מיקרוגל ביתי רגיל?",
+    "question": "באיזה תדר, בג'יגה-הרץ, עובד מיקרוגל ביתי?",
     "unit": "ג'יגה-הרץ",
     "answer": 2.45,
-    "explanation": "2.45 ג'יגה-הרץ – קרוב מאוד לתדר של חלק מרשתות ה-Wi-Fi. לכן לפעמים האינטרנט נחלש כשמחממים פיצה. עכשיו אתם יודעים.",
+    "explanation": "2.45 ג'יגה-הרץ – קרוב לתדר של ה-Wi-Fi. לכן לפעמים האינטרנט נחלש כשמחממים פיצה.",
     "id": "everyday-013",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -296,12 +322,14 @@
     "category": "everyday",
     "difficulty": 3,
     "kind": "fact",
-    "question": "מה מהירות האוויר המקסימלית שנמדדה בעיטוש, במטרים לשנייה?",
+    "question": "באיזו מהירות, במטרים לשנייה, נמדד האוויר בעיטוש?",
     "unit": "מטר לשנייה",
     "answer": 4.5,
-    "explanation": "כ-4.5 מטר לשנייה (16 קמ״ש) לפי מדידה מדויקת. המיתוס על עיטוש במהירות 150 קמ״ש? כנראה עיטוש של יחסי ציבור.",
+    "explanation": "כ-4.5 מטר בשנייה. המיתוס על עיטוש של 150 קמ״ש? יחסי ציבור.",
     "id": "everyday-014",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -317,12 +345,14 @@
     "category": "everyday",
     "difficulty": 1,
     "kind": "fact",
-    "question": "כמה שניות נמשך בדרך כלל פיהוק?",
+    "question": "כמה שניות נמשך פיהוק?",
     "unit": "שניות",
     "answer": 6,
-    "explanation": "כ-6 שניות. ואם פיהקתם עכשיו רק מלקרוא את המילה 'פיהוק' – זה נורמלי לגמרי. פיהוקים מדבקים.",
+    "explanation": "כ-6 שניות. ואם פיהקתם עכשיו רק מלקרוא את זה – פיהוקים מדבקים.",
     "id": "everyday-015",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -334,7 +364,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "everyday",
     "difficulty": 1,
     "kind": "fact",
@@ -343,7 +373,9 @@
     "answer": 125,
     "explanation": "בין 100 ל-125 מילים בדקה. פודקאסטים רבים מדברים מהר יותר, ולכן חצי מהעולם מאזין להם במהירות 1.5.",
     "id": "everyday-016",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -359,12 +391,14 @@
     "category": "everyday",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה חלקי לגו מייצרת החברה בממוצע בשנה?",
+    "question": "כמה חלקי לגו מייצרים בשנה?",
     "unit": "חלקים",
     "answer": 36000000000,
-    "explanation": "כ-36 מיליארד חלקים בשנה – כ-1,140 בכל שנייה. וכל אחד מהם נועד, בסופו של דבר, להינעץ בכף רגל יחפה באמצע הלילה.",
+    "explanation": "כ-36 מיליארד – כ-1,140 בשנייה. וכל אחד מהם נועד בסוף לכף רגל יחפה באמצע הלילה.",
     "id": "everyday-017",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -380,12 +414,14 @@
     "category": "everyday",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה בובות ברבי נמכרות בכל שנייה, לפי מאטל?",
+    "question": "כמה בובות ברבי נמכרות בכל שנייה?",
     "unit": "בובות",
     "answer": 3,
-    "explanation": "שלוש בובות בכל שנייה, לפי החברה. כלומר יותר מ-250 אלף ביום. וקן? הוא בסדר. הוא קן.",
+    "explanation": "שלוש בשנייה, לפי היצרנית – יותר מ-250 אלף ביום. וקן? קן בסדר.",
     "id": "everyday-018",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -397,7 +433,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "everyday",
     "difficulty": 1,
     "kind": "fact",
@@ -406,7 +442,9 @@
     "answer": 1000000000,
     "explanation": "יותר ממיליארד אופניים! בהרבה מדינות הם אמצעי התחבורה העיקרי. ובישראל, אמצעי לאחסון בגינה עד שהגלגלים מתרוקנים.",
     "id": "everyday-019",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -418,7 +456,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "everyday",
     "difficulty": 2,
     "kind": "fact",
@@ -427,7 +465,9 @@
     "answer": 300,
     "explanation": "בין 20 ל-300 ליטר, תלוי בדגם ובשנה. מדיחים חדשים חסכוניים מאוד – לרוב יותר משטיפה ידנית. אז לא, זה לא תירוץ.",
     "id": "everyday-020",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -439,7 +479,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "everyday",
     "difficulty": 1,
     "kind": "fact",
@@ -448,7 +488,9 @@
     "answer": 5,
     "explanation": "בין 3 ל-5 מעלות. מעבר לזה החיידקים מתחילים לחגוג. ואם המקרר שלכם מראה 8 – אולי הגיע הזמן לבדוק את הגומי של הדלת.",
     "id": "everyday-021",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -464,12 +506,14 @@
     "category": "everyday",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה שקיות ניילון (הגבול העליון של ההערכה) משתמשים ומשליכים בעולם בכל שנה?",
+    "question": "כמה שקיות ניילון נזרקות בעולם בשנה, לפי ההערכה הגבוהה?",
     "unit": "שקיות",
     "answer": 5000000000000,
-    "explanation": "בין 1 ל-5 טריליון שקיות בשנה. כל אחת משמשת בממוצע דקות ספורות ונשארת בסביבה מאות שנים. היי, יש לכם כבר שקית בד בבית.",
+    "explanation": "עד 5 טריליון. כל אחת משמשת כמה דקות ונשארת בטבע מאות שנים.",
     "id": "everyday-022",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -489,9 +533,11 @@
     "question": "כמה בקבוקי פלסטיק לשתייה נמכרו בעולם ב-2017?",
     "unit": "בקבוקים",
     "answer": 480000000000,
-    "explanation": "480 מיליארד בקבוקים – כמיליון בכל דקה. פחות ממחציתם נאספו למחזור. הבקבוק ממשיך לחיות הרבה אחרי שהצימאון עבר.",
+    "explanation": "480 מיליארד – כמיליון בכל דקה. פחות ממחציתם הגיעו למחזור.",
     "id": "everyday-023",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -507,12 +553,14 @@
     "category": "everyday",
     "difficulty": 2,
     "kind": "fact",
-    "question": "בכמה דקות הבטיחו רשתות פיצה בארה\"ב משלוח, בשנות ה-80?",
+    "question": "תוך כמה דקות הבטיחו רשתות פיצה אמריקאיות משלוח – או שהפיצה בחינם?",
     "unit": "דקות",
     "answer": 30,
-    "explanation": "30 דקות או חינם! ההבטחה בוטלה בארה״ב בגלל חשש שהיא מעודדת שליחים לנהוג בפראות. הפיצה שווה את זה? לא.",
+    "explanation": "30 דקות! ההבטחה בוטלה כשהתברר שהיא מעודדת את השליחים לנהוג כמו משוגעים.",
     "id": "everyday-024",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -524,7 +572,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "everyday",
     "difficulty": 2,
     "kind": "fact",
@@ -533,7 +581,9 @@
     "answer": 30,
     "explanation": "20–30 בשנה, ורובם בכלל אצל טכנאי תחזוקה. בהתחשב במיליוני נסיעות ביום, מעלית היא מאמצעי התחבורה הבטוחים שיש. המדרגות – פחות.",
     "id": "everyday-025",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -545,7 +595,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "everyday",
     "difficulty": 1,
     "kind": "fact",
@@ -554,7 +604,9 @@
     "answer": 28.3,
     "explanation": "כ-28.3 ליטר. הנתון הזה מופיע במדדי יעילות של מכונות כביסה אמריקאיות – שמודדות כביסה בפוטים מעוקבים. כי למה שיהיה פשוט.",
     "id": "everyday-026",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -571,12 +623,14 @@
     "difficulty": 1,
     "kind": "fact",
     "year": 2023,
-    "question": "כמה עותקים נמכרו מספרי הארי פוטר?",
+    "question": "כמה ספרי הארי פוטר נמכרו בעולם?",
     "unit": "עותקים",
     "answer": 600000000,
-    "explanation": "יותר מ-600 מיליון עותקים – סדרת הספרים הנמכרת בהיסטוריה. בערך ספר אחד לכל 14 בני אדם על כדור הארץ.",
+    "explanation": "יותר מ-600 מיליון – בערך ספר לכל 14 אנשים בעולם.",
     "id": "everyday-027",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -592,12 +646,14 @@
     "category": "everyday",
     "difficulty": 1,
     "kind": "fact",
-    "question": "כמה עותקים של משחק המונופול נמכרו בעולם, לפי ההערכה?",
+    "question": "כמה משחקי מונופול נמכרו בעולם?",
     "unit": "עותקים",
     "answer": 275000000,
-    "explanation": "כ-275 מיליון עותקים. ומספר המשפחות שהתפרקו באמצע משחק? לא נמדד מעולם, מסיבות מובנות.",
+    "explanation": "כ-275 מיליון. כמה משפחות התפרקו באמצע משחק – את זה אף אחד לא סופר.",
     "id": "everyday-028",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -609,7 +665,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "everyday",
     "difficulty": 1,
     "kind": "fact",
@@ -618,7 +674,9 @@
     "answer": 600000000,
     "explanation": "יותר מ-600 מיליון יחידות – האמנים המוזיקליים הנמכרים בכל הזמנים. ארבעה בחורים מליברפול, וחצי מהעולם יודע לשיר את כל המילים של Hey Jude.",
     "id": "everyday-029",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -630,7 +688,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "everyday",
     "difficulty": 1,
     "kind": "fact",
@@ -639,7 +697,9 @@
     "answer": 236,
     "explanation": "236 פרקים בעשר עונות, כל אחד באורך 22–23 דקות. כלומר, צפייה רצופה בכל הסדרה לוקחת כ-90 שעות. 'We were on a break' עדיין לא נסגר.",
     "id": "everyday-030",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -661,12 +721,14 @@
     "category": "everyday",
     "difficulty": 1,
     "kind": "estimate",
-    "question": "כמה שניות יעברו בין ברק לרעם אם הברק במרחק 10 ק\"מ מכם?",
+    "question": "כמה שניות יעברו בין הברק לרעם, אם הברק פגע 10 ק\"מ מכם?",
     "unit": "שניות",
     "answer": 29,
-    "explanation": "כ-29 שניות. ככה עושים את החשבון: סופרים שניות ומחלקים ב-3 – מקבלים קילומטרים. אור מגיע כמעט מיד, הקול לוקח את הזמן.",
+    "explanation": "כ-29 שניות. הטריק: סופרים שניות ומחלקים ב-3 – יוצאים קילומטרים.",
     "id": "everyday-031",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -689,12 +751,14 @@
     "category": "everyday",
     "difficulty": 1,
     "kind": "estimate",
-    "question": "כמה שעות ייקח לצפות בכל פרקי 'חברים' ברצף?",
+    "question": "כמה שעות ייקח לראות את כל 'חברים' ברצף?",
     "unit": "שעות",
     "answer": 88,
-    "explanation": "כ-88 שעות – כמעט ארבעה ימים בלי שינה. רוב האנשים עשו את זה לפחות פעמיים. בלי להודות.",
+    "explanation": "כ-88 שעות – כמעט ארבעה ימים בלי שינה. רוב האנשים עשו את זה פעמיים. בלי להודות.",
     "id": "everyday-032",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -720,7 +784,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "everyday",
     "difficulty": 2,
     "kind": "estimate",
@@ -729,7 +793,9 @@
     "answer": 380000,
     "explanation": "כ-380 אלף פעימות – וזה בלי לספור את הפרק שבו רוס ורייצ'ל נפרדים, שבו הדופק עולה.",
     "id": "everyday-033",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -741,7 +807,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "everyday",
     "difficulty": 1,
     "kind": "fact",
@@ -750,7 +816,9 @@
     "answer": 100,
     "explanation": "100 אריחים, מתוכם שני אריחים ריקים (ג'וקרים). ותמיד, איכשהו, אתם מקבלים שבע תנועות.",
     "id": "everyday-034",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -766,12 +834,14 @@
     "category": "everyday",
     "difficulty": 2,
     "kind": "fact",
-    "question": "מה שיא העולם לפתרון קובייה הונגרית רגילה, בשניות?",
+    "question": "תוך כמה שניות נפתרה קובייה הונגרית בשיא העולם?",
     "unit": "שניות",
     "answer": 2.51,
-    "explanation": "2.51 שניות! פחות זמן ממה שלוקח לכם למצוא את המשבצת הלבנה הראשונה. השיא שייך לשואני גנג מסין.",
+    "explanation": "2.51 שניות! פחות ממה שלוקח לכם למצוא את המשבצת הלבנה הראשונה.",
     "id": "everyday-035",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -787,12 +857,14 @@
     "category": "everyday",
     "difficulty": 2,
     "kind": "fact",
-    "question": "מה שיא זמן הריחוף של מטוס נייר, בשניות?",
+    "question": "כמה שניות החזיק מטוס נייר באוויר, בשיא העולם?",
     "unit": "שניות",
     "answer": 27.9,
-    "explanation": "27.9 שניות באוויר – מטוס נייר! רוב המטוסים בכיתה נוחתים אחרי שתי שניות, בדרך כלל על המורה.",
+    "explanation": "27.9 שניות! רוב מטוסי הנייר בכיתה נוחתים אחרי שתיים – על המורה.",
     "id": "everyday-036",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -809,12 +881,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 2020,
-    "question": "כמה דמויות לגו זעירות (מיניפיגרים) יוצרו עד 2020?",
+    "question": "כמה דמויות לגו קטנות יוצרו עד 2020?",
     "unit": "דמויות",
     "answer": 4000000000,
-    "explanation": "יותר מ-4 מיליארד – לפי זה, דמויות הלגו הן אחת 'האוכלוסיות' הגדולות בעולם. כולן מחייכות, רובן בלי אף.",
+    "explanation": "יותר מ-4 מיליארד – מהאוכלוסיות הגדולות בעולם. כולן מחייכות, לאף אחת אין אף.",
     "id": "everyday-037",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -832,7 +906,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "everyday",
     "difficulty": 2,
     "kind": "estimate",
@@ -841,7 +915,9 @@
     "answer": 158000,
     "explanation": "כ-158 אלף שקיות בכל שנייה (לפי ההערכה של 5 טריליון בשנה). כל שנייה – הר קטן של ניילון. שקית בד, מישהו?",
     "id": "everyday-038",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -866,7 +942,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "everyday",
     "difficulty": 1,
     "kind": "estimate",
@@ -875,7 +951,9 @@
     "answer": 4.3,
     "explanation": "כ-4.3 חלקים לכל אדם בשנה. ועם זאת, איכשהו, כל הלגו בעולם נמצא מתחת לספה שלכם.",
     "id": "everyday-039",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -900,17 +978,20 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "everyday",
     "difficulty": 2,
     "kind": "estimate",
     "year": 2024,
-    "question": "כמה טמגוצ'י נמכרו בעולם על כל תושב ישראל?",
+    "question": "כמה טמגוצ'י נמכרו בעולם על כל ישראלי?",
     "unit": "טמגוצ'י",
     "answer": 9.8,
-    "explanation": "כמעט 10 לכל ישראלי – ורובם, כנראה, לא שרדו את שבוע המבחנים.",
+    "explanation": "כמעט 10 לכל אחד – ורובם לא שרדו את שבוע המבחנים.",
     "id": "everyday-040",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -922,7 +1003,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "everyday",
     "difficulty": 2,
     "kind": "fact",
@@ -931,7 +1012,9 @@
     "answer": 5600000000000,
     "explanation": "כ-5.6 טריליון. והבדלים שלהן הם סוג הפסולת הנפוץ ביותר בעולם. שאלה מצחיקה פחות, אבל מספר שקשה לשכוח.",
     "id": "everyday-041",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -943,7 +1026,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "everyday",
     "difficulty": 1,
     "kind": "fact",
@@ -952,7 +1035,9 @@
     "answer": 28,
     "explanation": "28 מדליות, 23 מהן זהב – הכי הרבה בהיסטוריה. אם פלפס היה מדינה, הוא היה מדורג גבוה מעשרות מדינות בטבלת המדליות של כל הזמנים.",
     "id": "everyday-042",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -964,7 +1049,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "everyday",
     "difficulty": 1,
     "kind": "fact",
@@ -973,7 +1058,9 @@
     "answer": 8,
     "explanation": "שמונה כדורי זהב – שיא של כל הזמנים. בזמן שרוב השחקנים חולמים על אחד, מסי צריך מדף רק בשבילם.",
     "id": "everyday-043",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -985,7 +1072,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "everyday",
     "difficulty": 2,
     "kind": "fact",
@@ -994,7 +1081,9 @@
     "answer": 894,
     "explanation": "894 שערים ו-1,963 בישולים – כלומר, גם בלי אף שער היה מחזיק בשיא הנקודות. קוראים לו 'The Great One' לא סתם.",
     "id": "everyday-044",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1012,7 +1101,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "everyday",
     "difficulty": 2,
     "kind": "estimate",
@@ -1021,7 +1110,9 @@
     "answer": 0.6,
     "explanation": "כ-0.6 שערים למשחק לאורך 1,487 משחקים. כמעט שער כל משחק וחצי – במשך עשרים שנה. מכונה.",
     "id": "everyday-045",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1038,12 +1129,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 1958,
-    "question": "כמה חישוקי הולה הופ נמכרו בפחות מארבעה חודשים בשיגעון של 1958?",
+    "question": "כמה חישוקי הולה הופ נמכרו תוך ארבעה חודשים ב-1958?",
     "unit": "חישוקים",
     "answer": 25000000,
-    "explanation": "25 מיליון חישוקי פלסטיק בפחות מארבעה חודשים! ואז, באותה מהירות, כולם הפסיקו. האופנה הוויראלית הראשונה.",
+    "explanation": "25 מיליון! ואז, באותה מהירות, כולם הפסיקו. הטרנד הוויראלי הראשון.",
     "id": "everyday-046",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1059,12 +1152,14 @@
     "category": "everyday",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה סלינקי נמכרו ב-60 השנים הראשונות?",
+    "question": "כמה קפיצי סלינקי נמכרו ב-60 השנים הראשונות?",
     "unit": "סלינקי",
     "answer": 300000000,
-    "explanation": "כ-300 מיליון קפיצים שיורדים במדרגות. רובם, כנראה, הסתבכו לגמרי אחרי יום וחצי.",
+    "explanation": "כ-300 מיליון. רובם הסתבכו לגמרי אחרי יום וחצי.",
     "id": "everyday-047",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1080,12 +1175,14 @@
     "category": "everyday",
     "difficulty": 2,
     "kind": "fact",
-    "question": "איזה אחוז מכל הרוכסנים בעולם מייצרת חברת YKK היפנית?",
+    "question": "איזה אחוז מכל הרוכסנים בעולם מייצרת חברה יפנית אחת?",
     "unit": "אחוזים",
     "answer": 45,
-    "explanation": "כ-45%! בדקו את הרוכסן במכנסיים שלכם – יש סיכוי גבוה שכתוב עליו YKK. חברה אחת, מחזיקה חצי עולם סגור.",
+    "explanation": "כ-45%! תבדקו את הרוכסן שלכם – כנראה כתוב עליו YKK.",
     "id": "everyday-048",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1101,12 +1198,14 @@
     "category": "everyday",
     "difficulty": 2,
     "kind": "fact",
-    "question": "באיזה אחוז מהמקרים, בערך, הספרה הראשונה של מספרים 'טבעיים' (כמו אוכלוסיות או חשבוניות) היא 1?",
+    "question": "באיזה אחוז מהמקרים הספרה הראשונה של מספרים 'מהחיים' היא 1?",
     "unit": "אחוזים",
     "answer": 30,
-    "explanation": "כ-30%, ולא 11% כמו שהיינו מצפים! 'חוק בנפורד' – ורואי חשבון משתמשים בו כדי לתפוס דוחות מזויפים.",
+    "explanation": "כ-30%, לא 11%! חוק בנפורד – ורואי חשבון משתמשים בו כדי לתפוס דוחות מזויפים.",
     "id": "everyday-049",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1122,12 +1221,14 @@
     "category": "everyday",
     "difficulty": 1,
     "kind": "fact",
-    "question": "עם כמה אנשים, לפי 'מספר דנבר', אדם יכול לשמור על קשרים חברתיים יציבים?",
+    "question": "עם כמה אנשים, לפי 'מספר דנבר', אפשר לשמור על קשר אמיתי?",
     "unit": "אנשים",
     "answer": 150,
-    "explanation": "כ-150. אז אם יש לכם 2,000 חברים בפייסבוק – רובם, סטטיסטית, לא יבואו לעזור לכם לעבור דירה.",
+    "explanation": "כ-150. אז מתוך 2,000 החברים בפייסבוק, רובם לא יבואו לעזור לכם לעבור דירה.",
     "id": "everyday-050",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1145,7 +1246,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "everyday",
     "difficulty": 2,
     "kind": "estimate",
@@ -1154,6 +1255,8 @@
     "answer": 12.5,
     "explanation": "כ-12.5 בחודש – כמעט אחד כל יומיים וחצי. אם תחגגו את כולם, כנראה לא תצטרכו לקנות עוגה לעצמכם אף פעם.",
     "id": "everyday-051",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   }
 ]

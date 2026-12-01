@@ -15,7 +15,7 @@
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
-import { CATEGORIES, CATEGORY_IDS, type CategoryId, type Question } from "../src/lib/types.ts";
+import { CATEGORIES, CATEGORY_IDS, QUESTION_STYLES, STYLE_TARGET, type CategoryId, type Question, type QuestionStyle } from "../src/lib/types.ts";
 import { htmlToText, normalizeText } from "./text.ts";
 import { checksPass, contentWords, runChecks, type CheckResult } from "./checks.ts";
 import { addDays, DAILY_SIZE, hash32, jerusalemDateKey, LAUNCH_DATE, mulberry32, seededShuffle } from "../src/lib/daily.ts";
@@ -108,6 +108,9 @@ export function validateQuestion(q: Question): Issue[] {
   if (q.id && q.category && !q.id.startsWith(q.category + "-")) err(`id prefix must match category "${q.category}"`);
   if (![1, 2, 3].includes(q.difficulty)) err(`difficulty must be 1–3`);
   if (!["fact", "estimate"].includes(q.kind)) err(`kind must be fact|estimate`);
+  if (q.style !== undefined && !(QUESTION_STYLES as readonly string[]).includes(q.style)) err(`bad style "${q.style}"`);
+  if (q.status === "published" && !q.style) warn(`published question has no editorial style`);
+  if (q.style === "absurd" && q.kind === "estimate" && !q.assumptions?.length) err(`absurd hypothetical needs explicit assumptions`);
 
   // numeric
   if (typeof q.answer !== "number" || !Number.isFinite(q.answer) || q.answer <= 0) err(`answer must be a positive finite number`);
@@ -426,6 +429,15 @@ function report() {
   }
   const target = CATEGORY_IDS.reduce((a, c) => a + CATEGORIES[c].target, 0);
   lines.push(`| **Total** | **${pub.size}** | **${target}** | | | | |`);
+  const liveQs = all.filter((q) => pub.has(q.id));
+  const STYLE_NAME: Record<QuestionStyle, string> = { absurd: "Absurd hypotheticals & ridiculous comparisons", surprising: "Surprising real facts", everyday: "Creative everyday calculations", other: "Other" };
+  lines.push(``, `## Editorial mix (live)`, ``, `| Style | Live | Share | Target share |`, `|---|---:|---:|---:|`);
+  for (const st of QUESTION_STYLES) {
+    const n = liveQs.filter((q) => q.style === st).length;
+    lines.push(`| ${STYLE_NAME[st]} (\`${st}\`) | ${n} | ${liveQs.length ? Math.round((100 * n) / liveQs.length) : 0}% | ${Math.round(STYLE_TARGET[st] * 100)}% |`);
+  }
+  lines.push(`| Hebrew editorial review v1.1 | ${liveQs.filter((q) => q.reviewed).length} of ${liveQs.length} | | |`);
+  lines.push(`| Retired in v1.1 review | ${all.filter((q) => q.retiredReason).length} | | |`);
   const hosts = new Map<string, number>();
   for (const q of all.filter((q) => pub.has(q.id))) for (const s of q.sources) hosts.set(new URL(s.url).host, (hosts.get(new URL(s.url).host) ?? 0) + 1);
   lines.push(``, `## Source hosts (live questions)`, ``, ...[...hosts].sort((a, b) => b[1] - a[1]).map(([h, n]) => `- ${h}: ${n}`));

@@ -13,12 +13,14 @@
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה טונות שוקל לווייתן כחול גדול במיוחד, לפי ההערכות?",
+    "question": "כמה טונות שוקל הלווייתן הכחול הכבד ביותר?",
     "unit": "טונות",
     "answer": 199,
-    "explanation": "עד כ-199 טון – בערך כמו 130 מכוניות פרטיות. זה בעל החיים הכבד ביותר שחי אי פעם על כדור הארץ, כולל כל הדינוזאורים.",
+    "explanation": "עד כ-199 טון – כמו 130 מכוניות. בעל החיים הכבד ביותר שחי אי פעם, כולל כל הדינוזאורים.",
     "id": "animals-001",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -30,7 +32,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 1,
     "kind": "fact",
@@ -39,7 +41,9 @@
     "answer": 100,
     "explanation": "בין 93 ל-104 קמ״ש – החיה היבשתית המהירה בעולם. הבעיה: הוא מחזיק את זה רק כמה מאות מטרים, ואז צריך מנוחה ארוכה. מכירים את ההרגשה.",
     "id": "animals-002",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -55,12 +59,14 @@
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
-    "question": "מה הדופק המקסימלי שנמדד אצל יונק דבש, בפעימות לדקה?",
+    "question": "כמה פעמים בדקה יכול לפעום הלב של יונק דבש?",
     "unit": "פעימות לדקה",
     "answer": 1260,
-    "explanation": "עד 1,260 פעימות בדקה – כ-21 פעימות בשנייה. הלב שלכם, לשם השוואה, מתעייף מהמשפט הזה.",
+    "explanation": "עד 1,260 פעמים בדקה – 21 בשנייה. הלב שלכם מתעייף רק מלקרוא את זה.",
     "id": "animals-003",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -76,12 +82,14 @@
     "category": "animals",
     "difficulty": 1,
     "kind": "fact",
-    "question": "כמה שעות ביממה יכולה קואלה לישון?",
+    "question": "כמה שעות ביממה קואלה יכולה לישון?",
     "unit": "שעות",
     "answer": 20,
-    "explanation": "עד 20 שעות ביום. התזונה שלה (עלי אקליפטוס) כל כך דלה באנרגיה, שהיא פשוט חייבת לחסוך. הסבר מצוין גם לבני אדם בשבת בצהריים.",
+    "explanation": "עד 20 שעות. עלי האקליפטוס כל כך דלים באנרגיה שהיא פשוט חייבת לחסוך. תירוץ מצוין גם לשבת בצהריים.",
     "id": "animals-004",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -97,12 +105,14 @@
     "category": "animals",
     "difficulty": 3,
     "kind": "fact",
-    "question": "כמה שנים (לפחות) חי הכריש הגרינלנדי הזקן ביותר שנמדד?",
+    "question": "לפחות בן כמה היה הכריש הזקן ביותר שנמדד אי פעם?",
     "unit": "שנים",
     "answer": 272,
-    "explanation": "לפחות 272 שנה ואולי אפילו 510! הוא נולד אולי עוד לפני שנפוליאון. הכרישים האלה גדלים כסנטימטר בשנה ומגיעים לבגרות מינית רק סביב גיל 150.",
+    "explanation": "לפחות 272 – ואולי אפילו 510! הוא גדל סנטימטר בשנה ומגיע לבגרות רק סביב גיל 150.",
     "id": "animals-005",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -114,7 +124,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -123,7 +133,9 @@
     "answer": 200,
     "explanation": "יותר מ-200 שנה – הוא היונק ארוך החיים ביותר. נמצאו בגופם של לווייתנים כאלה ראשי צלצל מהמאה ה-19.",
     "id": "animals-006",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -135,7 +147,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -144,7 +156,9 @@
     "answer": 6,
     "explanation": "בערך 6 טון בממוצע, והגדול ביותר שתועד הגיע ל-10.4 טון. ובכל זאת הם הולכים כמעט בשקט, על כריות רכות בכפות הרגליים.",
     "id": "animals-007",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -160,12 +174,14 @@
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה קילוגרם אוכל יכול פיל לאכול ביום אחד?",
+    "question": "כמה קילו אוכל פיל יכול לחסל ביום אחד?",
     "unit": "ק\"ג",
     "answer": 300,
-    "explanation": "עד 300 ק״ג אוכל ו-40 ליטר מים ביום. רוב היום שלו הוא בעצם ארוחה אחת ארוכה. חלום.",
+    "explanation": "עד 300 ק״ג אוכל ו-40 ליטר מים. היום של פיל הוא בעצם ארוחה אחת ארוכה. חלום.",
     "id": "animals-008",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -181,13 +197,15 @@
     "category": "animals",
     "difficulty": 1,
     "kind": "fact",
-    "question": "כמה זמן נמשך היריון של פילה, בחודשים?",
+    "question": "כמה חודשים פילה בהיריון?",
     "unit": "חודשים",
     "answer": 22,
-    "explanation": "בין שנה וחצי לשנתיים – ההיריון הארוך ביותר בין היונקים. אחרי זה נולד תינוק של כ-100 ק״ג. בהצלחה לכולם.",
+    "explanation": "כ-22 חודשים – ההיריון הארוך ביותר בין היונקים. ובסוף נולד תינוק של כ-100 ק״ג. בהצלחה לכולם.",
     "id": "animals-009",
     "origin": "editorial",
-    "manualCheck": "Source: gestation lasts 1.5–2 years, i.e. 18–24 months; 22 months is inside that range."
+    "manualCheck": "Source: gestation lasts 1.5–2 years, i.e. 18–24 months; 22 months is inside that range.",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -199,7 +217,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -208,7 +226,9 @@
     "answer": 5.7,
     "explanation": "עד 5.7 מטר – כמו בניין של כמעט שתי קומות. ועם כל זה, יש לה בצוואר אותו מספר חוליות כמו לכם.",
     "id": "animals-010",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -224,12 +244,14 @@
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
-    "question": "פי כמה מאורך גופו יכול פרעוש לקפוץ לגובה?",
+    "question": "פי כמה מאורך הגוף שלו פרעוש יכול לקפוץ לגובה?",
     "unit": "פי",
     "answer": 60,
-    "explanation": "פי 60 מאורך הגוף לגובה, ופי 110 למרחק. אם הייתם פרעוש, הייתם קופצים מעל בניין של 30 קומות. בלי מעלית.",
+    "explanation": "פי 60! אם הייתם פרעוש, הייתם קופצים מעל בניין של 30 קומות. בלי מעלית.",
     "id": "animals-011",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -241,7 +263,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -250,7 +272,9 @@
     "answer": 389,
     "explanation": "389 קמ״ש בצלילה – מהר יותר ממכונית פורמולה 1 בישורת. הבז הוא בעל החיים המהיר ביותר על פני כדור הארץ.",
     "id": "animals-012",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -262,7 +286,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 3,
     "kind": "fact",
@@ -271,7 +295,9 @@
     "answer": 70900,
     "explanation": "כ-70,900 ק״מ בשנה – מהקוטב הצפוני לדרומי ובחזרה. לאורך חייה זה בערך כמו שלוש נסיעות הלוך-חזור לירח.",
     "id": "animals-013",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -283,7 +309,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 1,
     "kind": "fact",
@@ -292,7 +318,9 @@
     "answer": 600000000,
     "explanation": "בערך 600 מיליון, מתוכם כ-400 מיליון באסיה. ולכל אחד מהם בטוח שהבית שלו.",
     "id": "animals-014",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -308,12 +336,14 @@
     "category": "animals",
     "difficulty": 1,
     "kind": "fact",
-    "question": "כמה שעות ביממה ישן חתול בית בממוצע?",
+    "question": "כמה שעות ביממה ישן חתול בית, בממוצע?",
     "unit": "שעות",
     "answer": 13.5,
-    "explanation": "בין 12 ל-16 שעות, עם ממוצע של 13–14. בקיצור: יותר ממחצית החיים שלו. השאר מוקדש להפלת דברים מהשולחן.",
+    "explanation": "13–14 שעות בממוצע – יותר מחצי מהחיים. את השאר הוא מקדיש להפלת דברים מהשולחן.",
     "id": "animals-015",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -325,7 +355,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 3,
     "kind": "fact",
@@ -334,7 +364,9 @@
     "answer": 16400,
     "explanation": "16,414 ניוטון – הנשיכה החזקה ביותר שנמדדה אי פעם בבעל חיים במעבדה. לשם השוואה, נשיכה אנושית חזקה היא בערך 1,000 ניוטון. אל תשוו.",
     "id": "animals-016",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -346,7 +378,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -355,7 +387,9 @@
     "answer": 400000,
     "explanation": "בערך 400 אלף מינים – כ-40% מכל מיני פרוקי הרגליים המתוארים. אם אלוהים היה מעצב משהו, כנראה שזה היה חיפושיות.",
     "id": "animals-017",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -367,7 +401,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 1,
     "kind": "fact",
@@ -376,7 +410,9 @@
     "answer": 8,
     "explanation": "עד 8 ק״מ. האריות שואגים בעיקר בלילה – כדי להודיע לכל השכונה שהם כאן. בעצם כמו שכן עם מערכת סטריאו.",
     "id": "animals-018",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -395,9 +431,11 @@
     "question": "כמה לבבות יש לתמנון?",
     "unit": "לבבות",
     "answer": 3,
-    "explanation": "שלושה! אחד לגוף ושניים לזימים. והדם שלו כחול. ותשעה מוחות (בערך). התמנון הוא בעצם חייזר שעבר לגור בים.",
+    "explanation": "שלושה! אחד לגוף ושניים לזימים, והדם שלו כחול. בעצם חייזר שעבר לגור בים.",
     "id": "animals-019",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -409,7 +447,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 1,
     "kind": "fact",
@@ -418,7 +456,9 @@
     "answer": 1000000,
     "explanation": "יותר ממיליון מינים מתוארים – יותר ממחצית מכל מיני בעלי החיים. ולפי ההערכות, רוב המינים עוד לא התגלו בכלל.",
     "id": "animals-020",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -430,7 +470,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -439,7 +479,9 @@
     "answer": 154,
     "explanation": "עד 154 ק״ג וגובה של 2.74 מטר. היען לא עף, אבל רץ מהר יותר מסוס מרוץ. סדרי עדיפויות.",
     "id": "animals-021",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -451,7 +493,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -460,7 +502,9 @@
     "answer": 14,
     "explanation": "בין 9 ל-14 ק״ג ביום. הבמבוק כל כך דל באנרגיה, שהפנדה מבלה את רוב היום באכילה. כל היום רק לאכול ולישון? נשמע כמו חופשה.",
     "id": "animals-022",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -476,12 +520,14 @@
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
-    "question": "מה המהירות המקסימלית שנמדדה לעצלן בטיפוס, בקמ\"ש?",
+    "question": "מה המהירות המקסימלית של עצלן, בקמ\"ש?",
     "unit": "קמ\"ש",
     "answer": 2.16,
-    "explanation": "עד 2.16 קמ״ש – וזה כשהוא ממש ממהר. מהר יותר מתור בקופת חולים, לפחות.",
+    "explanation": "עד 2.16 קמ״ש – וזה כשהוא ממש ממהר. עדיין מהיר יותר מהתור בקופת חולים.",
     "id": "animals-023",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -493,7 +539,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -502,7 +548,9 @@
     "answer": 300000000,
     "explanation": "עד כמעט 300 מיליון קולטני ריח – פי 40 בערך מבני אדם. הכלב שלכם יודע בדיוק מה אכלתם אתמול. ומה לא נתתם לו.",
     "id": "animals-024",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -518,12 +566,14 @@
     "category": "animals",
     "difficulty": 1,
     "kind": "fact",
-    "question": "בכמה מעלות יכול ינשוף לסובב את הראש?",
+    "question": "בכמה מעלות ינשוף יכול לסובב את הראש?",
     "unit": "מעלות",
     "answer": 270,
-    "explanation": "עד 270 מעלות! יש לו 14 חוליות צוואר – כפול מאיתנו. אם תנסו לעשות את זה בבית, תצטרכו פיזיותרפיסט.",
+    "explanation": "עד 270 מעלות! יש לו 14 חוליות בצוואר, פי שניים מאיתנו. אל תנסו את זה בבית.",
     "id": "animals-025",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -535,7 +585,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -544,7 +594,9 @@
     "answer": 5,
     "explanation": "בין 4.5 ל-5.5 ק״ג – המוח הגדול ביותר מבין בעלי החיים היבשתיים. ופילים באמת זוכרים: הם מזהים בני משפחה גם אחרי שנים רבות.",
     "id": "animals-026",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -556,7 +608,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 1,
     "kind": "fact",
@@ -565,7 +617,9 @@
     "answer": 11000,
     "explanation": "יותר מ-11,000 מינים. מיונק הדבש הזעיר ועד היען שגובהו 2.8 מטר. רובם, כמובן, מתעוררים בדיוק בחמש בבוקר מתחת לחלון שלכם.",
     "id": "animals-027",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -577,7 +631,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -586,7 +640,9 @@
     "answer": 6640,
     "explanation": "כ-6,640 מינים. רובם בכלל מכרסמים ועטלפים. אנחנו מין אחד מתוכם, שמתנהג כאילו הוא הבעלים של המקום.",
     "id": "animals-028",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -598,7 +654,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -607,7 +663,9 @@
     "answer": 53700,
     "explanation": "כ-53,700 מינים ב-139 משפחות. ואחד מהם, בדיוק עכשיו, בפינה של התקרה שלכם. אל תסתכלו.",
     "id": "animals-029",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -626,9 +684,11 @@
     "question": "כמה נוירונים יש לתמנון?",
     "unit": "נוירונים",
     "answer": 500000000,
-    "explanation": "יותר מ-500 מיליון – בערך כמו לכלב. ורובם בכלל לא במוח אלא בזרועות, כך שכל זרוע 'חושבת' קצת בעצמה.",
+    "explanation": "יותר מ-500 מיליון – בערך כמו לכלב. ורובם בכלל בזרועות, כך שכל זרוע 'חושבת' קצת לבד.",
     "id": "animals-030",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -644,12 +704,14 @@
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה וולט יכול לייצר צלופח חשמלי במכה אחת?",
+    "question": "כמה וולט יכול להפיק צלופח חשמלי?",
     "unit": "וולט",
     "answer": 860,
-    "explanation": "עד 860 וולט – כמעט פי 4 משקע חשמל ביתי. והוא בכלל לא צלופח, אלא דג סכין. אבל 'דג סכין חשמלי' נשמע פחות מפחיד.",
+    "explanation": "עד 860 וולט – כמעט פי 4 משקע בבית. והוא בכלל לא צלופח, אלא דג סכין. פחות מפחיד בשם, לא במכה.",
     "id": "animals-031",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -661,7 +723,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 3,
     "kind": "fact",
@@ -670,7 +732,9 @@
     "answer": 23,
     "explanation": "23 מטר בשנייה (83 קמ״ש) מתוך עמידה, בתאוצה של יותר מ-10,000 g. המכה כל כך מהירה שהיא יוצרת במים בועות שקורסות – כלומר הטרף חוטף מכה שנייה בחינם.",
     "id": "animals-032",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -686,12 +750,14 @@
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה ארבה יכולים להיות בקילומטר רבוע אחד של נחיל טיפוסי?",
+    "question": "כמה ארבה יש בקילומטר רבוע אחד של נחיל?",
     "unit": "ארבה",
     "answer": 150000000,
-    "explanation": "כ-150 מיליון ארבה בכל קמ״ר. נחיל כזה יכול לחסל שדות שלמים בתוך זמן קצר. מכת ארבה זה לא רק סיפור מההגדה.",
+    "explanation": "כ-150 מיליון. מכת ארבה זה לא רק סיפור מההגדה.",
     "id": "animals-033",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -710,9 +776,11 @@
     "question": "כמה כבשים יש בניו זילנד על כל תושב?",
     "unit": "כבשים",
     "answer": 10,
-    "explanation": "כ-10 כבשים לכל אדם – 39 מיליון כבשים. בניו זילנד אם סופרים כבשים כדי להירדם, אפשר לא להירדם אף פעם.",
+    "explanation": "כ-10 כבשים לכל אדם – 39 מיליון בסך הכול. שם, לספור כבשים כדי להירדם זה פרויקט לכל הלילה.",
     "id": "animals-034",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -728,12 +796,14 @@
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה שיניים יכולים כרישים מסוימים לאבד במהלך חייהם?",
+    "question": "כמה שיניים כריש יכול לאבד במהלך החיים?",
     "unit": "שיניים",
     "answer": 30000,
-    "explanation": "30,000 ויותר! השיניים שלהם מתחלפות כמו מסוע – חלקן כל 8–10 ימים. פיית השיניים של הכרישים כבר פשטה רגל מזמן.",
+    "explanation": "30 אלף ויותר! השיניים שלו מתחלפות כמו על מסוע. פיית השיניים פשטה רגל מזמן.",
     "id": "animals-035",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -745,7 +815,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -754,7 +824,9 @@
     "answer": 45,
     "explanation": "בין 22 ל-45 ק״ג, וגובה של עד מטר. הזכרים צמים חודשים שלמים בחורף האנטארקטי כדי לחמם את הביצה. אבות השנה.",
     "id": "animals-036",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -770,12 +842,14 @@
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
-    "question": "לאיזה גיל הגיעה קרם פאף, החתולה הוותיקה ביותר שתועדה?",
+    "question": "לאיזה גיל הגיעה החתולה הזקנה ביותר שתועדה?",
     "unit": "שנים",
     "answer": 38,
-    "explanation": "38 שנים ושלושה ימים! בשנות אדם זה בערך 170. לפי הבעלים, היא אכלה בייקון, ביצים וברוקולי. ותמיד נראתה מרוצה מעצמה.",
+    "explanation": "38 שנים ושלושה ימים! לפי הבעלים, היא אכלה בייקון, ביצים וברוקולי.",
     "id": "animals-037",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -794,9 +868,11 @@
     "question": "מה אורך הלשון של ג'ירפה, בסנטימטרים?",
     "unit": "ס\"מ",
     "answer": 45,
-    "explanation": "כ-45 ס״מ, והיא שחורה – אולי כדי להגן מכוויות שמש בזמן שהיא מלקטת עלים בין קוצים. ג'ירפות גם מנקות איתה את האוזניים. כן.",
+    "explanation": "כ-45 ס״מ, והיא שחורה. ג'ירפות גם מנקות איתה את האוזניים. כן.",
     "id": "animals-038",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -808,7 +884,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -817,7 +893,9 @@
     "answer": 88.5,
     "explanation": "עד 88.5 קמ״ש – החיה היבשתית המהירה ביבשת אמריקה. והיא מסוגלת להחזיק מהירות גבוהה הרבה יותר זמן מהברדלס.",
     "id": "animals-039",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -829,7 +907,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -838,7 +916,9 @@
     "answer": 16,
     "explanation": "כ-16 מטר בממוצע, כשהראש מהווה עד שליש מהגוף. במוח שלו – הגדול בממלכת החי – כנראה עוברות מחשבות על דיונונים.",
     "id": "animals-040",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -854,12 +934,14 @@
     "category": "animals",
     "difficulty": 3,
     "kind": "fact",
-    "question": "כמה עיניים זעירות (אומטידיות) יש בכל עין מורכבת של שפירית בוגרת?",
+    "question": "כמה עיניים זעירות יש בכל עין של שפירית?",
     "unit": "אומטידיות",
     "answer": 24000,
-    "explanation": "כמעט 24 אלף בכל עין! לכן כמעט בלתי אפשרי לתפוס שפירית ביד. היא רואה אתכם באים מכל כיוון.",
+    "explanation": "כמעט 24 אלף בכל עין! לכן כמעט אי אפשר לתפוס שפירית ביד – היא רואה אתכם מכל כיוון.",
     "id": "animals-041",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -871,7 +953,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -880,7 +962,9 @@
     "answer": 1.5,
     "explanation": "כ-1.5 טון בממוצע. והוא נחשב לאחד היונקים המסוכנים באפריקה – למרות שהוא אוכל בעיקר עשב. לא כדאי לשפוט לפי התפריט.",
     "id": "animals-042",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -892,7 +976,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -901,7 +985,9 @@
     "answer": 800,
     "explanation": "עד 800 ק״ג – הטורף היבשתי הגדול בעולם. והפרווה שלו בכלל לא לבנה: היא שקופה, והעור מתחתיה שחור.",
     "id": "animals-043",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -913,7 +999,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 1,
     "kind": "fact",
@@ -922,7 +1008,9 @@
     "answer": 4,
     "explanation": "שבועיים עד ארבעה שבועות. ובזמן הקצר הזה הוא מספיק להטיל מאות ביצים ולבקר בכל צלחת פתוחה בבית. יעילות שמעוררת קנאה.",
     "id": "animals-044",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -934,7 +1022,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -943,7 +1031,9 @@
     "answer": 150,
     "explanation": "עד 150 ק״ג ואורך של 3 מטר – הלטאה הגדולה בעולם. והנשיכה שלה ארסית. לא הייתם רוצים להיתקע איתו במעלית.",
     "id": "animals-045",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -955,7 +1045,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -964,7 +1054,9 @@
     "answer": 227,
     "explanation": "עד 227 ק״ג. וגם עם כל השרירים – גורילות הן בעיקר צמחוניות שמבלות את היום באכילה ובמנוחה. שאיפות.",
     "id": "animals-046",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -976,7 +1068,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -985,7 +1077,9 @@
     "answer": 22000,
     "explanation": "כ-22 אלף מינים, ומתוכם כ-13,800 כבר תוארו. ועדיין, איכשהו, תמיד אותו מין מוצא את הסוכר בארון שלכם.",
     "id": "animals-047",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -997,7 +1091,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 1,
     "kind": "fact",
@@ -1006,7 +1100,9 @@
     "answer": 20000,
     "explanation": "כ-20 אלף מינים בשבע משפחות. הפרפר הוא בעצם זחל שעשה קורס הסבה מקצועית מוצלח במיוחד.",
     "id": "animals-048",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1018,7 +1114,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -1027,7 +1123,9 @@
     "answer": 4600,
     "explanation": "כ-4,600 מינים – ורק מעט מאוד מהם מזיקים שחיים לצד בני אדם. השאר חיים ביערות ואין להם עניין במטבח שלכם. בערך.",
     "id": "animals-049",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1039,7 +1137,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -1048,7 +1146,9 @@
     "answer": 3600,
     "explanation": "כ-3,600 מינים, ורק חלק קטן מהם עוקץ בני אדם. ואיכשהו, כולם מוצאים את האוזן שלכם בדיוק כשנרדמתם.",
     "id": "animals-050",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1064,12 +1164,14 @@
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה פעמים (לכל היותר) מחליף תנין כל אחת מ-80 השיניים שלו במהלך חייו?",
+    "question": "כמה פעמים תנין מחליף כל שן במהלך החיים?",
     "unit": "פעמים",
     "answer": 50,
-    "explanation": "עד 50 פעם לכל שן! ליד כל שן מבוגרת מחכה שן קטנה לתחליף. רופא השיניים של התנינים כנראה לא מרוויח הרבה.",
+    "explanation": "עד 50 פעם לכל אחת מ-80 השיניים! ליד כל שן מחכה כבר המחליפה.",
     "id": "animals-051",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1085,12 +1187,14 @@
     "category": "animals",
     "difficulty": 3,
     "kind": "fact",
-    "question": "לפחות כמה מיליוני שנים קיימות מדוזות על כדור הארץ?",
+    "question": "לפחות כמה מיליוני שנים קיימות מדוזות?",
     "unit": "מיליוני שנים",
     "answer": 500,
-    "explanation": "לפחות 500 מיליון שנה, ואולי 700 ויותר – מבעלי החיים העתיקים ביותר. הן שרדו את הדינוזאורים, וכנראה ישרדו גם אותנו. בלי מוח בכלל.",
+    "explanation": "לפחות 500 מיליון שנה. הן שרדו את הדינוזאורים – בלי מוח בכלל.",
     "id": "animals-052",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1102,7 +1206,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -1111,7 +1215,9 @@
     "answer": 75,
     "explanation": "בין 35 ל-75 שנה. תנינים כמעט לא השתנו כבר עשרות מיליוני שנים. כשמשהו עובד, לא נוגעים.",
     "id": "animals-053",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1130,7 +1236,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "estimate",
@@ -1139,7 +1245,9 @@
     "answer": 110,
     "explanation": "עד כ-110 טון בשנה – משקל של כ-18 פילים בוגרים! מי שאומר 'אני אוכל כמו פיל' כנראה לא באמת התכוון.",
     "id": "animals-054",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1162,12 +1270,14 @@
     "category": "animals",
     "difficulty": 1,
     "kind": "estimate",
-    "question": "כמה שנים מתוך 15 שנות חיים מבלה חתול בית בשינה?",
+    "question": "כמה שנים מתוך 15 שנות חיים חתול בית ישן?",
     "unit": "שנים",
     "answer": 8.4,
-    "explanation": "כ-8.4 שנים – יותר ממחצית החיים. ובשאר הזמן הוא בעיקר מסתכל עליכם בבוז.",
+    "explanation": "כ-8.4 שנים. ובשאר הזמן הוא מסתכל עליכם בבוז.",
     "id": "animals-055",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1185,7 +1295,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "estimate",
@@ -1194,7 +1304,9 @@
     "answer": 75600,
     "explanation": "כ-75,600 פעימות בשעה – יותר ממה שהלב שלכם פועם בשבע-עשרה שעות. מעניין אם הוא אי פעם נרגע.",
     "id": "animals-056",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1217,12 +1329,14 @@
     "category": "animals",
     "difficulty": 1,
     "kind": "estimate",
-    "question": "כמה שניות לוקח לברדלס לרוץ 100 מטר במהירות שיא של 100 קמ\"ש?",
+    "question": "כמה שניות לוקח לברדלס לרוץ 100 מטר?",
     "unit": "שניות",
     "answer": 3.6,
-    "explanation": "כ-3.6 שניות – פחות מחצי מהשיא של אוסיין בולט (9.58). האולימפיאדה לא מרשה לברדלסים להשתתף. עכשיו אתם יודעים למה.",
+    "explanation": "כ-3.6 שניות – פחות מחצי מהשיא של אוסיין בולט. עכשיו ברור למה לא מזמינים ברדלסים לאולימפיאדה.",
     "id": "animals-057",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1249,7 +1363,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "estimate",
@@ -1258,7 +1372,9 @@
     "answer": 2.7,
     "explanation": "פי 2.7 בערך. בולט רץ בממוצע כ-37.6 קמ״ש לאורך 100 מטר. ברדלס ב-100 קמ״ש היה מסיים, שותה מים, ומחכה לו בקו הסיום.",
     "id": "animals-058",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1274,12 +1390,14 @@
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה קילומטרים עפה שחפית קוטב לאורך כל חייה?",
+    "question": "כמה קילומטרים עפה שחפית קוטב במהלך כל החיים שלה?",
     "unit": "ק\"מ",
     "answer": 2400000,
-    "explanation": "כ-2.4 מיליון ק״מ – יותר משלוש נסיעות הלוך-חזור לירח, על כנפיים במשקל של כמה עשרות גרמים. ואתם מתלוננים על טיסת קונקשן.",
+    "explanation": "כ-2.4 מיליון ק״מ – יותר משלוש פעמים הלוך-חזור לירח. ואתם מתלוננים על קונקשן.",
     "id": "animals-059",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1302,12 +1420,14 @@
     "category": "animals",
     "difficulty": 1,
     "kind": "estimate",
-    "question": "כמה טונות במבוק אוכל פנדה ענק בשנה?",
+    "question": "כמה טונות במבוק אוכלת פנדה בשנה?",
     "unit": "טונות",
     "answer": 5.1,
-    "explanation": "כ-5.1 טון במבוק בשנה – פי 50 בערך ממשקל גופו. דיאטה? אצל הפנדה זו עבודה במשרה מלאה.",
+    "explanation": "כ-5.1 טון – פי 50 ממשקל הגוף שלה. אצל הפנדה, לאכול זו משרה מלאה.",
     "id": "animals-060",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1338,12 +1458,14 @@
     "category": "animals",
     "difficulty": 1,
     "kind": "estimate",
-    "question": "פי כמה כבד לווייתן כחול גדול מפיל אפריקני בוגר?",
+    "question": "כמה פילים שוקלים כמו לווייתן כחול אחד?",
     "unit": "פי",
     "answer": 33,
-    "explanation": "פי 33 בערך. ובכל זאת הלווייתן ניזון בעיקר מקריל – סרטנים בגודל אצבע. דיאטה של טונות של חטיפים קטנים.",
+    "explanation": "כ-33 פילים. והלווייתן ניזון בעיקר מסרטנים קטנטנים בגודל אצבע.",
     "id": "animals-061",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1362,7 +1484,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "estimate",
@@ -1371,7 +1493,9 @@
     "answer": 9.3,
     "explanation": "כ-9.3 שניות לקילומטר. רוב האנשים לא מספיקים לקשור שרוך בזמן הזה.",
     "id": "animals-062",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1383,7 +1507,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 1,
     "kind": "fact",
@@ -1392,7 +1516,9 @@
     "answer": 66,
     "explanation": "עד 66 ק״ג – כמו אדם בוגר. והיא מסתדרת עם כולם: ברשת יש אינסוף תמונות של ציפורים, קופים ותנינים שיושבים עליה בשלווה.",
     "id": "animals-063",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1404,7 +1530,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -1413,7 +1539,9 @@
     "answer": 6,
     "explanation": "יותר מ-6 טון ואורך של 6–8 מטרים. למרות השם, האורקה הוא בכלל דולפין. דולפין גדול מאוד, שלא כדאי להרגיז.",
     "id": "animals-064",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1425,7 +1553,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -1434,7 +1562,9 @@
     "answer": 80,
     "explanation": "80 שיניים, וכל אחת מוחלפת עד 50 פעם במהלך החיים. רופא השיניים של התנינים היה עשיר – אם היה שורד.",
     "id": "animals-065",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1450,12 +1580,14 @@
     "category": "animals",
     "difficulty": 3,
     "kind": "fact",
-    "question": "בתאוצה של כמה g מכה שרימפס הגמל שלמה את טרפו?",
+    "question": "בתאוצה של כמה g מכה שרימפס הגמל שלמה?",
     "unit": "g",
     "answer": 10400,
-    "explanation": "כ-10,400 g – תאוצה של קליע אקדח, ביצור בגודל אצבע. טייס קרב מאבד הכרה בסביבות 9 g. השרימפס ממשיך לארוחת ערב.",
+    "explanation": "כ-10,400 g – כמו קליע. טייס קרב מתעלף ב-9 g. השרימפס ממשיך לארוחת ערב.",
     "id": "animals-066",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1467,7 +1599,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -1476,7 +1608,9 @@
     "answer": 8,
     "explanation": "כל 8–10 ימים אצל חלק מהמינים! לכרישים יש 'מסוע שיניים' – השיניים פשוט זזות קדימה כשהקדמיות נושרות.",
     "id": "animals-067",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1488,7 +1622,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -1497,7 +1631,9 @@
     "answer": 1192,
     "explanation": "כ-1,192 ק״ג בממוצע. והיא ישנה רק שעות ספורות ביממה, לרוב בעמידה. עם צוואר כזה, לא פשוט למצוא כרית.",
     "id": "animals-068",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1509,7 +1645,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -1518,7 +1654,9 @@
     "answer": 22,
     "explanation": "בין 22 ל-45 ק״ג. במהלך החורף הזכרים מאבדים כמעט חצי ממשקלם בזמן שהם מחממים את הביצה. דיאטת חירום אנטארקטית.",
     "id": "animals-069",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1544,7 +1682,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "estimate",
@@ -1553,7 +1691,9 @@
     "answer": 60,
     "explanation": "כ-60 הקפות של כדור הארץ, בכוח כנפיים בלבד. ואתם מתלוננים על נסיעה לאילת.",
     "id": "animals-070",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1571,7 +1711,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "estimate",
@@ -1580,7 +1720,9 @@
     "answer": 194,
     "explanation": "כ-194 ק״מ ביום, כל יום, כל השנה. כמו לנסוע מתל אביב לבאר שבע וחזרה – רק בלי מכונית ובלי עצירה לפלאפל.",
     "id": "animals-071",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1596,12 +1738,14 @@
     "category": "animals",
     "difficulty": 3,
     "kind": "fact",
-    "question": "מה עוצמת הקול (בדציבלים) של 'הנקישה' של שרימפס האקדח?",
+    "question": "כמה דציבלים מגיעה הנקישה של שרימפס האקדח?",
     "unit": "דציבלים",
     "answer": 218,
-    "explanation": "כ-218 דציבלים (ביחידות של מתחת למים) – אחד הקולות החזקים בים. הוא מהמם דגים בגל הלם מהצבת שלו. זה לא שרימפס, זה רובה.",
+    "explanation": "כ-218 דציבלים (מתחת למים) – מהקולות החזקים בים. הוא מהמם דגים בגל הלם מהצבת. זה לא שרימפס, זה רובה.",
     "id": "animals-072",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1617,12 +1761,14 @@
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
-    "question": "לאיזו טמפרטורה (במעלות צלזיוס) מחמם חיפושית ההפצצה את התרסיס שהיא יורה על אויביה?",
+    "question": "לאיזו טמפרטורה מגיע הסילון שחיפושית ההפצצה יורה על אויביה?",
     "unit": "מעלות צלזיוס",
     "answer": 100,
-    "explanation": "כמעט 100 מעלות – רתיחה! היא מערבבת כימיקלים בתוך הבטן ויורה סילון רותח. נשק כימי בגודל של ציפורן.",
+    "explanation": "כמעט 100 מעלות – רתיחה! היא מערבבת כימיקלים בבטן ויורה סילון רותח. נשק כימי בגודל ציפורן.",
     "id": "animals-073",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1638,12 +1784,14 @@
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה שנים (לכל היותר) חיים צרצרי הציקדה המחזוריים מתחת לאדמה לפני שהם יוצאים?",
+    "question": "כמה שנים, לכל היותר, צרצרי הציקדה מחכים מתחת לאדמה לפני שהם יוצאים?",
     "unit": "שנים",
     "answer": 17,
-    "explanation": "עד 17 שנה מתחת לאדמה, ואז יוצאים בבת אחת במיליונים, שרים כמה שבועות – ומתים. מסיבה של פעם ב-17 שנה.",
+    "explanation": "עד 17 שנה! ואז הם יוצאים במיליונים, שרים כמה שבועות – ומתים. מסיבה של פעם ב-17 שנה.",
     "id": "animals-074",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1655,7 +1803,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -1664,7 +1812,9 @@
     "answer": 100,
     "explanation": "עד 100 מ״מ – 10 ס״מ ביום! ומינים טרופיים גדלים אפילו מהר יותר. אפשר כמעט לשבת ולראות אותו גדל.",
     "id": "animals-075",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1680,12 +1830,14 @@
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה קילוגרם יכול לשקול פרח אחד של רפלזיה – הפרח הגדול בעולם?",
+    "question": "כמה קילו יכול לשקול פרח אחד – הגדול בעולם?",
     "unit": "ק\"ג",
     "answer": 11,
-    "explanation": "עד 11 ק״ג וקוטר של מטר! והוא מריח כמו בשר רקוב, כדי למשוך זבובים. לא מומלץ לזר ביום האהבה.",
+    "explanation": "עד 11 ק״ג, בקוטר מטר! והוא מסריח כמו בשר רקוב כדי למשוך זבובים. לא מומלץ לט״ו באב.",
     "id": "animals-076",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1701,12 +1853,14 @@
     "category": "animals",
     "difficulty": 3,
     "kind": "fact",
-    "question": "כמה 'גזעי עצים' יש לפאנדו – עץ הצפצפה שהוא בעצם יצור אחד ענק?",
+    "question": "מכמה 'עצים' מורכב היער בארה\"ב שהוא בעצם עץ אחד ענק?",
     "unit": "גזעים",
     "answer": 47000,
-    "explanation": "כ-47 אלף גזעים שנראים כמו יער שלם – אבל כולם אותו עץ, עם אותה מערכת שורשים ואותו DNA. יער שהוא בעצם אחד.",
+    "explanation": "כ-47 אלף גזעים – כולם אותו צפצפה, עם אותם שורשים ואותו DNA. יער שלם שהוא בעצם יצור אחד.",
     "id": "animals-077",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1722,12 +1876,14 @@
     "category": "animals",
     "difficulty": 1,
     "kind": "fact",
-    "question": "מה משקל הלב של לווייתן כחול שנשטף לחוף, בקילוגרמים?",
+    "question": "כמה קילו שוקל הלב של לווייתן כחול?",
     "unit": "ק\"ג",
     "answer": 180,
-    "explanation": "כ-180 ק״ג – הלב הגדול ביותר שידוע בממלכת החי. בערך במשקל של שני אנשים בוגרים, ופועם רק כמה פעמים בדקה.",
+    "explanation": "כ-180 ק״ג – הלב הגדול בממלכת החי. כמו שני אנשים בוגרים, ופועם רק כמה פעמים בדקה.",
     "id": "animals-078",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1739,7 +1895,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
@@ -1748,7 +1904,9 @@
     "answer": 125,
     "explanation": "כ-125 קמ״ש לפי ההערכות הישנות – אבל מחקרים חדשים הורידו מאוד את ההערכה. דוגמה יפה לכך שגם מדע מתקן את עצמו.",
     "id": "animals-079",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1764,12 +1922,14 @@
     "category": "animals",
     "difficulty": 2,
     "kind": "fact",
-    "question": "לאיזה גובה, במטרים, יכולה להגיע התפרחת של הלוף הענק (פרח הגופה)?",
+    "question": "לאיזה גובה, במטרים, יכול להגיע 'פרח הגופה'?",
     "unit": "מטרים",
     "answer": 3,
-    "explanation": "יותר מ-3 מטרים! והוא פורח רק פעם בכמה שנים ומריח כמו גופה מרקיבה. גני בוטניקה מוכרים כרטיסים כדי לרחרח אותו. אנשים מגיעים.",
+    "explanation": "יותר מ-3 מטרים! הוא פורח פעם בכמה שנים ומסריח כמו גופה – ואנשים קונים כרטיסים כדי להריח.",
     "id": "animals-080",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1800,12 +1960,14 @@
     "category": "animals",
     "difficulty": 2,
     "kind": "estimate",
-    "question": "כמה פעמים כבד הלב של לווייתן כחול מהמוח של אדם בוגר?",
+    "question": "פי כמה כבד הלב של לווייתן כחול מהמוח שלכם?",
     "unit": "פי",
     "answer": 138,
-    "explanation": "פי 138 בערך. גם בעולם החי – הלב לא תמיד מקשיב לראש.",
+    "explanation": "פי 138 בערך. גם אצל הלווייתן, הלב לא בדיוק מקשיב לראש.",
     "id": "animals-081",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1828,11 +1990,13 @@
     "category": "animals",
     "difficulty": 2,
     "kind": "estimate",
-    "question": "כמה ימים ייקח לבמבוק שגדל 10 ס\"מ ביום להגיע לגובה של בניין בן 10 קומות (30 מטר)?",
+    "question": "כמה ימים ייקח לבמבוק לגדול לגובה של בניין בן עשר קומות?",
     "unit": "ימים",
     "answer": 300,
-    "explanation": "כ-300 ימים בלבד – פחות משנה. בנייה ירוקה במובן הכי מילולי.",
+    "explanation": "כ-300 ימים – פחות משנה. בנייה ירוקה במובן הכי מילולי.",
     "id": "animals-082",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   }
 ]

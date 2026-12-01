@@ -13,12 +13,14 @@
     "category": "world",
     "difficulty": 1,
     "kind": "fact",
-    "question": "מה גובהו של הר האוורסט, במטרים?",
+    "question": "כמה מטר גובהו של האוורסט?",
     "unit": "מטרים",
     "answer": 8849,
-    "explanation": "8,848.86 מטר לפי המדידה המשותפת של סין ונפאל. מטוסי נוסעים טסים רק כ-2–3 ק״מ מעליו. ובפסגה יש כבר תורים.",
+    "explanation": "8,848.86 מטר לפי המדידה המשותפת של סין ונפאל. מטוסי נוסעים טסים רק 2–3 ק״מ מעליו. ובפסגה יש כבר תורים.",
     "id": "world-001",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -34,12 +36,14 @@
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
-    "question": "מה העומק של שקע צ'לנג'ר, הנקודה העמוקה ביותר באוקיינוס, במטרים?",
+    "question": "כמה מטר עמוקה הנקודה העמוקה ביותר באוקיינוס?",
     "unit": "מטרים",
     "answer": 10840,
-    "explanation": "כ-10,840 מטר – אם נשים את האוורסט בתחתית, הפסגה שלו עדיין תהיה יותר מ-2 ק״מ מתחת לפני הים. הלחץ שם: כמו פיל שעומד על בוהן.",
+    "explanation": "כ-10,840 מטר. אם מניחים שם את האוורסט, הפסגה שלו עדיין תהיה כמעט 2 ק״מ מתחת למים.",
     "id": "world-002",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -55,12 +59,14 @@
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
-    "question": "מה אורכה של החומה הסינית, עם כל ענפיה, בקילומטרים?",
+    "question": "כמה קילומטר אורכה של החומה הסינית, עם כל הענפים שלה?",
     "unit": "ק\"מ",
     "answer": 21196,
-    "explanation": "21,196 ק״מ, לפי סקר רשמי מ-2012. יותר מחצי מהיקף כדור הארץ. ולא, רואים אותה מהחלל בעין בלתי מזוינת רק במיתוסים.",
+    "explanation": "21,196 ק״מ, לפי סקר רשמי מ-2012 – יותר מחצי מהיקף כדור הארץ. ולא, מהחלל לא רואים אותה בעין. זה מיתוס.",
     "id": "world-003",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -76,12 +82,14 @@
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה אבני בנייה גדולות נחצבו כדי לבנות את הפירמידה הגדולה בגיזה?",
+    "question": "כמה אבנים גדולות יש בפירמידה הגדולה בגיזה?",
     "unit": "אבנים",
     "answer": 2300000,
-    "explanation": "כ-2.3 מיליון אבנים במשקל כולל של 6 מיליון טון. ובלי מנוף אחד. הבנאים של היום עדיין מנסים להבין איך הם עמדו בלוח הזמנים.",
+    "explanation": "כ-2.3 מיליון, במשקל כולל של כ-6 מיליון טון. בלי מנוף אחד, ואיכשהו בלי איחורים בלוח הזמנים.",
     "id": "world-004",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -93,7 +101,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 1,
     "kind": "fact",
@@ -102,7 +110,9 @@
     "answer": 9200000,
     "explanation": "כ-9.2 מיליון קמ״ר – בערך כמו כל ארצות הברית. או 400 פעמים ישראל. מספיק חול לכל ארגז חול בעולם, לנצח.",
     "id": "world-005",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -121,9 +131,11 @@
     "question": "כמה תושבים יש בוותיקן, המדינה הקטנה בעולם?",
     "unit": "תושבים",
     "answer": 882,
-    "explanation": "882 תושבים בלבד, על שטח של כ-0.49 קמ״ר. בבניין מגורים גדול בתל אביב גרים יותר אנשים. ובכל זאת יש להם צבא (טוב, משמר שווייצרי).",
+    "explanation": "882 בלבד. בכמה מגדלי מגורים בתל אביב גרים יותר אנשים. ויש להם אפילו צבא (טוב, משמר שווייצרי).",
     "id": "world-006",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -135,7 +147,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 1,
     "kind": "fact",
@@ -144,7 +156,9 @@
     "answer": 0.49,
     "explanation": "0.49 קמ״ר – פחות מחצי קילומטר רבוע. אפשר להקיף את כל המדינה בהליכה של פחות משעה. כולל עצירה לגלידה.",
     "id": "world-007",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -156,7 +170,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -165,7 +179,9 @@
     "answer": 165250000,
     "explanation": "כ-165 מיליון קמ״ר – יותר מכל היבשות של כדור הארץ ביחד. אם תשאלו את כדור הארץ, זה בעצם כוכב לכת של מים עם כמה איים גדולים.",
     "id": "world-008",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -181,12 +197,14 @@
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה אגמים רשומים יש בפינלנד?",
+    "question": "כמה אגמים יש בפינלנד?",
     "unit": "אגמים",
     "answer": 180000,
-    "explanation": "יותר מ-180 אלף אגמים! פינלנד נקראת 'ארץ אלף האגמים', וזו הערכת חסר של פי 180. הפינים צנועים.",
+    "explanation": "יותר מ-180 אלף! קוראים לה ״ארץ אלף האגמים״ – הערכת חסר של פי 180. הפינים צנועים.",
     "id": "world-009",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -198,7 +216,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -207,7 +225,9 @@
     "answer": 7000,
     "explanation": "בין 6,000 ל-7,000, תלוי איך מגדירים 'שפה'. כמחצית מהן בסכנת הכחדה. והעברית היא הדוגמה היחידה לשפה שקמה לתחייה כשפה מדוברת.",
     "id": "world-010",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -223,12 +243,14 @@
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה צופים יכול היה להכיל הקולוסיאום ברומא, לפי הערכה עליונה?",
+    "question": "כמה צופים נכנסו לקולוסיאום ברומא, לכל היותר?",
     "unit": "צופים",
     "answer": 80000,
-    "explanation": "בין 50 ל-80 אלף צופים – כמו אצטדיון כדורגל מודרני גדול. היציאה מהקולוסיאום, אגב, הייתה מהירה בהרבה מהיציאה מאצטדיון בימינו.",
+    "explanation": "בין 50 ל-80 אלף – כמו אצטדיון גדול של היום. והיציאה משם, אגב, הייתה מהירה יותר מהיציאה מבלומפילד.",
     "id": "world-011",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -244,12 +266,14 @@
     "category": "world",
     "difficulty": 1,
     "kind": "fact",
-    "question": "מה הגובה של ציור המונה ליזה, בסנטימטרים?",
+    "question": "כמה סנטימטר גובהה של המונה ליזה?",
     "unit": "ס\"מ",
     "answer": 77,
-    "explanation": "77 על 53 ס״מ בלבד – בערך כמו פוסטר קטן. מי שמגיע ללובר מגלה שזה ציור קטן מאחורי זכוכית, מאחורי 500 טלפונים.",
+    "explanation": "77 ס״מ בלבד (על 53). מי שמגיע ללובר מגלה ציור קטן, מאחורי זכוכית, מאחורי 500 טלפונים.",
     "id": "world-012",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -261,7 +285,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 1,
     "kind": "fact",
@@ -270,7 +294,9 @@
     "answer": 93,
     "explanation": "93 מטר, כולל הכן. הפסל עצמו 'רק' 46 מטר. והוא היה במקור בצבע נחושת מבריק – הירוק הגיע מחמצון.",
     "id": "world-013",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -282,7 +308,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -291,7 +317,9 @@
     "answer": 979,
     "explanation": "979 מטר – פי 17 בערך ממפלי הניאגרה. המים נופלים מגובה כזה שחלק מהם מתאדה עוד לפני שהם מגיעים למטה.",
     "id": "world-014",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -303,7 +331,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -312,7 +340,9 @@
     "answer": 1642,
     "explanation": "1,642 מטר. והוא מחזיק 22–23% מהמים המתוקים הזמינים על פני כדור הארץ – יותר מכל האגמים הגדולים של צפון אמריקה ביחד.",
     "id": "world-015",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -328,12 +358,14 @@
     "category": "world",
     "difficulty": 3,
     "kind": "fact",
-    "question": "כמה אחוזים מהמים המתוקים שעל פני השטח בעולם נמצאים באגם באיקל?",
+    "question": "כמה אחוז מהמים המתוקים שעל פני כדור הארץ נמצאים באגם אחד בסיביר – באיקל?",
     "unit": "אחוזים",
     "answer": 22.5,
-    "explanation": "22–23%! כמעט רבע מכל המים המתוקים שעל פני כדור הארץ – באגם אחד בסיביר. כל שאר העולם מסתדר עם השאר.",
+    "explanation": "22–23%! כמעט רבע מכל המים המתוקים בעולם, באגם אחד. כל השאר מסתדרים עם השאר.",
     "id": "world-016",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -349,12 +381,14 @@
     "category": "world",
     "difficulty": 1,
     "kind": "fact",
-    "question": "על כמה איים קטנים בנויה העיר ונציה?",
+    "question": "על כמה איים בנויה ונציה?",
     "unit": "איים",
     "answer": 118,
-    "explanation": "118 איים שמחוברים ב-438 גשרים. אין שם מכוניות בכלל – ולכן גם אין פקקים. רק גונדולות ותיירים.",
+    "explanation": "118 איים, מחוברים ב-438 גשרים. אין שם מכוניות בכלל, ולכן גם אין פקקים. רק תיירים.",
     "id": "world-017",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -366,7 +400,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 1,
     "kind": "fact",
@@ -375,7 +409,9 @@
     "answer": 82,
     "explanation": "82 ק״מ, והיא חוסכת לספינות הפלגה ארוכה מאוד סביב דרום אמריקה. אחד מקיצורי הדרך הטובים בהיסטוריה.",
     "id": "world-018",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -387,7 +423,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 1,
     "kind": "fact",
@@ -396,7 +432,9 @@
     "answer": 193,
     "explanation": "193 ק״מ, בין הים התיכון לים סוף. ספינה אחת שנתקעה בה ב-2021 שיבשה את הסחר העולמי לשבוע שלם. לא לחץ בכלל.",
     "id": "world-019",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -408,7 +446,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -417,7 +455,9 @@
     "answer": 50.5,
     "explanation": "כ-50.5 ק״מ, מתוכם כ-38 מתחת לים – הקטע התת-ימי הארוך בעולם. 35 דקות ברכבת מבריטניה ליבשת. הברקזיט לקח יותר.",
     "id": "world-020",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -433,12 +473,14 @@
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
-    "question": "מה גובהו של היפריון, העץ הגבוה בעולם, במטרים?",
+    "question": "כמה מטר גובהו של היפריון, העץ הגבוה בעולם?",
     "unit": "מטרים",
     "answer": 116,
-    "explanation": "יותר מ-116 מטר – גבוה יותר מבניין של 35 קומות. המיקום המדויק שלו בקליפורניה נשמר בסוד כדי להגן עליו מתיירים.",
+    "explanation": "יותר מ-116 מטר – יותר מבניין של 35 קומות. המיקום שלו בקליפורניה שמור בסוד, כדי להגן עליו מתיירים.",
     "id": "world-021",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -454,12 +496,14 @@
     "category": "world",
     "difficulty": 1,
     "kind": "fact",
-    "question": "מה הגובה של בורג' ח'ליפה בדובאי, הבניין הגבוה בעולם, במטרים?",
+    "question": "כמה מטר גובהו של בורג׳ ח׳ליפה בדובאי?",
     "unit": "מטרים",
     "answer": 828,
-    "explanation": "828 מטר. אפשר לראות את הקצה שלו ממרחק של עשרות קילומטרים. והשקיעה בקומה העליונה מגיעה כמה דקות אחרי השקיעה למטה.",
+    "explanation": "828 מטר. בקומות העליונות השקיעה מגיעה כמה דקות אחרי השקיעה למטה – אז בחודש הרמדאן שוברים שם את הצום מאוחר יותר.",
     "id": "world-022",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -471,7 +515,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 1,
     "kind": "fact",
@@ -480,7 +524,9 @@
     "answer": 11,
     "explanation": "11 אזורי זמן! כשמתחילים לאכול ארוחת ערב בקלינינגרד, בקמצ'טקה כבר מתעוררים למחרת. תיאום זום משפחתי שם הוא סיוט.",
     "id": "world-023",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -492,7 +538,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 1,
     "kind": "fact",
@@ -501,7 +547,9 @@
     "answer": 193,
     "explanation": "193 מדינות חברות, ועוד שתי משקיפות (הוותיקן ופלסטין). קשה לדמיין שכולן מסכימות על משהו, אבל זה כבר סיפור אחר.",
     "id": "world-024",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -513,7 +561,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -522,7 +570,9 @@
     "answer": 5500000,
     "explanation": "כ-5.5 מיליון קמ״ר – יותר מחצי משטח אירופה. היער הגדול בעולם מחזיק כ-10% ממיני בעלי החיים הידועים.",
     "id": "world-025",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -534,7 +584,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 1,
     "kind": "fact",
@@ -543,7 +593,9 @@
     "answer": 54,
     "explanation": "54 מדינות מוכרות, ועוד שתיים שמוכרות חלקית. אפריקה ענקית יותר ממה שנראה במפות: ארה״ב, סין והודו יחד נכנסות בה.",
     "id": "world-026",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -555,7 +607,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 1,
     "kind": "fact",
@@ -565,7 +617,9 @@
     "answer": 1480000000,
     "explanation": "כ-1.48 מיליארד – פי 148 מישראל. הודו עקפה את סין ב-2023 והפכה למדינה המאוכלסת בעולם.",
     "id": "world-027",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -577,7 +631,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 3,
     "kind": "fact",
@@ -586,7 +640,9 @@
     "answer": 26500000,
     "explanation": "26.5 מיליון קמ״ק של קרח. אם כולו יימס, מפלס הים יעלה בעשרות מטרים. תל אביב תהפוך לוונציה. בלי הגונדולות.",
     "id": "world-028",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -598,7 +654,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -607,7 +663,9 @@
     "answer": 2166086,
     "explanation": "כ-2.17 מיליון קמ״ר – כמעט 100 פעמים ישראל. במפות נראה ענק עוד יותר, בגלל עיוות של היטל מרקטור.",
     "id": "world-029",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -619,7 +677,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -628,7 +686,9 @@
     "answer": 146.6,
     "explanation": "146.6 מטר – הבניין הגבוה בעולם במשך כ-3,800 שנה! היום היא נמוכה יותר כי אבני הציפוי העליונות נלקחו לבנייה אחרת.",
     "id": "world-030",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -644,13 +704,15 @@
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
-    "question": "לכמה מעלות הגיעה ההטיה של מגדל פיזה ב-1990, לפני עבודות הייצוב?",
+    "question": "בכמה מעלות נטה מגדל פיזה ב-1990, לפני שייצבו אותו?",
     "unit": "מעלות",
     "answer": 5.5,
-    "explanation": "5.5 מעלות! עבודות ייצוב ב-1993–2001 החזירו אותו לכ-4 מעלות. הוא עדיין נוטה – פשוט פחות דרמטי.",
+    "explanation": "5.5 מעלות! עבודות הייצוב החזירו אותו לכ-4 מעלות. הוא עדיין נוטה, רק פחות דרמטי.",
     "id": "world-031",
     "origin": "editorial",
-    "year": 1990
+    "year": 1990,
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -662,7 +724,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 1,
     "kind": "fact",
@@ -671,7 +733,9 @@
     "answer": 1500,
     "explanation": "כ-1,500 איש, מתוך כ-2,200 שהיו על הספינה – בעיקר כי לא היו מספיק סירות הצלה לכולם. אחד האסונות הימיים הקטלניים בזמן שלום.",
     "id": "world-032",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -683,7 +747,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -692,7 +756,9 @@
     "answer": 2430,
     "explanation": "2,430 מטר – כמעט כמו החלק הישראלי של החרמון. הספרדים מעולם לא מצאו אותה, ולכן היא נשמרה כל כך טוב.",
     "id": "world-033",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -708,12 +774,14 @@
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה טונות שוקל הפעמון 'ביג בן' בלונדון?",
+    "question": "כמה טונות שוקל הפעמון ״ביג בן״ בלונדון?",
     "unit": "טונות",
     "answer": 13.7,
-    "explanation": "13.7 טון. 'ביג בן' הוא בכלל שם הפעמון, לא המגדל (שנקרא 'מגדל אליזבת'). עכשיו אתם יודעים, ותוכלו לתקן אנשים במסיבות.",
+    "explanation": "13.7 טון. ו״ביג בן״ הוא בכלל שם הפעמון, לא המגדל. עכשיו אפשר לתקן אנשים במסיבות.",
     "id": "world-034",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -725,7 +793,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -734,7 +802,9 @@
     "answer": 2737,
     "explanation": "2,737 מטר מקצה לקצה. הצבע הכתום-אדום המפורסם נבחר בין השאר כדי שיראו אותו בערפל של סן פרנסיסקו.",
     "id": "world-035",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -746,7 +816,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -755,7 +825,9 @@
     "answer": 20000,
     "explanation": "יותר מ-20 אלף איש. הבנייה נמשכה שנים, וכל זה – כקבר לאישה אחת. הגדרה חדשה למחווה רומנטית.",
     "id": "world-036",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -767,7 +839,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 1,
     "kind": "fact",
@@ -776,7 +848,9 @@
     "answer": 5895,
     "explanation": "5,895 מטר – ההר החופשי (שאינו חלק מרכס) הגבוה בעולם. ויש בפסגה שלג, למרות שהוא קרוב לקו המשווה.",
     "id": "world-037",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -795,9 +869,11 @@
     "question": "כמה תושבים יש באיסלנד?",
     "unit": "תושבים",
     "answer": 395000,
-    "explanation": "כ-395 אלף – פחות מבירושלים לבדה. לכן יש שם אפליקציה שבודקת שאתם לא קרובי משפחה לפני שאתם יוצאים לדייט.",
+    "explanation": "כ-395 אלף – פחות מחצי מירושלים. לכן יש שם אפליקציה שבודקת שאתם לא קרובי משפחה לפני דייט.",
     "id": "world-038",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -813,12 +889,14 @@
     "category": "world",
     "difficulty": 1,
     "kind": "fact",
-    "question": "מה שטחה של מונקו, בקמ\"ר?",
+    "question": "מה השטח של מונקו, בקמ״ר?",
     "unit": "קמ\"ר",
     "answer": 2.08,
-    "explanation": "כ-2.08 קמ״ר – ובכל זאת יש בה מרוץ פורמולה 1, קזינו ונסיך. לשם השוואה, פארק הירקון גדול ממנה.",
+    "explanation": "כ-2.08 קמ״ר – ויש בה מרוץ פורמולה 1, קזינו ונסיך. פארק הירקון גדול ממנה.",
     "id": "world-039",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -837,9 +915,11 @@
     "question": "מכמה איים מורכבת אינדונזיה?",
     "unit": "איים",
     "answer": 17000,
-    "explanation": "יותר מ-17 אלף איים, כולל סומטרה, ג'אווה ובאלי. בחלק גדול מהם לא גר אף אחד – אם אתם מחפשים שקט.",
+    "explanation": "יותר מ-17 אלף. ברבים מהם לא גר אף אחד – אם אתם מחפשים שקט.",
     "id": "world-040",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -851,7 +931,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -860,7 +940,9 @@
     "answer": 7641,
     "explanation": "כ-7,641 איים, בשטח כולל של כ-300 אלף קמ״ר. במשך שנים ספרו 7,107 – ואז מצאו עוד כמה מאות. כמו גרביים במכונת כביסה.",
     "id": "world-041",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -872,7 +954,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 1,
     "kind": "fact",
@@ -881,7 +963,9 @@
     "answer": 438,
     "explanation": "438 גשרים! הכי מפורסם הוא גשר ריאלטו. ובוונציה גם מזמינים מונית – רק שהיא סירה.",
     "id": "world-042",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -897,12 +981,14 @@
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה ציורי שמן צייר וינסנט ואן גוך?",
+    "question": "כמה ציורי שמן צייר ואן גוך?",
     "unit": "ציורים",
     "answer": 860,
-    "explanation": "כ-860 ציורי שמן, רובם בשנתיים האחרונות לחייו, מתוך כ-2,100 יצירות. בחייו הוא כמעט לא הצליח למכור. היום כל אחד מהם שווה הון.",
+    "explanation": "כ-860, רובם בשנתיים האחרונות לחייו. בחייו הוא כמעט לא מכר כלום. היום כל אחד שווה הון.",
     "id": "world-043",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -914,7 +1000,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -923,7 +1009,9 @@
     "answer": 33,
     "explanation": "כ-33 מטר – בערך שני שליש מפסל החירות בלי הכן. הוא עמד רק 54 שנים לפני שרעידת אדמה הפילה אותו. פלא קצר מועד.",
     "id": "world-044",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -935,7 +1023,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 3,
     "kind": "fact",
@@ -944,7 +1032,9 @@
     "answer": 50000000,
     "explanation": "עד 50 מיליון – 30% עד 60% מאוכלוסיית אירופה. אחת המגפות הקטלניות בהיסטוריה האנושית.",
     "id": "world-045",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -956,7 +1046,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -966,7 +1056,9 @@
     "explanation": "כ-500 מיליון – שליש מאוכלוסיית העולם אז. מספר המתים הוערך בעשרות מיליונים.",
     "id": "world-046",
     "origin": "editorial",
-    "year": 1918
+    "year": 1918,
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -982,12 +1074,14 @@
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה שנים מלך לואי ה-14, בעל השלטון הארוך ביותר בהיסטוריה?",
+    "question": "כמה שנים ישב לואי ה-14 על כס המלוכה בצרפת?",
     "unit": "שנים",
     "answer": 72,
-    "explanation": "72 שנה ו-110 ימים! הוא הוכתר בגיל 4. כשמת, את הכתר ירש הנין שלו – כי כל מי שביניהם כבר הספיק למות.",
+    "explanation": "72 שנה ו-110 ימים! הוא הוכתר בגיל 4. כשמת, הכתר עבר לנין שלו – כל מי שביניהם כבר הספיק למות.",
     "id": "world-047",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -999,7 +1093,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 1,
     "kind": "fact",
@@ -1008,7 +1102,9 @@
     "answer": 70,
     "explanation": "70 שנה ו-214 ימים – הארוכה ביותר בהיסטוריה הבריטית. במהלכן כיהנו תחתיה 15 ראשי ממשלה בריטים.",
     "id": "world-048",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1020,7 +1116,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 1,
     "kind": "fact",
@@ -1029,7 +1125,9 @@
     "answer": 17098246,
     "explanation": "כ-17.1 מיליון קמ״ר – כמעט כמו כל שטח הפנים של כוכב הלכת הננסי פלוטו. ו-775 פעמים ישראל.",
     "id": "world-049",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1045,13 +1143,15 @@
     "category": "world",
     "difficulty": 1,
     "kind": "fact",
-    "question": "כמה אנשים צפו, לפי הערכה, בגמר מונדיאל 2022?",
+    "question": "כמה אנשים צפו בגמר המונדיאל ב-2022?",
     "unit": "צופים",
     "answer": 1500000000,
-    "explanation": "כ-1.5 מיליארד צופים בגמר, ובסך הכול כ-5 מיליארד צפו בטורניר. אם אתם מחפשים זמן שקט לקניות בסופר – זה היה הרגע.",
+    "explanation": "כ-1.5 מיליארד. אם חיפשתם זמן שקט לסופר – זה היה הרגע.",
     "id": "world-050",
     "origin": "editorial",
-    "year": 2022
+    "year": 2022,
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1063,7 +1163,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -1072,7 +1172,9 @@
     "answer": 269,
     "explanation": "כ-269 מטר – כמעט שלושה מגרשי כדורגל באורך. בזמנה הייתה הספינה הגדולה ביותר בעולם. לא, היא לא הייתה 'בלתי ניתנת לטביעה'.",
     "id": "world-051",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1084,7 +1186,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -1093,7 +1195,9 @@
     "answer": 389000,
     "explanation": "כ-389 אלף קמ״ר – יותר מגרמניה כולה. ויכוח של עשרות שנים: האם זה ים או אגם? התשובה המשפטית משפיעה על זכויות לנפט.",
     "id": "world-052",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1105,7 +1209,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -1115,7 +1219,9 @@
     "answer": 56.7,
     "explanation": "56.7 מעלות, ב-1913 – שיא העולם הרשמי. בימי קיץ רגילים מגיעים שם לכ-47. אנשים באים במיוחד כדי להצטלם עם המדחום.",
     "id": "world-053",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1127,7 +1233,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 1,
     "kind": "fact",
@@ -1136,7 +1242,9 @@
     "answer": 61,
     "explanation": "כ-61 קמ״ר – בערך כמו עיר בינונית. היא אחת הרפובליקות העתיקות בעולם, ומוקפת כולה באיטליה.",
     "id": "world-054",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1148,7 +1256,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -1157,7 +1265,9 @@
     "answer": 14000,
     "explanation": "יותר מ-14 אלף איים קטנים לצד ארבעת האיים הגדולים. רובם לא מיושבים. ובכל זאת, בטוקיו קשה למצוא דירה.",
     "id": "world-055",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1169,7 +1279,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 1,
     "kind": "fact",
@@ -1178,7 +1288,9 @@
     "answer": 14200000,
     "explanation": "יותר מ-14.2 מיליון קמ״ר – כמעט כפול מאוסטרליה. ואין בה אף תושב קבע. רק חוקרים, פינגווינים ושקט.",
     "id": "world-056",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1190,7 +1302,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -1200,7 +1312,9 @@
     "answer": 340,
     "explanation": "340 בני אדם, ויותר מ-200 גופות עדיין נמצאות על ההר – קשה ומסוכן מדי להוריד אותן. האוורסט מזכיר שהטבע לא סולח.",
     "id": "world-057",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1223,12 +1337,14 @@
     "category": "world",
     "difficulty": 2,
     "kind": "estimate",
-    "question": "כמה ימים ייקח ללכת לאורך כל החומה הסינית, אם הולכים 8 שעות ביום בקצב 5 קמ\"ש?",
+    "question": "כמה ימים ייקח ללכת את כל החומה הסינית, 8 שעות ביום ב-5 קמ״ש?",
     "unit": "ימים",
     "answer": 530,
-    "explanation": "כ-530 ימים – קצת פחות משנה וחצי, בלי ימי מנוחה. ואחרי זה מגלים שבחלקים מסוימים החומה בכלל לא קיימת יותר.",
+    "explanation": "כ-530 ימים – כמעט שנה וחצי בלי יום מנוחה. ובסוף מגלים שבחלקים שלמים כבר אין חומה.",
     "id": "world-058",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1258,12 +1374,14 @@
     "category": "world",
     "difficulty": 1,
     "kind": "estimate",
-    "question": "כמה אחוזים מהיקף כדור הארץ מהווה אורכה של החומה הסינית?",
+    "question": "אם מיישרים את החומה הסינית, איזה אחוז מהדרך סביב כדור הארץ היא תכסה?",
     "unit": "אחוזים",
     "answer": 53,
-    "explanation": "כ-53% – כלומר, אם היו מיישרים אותה, היא הייתה מגיעה לחצי הדרך מסביב לעולם. בנייה מרשימה, גם בלי תוכנית בנייה עירונית.",
+    "explanation": "כ-53% – יותר מחצי הדרך מסביב לעולם. וכל זה בלי היתר בנייה.",
     "id": "world-059",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1292,12 +1410,14 @@
     "category": "world",
     "difficulty": 1,
     "kind": "estimate",
-    "question": "פי כמה רוסיה גדולה משטח ישראל?",
+    "question": "פי כמה רוסיה גדולה מישראל?",
     "unit": "פי",
     "answer": 775,
-    "explanation": "פי 775 בערך. ברוסיה יש 11 אזורי זמן; בישראל יש בעיקר ויכוחים על שעון קיץ.",
+    "explanation": "פי 775 בערך. ברוסיה יש 11 אזורי זמן; בישראל יש ויכוח על שעון קיץ.",
     "id": "world-060",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1322,7 +1442,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "estimate",
@@ -1331,7 +1451,9 @@
     "answer": 417,
     "explanation": "פי 417 בערך. ובכל זאת, מדבר יהודה לבדו מספיק כדי לאבד את הדרך בלי ווייז.",
     "id": "world-061",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1343,7 +1465,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -1352,7 +1474,9 @@
     "answer": 4280,
     "explanation": "כ-4,280 מטר בממוצע – יותר מגובה הר מירון פי שלוש וחצי. ובחלק הארי של העומק הזה עדיין לא הגיע אף אדם.",
     "id": "world-062",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1377,7 +1501,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "estimate",
@@ -1386,7 +1510,9 @@
     "answer": 19.6,
     "explanation": "כמעט 20 שבילי ישראל. ואחרי שסיימתם את כולם, עדיין לא ראיתם את כל החומה.",
     "id": "world-063",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1402,12 +1528,14 @@
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה מטרים מעוקבים של מים זורמים במפלי הניאגרה בכל שנייה, בממוצע?",
+    "question": "כמה מטר מעוקב של מים נופלים במפלי הניאגרה בכל שנייה?",
     "unit": "מ\"ק",
     "answer": 2400,
-    "explanation": "כ-2,400 מ״ק בשנייה – בריכה אולימפית בכל שנייה בערך. ובלילות ובחורף מפנים חלק מהמים לתחנות כוח, כך שהמפל 'מתוכנן' לתיירים.",
+    "explanation": "כ-2,400 – בערך בריכה אולימפית בכל שנייה. ובלילה מפנים חלק מהמים לתחנות כוח, כך שהמפל ״מתוכנן״ לשעות התיירים.",
     "id": "world-064",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1419,7 +1547,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -1428,7 +1556,9 @@
     "answer": 6000000,
     "explanation": "כ-6 מיליון טונות של אבן, שנחצבו, הועברו והונחו לפני כ-4,500 שנה – בלי משאית אחת ובלי מנוף.",
     "id": "world-065",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1440,7 +1570,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -1449,7 +1579,9 @@
     "answer": 52310,
     "explanation": "כ-52,310 טונות. בהשוואה לאוניות תענוגות של היום – כמעט קטנה. אבל אז, הייתה הספינה הגדולה בעולם.",
     "id": "world-066",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1461,7 +1593,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -1470,7 +1602,9 @@
     "answer": 2100,
     "explanation": "כ-2,100 יצירות בעשר שנים – בממוצע יותר מיצירה לכל יומיים. ומכר בחייו כמעט כלום. מוטיבציה פנימית במיטבה.",
     "id": "world-067",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1482,7 +1616,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 1,
     "kind": "fact",
@@ -1492,7 +1626,9 @@
     "answer": 15,
     "explanation": "15 ממלכות, כולל קנדה, אוסטרליה וניו זילנד. אז כשהבריטים אומרים 'המלכה שלנו' – זה מצב קצת יותר מסובך.",
     "id": "world-068",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1504,7 +1640,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -1514,7 +1650,9 @@
     "answer": 200,
     "explanation": "יותר מ-200, כי קשה ומסוכן מדי להוריד אותן. חלקן אף משמשות 'ציוני דרך' למטפסים. הר האוורסט לא מצחיק תמיד.",
     "id": "world-069",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1526,7 +1664,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -1535,7 +1673,9 @@
     "answer": 530,
     "explanation": "כ-530 מ״ק של עץ בגזע אחד. מיקומו המדויק נשמר בסוד כדי להגן עליו, והוא ממשיך לגדול בשקט.",
     "id": "world-070",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1547,7 +1687,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -1556,7 +1696,9 @@
     "answer": 807,
     "explanation": "807 מטר בנפילה אחת רציפה – יותר מגובהו של בורג' ח'ליפה כמעט. המים פשוט מתאדים לערפל לפני שהם נוחתים.",
     "id": "world-071",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1568,7 +1710,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -1577,7 +1719,9 @@
     "answer": 46,
     "explanation": "46 מטר מהרגליים ועד הלפיד – וכמעט עוד כמותם של כן. בתוך הראש יש מרפסת תצפית, למי שלא מפחד ממדרגות.",
     "id": "world-072",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1589,7 +1733,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -1598,7 +1742,9 @@
     "answer": 410449,
     "explanation": "כ-410 אלף קמ״ר בלבד מתוך כ-2.17 מיליון – רק כחמישית מהאי 'הירוק' באמת לא מכוסה בקרח. שיווק של המאה העשירית.",
     "id": "world-073",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1610,7 +1756,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 1,
     "kind": "fact",
@@ -1619,7 +1765,9 @@
     "answer": 35,
     "explanation": "כ-35% – כמעט כל איסלנדי שלישי גר בבירה. השאר? מוקפים בגייזרים, סוסים קטנים וחושך בחורף.",
     "id": "world-074",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1637,7 +1785,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "estimate",
@@ -1646,7 +1794,9 @@
     "answer": 2.6,
     "explanation": "כ-2.6 טון לאבן – כמו מכונית גדולה. ויש כ-2.3 מיליון כאלה. תחשבו על זה בפעם הבאה שהמעלית מתקלקלת.",
     "id": "world-075",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1675,12 +1825,14 @@
     "category": "world",
     "difficulty": 1,
     "kind": "estimate",
-    "question": "פי כמה גדולה רוסיה מגרינלנד?",
+    "question": "פי כמה רוסיה גדולה מגרינלנד?",
     "unit": "פי",
     "answer": 7.9,
-    "explanation": "פי 7.9 בערך. במפה רגילה הן נראות כמעט באותו גודל – תודה להיטל מרקטור שמותח הכול ליד הקטבים.",
+    "explanation": "פי 7.9 בערך. במפה הרגילה הן נראות כמעט באותו גודל – כי המפה מותחת את כל מה שקרוב לקטבים.",
     "id": "world-076",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1692,7 +1844,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
@@ -1701,7 +1853,9 @@
     "answer": 106300000,
     "explanation": "כ-106 מיליון נוסעים – פי 5.5 מנתב״ג. אם אתם טסים דרך אטלנטה, תביאו נעלי ריצה.",
     "id": "world-077",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1718,12 +1872,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 2018,
-    "question": "כמה אנשים עברו בממוצע ביום בתחנת שינג'וקו בטוקיו, התחנה העמוסה בעולם?",
+    "question": "כמה אנשים עוברים ביום בתחנת שינג׳וקו בטוקיו, התחנה העמוסה בעולם?",
     "unit": "אנשים",
     "answer": 3590000,
-    "explanation": "כ-3.59 מיליון ביום – יותר משליש מאוכלוסיית ישראל, בתחנה אחת. ואיכשהו, הרכבות מגיעות בזמן.",
+    "explanation": "כ-3.59 מיליון ביום – יותר משליש מישראל, בתחנה אחת. ואיכשהו, הרכבות מגיעות בזמן.",
     "id": "world-078",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1735,7 +1891,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 1,
     "kind": "fact",
@@ -1745,7 +1901,9 @@
     "answer": 9000000,
     "explanation": "כ-9 מיליון מבקרים – ורובם רצים ישר למונה ליזה, מצלמים אותה מעל ראשים של 200 אנשים, והולכים.",
     "id": "world-079",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1757,7 +1915,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 1,
     "kind": "fact",
@@ -1767,7 +1925,9 @@
     "answer": 5889000,
     "explanation": "כ-5.9 מיליון מבקרים – המונומנט בתשלום המתויר בעולם. בכל יום כ-16 אלף איש מטפסים או עולים במעלית.",
     "id": "world-080",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1794,7 +1954,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "estimate",
@@ -1803,7 +1963,9 @@
     "answer": 5.5,
     "explanation": "פי 5.5 בערך. ובכל זאת, תור הבידוק בנתב״ג מרגיש ארוך יותר. כנראה בגלל האווירה.",
     "id": "world-081",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1826,12 +1988,14 @@
     "difficulty": 1,
     "kind": "estimate",
     "year": 2025,
-    "question": "כמה מבקרים בממוצע נכנסים ללובר בכל יום?",
+    "question": "כמה מבקרים נכנסים ללובר ביום, בממוצע?",
     "unit": "מבקרים",
     "answer": 24700,
-    "explanation": "כ-24,700 ביום, בממוצע. ורובם, ככל הנראה, מצטופפים מול אותו ציור קטן של 77 ס״מ.",
+    "explanation": "כ-24,700 ביום. ורובם נדחסים מול אותו ציור קטן של 77 ס״מ.",
     "id": "world-082",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1843,7 +2007,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 3,
     "kind": "fact",
@@ -1852,6 +2016,8 @@
     "answer": 1487,
     "explanation": "כ-1,487 מ״ק – פי שלושה בערך מהיפריון, העץ הגבוה בעולם. הוא לא הכי גבוה, הוא פשוט הכי… רחב.",
     "id": "world-083",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   }
 ]

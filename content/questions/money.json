@@ -14,13 +14,15 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 2017,
-    "question": "בכמה דולר נמכר הציור 'סלבטור מונדי' של לאונרדו דה וינצ'י, כולל עמלות?",
+    "question": "בכמה דולר נמכר הציור ״סלבטור מונדי״ של לאונרדו דה וינצ׳י?",
     "unit": "דולר",
     "answer": 450000000,
-    "explanation": "כ-450 מיליון דולר ב-2017 – הציור היקר ביותר שנמכר אי פעם. לפי דיווחים, היום הוא שוכן ביאכטה של נסיך סעודי. כנראה שקיר בסלון לא הספיק.",
+    "explanation": "כ-450 מיליון דולר, ב-2017 – הציור היקר ביותר שנמכר אי פעם. לפי הדיווחים הוא תלוי היום על יאכטה של נסיך סעודי. כנראה שהקיר בסלון היה קטן מדי.",
     "id": "money-001",
     "origin": "editorial",
-    "manualCheck": "Source: sold for $400 million plus $50,312,500 in fees = $450.3 million total."
+    "manualCheck": "Source: sold for $400 million plus $50,312,500 in fees = $450.3 million total.",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -32,7 +34,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "money",
     "difficulty": 2,
     "kind": "fact",
@@ -41,7 +43,9 @@
     "answer": 2900000000,
     "explanation": "יותר מ-2.9 מיליארד דולר. 'אווטאר' עקף אותו מאוחר יותר הודות להקרנות חוזרות. במשפחת מארוול עדיין לא מדברים על זה.",
     "id": "money-002",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -58,12 +62,14 @@
     "difficulty": 1,
     "kind": "fact",
     "year": 2010,
-    "question": "כמה ביטקוינים שילם מתכנת על שתי פיצות ב-2010, בעסקה המפורסמת הראשונה?",
+    "question": "כמה ביטקוינים שילם מתכנת על שתי פיצות ב-2010?",
     "unit": "ביטקוינים",
     "answer": 10000,
-    "explanation": "10,000 ביטקוינים על שתי פיצות של פאפא ג'ונס. בשערים של השנים האחרונות, אלה כנראה הפיצות היקרות בהיסטוריה – מאות מיליוני דולרים. מקווים שהיו טעימות.",
+    "explanation": "10,000 ביטקוינים! בשערים של השנים האחרונות אלה הפיצות היקרות בהיסטוריה – מאות מיליוני דולרים. מקווים שלפחות היו עם תוספות.",
     "id": "money-003",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -80,12 +86,14 @@
     "difficulty": 3,
     "kind": "fact",
     "year": 2010,
-    "question": "כמה דולר עלתה תחנת החלל הבינלאומית, נכון ל-2010?",
+    "question": "כמה דולר עלתה תחנת החלל הבינלאומית?",
     "unit": "דולר",
     "answer": 150000000000,
-    "explanation": "כ-150 מיליארד דולר – הפריט היקר ביותר שנבנה אי פעם. וזה עוד לפני שמחשבים את המשלוח.",
+    "explanation": "כ-150 מיליארד דולר (נכון ל-2010) – הדבר היקר ביותר שבני אדם בנו אי פעם. וזה עוד בלי דמי משלוח.",
     "id": "money-004",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -97,7 +105,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "money",
     "difficulty": 2,
     "kind": "fact",
@@ -106,7 +114,9 @@
     "answer": 1500000000,
     "explanation": "כ-1.5 מיליארד דולר. 828 מטרים של גובה – בערך 1.8 מיליון דולר לכל מטר. ועדיין, יש שם מישהו שמתלונן שהמעלית איטית.",
     "id": "money-005",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -123,12 +133,14 @@
     "difficulty": 3,
     "kind": "fact",
     "year": 2020,
-    "question": "כמה טונות זהב קיימים מעל פני האדמה, בכל ההיסטוריה?",
+    "question": "כמה טונות זהב הוציאו בני האדם מהאדמה בכל ההיסטוריה?",
     "unit": "טונות",
     "answer": 201000,
-    "explanation": "כ-201 אלף טונות, נכון ל-2020. אם יתיכו את כולם לקובייה אחת, צלע הקובייה תהיה כ-22 מטר בלבד. כל זהב העולם נכנס בבניין משרדים קטן.",
+    "explanation": "כ-201 אלף טון (נכון ל-2020). מותכים לקובייה אחת, הם היו יוצאים קובייה עם צלע של כ-22 מטר בלבד. כל הזהב בעולם – בגודל של בניין משרדים קטן.",
     "id": "money-006",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -145,12 +157,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 2022,
-    "question": "בכמה יורו נמכרה ב-2022 מרצדס 300 SLR מ-1955, המכונית היקרה ביותר שנמכרה במכירה פומבית?",
+    "question": "בכמה יורו נמכרה ב-2022 מרצדס משנת 1955, המכונית היקרה שנמכרה אי פעם?",
     "unit": "יורו",
     "answer": 135000000,
-    "explanation": "135 מיליון יורו ב-2022, לאספן פרטי. בערך כמו 4,000 מכוניות משפחתיות חדשות. אבל אין בה מושב בטיחות לילדים.",
+    "explanation": "135 מיליון יורו – בערך כמו 4,000 מכוניות משפחתיות חדשות. ועדיין אין בה מקום לכיסא בטיחות.",
     "id": "money-007",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -167,12 +181,14 @@
     "difficulty": 3,
     "kind": "fact",
     "year": 1946,
-    "question": "כל כמה שעות הוכפלו המחירים בהונגריה בשיא ההיפר-אינפלציה של 1946?",
+    "question": "כל כמה שעות הוכפלו המחירים בהונגריה בשיא האינפלציה של 1946?",
     "unit": "שעות",
     "answer": 15,
-    "explanation": "כל 15 שעות בערך! מה שעלה פנגו אחד בבוקר עלה שניים בלילה. זו ההיפר-אינפלציה החמורה ביותר שתועדה אי פעם.",
+    "explanation": "כל 15 שעות בערך! מה שעלה פנגו אחד בבוקר עלה שניים בלילה. האינפלציה הגרועה ביותר שתועדה אי פעם.",
     "id": "money-008",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -188,12 +204,14 @@
     "category": "money",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה כסף (בדולרים של המשחק) היה בערכת מונופול אמריקאית קלאסית?",
+    "question": "כמה כסף מונופול יש בקופסה של מונופול אמריקאי קלאסי?",
     "unit": "דולר",
     "answer": 15140,
-    "explanation": "15,140 דולר של מונופול. ובכל זאת, איכשהו, מישהו תמיד פושט רגל אחרי ששילם על מלון בפארק פלייס.",
+    "explanation": "15,140 דולר מונופול. ובכל זאת, מישהו תמיד פושט רגל אחרי שנחת על מלון בפארק פלייס.",
     "id": "money-009",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -209,12 +227,14 @@
     "category": "money",
     "difficulty": 3,
     "kind": "fact",
-    "question": "הסיכוי לזכות בפרס הגדול בפאוורבול האמריקאי הוא 1 לכמה?",
+    "question": "הסיכוי לזכות בפרס הגדול בלוטו האמריקאי ״פאוורבול״ הוא 1 ל...?",
     "unit": "צירופים",
     "answer": 292201338,
-    "explanation": "1 ל-292 מיליון. יש לכם סיכוי גבוה פי כמה מונים להיפגע מברק במהלך החיים. אבל היי, מישהו כן זוכה.",
+    "explanation": "1 ל-292 מיליון. הסיכוי שיפגע בכם ברק במהלך החיים גבוה בהרבה. ובכל זאת, מישהו זוכה.",
     "id": "money-010",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -231,12 +251,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 1986,
-    "question": "כמה שקלים ישנים היה שווה שקל חדש אחד כשהוכנס ב-1986?",
+    "question": "כמה שקלים ישנים היה שווה שקל חדש אחד ב-1986?",
     "unit": "שקלים ישנים",
     "answer": 1000,
-    "explanation": "אלף שקלים ישנים! השקל הישן עצמו החליף את הלירה ביחס של 1:10 ב-1980. כלומר שקל חדש שווה 10,000 לירות. סבתא שלכם זוכרת.",
+    "explanation": "אלף! והשקל הישן עצמו החליף את הלירה ביחס של 1 ל-10. כלומר שקל חדש = 10,000 לירות. תשאלו את סבתא.",
     "id": "money-011",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -248,7 +270,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "money",
     "difficulty": 2,
     "kind": "fact",
@@ -258,7 +280,9 @@
     "answer": 440000000,
     "explanation": "440 מיליון דולר – 40 מיליון יותר מהמונדיאל הקודם. כל נבחרת קיבלה לפחות 9 מיליון. כולל אלה שעפו בשלב הבתים.",
     "id": "money-012",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -270,7 +294,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "money",
     "difficulty": 1,
     "kind": "fact",
@@ -279,7 +303,9 @@
     "answer": 180,
     "explanation": "180 מטבעות. השקל החדש הוא אחד מהם, והוא אפילו מהחזקים שבהם בעשור האחרון. מי היה מאמין, בהתחשב בהיסטוריה.",
     "id": "money-013",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -291,7 +317,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "money",
     "difficulty": 1,
     "kind": "fact",
@@ -301,7 +327,9 @@
     "answer": 12000000,
     "explanation": "12 מיליון כתרים – בערך מיליון דולר, ומתחלקים בין הזוכים באותו תחום. לפעמים יוצא שליש פרס נובל. עדיין לא רע לקורות החיים.",
     "id": "money-014",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -313,7 +341,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "money",
     "difficulty": 2,
     "kind": "fact",
@@ -323,7 +351,9 @@
     "answer": 180000000000000,
     "explanation": "כ-180 טריליון דולר (בשווי כוח קנייה). אם מחלקים לכל תושבי העולם, יוצא בערך 22 אלף דולר לאדם בשנה. המציאות, כמובן, לא מתחלקת שווה.",
     "id": "money-015",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -340,12 +370,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 1962,
-    "question": "בכמה דולר בוטחה המונה ליזה ב-1962?",
+    "question": "על כמה דולר בוטחה המונה ליזה ב-1962?",
     "unit": "דולר",
     "answer": 100000000,
-    "explanation": "100 מיליון דולר – שיא גינס לביטוח ציור, שבערכים של היום שווה הרבה יותר. ובכל זאת, הלובר לא מוכר. שאלנו.",
+    "explanation": "100 מיליון דולר – שיא גינס לביטוח ציור, וזה עוד בערכים של 1962. הלובר, אגב, לא מוכר.",
     "id": "money-016",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -361,12 +393,14 @@
     "category": "money",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה קראטים שקל יהלום קולינן, היהלום הגולמי הגדול ביותר שנמצא?",
+    "question": "כמה קראט שקל יהלום קולינן, היהלום הגולמי הגדול ביותר שנמצא?",
     "unit": "קראט",
     "answer": 3106,
-    "explanation": "3,106 קראט – כ-621 גרם, יותר מחצי קילו של יהלום! ממנו נחתכו 105 אבנים, כולל שתיים שמשובצות בתכשיטי הכתר הבריטי.",
+    "explanation": "3,106 קראט – כ-621 גרם, יותר מחצי קילו יהלום! ממנו חתכו 105 אבנים, ושתיים מהן משובצות בתכשיטי הכתר הבריטי.",
     "id": "money-017",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -383,12 +417,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 2017,
-    "question": "בכמה יורו עבר ניימאר לפריז סן-ז'רמן ב-2017, שיא העברות עולמי?",
+    "question": "בכמה יורו עבר ניימאר לפריז סן-ז׳רמן ב-2017?",
     "unit": "יורו",
     "answer": 222000000,
-    "explanation": "222 מיליון יורו – שיא שעדיין לא נשבר. זה יותר מהתקציב השנתי של לא מעט קבוצות בליגה. ביחד.",
+    "explanation": "222 מיליון יורו – שיא העברות שעוד לא נשבר. יותר מהתקציב השנתי של כל קבוצות ליגת העל ביחד, כנראה.",
     "id": "money-018",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -405,12 +441,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 2007,
-    "question": "כמה דולר עלה האייפון הראשון בדגם הבסיסי (4GB) ב-2007?",
+    "question": "כמה דולר עלה האייפון הראשון, בדגם הבסיסי, ב-2007?",
     "unit": "דולר",
     "answer": 499,
-    "explanation": "499 דולר, ועוד חוזה לשנתיים. היום זה נשמע זול, אבל אז אנשים אמרו 'מי צריך טלפון בלי מקשים?'",
+    "explanation": "499 דולר, ועוד התחייבות לשנתיים. אז שאלו ״מי צריך טלפון בלי מקשים?״. עכשיו אתם קוראים את זה עליו.",
     "id": "money-019",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -427,12 +465,14 @@
     "difficulty": 3,
     "kind": "fact",
     "year": 2007,
-    "question": "מה היה שיעור האינפלציה בזימבבואה ב-2007, באחוזים?",
+    "question": "כמה אחוז הייתה האינפלציה בזימבבואה ב-2007?",
     "unit": "אחוזים",
     "answer": 250000,
-    "explanation": "כמעט 250 אלף אחוז! ובהמשך זה הפך לגרוע הרבה יותר, עד שהודפס שטר של 100 טריליון דולר זימבבואי. שווה יותר כמזכרת מאשר ככסף.",
+    "explanation": "כמעט 250 אלף אחוז! ומשם זה רק החמיר, עד שהודפס שטר של 100 טריליון דולר זימבבואי. היום הוא שווה יותר כמזכרת.",
     "id": "money-020",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -448,12 +488,14 @@
     "category": "money",
     "difficulty": 3,
     "kind": "fact",
-    "question": "כמה גילדנים עלה פקעת הצבעוני היקרה ביותר בשיא 'שגעון הצבעונים' בהולנד?",
+    "question": "כמה גילדנים עלתה פקעת הצבעוני היקרה ביותר בשיא ״שיגעון הצבעונים״ בהולנד?",
     "unit": "גילדנים",
     "answer": 10000,
-    "explanation": "10,000 גילדנים – כ-135 אלף יורו בערכים של היום, על פקעת אחת. הבועה הפיננסית הראשונה המתועדת. מזכיר משהו?",
+    "explanation": "10,000 גילדנים – כ-135 אלף יורו של היום, על פקעת אחת. הבועה הפיננסית הראשונה שתועדה. מזכיר לכם משהו?",
     "id": "money-021",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -473,9 +515,11 @@
     "question": "כמה דולר עלתה פרסומת בסופרבול הראשון, ב-1967?",
     "unit": "דולר",
     "answer": 37500,
-    "explanation": "37,500 דולר בלבד. היום מחיר של כמה שניות בסופרבול מגיע למיליוני דולרים. האינפלציה של הפרסומות עלתה על כל מדד.",
+    "explanation": "37,500 דולר בלבד. היום כמה שניות בסופרבול עולות מיליוני דולרים.",
     "id": "money-022",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -492,12 +536,14 @@
     "difficulty": 3,
     "kind": "fact",
     "year": 2018,
-    "question": "כמה סנטים עלה למטבעה האמריקאית לייצר מטבע של סנט אחד ב-2018?",
+    "question": "כמה סנטים עולה לארה״ב לייצר מטבע של סנט אחד (2018)?",
     "unit": "סנטים",
     "answer": 2.06,
-    "explanation": "2.06 סנטים – פי שניים מהערך שלו! כל סנט שיוצא מהמפעל הוא הפסד.",
+    "explanation": "2.06 סנטים – פי שניים מהערך שלו! כל סנט שיוצא מהמטבעה הוא הפסד.",
     "id": "money-023",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -509,7 +555,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "money",
     "difficulty": 2,
     "kind": "fact",
@@ -519,7 +565,9 @@
     "answer": 1000000000000,
     "explanation": "טריליון דולר – אפל הייתה הראשונה שחצתה אותו, ב-2018. מאז היא כבר הוכפלה כמה פעמים. מתברר שאנשים באמת אוהבים לקנות מטענים חדשים.",
     "id": "money-024",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -531,7 +579,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "money",
     "difficulty": 1,
     "kind": "fact",
@@ -541,7 +589,9 @@
     "answer": 200000000,
     "explanation": "200 מיליון דולר – אז הסרט היקר ביותר שהופק. הוא הכניס יותר ממיליארד וחצי. וכן, היה מקום לשניים על הדלת.",
     "id": "money-025",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -553,7 +603,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "money",
     "difficulty": 3,
     "kind": "fact",
@@ -563,7 +613,9 @@
     "answer": 7590000,
     "explanation": "7.59 מיליון דולר על מטבע של 20 דולר. כמעט כל המטבעות מהשנה הזו הותכו ולא יצאו למחזור, ולכן הוא נדיר בצורה קיצונית.",
     "id": "money-026",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -580,12 +632,14 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 2022,
-    "question": "מה היה סכום הזכייה הגבוה ביותר בפאוורבול האמריקאי?",
+    "question": "מה הזכייה הגדולה בהיסטוריה של הפאוורבול האמריקאי?",
     "unit": "דולר",
     "answer": 2040000000,
-    "explanation": "2.04 מיליארד דולר בהגרלה אחת ב-2022. והסיכוי לזכות היה 1 ל-292 מיליון. זה היה כנראה האדם הכי מופתע בקליפורניה באותו בוקר.",
+    "explanation": "2.04 מיליארד דולר, בהגרלה אחת ב-2022, עם סיכוי של 1 ל-292 מיליון. כנראה האדם הכי מופתע בקליפורניה באותו בוקר.",
     "id": "money-027",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -597,7 +651,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "money",
     "difficulty": 2,
     "kind": "fact",
@@ -606,7 +660,9 @@
     "answer": 100000000,
     "explanation": "100 מיליון סאטושי בכל ביטקוין. כלומר, גם אם ביטקוין שווה הון, אפשר לקנות שבריר זעיר ממנו. הקפה שלכם – עדיין יקר.",
     "id": "money-028",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -622,12 +678,14 @@
     "category": "money",
     "difficulty": 1,
     "kind": "fact",
-    "question": "כמה עובדים מעסיקה וולמארט, המעסיק הפרטי הגדול בעולם?",
+    "question": "כמה עובדים יש לוולמארט, המעסיק הפרטי הגדול בעולם?",
     "unit": "עובדים",
     "answer": 2100000,
-    "explanation": "כ-2.1 מיליון עובדים – יותר מכל אוכלוסיית ירושלים ותל אביב ביחד. ניהול משמרות ברמה של מדינה קטנה.",
+    "explanation": "כ-2.1 מיליון – יותר מכל תושבי ירושלים ותל אביב ביחד. סידור המשמרות שם הוא כנראה גיהינום.",
     "id": "money-029",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -658,12 +716,14 @@
     "difficulty": 2,
     "kind": "estimate",
     "year": 2020,
-    "question": "כמה גרם זהב יש בעולם לכל אדם?",
+    "question": "אם נחלק את כל הזהב בעולם שווה בשווה, כמה גרם יקבל כל אחד?",
     "unit": "גרם",
     "answer": 24,
-    "explanation": "כ-24 גרם לאדם – כמה טבעות נישואין, לא יותר. אז אם הזהב היה מחולק שווה, אף אחד לא היה מתעשר. אבל גם אף אחד לא היה מתחתן בלי טבעת.",
+    "explanation": "כ-24 גרם לאדם – כמה טבעות נישואין, לא יותר. אף אחד לא היה מתעשר, אבל לפחות כולם היו יכולים להתחתן.",
     "id": "money-030",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -682,17 +742,20 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "money",
     "difficulty": 2,
     "kind": "estimate",
     "year": 2022,
-    "question": "כמה שנים ייקח לבזבז את הזכייה הגבוהה בהיסטוריה בפאוורבול, בקצב של 1,000 דולר ליום?",
+    "question": "כמה שנים ייקח לבזבז את הזכייה הגדולה בהיסטוריה בפאוורבול, באלף דולר ליום?",
     "unit": "שנים",
     "answer": 5590,
-    "explanation": "כ-5,590 שנה. כלומר, אם הייתם מתחילים בתקופת האבות, עדיין היה לכם קצת כסף לקפה. ובלי לחשב ריבית.",
+    "explanation": "כ-5,590 שנה. אם הייתם מתחילים כשבנו את הפירמידות, עדיין היו לכם עוד כאלף שנה של אלף דולר ליום.",
     "id": "money-031",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -711,7 +774,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "money",
     "difficulty": 1,
     "kind": "estimate",
@@ -721,7 +784,9 @@
     "answer": 548,
     "explanation": "כ-548 שנה. הסרט עצמו נמשך שלוש שעות ו-15 דקות – אז לפחות קיבלתם תמורה לכסף.",
     "id": "money-032",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -733,7 +798,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "money",
     "difficulty": 1,
     "kind": "fact",
@@ -742,7 +807,9 @@
     "answer": 358000000,
     "explanation": "כ-358 מיליון אנשים. וכל מי שטס לאירופה מגלה מחדש שהמטבעות של 1 ו-2 סנט הם הדבר הכי לא שימושי בארנק.",
     "id": "money-033",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -754,7 +821,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "money",
     "difficulty": 2,
     "kind": "fact",
@@ -763,7 +830,9 @@
     "answer": 257500000000,
     "explanation": "כ-257.5 מיליארד עסקאות בשווי של 14.2 טריליון דולר. בערך 8,000 החלקות כרטיס בכל שנייה. כולל הקפה שאמרתם שזה 'רק הפעם'.",
     "id": "money-034",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -785,12 +854,14 @@
     "category": "money",
     "difficulty": 2,
     "kind": "estimate",
-    "question": "כמה עסקאות ויזה מתבצעות בעולם בכל שנייה, בממוצע?",
+    "question": "כמה עסקאות ויזה קורות בעולם בכל שנייה, בממוצע?",
     "unit": "עסקאות",
     "answer": 8200,
-    "explanation": "כ-8,200 עסקאות בשנייה. ובכל אחת מהן מישהו לוחץ על 'אישור' ומקווה שזה עבר.",
+    "explanation": "כ-8,200 בשנייה. ובכל אחת מהן מישהו מחכה ל״אושר״ ומחזיק אצבעות.",
     "id": "money-035",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -815,7 +886,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "money",
     "difficulty": 1,
     "kind": "estimate",
@@ -824,7 +895,9 @@
     "answer": 2.1,
     "explanation": "כ-2.1 ביטקוינים לכל ישראלי – אם כל הביטקוינים שיונפקו אי פעם היו מחולקים בארץ. מצד שני, מיליונים מהם כבר אבדו בארנקים נשכחים.",
     "id": "money-036",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -854,12 +927,14 @@
     "difficulty": 2,
     "kind": "estimate",
     "year": 2017,
-    "question": "כמה ציורי 'סלבטור מונדי' אפשר היה לקנות בעלות של תחנת החלל הבינלאומית?",
+    "question": "כמה ציורי ״סלבטור מונדי״ אפשר היה לקנות בכסף של תחנת החלל הבינלאומית?",
     "unit": "ציורים",
     "answer": 333,
-    "explanation": "כ-333 ציורים. או תחנת חלל אחת. השאלה מה נראה יפה יותר מעל הספה.",
+    "explanation": "כ-333 ציורים. או תחנת חלל אחת. השאלה רק מה ייראה יותר טוב מעל הספה.",
     "id": "money-037",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -884,7 +959,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "money",
     "difficulty": 2,
     "kind": "estimate",
@@ -894,7 +969,9 @@
     "answer": 4090000,
     "explanation": "כ-4.09 מיליון אייפונים. מספיק כדי שלכל תושב של עיר בינונית יהיו שניים. סוללה אחת מלאה – לא מובטחת.",
     "id": "money-038",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -914,7 +991,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "money",
     "difficulty": 2,
     "kind": "estimate",
@@ -923,7 +1000,9 @@
     "answer": 34,
     "explanation": "כ-34 שעות בלבד. מיליארד החלקות כרטיס – בפחות מיום וחצי. הארנק שלכם תורם את חלקו.",
     "id": "money-039",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -935,7 +1014,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "money",
     "difficulty": 2,
     "kind": "fact",
@@ -945,6 +1024,8 @@
     "answer": 166000,
     "explanation": "כ-166 אלף עובדים – פחות ממה שנדמה בהתחשב בשווי שלה. כל עובד 'שווה' לחברה עשרות מיליוני דולרים.",
     "id": "money-040",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   }
 ]

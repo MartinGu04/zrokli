@@ -1,7 +1,7 @@
 [
   {
     "id": "body-001",
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 1,
     "question": "כמה עצמות יש בשלד של אדם בוגר?",
@@ -18,18 +18,20 @@
           "around 206 bones by adulthood"
         ]
       }
-    ]
+    ],
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "id": "body-002",
     "status": "published",
     "category": "body",
     "difficulty": 2,
-    "question": "עם כמה עצמות (בערך) נולד תינוק?",
+    "question": "עם כמה עצמות תינוק נולד?",
     "unit": "עצמות",
     "answer": 270,
     "kind": "fact",
-    "explanation": "יותר ממבוגר! הרבה עצמות של תינוקות, למשל בגולגולת, מתחילות כחלקים נפרדים ומתאחות עם השנים לכ-206 עצמות.",
+    "explanation": "כ-270 – יותר ממבוגר! עם השנים חלק מהן מתאחות ל-206. כולנו איבדנו בדרך 64 עצמות, ואף אחד לא סיפר לנו.",
     "sources": [
       {
         "title": "Human skeleton — Wikipedia",
@@ -38,11 +40,13 @@
           "around 270 bones at birth"
         ]
       }
-    ]
+    ],
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "id": "body-003",
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 1,
     "question": "כמה ליטרים של דם יש בגוף של אדם בוגר ממוצע?",
@@ -58,18 +62,20 @@
           "blood volume of roughly 5 litres"
         ]
       }
-    ]
+    ],
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "id": "body-004",
     "status": "published",
     "category": "body",
     "difficulty": 2,
-    "question": "כמה נוירונים (תאי עצב) יש במוח האנושי?",
+    "question": "כמה תאי עצב יש במוח שלכם?",
     "unit": "נוירונים",
     "answer": 86000000000,
     "kind": "fact",
-    "explanation": "בערך 86 מיליארד – יותר מפי עשרה ממספר בני האדם על כדור הארץ. ולצדם עוד מספר דומה של תאי תמך. ובכל זאת שכחת איפה שמת את המפתחות.",
+    "explanation": "בערך 86 מיליארד – פי עשרה ממספר בני האדם בעולם. ובכל זאת שכחתם איפה שמתם את המפתחות.",
     "sources": [
       {
         "title": "Human brain — Wikipedia",
@@ -78,11 +84,13 @@
           "more than 86 billion neurons"
         ]
       }
-    ]
+    ],
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "id": "body-005",
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 1,
     "question": "כמה שוקל בממוצע מוח של אדם בוגר, בגרמים?",
@@ -98,18 +106,20 @@
           "weighs on average about 1.2–1.4 kg"
         ]
       }
-    ]
+    ],
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "id": "body-006",
     "status": "published",
     "category": "body",
     "difficulty": 2,
-    "question": "כמה שערות יש בממוצע על הראש של אדם עם שיער שחור?",
+    "question": "כמה שערות יש על הראש של אדם עם שיער שחור?",
     "unit": "שערות",
     "answer": 100000,
     "kind": "fact",
-    "explanation": "בערך 100 אלף. לבלונדינים יש יותר (סביב 150 אלף), ולג'ינג'ים פחות (סביב 90 אלף) – אבל השערות שלהם עבות יותר.",
+    "explanation": "בערך 100 אלף. לבלונדינים יש יותר, לג'ינג'ים פחות – אבל עבות יותר.",
     "sources": [
       {
         "title": "Hair — Wikipedia",
@@ -119,11 +129,13 @@
           "a redhead has 90000"
         ]
       }
-    ]
+    ],
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "id": "body-007",
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 2,
     "question": "כמה סנטימטרים גדל שיער הראש בשנה, בממוצע?",
@@ -147,11 +159,13 @@
           "between 0.6 cm and 3.36 cm per month"
         ]
       }
-    ]
+    ],
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "id": "body-008",
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 2,
     "question": "כמה ימים חי בממוצע תא דם אדום?",
@@ -167,18 +181,20 @@
           "circulate for about 100–120 days"
         ]
       }
-    ]
+    ],
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "id": "body-009",
     "status": "published",
     "category": "body",
     "difficulty": 2,
-    "question": "מה אורך המעי הדק של אדם בוגר, במטרים?",
+    "question": "כמה מטרים אורך המעי הדק?",
     "unit": "מטרים",
     "answer": 6.5,
     "kind": "fact",
-    "explanation": "כ-6.5 מטר של צינור מקופל בתוך הבטן – יותר מגובה של שתי קומות. ועדיין קוראים לו 'דק'.",
+    "explanation": "כ-6.5 מטר של צינור מקופל בבטן – גבוה משתי קומות. ועדיין קוראים לו 'דק'.",
     "sources": [
       {
         "title": "Small intestine — Wikipedia",
@@ -187,11 +203,13 @@
           "the small intestine is about 6.5 metres"
         ]
       }
-    ]
+    ],
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "id": "body-010",
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 2,
     "question": "כמה פעמים אדם ממוצע ממצמץ בשעה ערה אחת?",
@@ -214,18 +232,20 @@
           "around 17 blinks per minute"
         ]
       }
-    ]
+    ],
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "id": "body-011",
     "status": "published",
     "category": "body",
     "difficulty": 3,
-    "question": "כמה פעמים פועם הלב במהלך חיים של 80 שנה?",
+    "question": "כמה פעמים הלב פועם במשך 80 שנה?",
     "unit": "פעימות",
     "answer": 3000000000,
     "kind": "estimate",
-    "explanation": "בערך 3 מיליארד פעימות, בלי הפסקה אחת לקפה. וכן, זה כולל את כל הפעמים שהוא דפק חזק בגלל הודעה ממספר לא מוכר.",
+    "explanation": "בערך 3 מיליארד פעמים, בלי הפסקת קפה. כולל כל הפעמים שהוא דפק בגלל הודעה ממספר לא מוכר.",
     "calculation": [
       "דופק מנוחה ממוצע: כ-70 פעימות בדקה",
       "70 × 60 × 24 × 365 ≈ 36.8 מיליון פעימות בשנה",
@@ -243,18 +263,20 @@
           "normal resting adult human heart rate is 60–100 bpm"
         ]
       }
-    ]
+    ],
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "id": "body-012",
     "status": "published",
     "category": "body",
     "difficulty": 2,
-    "question": "כמה נשימות לוקח אדם בוגר במנוחה ביממה אחת?",
+    "question": "כמה נשימות אתם לוקחים ביום?",
     "unit": "נשימות",
     "answer": 20000,
     "kind": "estimate",
-    "explanation": "בערך 20 אלף נשימות ביום, ואת רובן אתה לא זוכר. עכשיו, כשקראת את זה, אתה נושם ידנית. סליחה.",
+    "explanation": "בערך 20 אלף. ועכשיו, כשקראתם את זה, אתם נושמים ידנית. סליחה.",
     "calculation": [
       "קצב נשימה במנוחה: 12–15 בדקה",
       "כ-14 × 60 × 24 ≈ 20,000 ביממה"
@@ -270,11 +292,13 @@
           "at rest is 12–15 breaths per minute"
         ]
       }
-    ]
+    ],
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "id": "body-013",
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 2,
     "question": "כמה ליטר רוק מייצר אדם ביממה?",
@@ -290,18 +314,20 @@
           "production is estimated at 1500 ml per day"
         ]
       }
-    ]
+    ],
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "id": "body-014",
     "status": "published",
     "category": "body",
     "difficulty": 3,
-    "question": "כמה ליטר רוק מייצר אדם במהלך חיים של 80 שנה?",
+    "question": "כמה ליטר רוק אדם מייצר במשך כל החיים?",
     "unit": "ליטר",
     "answer": 44000,
     "kind": "estimate",
-    "explanation": "בערך 44 אלף ליטר – מספיק כדי למלא בריכה ביתית קטנה. אל תדמיינו את זה. מאוחר מדי.",
+    "explanation": "בערך 44 אלף ליטר – בריכה ביתית קטנה. אל תדמיינו את זה. מאוחר מדי.",
     "calculation": [
       "ייצור יומי: כ-1.5 ליטר",
       "1.5 × 365 ≈ 550 ליטר בשנה",
@@ -319,7 +345,9 @@
           "production is estimated at 1500 ml per day"
         ]
       }
-    ]
+    ],
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -335,12 +363,14 @@
     "category": "body",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה ליטרים של נוזל מסננות הכליות של אדם בוגר ביום?",
+    "question": "כמה ליטר נוזל הכליות שלכם מסננות ביום?",
     "unit": "ליטר",
     "answer": 180,
-    "explanation": "כ-180 ליטר ביום! כמעט כולו נספג בחזרה, ורק כ-1–2 ליטר הופכים לשתן. הכליות הן מפעל המיחזור היעיל ביותר שיש לכם.",
+    "explanation": "כ-180 ליטר! כמעט הכול נספג בחזרה, ורק ליטר או שניים הופכים לשתן. מפעל המיחזור הכי יעיל שיש.",
     "id": "body-015",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -352,7 +382,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 1,
     "kind": "fact",
@@ -361,7 +391,9 @@
     "answer": 1.5,
     "explanation": "כ-1.5 ק״ג – האיבר הפנימי הכבד ביותר, והיחיד שמסוגל להתחדש: אפשר להסיר חלק גדול ממנו והוא יגדל בחזרה.",
     "id": "body-016",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -373,7 +405,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 2,
     "kind": "fact",
@@ -382,7 +414,9 @@
     "answer": 1.75,
     "explanation": "בין 1.5 ל-2 מ״ר – בערך כמו מזרן זוגי. העור הוא האיבר הגדול ביותר בגוף, וגם זה שהכי מתלונן בקיץ.",
     "id": "body-017",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -398,12 +432,14 @@
     "category": "body",
     "difficulty": 3,
     "kind": "fact",
-    "question": "כמה תאי חיידקים יש בגוף האדם, לפי ההערכה העדכנית?",
+    "question": "כמה חיידקים חיים בגוף שלכם?",
     "unit": "חיידקים",
     "answer": 38000000000000,
-    "explanation": "כ-38 טריליון – בערך כמו מספר התאים האנושיים בגוף (30–40 טריליון). אז כשמישהו אומר 'אני', כדאי לשאול: איזה חלק?",
+    "explanation": "כ-38 טריליון – בערך כמו מספר התאים שלכם. אז כשאתם אומרים 'אני', זה קצת עניין של רוב.",
     "id": "body-018",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -415,7 +451,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 3,
     "kind": "fact",
@@ -424,7 +460,9 @@
     "answer": 35000000000000,
     "explanation": "בין 30 ל-40 טריליון תאים – פי אלפי מונים ממספר בני האדם בעולם. וכולם, איכשהו, מסכימים ללכת לעבודה בבוקר.",
     "id": "body-019",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -440,12 +478,14 @@
     "category": "body",
     "difficulty": 1,
     "kind": "fact",
-    "question": "כמה שערות נושרות מהראש ביום בלי שזה ייחשב נשירה חריגה?",
+    "question": "כמה שערות נושרות ביום בלי שזה נחשב חריג?",
     "unit": "שערות",
     "answer": 100,
-    "explanation": "עד כ-100 ביום – נורמלי לגמרי. רובן נמצאות במברשת, בכרית ובמקלחת, וכמה אחרות על הסוודר השחור הכי חגיגי שלכם.",
+    "explanation": "עד כ-100 – נורמלי לגמרי. רובן במברשת, בכרית, ואחת תמיד על הסוודר השחור.",
     "id": "body-020",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -461,13 +501,15 @@
     "category": "body",
     "difficulty": 2,
     "kind": "fact",
-    "question": "איזה חלק מצריכת האנרגיה של הגוף (באחוזים) צורך המוח כשאנחנו ערים?",
+    "question": "כמה אחוז מהאנרגיה של הגוף המוח צורך?",
     "unit": "אחוזים",
     "answer": 20,
-    "explanation": "חמישית מכל האנרגיה – בערך 20%, למרות שהוא שוקל רק כ-2% מהגוף. לחשוב זה יקר. אולי זה מסביר הרבה.",
+    "explanation": "בערך 20% – למרות שהוא רק כ-2% מהמשקל. לחשוב זה יקר.",
     "id": "body-021",
     "origin": "editorial",
-    "manualCheck": "Source: the awake brain \"consumes a fifth of the body's total energy needs\" = 20%."
+    "manualCheck": "Source: the awake brain \"consumes a fifth of the body's total energy needs\" = 20%.",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -483,12 +525,14 @@
     "category": "body",
     "difficulty": 1,
     "kind": "fact",
-    "question": "כמה אחוזים ממשקל גופו של אדם בוגר ממוצע הם מים?",
+    "question": "כמה אחוז ממשקל הגוף שלכם הוא מים?",
     "unit": "אחוזים",
     "answer": 65,
-    "explanation": "כ-65%, ואצל ילדים אפילו 75%. כלומר, אדם של 70 ק״ג הוא בעצם כ-45 ליטר מים עם אישיות.",
+    "explanation": "כ-65%. אדם של 70 קילו הוא בעצם כ-45 ליטר מים עם אישיות.",
     "id": "body-022",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -500,7 +544,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 3,
     "kind": "fact",
@@ -509,7 +553,9 @@
     "answer": 120,
     "explanation": "עד 120 מטר בשנייה – כ-430 קמ״ש. ובכל זאת, לוקח לכם רבע שנייה להבין שהדלת שלפניכם נפתחת החוצה ולא פנימה.",
     "id": "body-023",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -521,7 +567,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 2,
     "kind": "fact",
@@ -530,7 +576,9 @@
     "answer": 150,
     "explanation": "כ-150 ריסים בעפעף העליון. כל ריס מחזיק כמה חודשים ואז נושר – ולכן יש מנהג להביע משאלה כשמוצאים אחד על הלחי.",
     "id": "body-024",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -546,12 +594,14 @@
     "category": "body",
     "difficulty": 2,
     "kind": "fact",
-    "question": "מה היה גובהו של רוברט ואדלו, האדם הגבוה ביותר שתועד, במטרים?",
+    "question": "מה היה הגובה של האדם הגבוה ביותר שתועד אי פעם, במטרים?",
     "unit": "מטרים",
     "answer": 2.72,
-    "explanation": "2.72 מטר! הוא נפטר בגיל 22 ושקל 199 ק״ג. ומשקופי דלתות? עניין של התכופפות קבועה.",
+    "explanation": "2.72 מטר! משקופים היו בשבילו עניין של התכופפות קבועה.",
     "id": "body-025",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -567,12 +617,14 @@
     "category": "body",
     "difficulty": 1,
     "kind": "fact",
-    "question": "לאיזה גיל הגיעה ז'אן קלמן, האדם המבוגר ביותר שגילו תועד?",
+    "question": "לאיזה גיל הגיע האדם המבוגר ביותר שתועד?",
     "unit": "שנים",
     "answer": 122,
-    "explanation": "122 שנים ו-164 ימים. היא נולדה ב-1875, ולדבריה פגשה בנעוריה את ואן גוך. כשהייתה בת 100 עוד רכבה על אופניים.",
+    "explanation": "122 שנים ו-164 ימים. בגיל 100 היא עוד רכבה על אופניים.",
     "id": "body-026",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -584,7 +636,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 1,
     "kind": "fact",
@@ -593,7 +645,9 @@
     "answer": 27,
     "explanation": "27 עצמות בכל יד (לא כולל עצמות ססמואידיות). ביחד עם הרגליים, כמעט מחצית מכל העצמות בגוף נמצאות בכפות הידיים והרגליים.",
     "id": "body-027",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -605,7 +659,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 2,
     "kind": "fact",
@@ -614,7 +668,9 @@
     "answer": 22,
     "explanation": "22 עצמות: 8 של הגולגולת עצמה ו-14 של הפנים. רובן מחוברות בתפרים שלא זזים – חוץ מהלסת, שעובדת שעות נוספות.",
     "id": "body-028",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -626,7 +682,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 3,
     "kind": "fact",
@@ -635,7 +691,9 @@
     "answer": 635,
     "explanation": "כ-635 ק״ג בשיאו. מרביתם היו נוזלים שהצטברו בגוף בגלל מחלה.",
     "id": "body-029",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -652,12 +710,14 @@
     "difficulty": 1,
     "kind": "fact",
     "year": 2009,
-    "question": "כמה שניות לקח לאוסיין בולט לרוץ 100 מטר בשיא העולם שלו?",
+    "question": "בכמה שניות רץ אוסיין בולט 100 מטר בשיא העולם?",
     "unit": "שניות",
     "answer": 9.58,
-    "explanation": "9.58 שניות, ב-2009, והשיא עדיין עומד. במהירות הזאת הוא חלף על פני כל קהל האצטדיון לפני שהספיקו לפתוח את המצלמה.",
+    "explanation": "9.58 שניות, בברלין ב-2009 – בערך 37.6 קמ״ש בממוצע. השיא הזה עומד כבר יותר מ-17 שנה.",
     "id": "body-030",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -673,12 +733,14 @@
     "category": "body",
     "difficulty": 3,
     "kind": "fact",
-    "question": "כמה תאי דם אדומים יש בגוף האדם (באמצע הטווח)?",
+    "question": "כמה תאי דם אדומים יש בגוף שלכם?",
     "unit": "תאים",
     "answer": 25000000000000,
-    "explanation": "בין 20 ל-30 טריליון – כ-84% מכל התאים בגוף! אז רוב 'אתם' הם בעצם שליחויות חמצן קטנות.",
+    "explanation": "20–30 טריליון – כ-84% מכל התאים בגוף. רובכם, בעצם, שליחי חמצן.",
     "id": "body-031",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -690,7 +752,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 1,
     "kind": "fact",
@@ -699,7 +761,9 @@
     "answer": 1,
     "explanation": "בערך ליטר. הקיבה גמישה מאוד ומתמתחת לפי הצורך. מה שמסביר כיצד מישהו תמיד מוצא מקום לקינוח.",
     "id": "body-032",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -711,7 +775,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 2,
     "kind": "fact",
@@ -720,7 +784,9 @@
     "answer": 92000000,
     "explanation": "כ-92 מיליון תאי מוט, לעומת כ-4.6 מיליון מדוכים שרואים צבע. לכן בלילה העולם נראה אפור – תאי הצבע פשוט לא עובדים בחושך.",
     "id": "body-033",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -732,7 +798,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 3,
     "kind": "fact",
@@ -741,7 +807,9 @@
     "answer": 4600000,
     "explanation": "כ-4.6 מיליון בלבד – פי 20 פחות מתאי המוט. ובכל זאת הם אחראים לכל הצבעים שאתם רואים. עבודה של צוות קטן ויעיל.",
     "id": "body-034",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -753,7 +821,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 2,
     "kind": "fact",
@@ -762,7 +830,9 @@
     "answer": 20000,
     "explanation": "כ-20,000 הרץ, ועם הגיל הגבול יורד. לכן יש צלילים בתדר גבוה שרק צעירים שומעים – וחלק מהמבוגרים מגלים את זה בדרך הקשה.",
     "id": "body-035",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -785,12 +855,14 @@
     "category": "body",
     "difficulty": 2,
     "kind": "estimate",
-    "question": "כמה ליטר דם שואב הלב של אדם בוגר במנוחה ביממה אחת?",
+    "question": "כמה ליטר דם הלב שלכם שואב ביום?",
     "unit": "ליטר",
     "answer": 7200,
-    "explanation": "כ-7,200 ליטר ביום – מספיק כדי למלא מיכלית קטנה. משאבה בגודל אגרוף שעובדת 80 שנה בלי טיפול שנתי.",
+    "explanation": "כ-7,200 ליטר – מיכלית קטנה. משאבה בגודל אגרוף שעובדת 80 שנה בלי טיפול שנתי.",
     "id": "body-036",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -808,7 +880,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 1,
     "kind": "estimate",
@@ -817,7 +889,9 @@
     "answer": 104000,
     "explanation": "כ-104 אלף פעימות ביום, בקצב מנוחה של 72 בדקה. ועוד כמה אלפים בכל פעם שמישהו כותב 'צריך לדבר'.",
     "id": "body-037",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -829,7 +903,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 3,
     "kind": "fact",
@@ -838,7 +912,9 @@
     "answer": 3100000000,
     "explanation": "כ-3.1 מיליארד. אם הייתם מדפיסים את הגנום שלכם, זה היה ממלא בערך 100 כרכים עבים. והוראות ההרכבה עדיין לא כוללות סעיף על החזרת מוצרים.",
     "id": "body-038",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -854,12 +930,14 @@
     "category": "body",
     "difficulty": 3,
     "kind": "fact",
-    "question": "כמה גנים מקודדי חלבון יש בגנום האנושי (הגבול העליון)?",
+    "question": "כמה גנים יש לבני אדם (הגבול העליון)?",
     "unit": "גנים",
     "answer": 20000,
-    "explanation": "בין 19 ל-20 אלף בלבד – בערך כמו לתולעת קטנה. מתברר שהסיבוכיות שלנו נובעת מאיך שהגנים מופעלים, לא מכמה יש.",
+    "explanation": "רק כ-20 אלף – בערך כמו לתולעת קטנה. מתברר שזה לא כמה גנים יש, אלא מה עושים איתם.",
     "id": "body-039",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -871,7 +949,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 1,
     "kind": "fact",
@@ -880,7 +958,9 @@
     "answer": 33,
     "explanation": "33 חוליות, כשהתחתונות מתאחות לעצה ולעצם הזנב. אבל אם תשאלו את הגב שלכם אחרי יום עבודה – הוא ירגיש כל אחת בנפרד.",
     "id": "body-040",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -892,7 +972,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 1,
     "kind": "fact",
@@ -901,7 +981,9 @@
     "answer": 40,
     "explanation": "כ-40 שבועות, כלומר כ-280 ימים. ה'תשעה חודשים' המפורסמים הם בעצם קצת יותר מתשעה. כל הורה ישמח לספר לכם כמה זה מרגיש.",
     "id": "body-041",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -913,7 +995,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 1,
     "kind": "fact",
@@ -922,7 +1004,9 @@
     "answer": 10,
     "explanation": "כ-10%. בעבר ניסו 'לתקן' ילדים שמאליים ולהכריח אותם לכתוב ביד ימין. היום הם בעיקר נאבקים במספריים ובפותחני קופסאות.",
     "id": "body-042",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -945,12 +1029,14 @@
     "category": "body",
     "difficulty": 2,
     "kind": "estimate",
-    "question": "כמה ימים שלמים מבלה אדם בצחצוח שיניים במשך 80 שנה, אם הוא מצחצח לפי ההמלצה?",
+    "question": "כמה ימים שלמים תבלו בצחצוח שיניים במשך 80 שנה?",
     "unit": "ימים",
     "answer": 81,
-    "explanation": "כ-81 ימים – כמעט שלושה חודשים רצופים עם מברשת בפה. ומי שמצחצח רק 30 שניות? חוסך חודשיים, משלם אצל רופא השיניים.",
+    "explanation": "כ-81 ימים – כמעט שלושה חודשים עם מברשת בפה.",
     "id": "body-043",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -968,7 +1054,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 2,
     "kind": "estimate",
@@ -977,7 +1063,9 @@
     "answer": 16000,
     "explanation": "כ-16 אלף מצמוצים ביום. כל מצמוץ נמשך שבריר שנייה – ביחד, אתם מבלים כמה דקות ביום עם עיניים עצומות בזמן שאתם 'ערים'.",
     "id": "body-044",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -999,12 +1087,14 @@
     "category": "body",
     "difficulty": 3,
     "kind": "estimate",
-    "question": "כמה ליטרים של נוזל מסננות הכליות במשך 80 שנות חיים?",
+    "question": "כמה ליטר הכליות שלכם יסננו במשך כל החיים?",
     "unit": "ליטר",
     "answer": 5300000,
-    "explanation": "כ-5.3 מיליון ליטר – בערך שתי בריכות אולימפיות. וכל זה בשני איברים בגודל אגרוף, בלי שביקשתם מהם משהו.",
+    "explanation": "כ-5.3 מיליון ליטר – שתי בריכות אולימפיות. בלי שביקשתם.",
     "id": "body-045",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1016,7 +1106,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 1,
     "kind": "fact",
@@ -1025,7 +1115,9 @@
     "answer": 26,
     "explanation": "26 עצמות, 33 מפרקים ויותר ממאה שרירים, גידים ורצועות. כל זה – כדי שתוכלו לדרוך על לגו באמצע הלילה.",
     "id": "body-046",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1041,12 +1133,14 @@
     "category": "body",
     "difficulty": 2,
     "kind": "fact",
-    "question": "כמה תאי דם אדומים חדשים מייצר גוף של אדם בוגר בכל שנייה?",
+    "question": "כמה תאי דם אדומים חדשים הגוף שלכם מייצר בכל שנייה?",
     "unit": "תאים",
     "answer": 2400000,
-    "explanation": "כ-2.4 מיליון בכל שנייה! עד שסיימתם לקרוא את המשפט הזה, מח העצם שלכם ייצר עוד כעשרה מיליון. ועובד בלי הפסקת צהריים.",
+    "explanation": "כ-2.4 מיליון! עד שסיימתם לקרוא, נוצרו עוד עשרה מיליון.",
     "id": "body-047",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1077,12 +1171,14 @@
     "category": "body",
     "difficulty": 2,
     "kind": "estimate",
-    "question": "כמה פעמים ביממה שואב הלב כמות דם השווה לכל הדם שבגוף?",
+    "question": "כמה פעמים ביום כל הדם שלכם עושה סיבוב מלא בגוף?",
     "unit": "פעמים",
     "answer": 1440,
-    "explanation": "כ-1,440 פעמים ביממה – כלומר כל הדם בגוף עושה סיבוב שלם בערך פעם בדקה. רכבת קלה שעובדת בזמנים.",
+    "explanation": "כ-1,440 – בערך פעם בדקה. רכבת קלה שבאמת עובדת בזמנים.",
     "id": "body-048",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1107,16 +1203,19 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 2,
     "kind": "estimate",
-    "question": "כמה נוירונים יש במוח שלכם על כל אדם שחי היום על כדור הארץ?",
+    "question": "כמה תאי עצב יש לכם במוח על כל אדם בעולם?",
     "unit": "נוירונים",
     "answer": 10.4,
-    "explanation": "כ-10 נוירונים לכל אדם בעולם. אז בתוך הראש שלכם יש בערך פי עשרה 'אנשים' ממה שיש על כדור הארץ. חלקם עדיין לא החליטו מה לאכול לארוחת ערב.",
+    "explanation": "כ-10. בראש שלכם יש פי עשרה 'אנשים' מאשר על כדור הארץ. חלקם עדיין מתלבטים מה לאכול.",
     "id": "body-049",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1139,12 +1238,14 @@
     "category": "body",
     "difficulty": 1,
     "kind": "estimate",
-    "question": "כמה שנים ייקח לשיער לגדול לאורך של מטר אחד?",
+    "question": "כמה שנים צריך לא להסתפר כדי שהשיער יגיע למטר?",
     "unit": "שנים",
     "answer": 8.3,
-    "explanation": "כ-8.3 שנים בלי מספריים. רפונזל, כנראה, הייתה בת 30 לפחות.",
+    "explanation": "כ-8 שנים. רפונזל הייתה כנראה בת 30 לפחות.",
     "id": "body-050",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1167,12 +1268,14 @@
     "category": "body",
     "difficulty": 1,
     "kind": "estimate",
-    "question": "כמה פעמים ממצמץ אדם במשך שנה שלמה?",
+    "question": "כמה פעמים אתם ממצמצים בשנה?",
     "unit": "מצמוצים",
     "answer": 5800000,
-    "explanation": "כ-5.8 מיליון מצמוצים בשנה. כל אחד קצרצר – אבל ביחד אתם מבלים כמה ימים בשנה עם עיניים עצומות, ער לגמרי.",
+    "explanation": "כ-5.8 מיליון. ביחד זה כמה ימים בשנה עם עיניים עצומות – ערים לגמרי.",
     "id": "body-051",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1191,7 +1294,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 2,
     "kind": "estimate",
@@ -1200,7 +1303,9 @@
     "answer": 2600000,
     "explanation": "כ-2.6 מיליון ליטר – בערך בריכה אולימפית אחת של דם בכל שנה. משאבה בגודל אגרוף.",
     "id": "body-052",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "calculation": [
@@ -1230,12 +1335,14 @@
     "category": "body",
     "difficulty": 3,
     "kind": "estimate",
-    "question": "כמה בריכות אולימפיות של דם שואב הלב במשך 80 שנות חיים?",
+    "question": "כמה בריכות אולימפיות של דם הלב שלכם ישאב במשך 80 שנה?",
     "unit": "בריכות",
     "answer": 84,
-    "explanation": "כ-84 בריכות אולימפיות. אם הייתם צריכים לסחוב את זה בדליים, הייתם מתעייפים הרבה לפני הלב.",
+    "explanation": "כ-84 בריכות. בדליים, הייתם מתעייפים הרבה לפני הלב.",
     "id": "body-053",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1253,7 +1360,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 2,
     "kind": "estimate",
@@ -1262,7 +1369,9 @@
     "answer": 207000000000,
     "explanation": "כ-207 מיליארד ביום – יותר מפי 25 ממספר בני האדם על כדור הארץ. כל יום, בלי חופשה.",
     "id": "body-054",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1278,12 +1387,14 @@
     "category": "body",
     "difficulty": 1,
     "kind": "fact",
-    "question": "מה גובהו של סולטן קוסן, הגבר הגבוה ביותר בחיים, בסנטימטרים?",
+    "question": "מה הגובה של הגבר הגבוה ביותר שחי היום, בסנטימטרים?",
     "unit": "ס\"מ",
     "answer": 251,
-    "explanation": "251 ס״מ. הוא צריך לכופף את הראש כמעט בכל דלת – ואת המיטה, כמובן, הזמינו במיוחד.",
+    "explanation": "251 ס״מ. כל דלת היא בשבילו תרגיל התכופפות.",
     "id": "body-055",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "sources": [
@@ -1299,12 +1410,14 @@
     "category": "body",
     "difficulty": 2,
     "kind": "fact",
-    "question": "מה גובהה של ג'יוטי אמגה, האישה הנמוכה ביותר בחיים, בסנטימטרים?",
+    "question": "מה הגובה של האישה הנמוכה ביותר בעולם, בסנטימטרים?",
     "unit": "ס\"מ",
     "answer": 54,
-    "explanation": "כ-54 ס״מ (שתי רגליים בשיטה האמריקאית) – קצת יותר מחמישית מגובהו של סולטן קוסן. השניים אפילו הצטלמו יחד.",
+    "explanation": "כ-54 ס״מ – קצת יותר מחמישית מהגבר הגבוה בעולם. השניים אפילו הצטלמו יחד.",
     "id": "body-056",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1329,7 +1442,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 1,
     "kind": "estimate",
@@ -1338,7 +1451,9 @@
     "answer": 4.6,
     "explanation": "פי 4.6. כשהם הצטלמו יחד, הראש שלה הגיע בערך לברך שלו. האנושות היא טווח רחב.",
     "id": "body-057",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
   },
   {
     "sources": [
@@ -1354,12 +1469,14 @@
     "category": "body",
     "difficulty": 1,
     "kind": "fact",
-    "question": "כמה שעות בלילה מבלה אדם בחלומות, בערך (לפחות)?",
+    "question": "כמה שעות בלילה אתם חולמים, לפחות?",
     "unit": "שעות",
     "answer": 2,
-    "explanation": "יותר משעתיים בכל לילה, בחלומות של 5–20 דקות כל אחד. רובם נשכחים תוך דקות מההתעוררות. כולל זה עם המבחן שלא למדתם אליו.",
+    "explanation": "יותר משעתיים, בחלומות של 5–20 דקות. רובם נשכחים תוך דקות – כולל זה עם המבחן.",
     "id": "body-058",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
   },
   {
     "calculation": [
@@ -1382,11 +1499,13 @@
     "category": "body",
     "difficulty": 2,
     "kind": "estimate",
-    "question": "כמה שנים מבלה אדם בחלומות במהלך 80 שנות חיים?",
+    "question": "כמה שנים תבלו בחלומות במשך 80 שנות חיים?",
     "unit": "שנים",
     "answer": 6.7,
-    "explanation": "כ-6.7 שנים בחלומות! כמעט שבע שנים של עלילות מוזרות, טיסות בלי מטוס ושיניים שנופלות.",
+    "explanation": "כ-6.7 שנים של עלילות מוזרות, טיסות בלי מטוס ושיניים שנופלות.",
     "id": "body-059",
-    "origin": "editorial"
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
   }
 ]

@@ -7,6 +7,7 @@
  *
  *   @ <category> <difficulty 1-3> <fact|estimate> [year]
  *   ? <Hebrew question ending with ?>
+ *   s <absurd|surprising|everyday|other>   (editorial style)
  *   u <unit>
  *   a <answer number>
  *   e <explanation>
@@ -48,6 +49,7 @@ for (const lines of blocks) {
         break;
       }
       case "?": q.question = val; break;
+      case "s": q.style = val; q.reviewed = "v1.1-he"; break;
       case "u": q.unit = val; break;
       case "a": q.answer = Number(val.replace(/[,_]/g, "")); break;
       case "e": q.explanation = val; break;

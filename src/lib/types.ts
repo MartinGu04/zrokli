@@ -50,7 +50,17 @@ export interface Question {
   origin?: "editorial" | "community";
   /** Human note when a value was verified by reading the source (parser can't, e.g. "a fifth"). */
   manualCheck?: string;
+  /** Editorial voice: absurd hypothetical, surprising fact, everyday calculation, other. Internal only. */
+  style?: QuestionStyle;
+  /** Set when the v1.1 Hebrew editorial review covered this question. */
+  reviewed?: string;
+  retiredReason?: string;
 }
+
+export const QUESTION_STYLES = ["absurd", "surprising", "everyday", "other"] as const;
+export type QuestionStyle = (typeof QUESTION_STYLES)[number];
+/** Editorial target mix for the live bank. */
+export const STYLE_TARGET: Record<QuestionStyle, number> = { absurd: 0.5, surprising: 0.25, everyday: 0.15, other: 0.1 };
 
 /** What the client sees before answering. No answer, no explanation. */
 export interface PublicQuestion {
