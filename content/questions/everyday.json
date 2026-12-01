@@ -640,5 +640,60 @@
     "explanation": "236 פרקים בעשר עונות, כל אחד באורך 22–23 דקות. כלומר, צפייה רצופה בכל הסדרה לוקחת כ-90 שעות. 'We were on a break' עדיין לא נסגר.",
     "id": "everyday-030",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏10,000 מטר ÷ 343 מטר לשנייה ≈ 29 שניות"
+    ],
+    "assumptions": [
+      "מהירות קול באוויר בטמפרטורה של 20 מעלות"
+    ],
+    "sources": [
+      {
+        "title": "Speed of sound — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Speed_of_sound",
+        "evidence": [
+          "the speed of sound in air is about 343 m/s"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה שניות יעברו בין ברק לרעם אם הברק במרחק 10 ק\"מ מכם?",
+    "unit": "שניות",
+    "answer": 29,
+    "explanation": "כ-29 שניות. ככה עושים את החשבון: סופרים שניות ומחלקים ב-3 – מקבלים קילומטרים. אור מגיע כמעט מיד, הקול לוקח את הזמן.",
+    "id": "everyday-031",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏236 פרקים × 22.5 דקות ≈ 5,310 דקות ≈ 88.5 שעות"
+    ],
+    "assumptions": [
+      "ממוצע של 22.5 דקות לפרק, בלי פתיח מדולג"
+    ],
+    "sources": [
+      {
+        "title": "List of Friends episodes — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Friends_episodes",
+        "evidence": [
+          "with 236 episodes",
+          "the episodes are 22–23 minutes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה שעות ייקח לצפות בכל פרקי 'חברים' ברצף?",
+    "unit": "שעות",
+    "answer": 88,
+    "explanation": "כ-88 שעות – כמעט ארבעה ימים בלי שינה. רוב האנשים עשו את זה לפחות פעמיים. בלי להודות.",
+    "id": "everyday-032",
+    "origin": "editorial"
   }
 ]

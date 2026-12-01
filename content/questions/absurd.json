@@ -1502,5 +1502,100 @@
     "explanation": "השיא הקודם היה 108 שנים, וכבר שובר. מסתבר שזכוכית עבה ופתח צר שומרים על הודעות לאורך עשרות שנים. נסו את זה עם וואטסאפ.",
     "id": "absurd-051",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏8,849 ÷ 828 ≈ 10.7"
+    ],
+    "assumptions": [
+      "ערימה מגובה פני הים"
+    ],
+    "sources": [
+      {
+        "title": "Mount Everest — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+        "evidence": [
+          "elevation 8848.86 m"
+        ]
+      },
+      {
+        "title": "Burj Khalifa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+        "evidence": [
+          "{{convert|828|m|ft|0|abbr=on}}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה מגדלי בורג' ח'ליפה צריך לערום כדי להגיע לגובה האוורסט?",
+    "unit": "בניינים",
+    "answer": 10.7,
+    "explanation": "כמעט 11 בורג' ח'ליפות. והמעליות שם מהירות, אבל לא עד כדי כך.",
+    "id": "absurd-052",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏166 ÷ 0.49 ≈ 339"
+    ],
+    "assumptions": [
+      "שטח הכנרת 166 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "surface area 166 km 2"
+        ]
+      },
+      {
+        "title": "Vatican City — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vatican_City",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"0.49"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה מדינות בגודל הוותיקן נכנסות בשטח הכנרת?",
+    "unit": "ותיקנים",
+    "answer": 339,
+    "explanation": "כ-339 ותיקנים. אז אם האפיפיור ירצה לעבור לכנרת, יש מספיק מקום – רק שיביא גלגל ים.",
+    "id": "absurd-053",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏200 מיליארד ÷ 31.56 מיליון שניות בשנה ≈ 6,340"
+    ],
+    "assumptions": [
+      "200 מיליארד כוכבים, ספירה רציפה"
+    ],
+    "sources": [
+      {
+        "title": "Milky Way — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Milky_Way",
+        "evidence": [
+          "estimated to contain 100–400 billion stars"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "estimate",
+    "question": "כמה שנים ייקח לספור את כל הכוכבים בשביל החלב, כוכב אחד בשנייה?",
+    "unit": "שנים",
+    "answer": 6300,
+    "explanation": "כ-6,300 שנה – אם הייתם מתחילים כשהומצא הכתב, עדיין לא הייתם מסיימים. ואז מחכה לכם גלקסיית אנדרומדה.",
+    "id": "absurd-054",
+    "origin": "editorial"
   }
 ]

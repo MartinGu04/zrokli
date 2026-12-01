@@ -922,5 +922,87 @@
     "explanation": "כ-10%. בעבר ניסו 'לתקן' ילדים שמאליים ולהכריח אותם לכתוב ביד ימין. היום הם בעיקר נאבקים במספריים ובפותחני קופסאות.",
     "id": "body-042",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏2 × 2 דקות = 4 דקות ביום",
+      "‏4 × 365 × 80 = 116,800 דקות ≈ 81 ימים"
+    ],
+    "assumptions": [
+      "צחצוח פעמיים ביום, שתי דקות בכל פעם, במשך 80 שנה"
+    ],
+    "sources": [
+      {
+        "title": "Tooth brushing — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tooth_brushing",
+        "evidence": [
+          "recommends brushing twice a day for two minutes each time"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה ימים שלמים מבלה אדם בצחצוח שיניים במשך 80 שנה, אם הוא מצחצח לפי ההמלצה?",
+    "unit": "ימים",
+    "answer": 81,
+    "explanation": "כ-81 ימים – כמעט שלושה חודשים רצופים עם מברשת בפה. ומי שמצחצח רק 30 שניות? חוסך חודשיים, משלם אצל רופא השיניים.",
+    "id": "body-043",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏17 מצמוצים בדקה × 60 × 16 ≈ 16,300"
+    ],
+    "assumptions": [
+      "קצב מנוחה של 17 בדקה לאורך כל שעות הערות"
+    ],
+    "sources": [
+      {
+        "title": "Blinking — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blinking",
+        "evidence": [
+          "around 17 blinks per minute"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה פעמים ממצמץ אדם ביום שבו הוא ער 16 שעות?",
+    "unit": "מצמוצים",
+    "answer": 16000,
+    "explanation": "כ-16 אלף מצמוצים ביום. כל מצמוץ נמשך שבריר שנייה – ביחד, אתם מבלים כמה דקות ביום עם עיניים עצומות בזמן שאתם 'ערים'.",
+    "id": "body-044",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏180 ליטר ביום × 365 × 80 ≈ 5.26 מיליון ליטר"
+    ],
+    "assumptions": [
+      "קצב סינון קבוע של 180 ליטר ביום לאורך 80 שנה"
+    ],
+    "sources": [
+      {
+        "title": "Kidney — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kidney",
+        "evidence": [
+          "approximately 180 liters of filtrate a day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "question": "כמה ליטרים של נוזל מסננות הכליות במשך 80 שנות חיים?",
+    "unit": "ליטר",
+    "answer": 5300000,
+    "explanation": "כ-5.3 מיליון ליטר – בערך שתי בריכות אולימפיות. וכל זה בשני איברים בגודל אגרוף, בלי שביקשתם מהם משהו.",
+    "id": "body-045",
+    "origin": "editorial"
   }
 ]

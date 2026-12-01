@@ -1198,5 +1198,67 @@
     "explanation": "340 בני אדם, ויותר מ-200 גופות עדיין נמצאות על ההר – קשה ומסוכן מדי להוריד אותן. האוורסט מזכיר שהטבע לא סולח.",
     "id": "world-057",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏5 קמ״ש × 8 שעות = 40 ק״מ ביום",
+      "‏21,196 ÷ 40 ≈ 530 ימים"
+    ],
+    "assumptions": [
+      "הליכה רציפה לאורך כל הענפים, 40 ק״מ ביום"
+    ],
+    "sources": [
+      {
+        "title": "Great Wall of China — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+        "evidence": [
+          "size 21196.18 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה ימים ייקח ללכת לאורך כל החומה הסינית, אם הולכים 8 שעות ביום בקצב 5 קמ\"ש?",
+    "unit": "ימים",
+    "answer": 530,
+    "explanation": "כ-530 ימים – קצת פחות משנה וחצי, בלי ימי מנוחה. ואחרי זה מגלים שבחלקים מסוימים החומה בכלל לא קיימת יותר.",
+    "id": "world-058",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏21,196 ÷ 40,075 ≈ 0.53"
+    ],
+    "assumptions": [
+      "אורך כל הענפים יחד, בקו ישר"
+    ],
+    "sources": [
+      {
+        "title": "Great Wall of China — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+        "evidence": [
+          "size 21196.18 km"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "circumference 40075 .017 km equatorial"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה אחוזים מהיקף כדור הארץ מהווה אורכה של החומה הסינית?",
+    "unit": "אחוזים",
+    "answer": 53,
+    "explanation": "כ-53% – כלומר, אם היו מיישרים אותה, היא הייתה מגיעה לחצי הדרך מסביב לעולם. בנייה מרשימה, גם בלי תוכנית בנייה עירונית.",
+    "id": "world-059",
+    "origin": "editorial"
   }
 ]

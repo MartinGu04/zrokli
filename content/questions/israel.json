@@ -884,5 +884,66 @@
     "explanation": "304,805 אותיות – וטעות של אות אחת פוסלת את כל הספר. סופר סת״ם צריך שנה בערך כדי לכתוב ספר תורה שלם. בלי Backspace.",
     "id": "israel-040",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏304,805 שניות ÷ 86,400 שניות ביממה ≈ 3.5 ימים"
+    ],
+    "assumptions": [
+      "אות אחת בשנייה, ללא עצירות"
+    ],
+    "sources": [
+      {
+        "title": "Torah — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Torah",
+        "evidence": [
+          "the 304805 stylized letters"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה ימים ייקח לקרוא את כל אותיות ספר התורה, אות אחת בכל שנייה, בלי הפסקה?",
+    "unit": "ימים",
+    "answer": 3.5,
+    "explanation": "כ-3.5 ימים – פחות משבוע. אבל לכתוב אותו? לסופר סת״ם זה לוקח הרבה יותר. ואסור לטעות אפילו באות אחת.",
+    "id": "israel-041",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏204 ק״מ ÷ 603 קמ״ש ≈ 0.34 שעה ≈ 20 דקות"
+    ],
+    "assumptions": [
+      "מהירות שיא קבועה לכל אורך הדרך"
+    ],
+    "sources": [
+      {
+        "title": "Highway 6 (Israel) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Highway_6_(Israel)",
+        "evidence": [
+          "length 204 km"
+        ]
+      },
+      {
+        "title": "SCMaglev — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/SCMaglev",
+        "evidence": [
+          "with a record speed of 603 km/h"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה דקות הייתה לוקחת נסיעה לאורך כל כביש 6 ברכבת המגלב המהירה בעולם?",
+    "unit": "דקות",
+    "answer": 20,
+    "explanation": "כ-20 דקות מקצה לקצה! לעומת כשעתיים במכונית בלי פקקים. ובשעת עומס? אל תשאלו.",
+    "id": "israel-042",
+    "origin": "editorial"
   }
 ]

@@ -901,5 +901,298 @@
     "explanation": "עד 800 ק״ג – הטורף היבשתי הגדול בעולם. והפרווה שלו בכלל לא לבנה: היא שקופה, והעור מתחתיה שחור.",
     "id": "animals-043",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Housefly — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Housefly",
+        "evidence": [
+          "adult flies normally live for two to four weeks"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שבועות (הגבול העליון) חי זבוב בית בוגר?",
+    "unit": "שבועות",
+    "answer": 4,
+    "explanation": "שבועיים עד ארבעה שבועות. ובזמן הקצר הזה הוא מספיק להטיל מאות ביצים ולבקר בכל צלחת פתוחה בבית. יעילות שמעוררת קנאה.",
+    "id": "animals-044",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Komodo dragon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Komodo_dragon",
+        "evidence": [
+          "weighing up to 150 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קילוגרם יכול לשקול דרקון קומודו?",
+    "unit": "ק\"ג",
+    "answer": 150,
+    "explanation": "עד 150 ק״ג ואורך של 3 מטר – הלטאה הגדולה בעולם. והנשיכה שלה ארסית. לא הייתם רוצים להיתקע איתו במעלית.",
+    "id": "animals-045",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Gorilla — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gorilla",
+        "evidence": [
+          "weights between 68 and 227 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קילוגרם יכול לשקול גורילה (הגבול העליון של הטווח)?",
+    "unit": "ק\"ג",
+    "answer": 227,
+    "explanation": "עד 227 ק״ג. וגם עם כל השרירים – גורילות הן בעיקר צמחוניות שמבלות את היום באכילה ובמנוחה. שאיפות.",
+    "id": "animals-046",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Ant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ant",
+        "evidence": [
+          "of an estimated total of 22000 species"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מיני נמלים קיימים בעולם, לפי ההערכה הכוללת?",
+    "unit": "מינים",
+    "answer": 22000,
+    "explanation": "כ-22 אלף מינים, ומתוכם כ-13,800 כבר תוארו. ועדיין, איכשהו, תמיד אותו מין מוצא את הסוכר בארון שלכם.",
+    "id": "animals-047",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Butterfly — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Butterfly",
+        "evidence": [
+          "a total of about 20000 species"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה מיני פרפרים מוכרים בעולם?",
+    "unit": "מינים",
+    "answer": 20000,
+    "explanation": "כ-20 אלף מינים בשבע משפחות. הפרפר הוא בעצם זחל שעשה קורס הסבה מקצועית מוצלח במיוחד.",
+    "id": "animals-048",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Cockroach — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cockroach",
+        "evidence": [
+          "4600 species and over 460 genera are described"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מינים של תיקנים מתוארים בעולם?",
+    "unit": "מינים",
+    "answer": 4600,
+    "explanation": "כ-4,600 מינים – ורק מעט מאוד מהם מזיקים שחיים לצד בני אדם. השאר חיים ביערות ואין להם עניין במטבח שלכם. בערך.",
+    "id": "animals-049",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mosquito — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mosquito",
+        "evidence": [
+          "consisting of 3600 species"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מינים של יתושים יש בעולם?",
+    "unit": "מינים",
+    "answer": 3600,
+    "explanation": "כ-3,600 מינים, ורק חלק קטן מהם עוקץ בני אדם. ואיכשהו, כולם מוצאים את האוזן שלכם בדיוק כשנרדמתם.",
+    "id": "animals-050",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Crocodile — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Crocodile",
+        "evidence": [
+          "their 80 teeth up to 50 times"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה פעמים (לכל היותר) מחליף תנין כל אחת מ-80 השיניים שלו במהלך חייו?",
+    "unit": "פעמים",
+    "answer": 50,
+    "explanation": "עד 50 פעם לכל שן! ליד כל שן מבוגרת מחכה שן קטנה לתחליף. רופא השיניים של התנינים כנראה לא מרוויח הרבה.",
+    "id": "animals-051",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Jellyfish — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jellyfish",
+        "evidence": [
+          "jellyfish have been in existence for at least 500 million years"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "לפחות כמה מיליוני שנים קיימות מדוזות על כדור הארץ?",
+    "unit": "מיליוני שנים",
+    "answer": 500,
+    "explanation": "לפחות 500 מיליון שנה, ואולי 700 ויותר – מבעלי החיים העתיקים ביותר. הן שרדו את הדינוזאורים, וכנראה ישרדו גם אותנו. בלי מוח בכלל.",
+    "id": "animals-052",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Crocodile — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Crocodile",
+        "evidence": [
+          "in their 35- to 75-year lifespan"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שנים (הגבול העליון) חי תנין?",
+    "unit": "שנים",
+    "answer": 75,
+    "explanation": "בין 35 ל-75 שנה. תנינים כמעט לא השתנו כבר עשרות מיליוני שנים. כשמשהו עובד, לא נוגעים.",
+    "id": "animals-053",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "עד 300 ק״ג ביום",
+      "‏300 × 365 ≈ 109,500 ק״ג ≈ 110 טון"
+    ],
+    "assumptions": [
+      "אכילה בקצב המרבי בכל יום בשנה"
+    ],
+    "sources": [
+      {
+        "title": "Elephant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elephant",
+        "evidence": [
+          "they can eat as much as 300 kg (660 lb) of food"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה טונות אוכל יכול פיל לאכול בשנה?",
+    "unit": "טונות",
+    "answer": 110,
+    "explanation": "עד כ-110 טון בשנה – משקל של כ-18 פילים בוגרים! מי שאומר 'אני אוכל כמו פיל' כנראה לא באמת התכוון.",
+    "id": "animals-054",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "שינה ממוצעת: 13.5 שעות ביממה",
+      "‏15 × 13.5 ÷ 24 ≈ 8.4 שנים"
+    ],
+    "assumptions": [
+      "חתול שחי 15 שנה וישן 13.5 שעות ביממה לאורך כל חייו"
+    ],
+    "sources": [
+      {
+        "title": "Cat — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cat",
+        "evidence": [
+          "with 13 to 14 being the average"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה שנים מתוך 15 שנות חיים מבלה חתול בית בשינה?",
+    "unit": "שנים",
+    "answer": 8.4,
+    "explanation": "כ-8.4 שנים – יותר ממחצית החיים. ובשאר הזמן הוא בעיקר מסתכל עליכם בבוז.",
+    "id": "animals-055",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏1,260 × 60 = 75,600"
+    ],
+    "assumptions": [
+      "דופק מרבי קבוע לאורך שעה"
+    ],
+    "sources": [
+      {
+        "title": "Hummingbird — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hummingbird",
+        "evidence": [
+          "can reach as high as 1260 beats per minute"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה פעמים פועם הלב של יונק דבש בשעה אחת בקצב המרבי?",
+    "unit": "פעימות",
+    "answer": 75600,
+    "explanation": "כ-75,600 פעימות בשעה – יותר ממה שהלב שלכם פועם בשבע-עשרה שעות. מעניין אם הוא אי פעם נרגע.",
+    "id": "animals-056",
+    "origin": "editorial"
   }
 ]

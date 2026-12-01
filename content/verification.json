@@ -711,6 +711,52 @@
    }
   ]
  },
+ "absurd-052": {
+  "ok": true,
+  "hash": "d0ead4bf41ac404a",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "absurd-053": {
+  "ok": true,
+  "hash": "47df3934e6ab416e",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Vatican_City",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "absurd-054": {
+  "ok": true,
+  "hash": "dcc88a92ad64e177",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Milky_Way",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "animals-001": {
   "ok": true,
   "hash": "c13f4d1d5dd4a930",
@@ -1227,6 +1273,162 @@
    }
   ]
  },
+ "animals-044": {
+  "ok": true,
+  "hash": "bd12e901d291f2e9",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Housefly",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-045": {
+  "ok": true,
+  "hash": "48da228c811bc1af",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Komodo_dragon",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-046": {
+  "ok": true,
+  "hash": "717a07a0a840f7c9",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Gorilla",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-047": {
+  "ok": true,
+  "hash": "fe5b535267312a20",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Ant",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-048": {
+  "ok": true,
+  "hash": "1cf643ee95b36b68",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Butterfly",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-049": {
+  "ok": true,
+  "hash": "d1cfc717b770f35d",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Cockroach",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-050": {
+  "ok": true,
+  "hash": "b47a6db3356481f9",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mosquito",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-051": {
+  "ok": true,
+  "hash": "3fd0cc5d8d384679",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Crocodile",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-052": {
+  "ok": true,
+  "hash": "e0d2a9bba98c2193",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Jellyfish",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-053": {
+  "ok": true,
+  "hash": "0afd3f4d309f03b6",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Crocodile",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-054": {
+  "ok": true,
+  "hash": "21f35581c79718dd",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Elephant",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-055": {
+  "ok": true,
+  "hash": "fd3d688711296ca2",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Cat",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-056": {
+  "ok": true,
+  "hash": "9619f7029c24c133",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hummingbird",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "body-001": {
   "ok": true,
   "hash": "6a1badbb80b67c24",
@@ -1731,6 +1933,42 @@
    }
   ]
  },
+ "body-043": {
+  "ok": true,
+  "hash": "b6db89ddc646bb45",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tooth_brushing",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "body-044": {
+  "ok": true,
+  "hash": "f4e9ae76cc6d4ce8",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Blinking",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "body-045": {
+  "ok": true,
+  "hash": "7101a135ff91eb32",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Kidney",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "everyday-001": {
   "ok": true,
   "hash": "305d2f53a429cbf0",
@@ -2082,6 +2320,30 @@
  "everyday-030": {
   "ok": true,
   "hash": "93774e76db7e9382",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Friends_episodes",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "everyday-031": {
+  "ok": true,
+  "hash": "724e0e7e579cd17c",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Speed_of_sound",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "everyday-032": {
+  "ok": true,
+  "hash": "1b0736158be8a94a",
   "checkedAt": "2026-12-01",
   "sources": [
    {
@@ -3078,6 +3340,35 @@
    }
   ]
  },
+ "israel-041": {
+  "ok": true,
+  "hash": "bcf4cace4b343a20",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Torah",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-042": {
+  "ok": true,
+  "hash": "f67c19032696c53d",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Highway_6_(Israel)",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/SCMaglev",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "money-001": {
   "ok": true,
   "hash": "5afcf374b7735a4f",
@@ -3421,6 +3712,35 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Walmart",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-030": {
+  "ok": true,
+  "hash": "d78b93281b1796ab",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Gold",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/World_population",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-031": {
+  "ok": true,
+  "hash": "c4aca9bd3528b855",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Powerball",
     "status": 200,
     "missing": []
    }
@@ -3985,6 +4305,57 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Galactic_year",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-048": {
+  "ok": true,
+  "hash": "2252b81ec5873ded",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Lunar_distance",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-049": {
+  "ok": true,
+  "hash": "f334ee49b7829834",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Milky_Way",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/World_population",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-050": {
+  "ok": true,
+  "hash": "9187a0f13a35298b",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Observable_universe",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/World_population",
     "status": 200,
     "missing": []
    }
@@ -5077,6 +5448,35 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-058": {
+  "ok": true,
+  "hash": "d2727cac91f19c12",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-059": {
+  "ok": true,
+  "hash": "7a8139567bcb8da8",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Earth",
     "status": 200,
     "missing": []
    }

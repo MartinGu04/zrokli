@@ -992,5 +992,108 @@
     "explanation": "כ-828 אלף קמ״ש! ועדיין לוקח כ-230 מיליון שנה להשלים סיבוב אחד. בפעם האחרונה שהיינו כאן, הדינוזאורים רק התחילו.",
     "id": "space-047",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏384,399 ÷ 299,792 ≈ 1.28 שניות"
+    ],
+    "assumptions": [
+      "מרחק ממוצע"
+    ],
+    "sources": [
+      {
+        "title": "Lunar distance — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lunar_distance",
+        "evidence": [
+          "384399 km (238854 mi), is the moon's average distance to earth"
+        ]
+      },
+      {
+        "title": "Speed of light — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+        "evidence": [
+          "exactly 299792"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה שניות לוקח לאור להגיע מהירח לכדור הארץ?",
+    "unit": "שניות",
+    "answer": 1.28,
+    "explanation": "כ-1.28 שניות. כשהאסטרונאוטים דיברו עם מרכז הבקרה, כל תשובה הגיעה באיחור של כ-2.6 שניות הלוך-חזור. כמו שיחת זום עם סבתא.",
+    "id": "space-048",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "כ-200 מיליארד כוכבים (באמצע טווח של 100–400 מיליארד)",
+      "‏200 מיליארד ÷ 8.3 מיליארד ≈ 24"
+    ],
+    "assumptions": [
+      "200 מיליארד כוכבים בגלקסיה"
+    ],
+    "sources": [
+      {
+        "title": "Milky Way — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Milky_Way",
+        "evidence": [
+          "estimated to contain 100–400 billion stars"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה כוכבים יש בשביל החלב על כל אדם בכדור הארץ?",
+    "unit": "כוכבים",
+    "answer": 24,
+    "explanation": "כ-24 כוכבים לכל אחד – אז אם רציתם לקרוא לכוכב על שמכם, יש מספיק. אפילו עם רזרבות.",
+    "id": "space-049",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏2 טריליון ÷ 8.3 מיליארד ≈ 240"
+    ],
+    "assumptions": [
+      "ההערכה העליונה של 2 טריליון גלקסיות"
+    ],
+    "sources": [
+      {
+        "title": "Observable universe — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Observable_universe",
+        "evidence": [
+          "as many as an estimated 2 trillion galaxies"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה גלקסיות יש ביקום הנצפה על כל אדם בכדור הארץ?",
+    "unit": "גלקסיות",
+    "answer": 240,
+    "explanation": "כ-240 גלקסיות לכל אחד – כל אחת עם מיליארדי כוכבים. ויש עדיין אנשים שמתווכחים על מקום חניה.",
+    "id": "space-050",
+    "origin": "editorial"
   }
 ]

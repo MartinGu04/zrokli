@@ -627,5 +627,70 @@
     "explanation": "כ-2.1 מיליון עובדים – יותר מכל אוכלוסיית ירושלים ותל אביב ביחד. ניהול משמרות ברמה של מדינה קטנה.",
     "id": "money-029",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "כ-201,296 טון = 201.3 מיליארד גרם",
+      "‏201.3 מיליארד ÷ 8.3 מיליארד ≈ 24 גרם"
+    ],
+    "assumptions": [
+      "כל הזהב שמעל פני האדמה, מחולק שווה"
+    ],
+    "sources": [
+      {
+        "title": "Gold — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gold",
+        "evidence": [
+          "a total of around 201296 tonnes of gold exist above ground"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2020,
+    "question": "כמה גרם זהב יש בעולם לכל אדם?",
+    "unit": "גרם",
+    "answer": 24,
+    "explanation": "כ-24 גרם לאדם – כמה טבעות נישואין, לא יותר. אז אם הזהב היה מחולק שווה, אף אחד לא היה מתעשר. אבל גם אף אחד לא היה מתחתן בלי טבעת.",
+    "id": "money-030",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏2.04 מיליארד ÷ 1,000 = 2.04 מיליון ימים",
+      "‏2.04 מיליון ÷ 365 ≈ 5,590 שנה"
+    ],
+    "assumptions": [
+      "בלי מסים, בלי ריבית, הוצאה קבועה"
+    ],
+    "sources": [
+      {
+        "title": "Powerball — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Powerball",
+        "evidence": [
+          "highest = $2.04 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2022,
+    "question": "כמה שנים ייקח לבזבז את הזכייה הגבוהה בהיסטוריה בפאוורבול, בקצב של 1,000 דולר ליום?",
+    "unit": "שנים",
+    "answer": 5590,
+    "explanation": "כ-5,590 שנה. כלומר, אם הייתם מתחילים בתקופת האבות, עדיין היה לכם קצת כסף לקפה. ובלי לחשב ריבית.",
+    "id": "money-031",
+    "origin": "editorial"
   }
 ]
