@@ -1528,5 +1528,48 @@
     "explanation": "כ-54 עוגיות לאדם. אם לא אכלתם את שלכם – מישהו כנראה פירק אותן בשבילכם.",
     "id": "food-066",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Kit Kat — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kit_Kat",
+        "evidence": [
+          "to produce more than one billion kit kat bars each year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה חטיפי קיט-קט בשנה מייצר מפעל נסטלה ביורק, אנגליה?",
+    "unit": "חטיפים",
+    "answer": 1000000000,
+    "explanation": "יותר ממיליארד חטיפים בשנה, ממפעל אחד. כל אחד מהם נשבר באותה צורה בדיוק – זה חלק מהקסם.",
+    "id": "food-067",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tuber magnatum — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tuber_magnatum",
+        "evidence": [
+          "sold for between $2200–$4800 per kilogram"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2001,
+    "question": "כמה דולר לקילוגרם (הגבול העליון) עלו כמהין לבנות איטלקיות ב-2001?",
+    "unit": "דולר לק\"ג",
+    "answer": 4800,
+    "explanation": "עד 4,800 דולר לקילו! הן גדלות מתחת לאדמה, נמצאות רק בעזרת כלבים מאומנים, וריחן חזק. ופרוסה דקה על פסטה מקפיצה את החשבון.",
+    "id": "food-068",
+    "origin": "editorial"
   }
 ]

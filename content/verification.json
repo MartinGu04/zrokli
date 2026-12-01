@@ -1688,6 +1688,126 @@
    "notes": []
   }
  },
+ "absurd-077": {
+  "ok": true,
+  "hash": "4b50d5f3db4c7cdc",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Comedian_(artwork)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "absurd-078": {
+  "ok": true,
+  "hash": "98c551663857dbfe",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Everydays:_the_First_5000_Days",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "absurd-079": {
+  "ok": true,
+  "hash": "3379bac0f4920a58",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Love_Is_in_the_Bin",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "absurd-080": {
+  "ok": true,
+  "hash": "332d42505a580fc8",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Faberg%C3%A9_egg",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "absurd-081": {
+  "ok": true,
+  "hash": "6957530cd546369d",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Roman%C3%A9e-Conti",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "absurd-082": {
+  "ok": true,
+  "hash": "7bf4ff928910d806",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Comedian_(artwork)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "animals-001": {
   "ok": true,
   "hash": "852d8b2c921996ba",
@@ -3112,6 +3232,231 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Arctic_tern",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "animals-072": {
+  "ok": true,
+  "hash": "5f28ef9823a07565",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Alpheidae",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "animals-073": {
+  "ok": true,
+  "hash": "ec525c8101225d34",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bombardier_beetle",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "animals-074": {
+  "ok": true,
+  "hash": "7b39d1234994d758",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Periodical_cicadas",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "animals-075": {
+  "ok": true,
+  "hash": "8169d405c66d420b",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bamboo",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "animals-076": {
+  "ok": true,
+  "hash": "bf6ac864ef2d5363",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Rafflesia_arnoldii",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "animals-077": {
+  "ok": true,
+  "hash": "108a93185edb6356",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pando_(tree)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "animals-078": {
+  "ok": true,
+  "hash": "d082a0bfd3a0879b",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Blue_whale",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "animals-079": {
+  "ok": true,
+  "hash": "d05e9449fc78dffa",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sailfish",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "animals-080": {
+  "ok": true,
+  "hash": "453d4caea0bb0821",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Titan_arum",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "animals-081": {
+  "ok": true,
+  "hash": "4e91af504476e25e",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Blue_whale",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Human_brain",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "animals-082": {
+  "ok": true,
+  "hash": "1ce42b191981402d",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bamboo",
     "status": 200,
     "missing": []
    }
@@ -5202,6 +5547,66 @@
    "notes": []
   }
  },
+ "everyday-046": {
+  "ok": true,
+  "hash": "9a5739f4ce2ad75b",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hula_hoop",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "everyday-047": {
+  "ok": true,
+  "hash": "8a579a76c821bde8",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Slinky",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "everyday-048": {
+  "ok": true,
+  "hash": "219e9a74e3cdfdce",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/YKK_Group",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "food-001": {
   "ok": true,
   "hash": "83c77df6df54c048",
@@ -6555,6 +6960,46 @@
    "unit": "n/a",
    "calc": "ok",
    "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "food-067": {
+  "ok": true,
+  "hash": "fabaebac87494217",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Kit_Kat",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "food-068": {
+  "ok": true,
+  "hash": "6c09ae78fe8fe8f7",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tuber_magnatum",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "ok",
    "evidence": "ok",
    "notes": []
   }
@@ -10703,6 +11148,46 @@
    "notes": []
   }
  },
+ "space-065": {
+  "ok": true,
+  "hash": "d3c35de4bf2d87b4",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/PSR_J1748%E2%88%922446ad",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "space-066": {
+  "ok": true,
+  "hash": "d1481c22fcaa95b4",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Venus",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "tech-001": {
   "ok": true,
   "hash": "823150a47344561c",
@@ -13538,6 +14023,26 @@
    "value": "n/a",
    "unit": "n/a",
    "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-083": {
+  "ok": true,
+  "hash": "38bea032dacce6d2",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/General_Sherman_(tree)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
    "year": "n/a",
    "evidence": "ok",
    "notes": []

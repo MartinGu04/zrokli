@@ -1832,5 +1832,26 @@
     "explanation": "כ-24,700 ביום, בממוצע. ורובם, ככל הנראה, מצטופפים מול אותו ציור קטן של 77 ס״מ.",
     "id": "world-082",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "General Sherman (tree) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/General_Sherman_(tree)",
+        "evidence": [
+          "volume of trunk 1487 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "מה נפח הגזע של 'הגנרל שרמן', העץ הגדול בעולם בנפח, במטרים מעוקבים?",
+    "unit": "מ\"ק",
+    "answer": 1487,
+    "explanation": "כ-1,487 מ״ק – פי שלושה בערך מהיפריון, העץ הגבוה בעולם. הוא לא הכי גבוה, הוא פשוט הכי… רחב.",
+    "id": "world-083",
+    "origin": "editorial"
   }
 ]

@@ -1493,5 +1493,47 @@
     "explanation": "כ-2,110 שנה בקצב הנדידה השנתי שלה. אז אם שחפית יצאה לדרך בזמן הבית השני – היא בדיוק מגיעה.",
     "id": "space-064",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "PSR J1748−2446ad — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/PSR_J1748%E2%88%922446ad",
+        "evidence": [
+          "716.35556(3) [[hertz|hz]]"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה פעמים בשנייה מסתובב PSR J1748−2446ad, כוכב הנייטרונים המהיר ביותר שידוע?",
+    "unit": "סיבובים בשנייה",
+    "answer": 716,
+    "explanation": "כ-716 פעמים בשנייה! כדור בגודל עיר, כבד יותר מהשמש, מסתובב מהר יותר ממנוע של בלנדר. הפיזיקה כאן לא צוחקת.",
+    "id": "space-065",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Venus — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Venus",
+        "evidence": [
+          "\"mean_temp_1\":{\"wt\":\"737 k"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה הטמפרטורה הממוצעת על פני נוגה, בקלווין?",
+    "unit": "קלווין",
+    "answer": 737,
+    "explanation": "כ-737 קלווין – כ-464 מעלות צלזיוס, חם מספיק להתיך עופרת. וזה למרות שנוגה רחוק מהשמש יותר מכוכב חמה. אשמת אפקט החממה.",
+    "id": "space-066",
+    "origin": "editorial"
   }
 ]

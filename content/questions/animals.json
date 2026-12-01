@@ -1581,5 +1581,258 @@
     "explanation": "כ-194 ק״מ ביום, כל יום, כל השנה. כמו לנסוע מתל אביב לבאר שבע וחזרה – רק בלי מכונית ובלי עצירה לפלאפל.",
     "id": "animals-071",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Alpheidae — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alpheidae",
+        "evidence": [
+          "a peak pressure level of 218 decibels"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "מה עוצמת הקול (בדציבלים) של 'הנקישה' של שרימפס האקדח?",
+    "unit": "דציבלים",
+    "answer": 218,
+    "explanation": "כ-218 דציבלים (ביחידות של מתחת למים) – אחד הקולות החזקים בים. הוא מהמם דגים בגל הלם מהצבת שלו. זה לא שרימפס, זה רובה.",
+    "id": "animals-072",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bombardier beetle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bombardier_beetle",
+        "evidence": [
+          "raises the temperature of the mixture to near 100 °c"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "לאיזו טמפרטורה (במעלות צלזיוס) מחמם חיפושית ההפצצה את התרסיס שהיא יורה על אויביה?",
+    "unit": "מעלות צלזיוס",
+    "answer": 100,
+    "explanation": "כמעט 100 מעלות – רתיחה! היא מערבבת כימיקלים בתוך הבטן ויורה סילון רותח. נשק כימי בגודל של ציפורן.",
+    "id": "animals-073",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Periodical cicadas — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Periodical_cicadas",
+        "evidence": [
+          "develop for the next 13 or 17 years"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שנים (לכל היותר) חיים צרצרי הציקדה המחזוריים מתחת לאדמה לפני שהם יוצאים?",
+    "unit": "שנים",
+    "answer": 17,
+    "explanation": "עד 17 שנה מתחת לאדמה, ואז יוצאים בבת אחת במיליונים, שרים כמה שבועות – ומתים. מסיבה של פעם ב-17 שנה.",
+    "id": "animals-074",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bamboo — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bamboo",
+        "evidence": [
+          "in the range of 30–100 mm (1–4 in) per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מילימטרים ביום (הגבול העליון) גדל במבוק בתקופת הצמיחה, באקלים ממוזג?",
+    "unit": "מ\"מ ביום",
+    "answer": 100,
+    "explanation": "עד 100 מ״מ – 10 ס״מ ביום! ומינים טרופיים גדלים אפילו מהר יותר. אפשר כמעט לשבת ולראות אותו גדל.",
+    "id": "animals-075",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Rafflesia arnoldii — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rafflesia_arnoldii",
+        "evidence": [
+          "weighs up to 11 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קילוגרם יכול לשקול פרח אחד של רפלזיה – הפרח הגדול בעולם?",
+    "unit": "ק\"ג",
+    "answer": 11,
+    "explanation": "עד 11 ק״ג וקוטר של מטר! והוא מריח כמו בשר רקוב, כדי למשוך זבובים. לא מומלץ לזר ביום האהבה.",
+    "id": "animals-076",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Pando (tree) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pando_(tree)",
+        "evidence": [
+          "pando has an estimated 47000 stems"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה 'גזעי עצים' יש לפאנדו – עץ הצפצפה שהוא בעצם יצור אחד ענק?",
+    "unit": "גזעים",
+    "answer": 47000,
+    "explanation": "כ-47 אלף גזעים שנראים כמו יער שלם – אבל כולם אותו עץ, עם אותה מערכת שורשים ואותו DNA. יער שהוא בעצם אחד.",
+    "id": "animals-077",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Blue whale — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blue_whale",
+        "evidence": [
+          "the weight of the heart of a stranded north atlantic blue whale was 180 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה משקל הלב של לווייתן כחול שנשטף לחוף, בקילוגרמים?",
+    "unit": "ק\"ג",
+    "answer": 180,
+    "explanation": "כ-180 ק״ג – הלב הגדול ביותר שידוע בממלכת החי. בערך במשקל של שני אנשים בוגרים, ופועם רק כמה פעמים בדקה.",
+    "id": "animals-078",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sailfish — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sailfish",
+        "evidence": [
+          "maximum swimming speeds of 35 m/s (125 km/h; 80 mph)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה הייתה ההערכה הישנה למהירות השחייה המרבית של דג המפרשית, בקמ\"ש?",
+    "unit": "קמ\"ש",
+    "answer": 125,
+    "explanation": "כ-125 קמ״ש לפי ההערכות הישנות – אבל מחקרים חדשים הורידו מאוד את ההערכה. דוגמה יפה לכך שגם מדע מתקן את עצמו.",
+    "id": "animals-079",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Titan arum — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Titan_arum",
+        "evidence": [
+          "the inflorescence can reach over 3 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "לאיזה גובה, במטרים, יכולה להגיע התפרחת של הלוף הענק (פרח הגופה)?",
+    "unit": "מטרים",
+    "answer": 3,
+    "explanation": "יותר מ-3 מטרים! והוא פורח רק פעם בכמה שנים ומריח כמו גופה מרקיבה. גני בוטניקה מוכרים כרטיסים כדי לרחרח אותו. אנשים מגיעים.",
+    "id": "animals-080",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "לב לווייתן: 180 ק״ג",
+      "מוח אדם: כ-1.3 ק״ג",
+      "‏180 ÷ 1.3 ≈ 138"
+    ],
+    "assumptions": [
+      "מוח אדם במשקל ממוצע של 1.3 ק״ג (טווח 1.2–1.4)"
+    ],
+    "sources": [
+      {
+        "title": "Blue whale — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blue_whale",
+        "evidence": [
+          "the weight of the heart of a stranded north atlantic blue whale was 180 kg"
+        ]
+      },
+      {
+        "title": "Human brain — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_brain",
+        "evidence": [
+          "weighs on average about 1.2–1.4 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה פעמים כבד הלב של לווייתן כחול מהמוח של אדם בוגר?",
+    "unit": "פי",
+    "answer": 138,
+    "explanation": "פי 138 בערך. גם בעולם החי – הלב לא תמיד מקשיב לראש.",
+    "id": "animals-081",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏30 מטר = 3,000 ס״מ",
+      "‏3,000 ÷ 10 ס״מ ביום = 300 ימים"
+    ],
+    "assumptions": [
+      "קצב צמיחה מרבי וקבוע של 100 מ״מ ביום (בפועל הצמיחה מהירה רק בעונה)"
+    ],
+    "sources": [
+      {
+        "title": "Bamboo — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bamboo",
+        "evidence": [
+          "in the range of 30–100 mm (1–4 in) per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה ימים ייקח לבמבוק שגדל 10 ס\"מ ביום להגיע לגובה של בניין בן 10 קומות (30 מטר)?",
+    "unit": "ימים",
+    "answer": 300,
+    "explanation": "כ-300 ימים בלבד – פחות משנה. בנייה ירוקה במובן הכי מילולי.",
+    "id": "animals-082",
+    "origin": "editorial"
   }
 ]

@@ -2253,5 +2253,143 @@
     "explanation": "כ-47 שנה בלי מספריים, בקצב גדילה ממוצע. ובכל זאת, זה יותר מהיר מקבלת אישור בנייה בתל אביב.",
     "id": "absurd-076",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Comedian (artwork) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Comedian_(artwork)",
+        "evidence": [
+          "acquired by cryptocurrency entrepreneur justin sun for us$6.2 million"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2024,
+    "question": "בכמה דולר נקנתה ב-2024 'יצירת האמנות' שהיא בננה מודבקת לקיר בנייר דבק?",
+    "unit": "דולר",
+    "answer": 6200000,
+    "explanation": "6.2 מיליון דולר, בבית המכירות סותביס. הקונה, יזם קריפטו, הודיע שהוא… יאכל את הבננה. וזה בדיוק מה שהוא עשה.",
+    "id": "absurd-077",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Everydays: the First 5000 Days — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Everydays:_the_First_5000_Days",
+        "evidence": [
+          "was sold for $69.3 million at christie's in 2021"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2021,
+    "question": "בכמה דולר נמכרה ב-2021 יצירה דיגיטלית (NFT) של האמן Beeple – היקרה בסוגה?",
+    "unit": "דולר",
+    "answer": 69300000,
+    "explanation": "69.3 מיליון דולר על קובץ JPG. אפשר לשמור עותק בטלפון בחינם – אבל זה, כמובן, לא אותו דבר. כנראה.",
+    "id": "absurd-078",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Love Is in the Bin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Love_Is_in_the_Bin",
+        "evidence": [
+          "it sold at auction for £18582000"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2021,
+    "question": "בכמה ליש\"ט נמכרה ב-2021 היצירה של בנקסי שגזרה את עצמה לרצועות במכירה פומבית?",
+    "unit": "ליש\"ט",
+    "answer": 18582000,
+    "explanation": "כ-18.6 מיליון ליש״ט – פי 18 ממה שנמכרה כשהייתה עדיין שלמה. הגריסה, מסתבר, הייתה השקעה מצוינת.",
+    "id": "absurd-079",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Fabergé egg — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Faberg%C3%A9_egg",
+        "evidence": [
+          "he had spent just over us$100 million purchasing the nine fabergé eggs"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה דולר הוציא אוליגרך רוסי על רכישת תשע ביצי פברז'ה?",
+    "unit": "דולר",
+    "answer": 100000000,
+    "explanation": "קצת יותר מ-100 מיליון דולר – יותר מ-11 מיליון דולר לביצה. הוא מבטיח שהוא לא מכין מהן חביתה.",
+    "id": "absurd-080",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Romanée-Conti — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Roman%C3%A9e-Conti",
+        "evidence": [
+          "77 bottles sold for a total of us$750609 (about us$9748 each)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2010,
+    "question": "בכמה דולר נמכרה בממוצע כל בקבוק יין רומאנה-קונטי במכירה פומבית ב-2010?",
+    "unit": "דולר",
+    "answer": 9748,
+    "explanation": "כ-9,748 דולר לבקבוק (77 בקבוקים ב-750 אלף דולר). כוס אחת עולה בערך כמו שבוע באילת. לחיים.",
+    "id": "absurd-081",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏6.2 מיליון דולר ≈ 22.6 מיליון ש״ח (שער של כ-3.65)",
+      "‏22.6 מיליון ש״ח ÷ 0.5 ש״ח לבננה ≈ 45 מיליון"
+    ],
+    "assumptions": [
+      "שער של 3.65 ש״ח לדולר ומחיר של חצי שקל לבננה (הנחות לצורך החישוב)"
+    ],
+    "sources": [
+      {
+        "title": "Comedian (artwork) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Comedian_(artwork)",
+        "evidence": [
+          "acquired by cryptocurrency entrepreneur justin sun for us$6.2 million"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 2024,
+    "question": "כמה בננות רגילות (בחצי שקל ליחידה) אפשר לקנות בכסף ששולם על 'הבננה המודבקת לקיר'?",
+    "unit": "בננות",
+    "answer": 45000000,
+    "explanation": "כ-45 מיליון בננות – בערך 4.5 בננות לכל תושב ישראל. אמנות מודרנית: עכשיו גם בגרסה מזינה.",
+    "id": "absurd-082",
+    "origin": "editorial"
   }
 ]

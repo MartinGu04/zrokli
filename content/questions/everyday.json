@@ -1022,5 +1022,69 @@
     "explanation": "כ-0.6 שערים למשחק לאורך 1,487 משחקים. כמעט שער כל משחק וחצי – במשך עשרים שנה. מכונה.",
     "id": "everyday-045",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hula hoop — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hula_hoop",
+        "evidence": [
+          "twenty-five million plastic hoops were sold in less than four months"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1958,
+    "question": "כמה חישוקי הולה הופ נמכרו בפחות מארבעה חודשים בשיגעון של 1958?",
+    "unit": "חישוקים",
+    "answer": 25000000,
+    "explanation": "25 מיליון חישוקי פלסטיק בפחות מארבעה חודשים! ואז, באותה מהירות, כולם הפסיקו. האופנה הוויראלית הראשונה.",
+    "id": "everyday-046",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Slinky — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Slinky",
+        "evidence": [
+          "in its first 60 years, about 300 million slinkys were sold"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה סלינקי נמכרו ב-60 השנים הראשונות?",
+    "unit": "סלינקי",
+    "answer": 300000000,
+    "explanation": "כ-300 מיליון קפיצים שיורדים במדרגות. רובם, כנראה, הסתבכו לגמרי אחרי יום וחצי.",
+    "id": "everyday-047",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "YKK Group — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/YKK_Group",
+        "evidence": [
+          "accounting for approximately 45%"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "איזה אחוז מכל הרוכסנים בעולם מייצרת חברת YKK היפנית?",
+    "unit": "אחוזים",
+    "answer": 45,
+    "explanation": "כ-45%! בדקו את הרוכסן במכנסיים שלכם – יש סיכוי גבוה שכתוב עליו YKK. חברה אחת, מחזיקה חצי עולם סגור.",
+    "id": "everyday-048",
+    "origin": "editorial"
   }
 ]
