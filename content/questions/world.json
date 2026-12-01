@@ -1049,5 +1049,26 @@
     "explanation": "כ-1.5 מיליארד צופים בגמר, ובסך הכול כ-5 מיליארד צפו בטורניר. אם אתם מחפשים זמן שקט לקניות בסופר – זה היה הרגע.",
     "id": "world-050",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Titanic — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Titanic",
+        "evidence": [
+          "length 882 ft 9 in (269.1 m) overall"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה אורכה של הטיטאניק, במטרים?",
+    "unit": "מטרים",
+    "answer": 269,
+    "explanation": "כ-269 מטר – כמעט שלושה מגרשי כדורגל באורך. בזמנה הייתה הספינה הגדולה ביותר בעולם. לא, היא לא הייתה 'בלתי ניתנת לטביעה'.",
+    "id": "world-051",
+    "origin": "editorial"
   }
 ]

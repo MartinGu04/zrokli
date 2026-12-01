@@ -1372,5 +1372,135 @@
     "explanation": "כ-95 מיליון בובות בשנה. ואם תשאלו את הילדים – זה עדיין לא מספיק.",
     "id": "absurd-045",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "China National Highway 110 traffic jam — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/China_National_Highway_110_traffic_jam",
+        "evidence": [
+          "for more than 100 kilometers (60 mi) and lasted for 12 days"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2010,
+    "question": "לאורך כמה קילומטרים השתרך פקק התנועה הארוך בהיסטוריה, בסין ב-2010?",
+    "unit": "ק\"מ",
+    "answer": 100,
+    "explanation": "יותר מ-100 ק״מ, והוא נמשך 12 ימים! חלק מהנהגים התקדמו קילומטר אחד ביום. בפעם הבאה שאתם תקועים בצומת גלילות – תזכרו את זה.",
+    "id": "absurd-046",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "China National Highway 110 traffic jam — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/China_National_Highway_110_traffic_jam",
+        "evidence": [
+          "lasted for 12 days"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2010,
+    "question": "כמה ימים נמשך פקק התנועה הארוך בהיסטוריה, בכביש 110 בסין?",
+    "unit": "ימים",
+    "answer": 12,
+    "explanation": "12 ימים! תושבים מקומיים התחילו למכור לנהגים אוכל ומים במחירים מופקעים. יזמות במיטבה.",
+    "id": "absurd-047",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Oleg Kononenko — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oleg_Kononenko",
+        "evidence": [
+          "time in space 1110 days"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה ימים בסך הכול בילה הקוסמונאוט אולג קוננקו בחלל – השיא העולמי?",
+    "unit": "ימים",
+    "answer": 1110,
+    "explanation": "יותר מ-1,110 ימים – יותר משלוש שנים בחלל! בזמן הזה הוא הקיף את כדור הארץ כ-17 אלף פעם. וכן, הוא עדיין צריך לעשות כביסה.",
+    "id": "absurd-048",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Red Bull Stratos — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Red_Bull_Stratos",
+        "evidence": [
+          "with a final altitude of 38969 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2012,
+    "question": "מאיזה גובה (במטרים) קפץ פליקס באומגרטנר בקפיצה מהסטרטוספרה ב-2012?",
+    "unit": "מטרים",
+    "answer": 38969,
+    "explanation": "כמעט 39 ק״מ! הוא שבר את מחסום הקול בנפילה חופשית – בלי מטוס. מיליוני אנשים צפו בשידור חי. והוא נחת על הרגליים.",
+    "id": "absurd-049",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "ThrustSSC — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/ThrustSSC",
+        "evidence": [
+          "achieved a speed of 1228 km/h"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1997,
+    "question": "מה מהירות השיא של רכב היבשה המהיר ביותר אי פעם, ThrustSSC, בקמ\"ש?",
+    "unit": "קמ\"ש",
+    "answer": 1228,
+    "explanation": "1,228 קמ״ש – הרכב היבשתי הראשון והיחיד ששבר את מחסום הקול. דוח מהירות לא הגיע, ככל הנראה.",
+    "id": "absurd-050",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Message in a bottle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Message_in_a_bottle",
+        "evidence": [
+          "eclipsed the previous corroborated record duration of 108 years"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שנים היה בים הבקבוק שעקף את השיא הקודם (108 שנים) של מכתב בבקבוק?",
+    "unit": "שנים",
+    "answer": 108,
+    "explanation": "השיא הקודם היה 108 שנים, וכבר שובר. מסתבר שזכוכית עבה ופתח צר שומרים על הודעות לאורך עשרות שנים. נסו את זה עם וואטסאפ.",
+    "id": "absurd-051",
+    "origin": "editorial"
   }
 ]

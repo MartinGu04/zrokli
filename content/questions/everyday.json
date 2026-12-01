@@ -619,5 +619,26 @@
     "explanation": "יותר מ-600 מיליון יחידות – האמנים המוזיקליים הנמכרים בכל הזמנים. ארבעה בחורים מליברפול, וחצי מהעולם יודע לשיר את כל המילים של Hey Jude.",
     "id": "everyday-029",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "List of Friends episodes — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Friends_episodes",
+        "evidence": [
+          "with 236 episodes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה פרקים יש בסדרה 'חברים'?",
+    "unit": "פרקים",
+    "answer": 236,
+    "explanation": "236 פרקים בעשר עונות, כל אחד באורך 22–23 דקות. כלומר, צפייה רצופה בכל הסדרה לוקחת כ-90 שעות. 'We were on a break' עדיין לא נסגר.",
+    "id": "everyday-030",
+    "origin": "editorial"
   }
 ]

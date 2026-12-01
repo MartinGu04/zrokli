@@ -639,6 +639,78 @@
    }
   ]
  },
+ "absurd-046": {
+  "ok": true,
+  "hash": "e75d8aab32af6828",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/China_National_Highway_110_traffic_jam",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "absurd-047": {
+  "ok": true,
+  "hash": "a9ab7b99e0741df9",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/China_National_Highway_110_traffic_jam",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "absurd-048": {
+  "ok": true,
+  "hash": "78c726112155d7e3",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Oleg_Kononenko",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "absurd-049": {
+  "ok": true,
+  "hash": "f9ea173a98063254",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Red_Bull_Stratos",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "absurd-050": {
+  "ok": true,
+  "hash": "c8bb21ec3a0f9363",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/ThrustSSC",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "absurd-051": {
+  "ok": true,
+  "hash": "6b1b7a6353765183",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Message_in_a_bottle",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "animals-001": {
   "ok": true,
   "hash": "c13f4d1d5dd4a930",
@@ -1935,6 +2007,18 @@
    }
   ]
  },
+ "everyday-030": {
+  "ok": true,
+  "hash": "93774e76db7e9382",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Friends_episodes",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "food-001": {
   "ok": true,
   "hash": "95a2c4878d75796a",
@@ -2857,6 +2941,30 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Beersheba",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-039": {
+  "ok": true,
+  "hash": "91cfc389e50d6b1d",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hebrew_alphabet",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-040": {
+  "ok": true,
+  "hash": "e5884c878645c8f9",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Torah",
     "status": 200,
     "missing": []
    }
@@ -4098,6 +4206,42 @@
    }
   ]
  },
+ "tech-032": {
+  "ok": true,
+  "hash": "a7be8dea5b0281d7",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/SCMaglev",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-033": {
+  "ok": true,
+  "hash": "5c252e119fdab9ea",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Concorde",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-034": {
+  "ok": true,
+  "hash": "67868704d35cfde6",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bugatti_Chiron",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "world-001": {
   "ok": true,
   "hash": "91c3eeab8d8132c1",
@@ -4693,6 +4837,18 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-051": {
+  "ok": true,
+  "hash": "1a0fba2b9c2d52f2",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Titanic",
     "status": 200,
     "missing": []
    }

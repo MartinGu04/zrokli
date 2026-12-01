@@ -842,5 +842,47 @@
     "explanation": "כ-223,600 תושבים ב-2024 – 'בירת הנגב'. גם העיר עם צפיפות נמוכה יחסית, כ-1,900 לקמ״ר. פי 17 פחות מבני ברק.",
     "id": "israel-038",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hebrew alphabet — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hebrew_alphabet",
+        "evidence": [
+          "the hebrew alphabet has 22 letters"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה אותיות יש באלפבית העברי (לא כולל אותיות סופיות)?",
+    "unit": "אותיות",
+    "answer": 22,
+    "explanation": "22 אותיות, בלי אותיות גדולות וקטנות. חמש מהן מקבלות צורה אחרת בסוף מילה (מנצפ״ך). ובכל זאת, ההקלדה בטלפון תמיד מצליחה לבלבל.",
+    "id": "israel-039",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Torah — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Torah",
+        "evidence": [
+          "the 304805 stylized letters that make up the hebrew torah text"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה אותיות יש בספר התורה?",
+    "unit": "אותיות",
+    "answer": 304805,
+    "explanation": "304,805 אותיות – וטעות של אות אחת פוסלת את כל הספר. סופר סת״ם צריך שנה בערך כדי לכתוב ספר תורה שלם. בלי Backspace.",
+    "id": "israel-040",
+    "origin": "editorial"
   }
 ]

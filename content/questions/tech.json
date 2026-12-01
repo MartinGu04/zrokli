@@ -663,5 +663,68 @@
     "explanation": "ב-321 שפות! כולל עברית, יידיש, לטינית ואפילו אספרנטו. וכל אחת נכתבת ונערכת בידי מתנדבים.",
     "id": "tech-031",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "SCMaglev — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/SCMaglev",
+        "evidence": [
+          "with a record speed of 603 km/h"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה מהירות השיא של רכבת המגלב היפנית SCMaglev, בקמ\"ש?",
+    "unit": "קמ\"ש",
+    "answer": 603,
+    "explanation": "603 קמ״ש – הרכבת המאוישת המהירה בעולם. הרכבת מרחפת מעל הפסים בעזרת מגנטים. רכבת ישראל, אם אתם קוראים – רק לידיעה.",
+    "id": "tech-032",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Concorde — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Concorde",
+        "evidence": [
+          "its regular service speed was limited to mach 2.02"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "באיזה מספר מאך (פי כמה ממהירות הקול) טסה הקונקורד בשירות רגיל?",
+    "unit": "מאך",
+    "answer": 2.02,
+    "explanation": "מאך 2.02 – יותר מפי שניים ממהירות הקול. הטיסה מלונדון לניו יורק לקחה כשלוש וחצי שעות, ולפי השעון המקומי נחתתם לפני שהמראתם.",
+    "id": "tech-033",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bugatti Chiron — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bugatti_Chiron",
+        "evidence": [
+          "the chiron's top speed is electronically limited to 420 km/h"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "למה מוגבלת אלקטרונית המהירות המרבית של בוגאטי שירון, בקמ\"ש?",
+    "unit": "קמ\"ש",
+    "answer": 420,
+    "explanation": "420 קמ״ש – מוגבלת אלקטרונית, כי הצמיגים לא בטוחים מעבר לזה. מ-0 ל-100 בכ-2.4 שניות. ובכביש 1 בשעת עומס – בערך 7 קמ״ש.",
+    "id": "tech-034",
+    "origin": "editorial"
   }
 ]
