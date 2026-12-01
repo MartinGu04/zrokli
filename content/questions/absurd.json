@@ -2391,5 +2391,76 @@
     "explanation": "כ-45 מיליון בננות – בערך 4.5 בננות לכל תושב ישראל. אמנות מודרנית: עכשיו גם בגרסה מזינה.",
     "id": "absurd-082",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Birthday problem — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Birthday_problem",
+        "evidence": [
+          "only 23 people are needed for that probability to exceed 50%"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה אנשים צריכים להיות בחדר כדי שהסיכוי ששניים מהם חוגגים יום הולדת באותו יום יעלה על 50%?",
+    "unit": "אנשים",
+    "answer": 23,
+    "explanation": "23 בלבד! רוב האנשים מנחשים 180 בערך. זה 'פרדוקס יום ההולדת' – והוא עובד, כי סופרים זוגות, לא אנשים.",
+    "id": "absurd-083",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Monty Hall problem — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Monty_Hall_problem",
+        "evidence": [
+          "the switching strategy has a 2/3 probability of winning the car"
+        ]
+      }
+    ],
+    "status": "reviewed",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "בחידת מונטי הול, מה הסיכוי (באחוזים) לזכות במכונית אם מחליפים דלת?",
+    "unit": "אחוזים",
+    "answer": 67,
+    "explanation": "כ-67% (שני שליש)! החלפת דלת מכפילה את הסיכוי. אלפי מתמטיקאים התווכחו על זה בזעם – וטעו. אינטואיציה, לפעמים, משקרת.",
+    "id": "absurd-084",
+    "origin": "editorial",
+    "manualCheck": "Source: switching has a 2/3 probability of winning = 66.7%."
+  },
+  {
+    "calculation": [
+      "‏8 מיליארד צפיות × 4.5 דקות = 36 מיליארד דקות",
+      "‏36 מיליארד ÷ 60 = 600 מיליון שעות"
+    ],
+    "assumptions": [
+      "אורך קליפ של כ-4.5 דקות (הנחה לצורך החישוב)"
+    ],
+    "sources": [
+      {
+        "title": "Despacito — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Despacito",
+        "evidence": [
+          "three, four, five, six, seven, and eight billion views"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שעות ייקח לצפות 8 מיליארד פעם בקליפ 'דספסיטו' (4 דקות וחצי), כצפייה אחת רצופה?",
+    "unit": "שעות",
+    "answer": 600000000,
+    "explanation": "כ-600 מיליון שעות – כ-68 אלף שנה של צפייה רצופה. אנחנו כאנושות השקענו בזה מאמץ ראוי לציון.",
+    "id": "absurd-085",
+    "origin": "editorial"
   }
 ]

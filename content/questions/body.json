@@ -1339,5 +1339,54 @@
     "explanation": "פי 4.6. כשהם הצטלמו יחד, הראש שלה הגיע בערך לברך שלו. האנושות היא טווח רחב.",
     "id": "body-057",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Dream — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dream",
+        "evidence": [
+          "humans generally spend more than two hours dreaming per night"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שעות בלילה מבלה אדם בחלומות, בערך (לפחות)?",
+    "unit": "שעות",
+    "answer": 2,
+    "explanation": "יותר משעתיים בכל לילה, בחלומות של 5–20 דקות כל אחד. רובם נשכחים תוך דקות מההתעוררות. כולל זה עם המבחן שלא למדתם אליו.",
+    "id": "body-058",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏2 שעות ללילה × 365 × 80 = 58,400 שעות",
+      "‏58,400 ÷ 8,766 שעות בשנה ≈ 6.7 שנים"
+    ],
+    "assumptions": [
+      "שעתיים של חלומות בכל לילה לאורך כל החיים"
+    ],
+    "sources": [
+      {
+        "title": "Dream — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dream",
+        "evidence": [
+          "humans generally spend more than two hours dreaming per night"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שנים מבלה אדם בחלומות במהלך 80 שנות חיים?",
+    "unit": "שנים",
+    "answer": 6.7,
+    "explanation": "כ-6.7 שנים בחלומות! כמעט שבע שנים של עלילות מוזרות, טיסות בלי מטוס ושיניים שנופלות.",
+    "id": "body-059",
+    "origin": "editorial"
   }
 ]

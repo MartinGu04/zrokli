@@ -2304,5 +2304,180 @@
     "explanation": "פחות משלושה ימים! כל המדינה, בתחנת רכבת אחת. והיפנים בכל זאת יגיעו בזמן לעבודה.",
     "id": "israel-095",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "מחאת הקוטג' — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%97%D7%90%D7%AA_%D7%94%D7%A7%D7%95%D7%98%D7%92'",
+        "evidence": [
+          "העלאת מחירי הקוטג' על ידי חברת תנובה ל-8 ש\"ח"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2011,
+    "question": "לכמה שקלים העלתה תנובה את מחיר הקוטג', מה שהצית את 'מחאת הקוטג'' ב-2011?",
+    "unit": "ש\"ח",
+    "answer": 8,
+    "explanation": "כ-8 ש״ח לגביע. פוסט בפייסבוק הפך לחרם ארצי, ומשם למחאת יוקר המחיה הגדולה בתולדות המדינה. הכול התחיל בגביע לבן אחד.",
+    "id": "israel-096",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "מחאת הקוטג' — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%97%D7%90%D7%AA_%D7%94%D7%A7%D7%95%D7%98%D7%92'",
+        "evidence": [
+          "שעמד על 4.82 ש\"ח"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה היה מחיר הקוטג' בפיקוח ממשלתי, לפני שהפיקוח הוסר?",
+    "unit": "ש\"ח",
+    "answer": 4.82,
+    "explanation": "4.82 ש״ח. הפיקוח הוסר כדי 'לעודד תחרות' – והמחיר עלה בתוך כמה שנים בכ-65%. כלכלה, הקורס המעשי.",
+    "id": "israel-097",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏8 ÷ 4.82 ≈ 1.66",
+      "‏(1.66 − 1) × 100 ≈ 66"
+    ],
+    "assumptions": [
+      "המחיר בפיקוח מול המחיר לפני המחאה"
+    ],
+    "sources": [
+      {
+        "title": "מחאת הקוטג' — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%97%D7%90%D7%AA_%D7%94%D7%A7%D7%95%D7%98%D7%92'",
+        "evidence": [
+          "שעמד על 4.82 ש\"ח",
+          "העלאת מחירי הקוטג' על ידי חברת תנובה ל-8 ש\"ח"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2011,
+    "question": "בכמה אחוזים עלה מחיר הקוטג' מהמחיר בפיקוח ועד המחיר שהצית את המחאה?",
+    "unit": "אחוזים",
+    "answer": 66,
+    "explanation": "כ-66%. בשביל גבינה לבנה בגביע, זה הספיק להוציא עשרות אלפים לרחובות. אל תתעסקו עם הקוטג'.",
+    "id": "israel-098",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "חתולי רחוב — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%97%D7%AA%D7%95%D7%9C%D7%99_%D7%A8%D7%97%D7%95%D7%91",
+        "evidence": [
+          "מספרם של חתולי הרחוב בישראל מוערך בלמעלה ממיליון"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2021,
+    "question": "כמה חתולי רחוב חיים בישראל, לפי ההערכה (2021)?",
+    "unit": "חתולים",
+    "answer": 1000000,
+    "explanation": "יותר ממיליון – כחתול לכל עשרה תושבים. ורובם, כך נראה, מתאספים בדיוק ליד פחי האשפה של השכונה שלכם.",
+    "id": "israel-099",
+    "origin": "editorial",
+    "manualCheck": "Source (he): \"מוערך בלמעלה ממיליון\" = more than 1,000,000 street cats."
+  },
+  {
+    "sources": [
+      {
+        "title": "נמל חיפה — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%A0%D7%9E%D7%9C_%D7%97%D7%99%D7%A4%D7%94",
+        "evidence": [
+          "נפח מכולות שנתי 1.07 מיליון (2022)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2022,
+    "question": "כמה מכולות עברו בנמל חיפה ב-2022?",
+    "unit": "מכולות",
+    "answer": 1070000,
+    "explanation": "כ-1.07 מיליון מכולות בשנה. אם תעמידו אותן בשורה, תקבלו קיר פלדה מחיפה כמעט עד אילת – בערך.",
+    "id": "israel-100",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "נמל חיפה — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%A0%D7%9E%D7%9C_%D7%97%D7%99%D7%A4%D7%94",
+        "evidence": [
+          "תפוסת מטען שנתית 14.24 מיליון טון (2022)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2022,
+    "question": "כמה טונות מטען עברו בנמל חיפה ב-2022?",
+    "unit": "טונות",
+    "answer": 14240000,
+    "explanation": "כ-14.2 מיליון טונות מטען. חלק נכבד ממה שיש בבית שלכם – מהטלוויזיה ועד המכונית – כנראה עבר מתישהו דרך מנוף בנמל.",
+    "id": "israel-101",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "כ-10 מיליון תושבים ÷ כמיליון חתולים ≈ 10"
+    ],
+    "assumptions": [
+      "הערכה של מיליון חתולי רחוב ו-10 מיליון תושבים"
+    ],
+    "sources": [
+      {
+        "title": "חתולי רחוב — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%97%D7%AA%D7%95%D7%9C%D7%99_%D7%A8%D7%97%D7%95%D7%91",
+        "evidence": [
+          "מספרם של חתולי הרחוב בישראל מוערך בלמעלה ממיליון"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2021,
+    "question": "כמה תושבים יש בישראל על כל חתול רחוב, בערך?",
+    "unit": "תושבים",
+    "answer": 10,
+    "explanation": "כ-10 תושבים לכל חתול. אז אם אתם מרגישים שחתול מסתכל עליכם בכל פינה – זה סטטיסטית נכון.",
+    "id": "israel-102",
+    "origin": "editorial"
   }
 ]

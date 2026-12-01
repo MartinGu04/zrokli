@@ -1086,5 +1086,74 @@
     "explanation": "כ-45%! בדקו את הרוכסן במכנסיים שלכם – יש סיכוי גבוה שכתוב עליו YKK. חברה אחת, מחזיקה חצי עולם סגור.",
     "id": "everyday-048",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Benford's law — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Benford's_law",
+        "evidence": [
+          "the number 1 appears as the leading significant digit about 30% of the time"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "באיזה אחוז מהמקרים, בערך, הספרה הראשונה של מספרים 'טבעיים' (כמו אוכלוסיות או חשבוניות) היא 1?",
+    "unit": "אחוזים",
+    "answer": 30,
+    "explanation": "כ-30%, ולא 11% כמו שהיינו מצפים! 'חוק בנפורד' – ורואי חשבון משתמשים בו כדי לתפוס דוחות מזויפים.",
+    "id": "everyday-049",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Dunbar's number — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dunbar's_number",
+        "evidence": [
+          "humans can comfortably maintain 150 stable relationships"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "עם כמה אנשים, לפי 'מספר דנבר', אדם יכול לשמור על קשרים חברתיים יציבים?",
+    "unit": "אנשים",
+    "answer": 150,
+    "explanation": "כ-150. אז אם יש לכם 2,000 חברים בפייסבוק – רובם, סטטיסטית, לא יבואו לעזור לכם לעבור דירה.",
+    "id": "everyday-050",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏150 ÷ 12 חודשים = 12.5"
+    ],
+    "assumptions": [
+      "ימי הולדת מתפלגים באופן אחיד לאורך השנה"
+    ],
+    "sources": [
+      {
+        "title": "Dunbar's number — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dunbar's_number",
+        "evidence": [
+          "humans can comfortably maintain 150 stable relationships"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "בקבוצה של 150 חברים (מספר דנבר), כמה ימי הולדת בממוצע תחגגו בכל חודש?",
+    "unit": "ימי הולדת",
+    "answer": 12.5,
+    "explanation": "כ-12.5 בחודש – כמעט אחד כל יומיים וחצי. אם תחגגו את כולם, כנראה לא תצטרכו לקנות עוגה לעצמכם אף פעם.",
+    "id": "everyday-051",
+    "origin": "editorial"
   }
 ]

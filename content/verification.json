@@ -1808,6 +1808,69 @@
    "notes": []
   }
  },
+ "absurd-083": {
+  "ok": true,
+  "hash": "a454af114178781c",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Birthday_problem",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "absurd-084": {
+  "ok": false,
+  "hash": "b53b3636a270914d",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Monty_Hall_problem",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "manual",
+   "unit": "fail",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": [
+    "value verified manually: Source: switching has a 2/3 probability of winning = 66.7%.",
+    "unit \"אחוזים\" not found near the evidence"
+   ]
+  }
+ },
+ "absurd-085": {
+  "ok": true,
+  "hash": "d02b9f9fefed4579",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Despacito",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "animals-001": {
   "ok": true,
   "hash": "852d8b2c921996ba",
@@ -4632,6 +4695,46 @@
    "notes": []
   }
  },
+ "body-058": {
+  "ok": true,
+  "hash": "7647e764bc731a94",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Dream",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "body-059": {
+  "ok": true,
+  "hash": "e53c20e129ed8c24",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Dream",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "everyday-001": {
   "ok": true,
   "hash": "748f6c2591e47681",
@@ -5602,6 +5705,66 @@
    "value": "ok",
    "unit": "ok",
    "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "everyday-049": {
+  "ok": true,
+  "hash": "70777cd11e228e46",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Benford's_law",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "everyday-050": {
+  "ok": true,
+  "hash": "6a1a72aa6fdca6d4",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Dunbar's_number",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "everyday-051": {
+  "ok": true,
+  "hash": "1e63e27b462b8fe2",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Dunbar's_number",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
    "year": "n/a",
    "evidence": "ok",
    "notes": []
@@ -8994,6 +9157,153 @@
    "notes": []
   }
  },
+ "israel-096": {
+  "ok": true,
+  "hash": "acc3d5b10fa8ae7e",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%97%D7%90%D7%AA_%D7%94%D7%A7%D7%95%D7%98%D7%92'",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-097": {
+  "ok": true,
+  "hash": "8ee9e1b5f580b7a4",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%97%D7%90%D7%AA_%D7%94%D7%A7%D7%95%D7%98%D7%92'",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-098": {
+  "ok": true,
+  "hash": "0d6c1f5863f3980a",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%97%D7%90%D7%AA_%D7%94%D7%A7%D7%95%D7%98%D7%92'",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-099": {
+  "ok": true,
+  "hash": "964dcbc5b76a7f55",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%97%D7%AA%D7%95%D7%9C%D7%99_%D7%A8%D7%97%D7%95%D7%91",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "manual",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": [
+    "value verified manually: Source (he): \"מוערך בלמעלה ממיליון\" = more than 1,000,000 street cats."
+   ]
+  }
+ },
+ "israel-100": {
+  "ok": true,
+  "hash": "370eb4aecbcbe2d3",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%A0%D7%9E%D7%9C_%D7%97%D7%99%D7%A4%D7%94",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-101": {
+  "ok": true,
+  "hash": "e95f3348acbb39ac",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%A0%D7%9E%D7%9C_%D7%97%D7%99%D7%A4%D7%94",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-102": {
+  "ok": true,
+  "hash": "5170b6cfd6a16ff5",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%97%D7%AA%D7%95%D7%9C%D7%99_%D7%A8%D7%97%D7%95%D7%91",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "money-001": {
   "ok": true,
   "hash": "c19d64a3e1b4c177",
@@ -12354,6 +12664,86 @@
    "unit": "n/a",
    "calc": "ok",
    "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "tech-058": {
+  "ok": true,
+  "hash": "84f463ab07a5af1f",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Never_Gonna_Give_You_Up",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "tech-059": {
+  "ok": true,
+  "hash": "4c06b7e7a55e7415",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Despacito",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "tech-060": {
+  "ok": true,
+  "hash": "3fdfb24ffc0a5b73",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Doge_(meme)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "tech-061": {
+  "ok": true,
+  "hash": "770e3cab121ffd67",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Year_2000_problem",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "ok",
    "evidence": "ok",
    "notes": []
   }

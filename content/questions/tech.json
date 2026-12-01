@@ -1316,5 +1316,92 @@
     "explanation": "כ-7 שנים של כל האנושות, בלי שינה ובלי טעויות. והמחשב? כבר סיים, ומחכה לשאלה הבאה.",
     "id": "tech-057",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Never Gonna Give You Up — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Never_Gonna_Give_You_Up",
+        "evidence": [
+          "the video has received over 1.7 billion views"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2009,
+    "question": "כמה צפיות יש לקליפ 'Never Gonna Give You Up' של ריק אסטלי ביוטיוב?",
+    "unit": "צפיות",
+    "answer": 1700000000,
+    "explanation": "יותר מ-1.7 מיליארד צפיות – ורובן, כנראה, של אנשים שלחצו על קישור שהבטיח משהו אחר לגמרי. Rickroll'd.",
+    "id": "tech-058",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Despacito — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Despacito",
+        "evidence": [
+          "three, four, five, six, seven, and eight billion views"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "לאיזה מספר צפיות הגיע 'דספסיטו' כשקבע את אבן הדרך האחרונה שמוזכרת בערך שלו?",
+    "unit": "צפיות",
+    "answer": 8000000000,
+    "explanation": "8 מיליארד צפיות – יותר מצפייה לכל אדם על כדור הארץ. ואם השיר עכשיו תקוע לכם בראש: סליחה.",
+    "id": "tech-059",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Doge (meme) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Doge_(meme)",
+        "evidence": [
+          "depicting the meme for us$4 million"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2021,
+    "question": "בכמה דולר נמכר ה-NFT של המם 'דוג'' (כלב השיבה אינו) ב-2021?",
+    "unit": "דולר",
+    "answer": 4000000,
+    "explanation": "4 מיליון דולר על תמונה של כלב מבולבל. so money. very nft. wow.",
+    "id": "tech-060",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Year 2000 problem — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Year_2000_problem",
+        "evidence": [
+          "anything between $400 billion and $600 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה דולר (לכל היותר, לפי ההערכה) היה עולה לתקן את 'באג 2000'?",
+    "unit": "דולר",
+    "answer": 600000000000,
+    "explanation": "עד 600 מיליארד דולר, לפי ההערכה המצוטטת. בסוף, ב-1 בינואר 2000, כמעט שום דבר לא קרה – בעיקר בזכות העבודה הזו.",
+    "id": "tech-061",
+    "origin": "editorial",
+    "year": 2000
   }
 ]
