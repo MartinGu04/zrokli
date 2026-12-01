@@ -1183,5 +1183,68 @@
     "explanation": "כ-1.4 מילישניות – אלפית וחצי השנייה. הרכבת מנהריה לאילת לוקחת קצת יותר. (טוב, אין רכבת לאילת.)",
     "id": "space-053",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Speed of light — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+        "evidence": [
+          "exactly 299792"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה מהירות האור, בקילומטרים לשנייה?",
+    "unit": "ק\"מ לשנייה",
+    "answer": 299792,
+    "explanation": "כ-299,792 ק״מ בשנייה – בשנייה אחת אור מקיף את כדור הארץ כ-7.5 פעמים. ובכל זאת, אין מה למהר: הוא כבר הגיע.",
+    "id": "space-054",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Olympus Mons — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympus_Mons",
+        "evidence": [
+          "{{cvt|21.9|km|abbr=on}}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה גובהו של הר האולימפוס במאדים, ההר הגבוה במערכת השמש, בקילומטרים?",
+    "unit": "ק\"מ",
+    "answer": 21.9,
+    "explanation": "כ-21.9 ק״מ לפי אחת המדידות – פי 2.5 מהאוורסט. הבסיס שלו בשטח של מדינה אירופית בינונית, כך שאם תעמדו עליו, לא תשימו לב שאתם על הר בכלל.",
+    "id": "space-055",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mars — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mars",
+        "evidence": [
+          "{{ra|24|39|36}}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שעות נמשך יום (סולארי) אחד על מאדים?",
+    "unit": "שעות",
+    "answer": 24.66,
+    "explanation": "24 שעות ו-39 דקות – כמעט כמו אצלנו! לכן צוותי הרובוטים של נאס״א עבדו לפי 'זמן מאדים' ופשוט הגיעו לעבודה 40 דקות מאוחר יותר כל יום.",
+    "id": "space-056",
+    "origin": "editorial"
   }
 ]

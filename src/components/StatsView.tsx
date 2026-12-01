@@ -91,12 +91,12 @@ export function StatsView() {
           {ACHIEVEMENTS.map((a) => {
             const at = store.achievements[a.id];
             return (
-              <li key={a.id} className={`flex items-center gap-3 rounded-2xl px-3 py-2.5 ${at ? "bg-lime-soft" : "bg-card-2 opacity-60"}`}>
-                <span className={`text-2xl ${at ? "" : "grayscale"}`} aria-hidden>
+              <li key={a.id} className={`flex items-center gap-3 rounded-2xl px-3 py-2.5 ${at ? "bg-lime-soft" : "bg-card-2"}`}>
+                <span className={`text-2xl ${at ? "" : "opacity-40 grayscale"}`} aria-hidden>
                   {a.emoji}
                 </span>
                 <span>
-                  <span className="block font-bold text-ink">{a.name}</span>
+                  <span className={`block font-bold ${at ? "text-ink" : "text-ink-2"}`}>{a.name}</span>
                   <span className="block text-xs text-ink-2">{a.description}</span>
                 </span>
                 <span className="sr-only">{at ? "הושג" : "עדיין לא הושג"}</span>

@@ -730,5 +730,117 @@
     "explanation": "כ-380 אלף פעימות – וזה בלי לספור את הפרק שבו רוס ורייצ'ל נפרדים, שבו הדופק עולה.",
     "id": "everyday-033",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Scrabble — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Scrabble",
+        "evidence": [
+          "an english-language set contains 100 tiles"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה אריחים יש בערכת סקראבל באנגלית?",
+    "unit": "אריחים",
+    "answer": 100,
+    "explanation": "100 אריחים, מתוכם שני אריחים ריקים (ג'וקרים). ותמיד, איכשהו, אתם מקבלים שבע תנועות.",
+    "id": "everyday-034",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Speedcubing — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Speedcubing",
+        "evidence": [
+          "the 3×3×3 rubik's cube is 2.51 seconds"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה שיא העולם לפתרון קובייה הונגרית רגילה, בשניות?",
+    "unit": "שניות",
+    "answer": 2.51,
+    "explanation": "2.51 שניות! פחות זמן ממה שלוקח לכם למצוא את המשבצת הלבנה הראשונה. השיא שייך לשואני גנג מסין.",
+    "id": "everyday-035",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Paper plane — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paper_plane",
+        "evidence": [
+          "the longest flight time is 27.9 seconds"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה שיא זמן הריחוף של מטוס נייר, בשניות?",
+    "unit": "שניות",
+    "answer": 27.9,
+    "explanation": "27.9 שניות באוויר – מטוס נייר! רוב המטוסים בכיתה נוחתים אחרי שתי שניות, בדרך כלל על המורה.",
+    "id": "everyday-036",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Lego minifigure — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lego_minifigure",
+        "evidence": [
+          "with over 4 billion produced worldwide as of 2020"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2020,
+    "question": "כמה דמויות לגו זעירות (מיניפיגרים) יוצרו עד 2020?",
+    "unit": "דמויות",
+    "answer": 4000000000,
+    "explanation": "יותר מ-4 מיליארד – לפי זה, דמויות הלגו הן אחת 'האוכלוסיות' הגדולות בעולם. כולן מחייכות, רובן בלי אף.",
+    "id": "everyday-037",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏5 טריליון ÷ 31.56 מיליון שניות ≈ 158,000"
+    ],
+    "assumptions": [
+      "ההערכה העליונה של 5 טריליון שקיות בשנה"
+    ],
+    "sources": [
+      {
+        "title": "Plastic bag — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Plastic_bag",
+        "evidence": [
+          "about 1 to 5 trillion plastic bags are used and discarded"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שקיות ניילון נזרקות בעולם בכל שנייה, לפי ההערכה העליונה?",
+    "unit": "שקיות",
+    "answer": 158000,
+    "explanation": "כ-158 אלף שקיות בכל שנייה (לפי ההערכה של 5 טריליון בשנה). כל שנייה – הר קטן של ניילון. שקית בד, מישהו?",
+    "id": "everyday-038",
+    "origin": "editorial"
   }
 ]

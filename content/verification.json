@@ -786,6 +786,18 @@
    }
   ]
  },
+ "absurd-057": {
+  "ok": true,
+  "hash": "f1d41703f351ad31",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mathematics_of_Sudoku",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "animals-001": {
   "ok": true,
   "hash": "c13f4d1d5dd4a930",
@@ -2027,6 +2039,18 @@
    }
   ]
  },
+ "body-046": {
+  "ok": true,
+  "hash": "738b3cd8526b30bb",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Foot",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "everyday-001": {
   "ok": true,
   "hash": "305d2f53a429cbf0",
@@ -2423,6 +2447,66 @@
    },
    {
     "url": "https://en.wikipedia.org/wiki/Heart",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "everyday-034": {
+  "ok": true,
+  "hash": "aaaaa4cb1982cc2b",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Scrabble",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "everyday-035": {
+  "ok": true,
+  "hash": "ec85a3b01cab8fe3",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Speedcubing",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "everyday-036": {
+  "ok": true,
+  "hash": "fbccc2cb1f6f2d76",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Paper_plane",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "everyday-037": {
+  "ok": true,
+  "hash": "0d9aff51869664be",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Lego_minifigure",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "everyday-038": {
+  "ok": true,
+  "hash": "65bc53a64b2172ba",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Plastic_bag",
     "status": 200,
     "missing": []
    }
@@ -2920,6 +3004,102 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Garlic",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-042": {
+  "ok": true,
+  "hash": "87812e9e34c5a45a",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Red_Bull",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-043": {
+  "ok": true,
+  "hash": "0170a386f0ca01b3",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Red_Bull",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-044": {
+  "ok": true,
+  "hash": "1bb3cc48a0f0fc66",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/McDonald's",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-045": {
+  "ok": true,
+  "hash": "4811c698d2e5adda",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Coffee",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-046": {
+  "ok": true,
+  "hash": "4fcfa2e220fe8adf",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Avocado",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-047": {
+  "ok": true,
+  "hash": "bcd41920cfd283e6",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Chickpea",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-048": {
+  "ok": true,
+  "hash": "692f091b578abb83",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Garlic",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-049": {
+  "ok": true,
+  "hash": "f242c8bdc115f2a3",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Apple",
     "status": 200,
     "missing": []
    }
@@ -3610,6 +3790,129 @@
    }
   ]
  },
+ "israel-056": {
+  "ok": true,
+  "hash": "9372d42ec14bf826",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-057": {
+  "ok": true,
+  "hash": "bef1611ae51feb89",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Jewish_National_Fund",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-058": {
+  "ok": true,
+  "hash": "eee498e6e6f62f97",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hula_Valley",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-059": {
+  "ok": true,
+  "hash": "d734edb765d23274",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Ben_Gurion_Airport",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-060": {
+  "ok": true,
+  "hash": "dc13d81805694a31",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tel_Aviv_University",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-061": {
+  "ok": true,
+  "hash": "9cf396a0f94dbd07",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Western_Wall",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-062": {
+  "ok": true,
+  "hash": "4a78127cf9a0cacb",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Walls_of_Jerusalem",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-063": {
+  "ok": true,
+  "hash": "c93a47f220137a06",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Dead_Sea",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-064": {
+  "ok": true,
+  "hash": "453ee53f4d32ce7c",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Eilat",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "money-001": {
   "ok": true,
   "hash": "5afcf374b7735a4f",
@@ -3994,6 +4297,59 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-033": {
+  "ok": true,
+  "hash": "223fd1c3119763af",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Euro",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-034": {
+  "ok": true,
+  "hash": "5807486aeafa8e2a",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Visa_Inc.",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-035": {
+  "ok": true,
+  "hash": "f005815e5758787e",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Visa_Inc.",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-036": {
+  "ok": true,
+  "hash": "96e248c32199337e",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bitcoin",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
     "status": 200,
     "missing": []
    }
@@ -4655,6 +5011,42 @@
    }
   ]
  },
+ "space-054": {
+  "ok": true,
+  "hash": "1ce63be94f31c989",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-055": {
+  "ok": true,
+  "hash": "59adf04fbb75e350",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Olympus_Mons",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-056": {
+  "ok": true,
+  "hash": "11c93dc04a132011",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mars",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "tech-001": {
   "ok": true,
   "hash": "df9190ce3a627321",
@@ -5058,6 +5450,102 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Bugatti_Chiron",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-035": {
+  "ok": true,
+  "hash": "16a58ee8a9cd2352",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Telegram_(software)",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-036": {
+  "ok": true,
+  "hash": "bff328fbcb4e5411",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Zoom_(software)",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-037": {
+  "ok": true,
+  "hash": "6434991d3eb68fbc",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/ChatGPT",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-038": {
+  "ok": true,
+  "hash": "4e6e3323923a6879",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Starlink",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-039": {
+  "ok": true,
+  "hash": "6822fef585d29a44",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Global_Positioning_System",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-040": {
+  "ok": true,
+  "hash": "e75649541b0ff1ed",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mobile_phone",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-041": {
+  "ok": true,
+  "hash": "2a60f323222d9230",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tamagotchi",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-042": {
+  "ok": true,
+  "hash": "fac815f7ac08d8f9",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Angry_Birds",
     "status": 200,
     "missing": []
    }
@@ -5805,6 +6293,18 @@
    },
    {
     "url": "https://en.wikipedia.org/wiki/Israel",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-062": {
+  "ok": true,
+  "hash": "3f3ab8dffcb27bb2",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pacific_Ocean",
     "status": 200,
     "missing": []
    }

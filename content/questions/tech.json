@@ -726,5 +726,180 @@
     "explanation": "420 קמ״ש – מוגבלת אלקטרונית, כי הצמיגים לא בטוחים מעבר לזה. מ-0 ל-100 בכ-2.4 שניות. ובכביש 1 בשעת עומס – בערך 7 קמ״ש.",
     "id": "tech-034",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Telegram (software) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Telegram_(software)",
+        "evidence": [
+          "telegram has more than 1 billion monthly active users"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2025,
+    "question": "כמה משתמשים פעילים בחודש יש לטלגרם?",
+    "unit": "משתמשים",
+    "answer": 1000000000,
+    "explanation": "יותר ממיליארד משתמשים פעילים בחודש, נכון למרץ 2025. ורבים מהם בעשרות ערוצים שהם לא זוכרים שהצטרפו אליהם.",
+    "id": "tech-035",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Zoom (software) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Zoom_(software)",
+        "evidence": [
+          "zoom had more than 300 million daily meeting participants"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2020,
+    "question": "כמה משתתפי פגישות ביום היו לזום באפריל 2020, בשיא הסגרים?",
+    "unit": "משתתפים",
+    "answer": 300000000,
+    "explanation": "יותר מ-300 מיליון משתתפים בפגישות ביום. 'אתה על מיוט' הפך למשפט הנאמר ביותר בעולם. (טוב, לא באמת נמדד.)",
+    "id": "tech-036",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "ChatGPT — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/ChatGPT",
+        "evidence": [
+          "900 million weekly active users in february 2026"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2026,
+    "question": "כמה משתמשים פעילים בשבוע היו ל-ChatGPT בפברואר 2026?",
+    "unit": "משתמשים",
+    "answer": 900000000,
+    "explanation": "כ-900 מיליון בשבוע. וחלק מכובד מהם, ככל הנראה, ביקשו ממנו לנחש תשובות לשאלות כמו אלה. אנחנו לא שופטים.",
+    "id": "tech-037",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Starlink — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Starlink",
+        "evidence": [
+          "approximately 11150 satellites in orbit"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2026,
+    "question": "כמה לוויינים של סטארלינק היו במסלול ב-2026?",
+    "unit": "לוויינים",
+    "answer": 11150,
+    "explanation": "כ-11,150 לוויינים – רשת הלוויינים הגדולה בהיסטוריה. בלילה חשוך אפשר לראות 'רכבת' שלהם חוצה את השמיים.",
+    "id": "tech-038",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Global Positioning System — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Global_Positioning_System",
+        "evidence": [
+          "\"satellites_current\":{\"wt\":\"31"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה לווייני GPS פעילים מקיפים את כדור הארץ?",
+    "unit": "לוויינים",
+    "answer": 31,
+    "explanation": "31 לוויינים פעילים (המערכת צריכה לפחות 24). כדי לדעת איפה אתם, הטלפון צריך לשמוע לפחות ארבעה מהם בו בזמן.",
+    "id": "tech-039",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mobile phone — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mobile_phone",
+        "evidence": [
+          "in 2014, there were more than seven billion mobile phone subscribers worldwide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2014,
+    "question": "כמה מנויי טלפונים ניידים היו בעולם ב-2014?",
+    "unit": "מנויים",
+    "answer": 7000000000,
+    "explanation": "יותר משבעה מיליארד – כמעט כמו מספר בני האדם בעולם אז. כי לחלק מאיתנו יש שני מכשירים. ולחלק – אף אחד.",
+    "id": "tech-040",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tamagotchi — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tamagotchi",
+        "evidence": [
+          "over 98 million units have been sold worldwide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2025,
+    "question": "כמה טמגוצ'י נמכרו בעולם?",
+    "unit": "יחידות",
+    "answer": 98000000,
+    "explanation": "יותר מ-98 מיליון. דור שלם למד לראשונה מה זו אחריות – ואז שכח להאכיל אותו במהלך שיעור מתמטיקה.",
+    "id": "tech-041",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Angry Birds — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Angry_Birds",
+        "evidence": [
+          "the angry birds series had reached 4 billion downloads"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2014,
+    "question": "כמה הורדות הגיעו למשחקי סדרת 'אנגרי בירדס' עד ינואר 2014?",
+    "unit": "הורדות",
+    "answer": 4000000000,
+    "explanation": "4 מיליארד הורדות! בערך הורדה לכל שני בני אדם בעולם. והחזירים עדיין לא למדו לבנות מבנים יציבים יותר.",
+    "id": "tech-042",
+    "origin": "editorial"
   }
 ]

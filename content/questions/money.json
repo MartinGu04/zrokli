@@ -721,5 +721,108 @@
     "explanation": "כ-548 שנה. הסרט עצמו נמשך שלוש שעות ו-15 דקות – אז לפחות קיבלתם תמורה לכסף.",
     "id": "money-032",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Euro — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Euro",
+        "evidence": [
+          "the euro is used by 358 million people in the eurozone"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה אנשים משתמשים באירו בגוש האירו?",
+    "unit": "אנשים",
+    "answer": 358000000,
+    "explanation": "כ-358 מיליון אנשים. וכל מי שטס לאירופה מגלה מחדש שהמטבעות של 1 ו-2 סנט הם הדבר הכי לא שימושי בארנק.",
+    "id": "money-033",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Visa Inc. — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Visa_Inc.",
+        "evidence": [
+          "processed 257.5 billion transactions worth us$14.2 trillion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה עסקאות עיבדה רשת ויזה בשנה (לפי הדוח המופיע בערך)?",
+    "unit": "עסקאות",
+    "answer": 257500000000,
+    "explanation": "כ-257.5 מיליארד עסקאות בשווי של 14.2 טריליון דולר. בערך 8,000 החלקות כרטיס בכל שנייה. כולל הקפה שאמרתם שזה 'רק הפעם'.",
+    "id": "money-034",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏257.5 מיליארד עסקאות בשנה ÷ 31.56 מיליון שניות ≈ 8,160"
+    ],
+    "assumptions": [
+      "קצב אחיד לאורך כל השנה"
+    ],
+    "sources": [
+      {
+        "title": "Visa Inc. — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Visa_Inc.",
+        "evidence": [
+          "processed 257.5 billion transactions"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה עסקאות ויזה מתבצעות בעולם בכל שנייה, בממוצע?",
+    "unit": "עסקאות",
+    "answer": 8200,
+    "explanation": "כ-8,200 עסקאות בשנייה. ובכל אחת מהן מישהו לוחץ על 'אישור' ומקווה שזה עבר.",
+    "id": "money-035",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏21 מיליון ÷ 10 מיליון ≈ 2.1"
+    ],
+    "assumptions": [
+      "כמות הביטקוינים המרבית שתונפק, מחולקת שווה"
+    ],
+    "sources": [
+      {
+        "title": "Bitcoin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bitcoin",
+        "evidence": [
+          "until ₿21 million have been issued in total"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה ביטקוינים יש בעולם, לכל היותר, על כל תושב בישראל?",
+    "unit": "ביטקוינים",
+    "answer": 2.1,
+    "explanation": "כ-2.1 ביטקוינים לכל ישראלי – אם כל הביטקוינים שיונפקו אי פעם היו מחולקים בארץ. מצד שני, מיליונים מהם כבר אבדו בארנקים נשכחים.",
+    "id": "money-036",
+    "origin": "editorial"
   }
 ]

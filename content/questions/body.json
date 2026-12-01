@@ -1004,5 +1004,26 @@
     "explanation": "כ-5.3 מיליון ליטר – בערך שתי בריכות אולימפיות. וכל זה בשני איברים בגודל אגרוף, בלי שביקשתם מהם משהו.",
     "id": "body-045",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Foot — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Foot",
+        "evidence": [
+          "containing 26 bones , 33 joints"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מכמה עצמות בנויה כף הרגל האנושית?",
+    "unit": "עצמות",
+    "answer": 26,
+    "explanation": "26 עצמות, 33 מפרקים ויותר ממאה שרירים, גידים ורצועות. כל זה – כדי שתוכלו לדרוך על לגו באמצע הלילה.",
+    "id": "body-046",
+    "origin": "editorial"
   }
 ]

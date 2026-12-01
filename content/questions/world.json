@@ -1328,5 +1328,26 @@
     "explanation": "פי 417 בערך. ובכל זאת, מדבר יהודה לבדו מספיק כדי לאבד את הדרך בלי ווייז.",
     "id": "world-061",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Pacific Ocean — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+        "evidence": [
+          "average depth 4280 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה העומק הממוצע של האוקיינוס השקט, במטרים?",
+    "unit": "מטרים",
+    "answer": 4280,
+    "explanation": "כ-4,280 מטר בממוצע – יותר מגובה הר מירון פי שלוש וחצי. ובחלק הארי של העומק הזה עדיין לא הגיע אף אדם.",
+    "id": "world-062",
+    "origin": "editorial"
   }
 ]

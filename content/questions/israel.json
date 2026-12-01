@@ -1248,5 +1248,244 @@
     "explanation": "כ-126 מגרשים. בשטח הזה מצטופפים ארבעה רובעים, אלפי שנות היסטוריה ושלוש דתות. ואין מקום לאף מגרש אחד.",
     "id": "israel-055",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "נפח הכנרת: כ-4 קמ״ק = 4 טריליון ליטר",
+      "‏4 טריליון ÷ 10 מיליון תושבים = 400,000 ליטר"
+    ],
+    "assumptions": [
+      "נפח ממוצע של 4 קמ״ק ואוכלוסייה של 10 מיליון"
+    ],
+    "sources": [
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "water volume 4 km 3"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2024,
+    "question": "כמה ליטרים של מים יש בכנרת על כל תושב ישראל?",
+    "unit": "ליטר",
+    "answer": 400000,
+    "explanation": "כ-400 אלף ליטר לכל אחד – בערך 2,700 אמבטיות. מה שאומר שכל ישראלי יכול להתרחץ באמבטיה מלאה כל יום במשך 7 שנים. אבל אל תנסו.",
+    "id": "israel-056",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏240 מיליון עצים ÷ 10 מיליון תושבים = 24"
+    ],
+    "assumptions": [
+      "כל העצים שנטעו מאז ומעולם, גם אלה שכבר לא קיימים"
+    ],
+    "sources": [
+      {
+        "title": "Jewish National Fund — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jewish_National_Fund",
+        "evidence": [
+          "planting over 240 million trees in israel"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "estimate",
+    "year": 2024,
+    "question": "כמה עצים נטעה קק\"ל על כל תושב בישראל?",
+    "unit": "עצים",
+    "answer": 24,
+    "explanation": "כ-24 עצים לכל תושב. אז אם שאלתם את עצמכם איפה העץ שנטעתם בט״ו בשבט בכיתה ב' – יש לו עוד 23 חברים.",
+    "id": "israel-057",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏500 מיליון ציפורים ÷ 10 מיליון תושבים = 50"
+    ],
+    "assumptions": [
+      "הערכה של חצי מיליארד ציפורים בשנה"
+    ],
+    "sources": [
+      {
+        "title": "Hula Valley — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hula_Valley",
+        "evidence": [
+          "an estimated 500 million migrating birds"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה ציפורים נודדות עוברות בעמק החולה בשנה על כל תושב ישראל?",
+    "unit": "ציפורים",
+    "answer": 50,
+    "explanation": "כ-50 ציפורים לכל ישראלי בשנה. אם כל אחד היה מאמץ את ה'מנה' שלו, היה לכם להקה קטנה בחצר.",
+    "id": "israel-058",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏19.16 מיליון נוסעים ÷ 365 ≈ 52,500"
+    ],
+    "assumptions": [
+      "תנועה אחידה לאורך השנה (בפועל בקיץ ובחגים הרבה יותר)"
+    ],
+    "sources": [
+      {
+        "title": "Ben Gurion Airport — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ben_Gurion_Airport",
+        "evidence": [
+          "\"stat1_data\":{\"wt\":\"19160160"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "estimate",
+    "year": 2025,
+    "question": "כמה נוסעים עוברים בממוצע בנתב\"ג ביום?",
+    "unit": "נוסעים",
+    "answer": 52500,
+    "explanation": "כ-52,500 נוסעים ביום – עיר בינונית שלמה, כל יום, עם מזוודות. ובתור לבידוק – כולם ביחד.",
+    "id": "israel-059",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tel Aviv University — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tel_Aviv_University",
+        "evidence": [
+          "undergraduates 15285 (2019)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2019,
+    "question": "כמה סטודנטים לתואר ראשון למדו באוניברסיטת תל אביב ב-2019?",
+    "unit": "סטודנטים",
+    "answer": 15285,
+    "explanation": "15,285 סטודנטים לתואר ראשון, ועוד כ-11 אלף לתארים מתקדמים. האוניברסיטה הגדולה בישראל – והקפיטריה בהתאם.",
+    "id": "israel-060",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Western Wall — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Western_Wall",
+        "evidence": [
+          "exposed: 19 metres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה גובהו של החלק החשוף של הכותל המערבי, במטרים?",
+    "unit": "מטרים",
+    "answer": 19,
+    "explanation": "כ-19 מטר חשופים מעל הרחבה – ועוד שורות רבות של אבנים מתחת לפני הקרקע. חלק מהאבנים שוקלות עשרות טונות.",
+    "id": "israel-061",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Walls of Jerusalem — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Walls_of_Jerusalem",
+        "evidence": [
+          "their average height is 12 meters"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה הגובה הממוצע של חומות העיר העתיקה בירושלים, במטרים?",
+    "unit": "מטרים",
+    "answer": 12,
+    "explanation": "כ-12 מטר גובה ו-2.5 מטר עובי בממוצע. בימי הביניים זה היה מבצר. היום – בעיקר נוף מצוין לסלפי.",
+    "id": "israel-062",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Dead Sea — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dead_Sea",
+        "evidence": [
+          "max. depth 298 m (978 ft)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "מה העומק המרבי של ים המלח, במטרים?",
+    "unit": "מטרים",
+    "answer": 298,
+    "explanation": "כ-298 מטר, כשהנקודה העמוקה ביותר נמצאת כ-728 מטר מתחת לפני הים. מקום נמוך במיוחד – גם בלי לצלול.",
+    "id": "israel-063",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Eilat — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eilat",
+        "evidence": [
+          "{{formatnum:84789|r}}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה שטח השיפוט של אילת, בדונמים?",
+    "unit": "דונם",
+    "answer": 84789,
+    "explanation": "כ-84,800 דונם (כ-85 קמ״ר). רובו מדבר והרים, וחלק קטן ממנו – החוף הקצר שבו כל ישראל מנסה לשבת באוגוסט.",
+    "id": "israel-064",
+    "origin": "editorial"
   }
 ]

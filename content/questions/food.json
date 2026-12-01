@@ -887,5 +887,193 @@
     "explanation": "כ-30 מיליון טונות, 73% מהם בסין. מספיק כדי להרחיק את כל הערפדים בגלקסיה. ואת כל המשתתפים בפגישה שאחרי ארוחת הצהריים.",
     "id": "food-041",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Red Bull — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Red_Bull",
+        "evidence": [
+          "more than 100 billion cans of red bull have been sold worldwide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה פחיות רד בול נמכרו בעולם מאז ההשקה ב-1987?",
+    "unit": "פחיות",
+    "answer": 100000000000,
+    "explanation": "יותר מ-100 מיליארד פחיות. 'רד בול נותן לך כנפיים' – אבל אף אחד עוד לא המריא באמת. בדקנו.",
+    "id": "food-042",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "יותר מ-100 מיליארד פחיות לאורך כ-38 שנה",
+      "‏38 × 31.56 מיליון שניות ≈ 1.2 מיליארד שניות",
+      "‏100 מיליארד ÷ 1.2 מיליארד ≈ 83"
+    ],
+    "assumptions": [
+      "קצב מכירות אחיד לאורך התקופה 1987–2025 (בפועל הוא עלה עם השנים)"
+    ],
+    "sources": [
+      {
+        "title": "Red Bull — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Red_Bull",
+        "evidence": [
+          "since its launch in 1987, more than 100 billion cans of red bull have been sold worldwide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה פחיות רד בול נמכרו בממוצע בכל שנייה מאז ההשקה ב-1987?",
+    "unit": "פחיות",
+    "answer": 83,
+    "explanation": "כ-83 פחיות בשנייה, בממוצע, כבר כמעט 40 שנה. כשאתם קוראים את המשפט הזה, נפתחו בעולם עוד כמה מאות.",
+    "id": "food-043",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏68 מיליון לקוחות ÷ 41,800 סניפים ≈ 1,630"
+    ],
+    "assumptions": [
+      "פיזור אחיד בין הסניפים"
+    ],
+    "sources": [
+      {
+        "title": "McDonald's — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/McDonald's",
+        "evidence": [
+          "serve 68 million customers daily",
+          "there are 41800 mcdonald's locations as of 2023"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2023,
+    "question": "כמה לקוחות מגיעים בממוצע לכל סניף מקדונלד'ס ביום?",
+    "unit": "לקוחות",
+    "answer": 1600,
+    "explanation": "כ-1,600 לקוחות לסניף ביום. כלומר, יותר ממאה בכל שעה, גם בשעות הקטנות של הלילה. ההמבורגר אף פעם לא ישן.",
+    "id": "food-044",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Coffee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coffee",
+        "evidence": [
+          "led by brazil with 31% of the total"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2023,
+    "question": "איזה אחוז מתפוקת הקפה העולמית מגיע מברזיל?",
+    "unit": "אחוזים",
+    "answer": 31,
+    "explanation": "31% – כמעט כל כוס שלישית בעולם. בברזיל יש חוות קפה בגודל של ערים קטנות.",
+    "id": "food-045",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Avocado — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Avocado",
+        "evidence": [
+          "supplying 25% of the global harvest"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "איזה אחוז מהאבוקדו בעולם מגדלת מקסיקו?",
+    "unit": "אחוזים",
+    "answer": 25,
+    "explanation": "רבע מהאבוקדו בעולם. ואם אתם תוהים למה הגוואקמולי במסעדה כל כך יקר – זה כנראה לא בגלל מקסיקו.",
+    "id": "food-046",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Chickpea — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chickpea",
+        "evidence": [
+          "led by india with 75% of the total"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2023,
+    "question": "איזה אחוז מגרגירי החומוס בעולם מגדלת הודו?",
+    "unit": "אחוזים",
+    "answer": 75,
+    "explanation": "75%! רוב החומוס בעולם הוא הודי, ושם מכינים ממנו בעיקר תבשילים. הצלחת שלכם, עם טחינה ושמן זית, היא בעצם מיעוט עולמי.",
+    "id": "food-047",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Garlic — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Garlic",
+        "evidence": [
+          "with china accounting for 73% of the total"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2024,
+    "question": "איזה אחוז מהשום בעולם מגדלת סין?",
+    "unit": "אחוזים",
+    "answer": 73,
+    "explanation": "כמעט שלושה רבעים מהשום בעולם. כנראה שגם השום בשקית בסופר שלכם עשה דרך ארוכה מאוד.",
+    "id": "food-048",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Apple — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Apple",
+        "evidence": [
+          "with china producing 52% of the total"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2024,
+    "question": "איזה אחוז מתפוחי העץ בעולם מגדלת סין?",
+    "unit": "אחוזים",
+    "answer": 52,
+    "explanation": "יותר ממחצית – 52%. אז 'תפוח ביום' זה בעיקר סיפור סיני.",
+    "id": "food-049",
+    "origin": "editorial"
   }
 ]

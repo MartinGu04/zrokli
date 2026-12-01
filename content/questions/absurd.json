@@ -1660,5 +1660,26 @@
     "explanation": "כ-30 אלף שנה. תתחילו עכשיו, ותסיימו בערך כשהקרחונים יחזרו. וגם אז, תצטרכו להתחיל את השנה הבאה.",
     "id": "absurd-056",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mathematics of Sudoku — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mathematics_of_Sudoku",
+        "evidence": [
+          "the number of filled grids is 6670903752021072936960"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה לוחות סודוקו מלאים ותקינים שונים קיימים?",
+    "unit": "לוחות",
+    "answer": 6.67e+21,
+    "explanation": "כ-6.67×10²¹ – יותר מ-6 סקסטיליון. אם תפתרו לוח אחד כל שנייה, תצטרכו פי 15,000 מגיל היקום. אז העיתון לא ייגמר לכם.",
+    "id": "absurd-057",
+    "origin": "editorial"
   }
 ]
