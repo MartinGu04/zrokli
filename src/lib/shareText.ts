@@ -27,7 +27,7 @@ export function challengeShareText(o: { name?: string; score: number; emoji: str
     "זרוקלי · זרוק על חבר 🥊",
     "",
     [...o.emoji].join(" ").replace(/\s+/g, " "),
-    `${o.name ? o.name + " עשה" : "עשיתי"} ${o.score}/500 על 5 שאלות.`,
+    `${o.name ? o.name + ":" : "התוצאה שלי:"} ${o.score}/500 על 5 שאלות.`,
     "אותן שאלות בדיוק. תעקוף?",
     o.url,
   ].join("\n");

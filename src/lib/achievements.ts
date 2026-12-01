@@ -32,7 +32,7 @@ export const ACHIEVEMENTS: Achievement[] = [
   { id: "israeli", name: "ישראלי מלידה", emoji: "🇮🇱", description: "10 שאלות על ישראל בטווח של פי 2.", test: (s) => (s.byCategory.israel?.close ?? 0) >= 10 },
   { id: "absurd", name: "חובב הזיות", emoji: "🤪", description: "ענית על 25 שאלות הזויות.", test: (s) => (s.byCategory.absurd?.answered ?? 0) >= 25 },
   { id: "hardcore", name: "ללא רחמים", emoji: "💀", description: "רצף של 5 במצב ללא רחמים.", test: (s) => s.bestStreak.hardcore >= 5 },
-  { id: "allcats", name: "יודע-כל", emoji: "🦉", description: "ניחוש בטווח פי 2 בכל עשר הקטגוריות.", test: (s) => CATEGORY_IDS.every((c) => (s.byCategory[c]?.close ?? 0) > 0) },
+  { id: "allcats", name: "יודע-כל", emoji: "🦉", description: "ניחוש בטווח פי 2 בכל התחומים: חיות, חלל, אוכל, כסף, ישראל ועוד.", test: (s) => CATEGORY_IDS.every((c) => (s.byCategory[c]?.close ?? 0) > 0) },
   { id: "addict", name: "מכור רשמית", emoji: "🫠", description: "ענית על 100 שאלות.", test: (s) => s.answered >= 100 },
   { id: "addict500", name: "צריך עזרה", emoji: "🛟", description: "ענית על 500 שאלות.", test: (s) => s.answered >= 500 },
   { id: "daily7", name: "שבוע של זריקות", emoji: "📆", description: "7 ימים ברצף של הזריקה היומית.", test: (s) => s.daily.bestStreak >= 7 },

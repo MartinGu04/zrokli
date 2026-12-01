@@ -64,7 +64,7 @@ export function LogBar({
   markers,
   animate = true,
   tolerance = 10,
-  delay = 150,
+  delay = 100,
   sound = true,
   onLanded,
   ariaLabel,
@@ -93,7 +93,7 @@ export function LogBar({
       return;
     }
     const extra = Math.max(0, maxAbs - R0);
-    const duration = 950 + Math.min(900, extra * 160);
+    const duration = 700 + Math.min(550, extra * 120); // short and snappy: ~0.7–1.25 s
     const lead = markers.find((m) => m.primary) ?? [...markers].sort((a, b) => Math.abs(b.log10) - Math.abs(a.log10))[0];
     const target = Math.abs(lead?.log10 ?? 0);
     // thresholds the marker flies past, in order: ×1.1, ×2, ×10, ×100, ×1000…

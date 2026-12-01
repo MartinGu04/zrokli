@@ -172,7 +172,7 @@ export function RunPlay({ kind, set, opponent }: { kind: "daily" | "challenge"; 
       <input ref={proxyRef} aria-hidden tabIndex={-1} inputMode="decimal" className="pointer-events-none fixed top-0 left-0 h-px w-px opacity-0" readOnly />
       {opponent && !run?.reveals.length && phase !== "revealed" && (
         <div className="mb-4 rounded-2xl border border-lime/40 bg-lime-soft px-4 py-3 text-sm">
-          <b>{opponent.name ?? "מישהו"}</b> עשה <b className="num">{opponent.score}/500</b> על אותן 5 שאלות. תעקוף?
+          <b>{opponent.name ?? "החבר"}</b>: <b className="num">{opponent.score}/500</b> על אותן 5 שאלות. תעקוף?
         </div>
       )}
       <Progress run={run} current={index} phase={phase} />

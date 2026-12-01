@@ -112,10 +112,57 @@ async function waitReveal(p) {
     await waitReveal(p);
     ok('extreme low', /פחות מדי/.test(await p.textContent('section[aria-label="תוצאה"] h2 + span')));
     await p.screenshot({ path: out('d-free-extreme-low') });
-    // reload during reveal keeps the reveal (no skip)
+    // reload after a revealed loss: a NEW question, and the loss stays lost (streak 0)
+    const lostId = await currentId(p);
     await p.reload({ waitUntil: 'networkidle' });
-    await p.waitForTimeout(800);
-    ok('reload keeps revealed loss', !!(await p.$('section[aria-label="תוצאה"]')));
+    await p.waitForSelector('#guess');
+    await p.waitForTimeout(300);
+    ok('reload after loss draws a new question', (await currentId(p)) !== lostId && !(await p.$('section[aria-label="תוצאה"]')));
+    ok('reload after loss keeps streak at 0', /רצף 0/.test(await p.textContent('article')));
+    // survive one question, then refresh before answering the next: streak is forfeited, not skipped
+    const sid = await currentId(p);
+    await guess(p, String(ans[sid]));
+    await waitReveal(p);
+    await p.keyboard.press('Enter');
+    await p.waitForSelector('#guess');
+    ok('streak 1 after a survival', /רצף 1/.test(await p.textContent('article')));
+    const pendingId = await currentId(p);
+    await p.reload({ waitUntil: 'networkidle' });
+    await p.waitForSelector('#guess');
+    await p.waitForTimeout(600);
+    ok('refresh mid-streak forfeits streak', /רצף 0/.test(await p.textContent('article')));
+    ok('refresh mid-streak draws a different question', (await currentId(p)) !== pendingId);
+    ok('best streak survives the refresh', /שיא [1-9]/.test(await p.textContent('article')));
+    await ctx.close();
+  }
+
+  // ---------- RANDOMNESS: independent sessions and refreshes ----------
+  {
+    const firsts = [];
+    for (let i = 0; i < 12; i++) {
+      const ctx = await b.newContext({ viewport: { width: 400, height: 800 } });
+      await setup(ctx);
+      const p = await ctx.newPage();
+      await p.goto(BASE + '/', { waitUntil: 'networkidle' });
+      await p.waitForSelector('#guess');
+      firsts.push(await currentId(p));
+      await ctx.close();
+    }
+    const uniq = new Set(firsts).size;
+    ok('12 independent sessions start on different questions', uniq >= 10, `(${uniq}/12 unique: ${firsts.join(',')})`);
+    const cats = new Set(firsts.map((id) => id.split('-')[0]));
+    ok('first questions span several topics', cats.size >= 4, `(${[...cats].join(',')})`);
+    const ctx = await b.newContext();
+    await setup(ctx);
+    const p = await ctx.newPage();
+    const seen = [];
+    for (let i = 0; i < 10; i++) {
+      if (i === 0) await p.goto(BASE + '/', { waitUntil: 'networkidle' });
+      else await p.reload({ waitUntil: 'networkidle' });
+      await p.waitForSelector('#guess');
+      seen.push(await currentId(p));
+    }
+    ok('10 refreshes give 10 different questions', new Set(seen).size === 10, `(${seen.join(',')})`);
     await ctx.close();
   }
 
@@ -237,7 +284,7 @@ async function waitReveal(p) {
     const p = await ctx.newPage();
     p.on('pageerror', (e) => errors.push('misc: ' + e));
     await p.goto(BASE + '/q/body-004', { waitUntil: 'networkidle' });
-    ok('shared question opens directly', /נוירונים/.test(await p.textContent('h1')));
+    ok('shared question opens directly', /תאי עצב/.test(await p.textContent('h1')));
     await p.screenshot({ path: out('se-shared-q') });
     const html = await p.evaluate(async (u) => (await fetch(u)).text(), BASE + '/q/body-004');
     ok('shared question HTML has no answer', !html.includes('86000000000') && !html.includes('86 מיליארד'));

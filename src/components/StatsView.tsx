@@ -60,7 +60,7 @@ export function StatsView() {
       </section>
 
       <section className="rounded-[28px] border border-line bg-card p-5 sm:p-7">
-        <h2 className="text-xl font-black">דיוק לפי קטגוריה</h2>
+        <h2 className="text-xl font-black">באיזה תחום אתה הכי חזק</h2>
         <ul className="mt-4 space-y-3">
           {CATEGORY_IDS.map((c) => {
             const cs = s.byCategory[c];

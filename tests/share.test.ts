@@ -14,6 +14,6 @@ describe("share texts are spoiler-free", () => {
     expect(t).not.toMatch(/206/);
   });
   it("challenge", () => {
-    expect(challengeShareText({ name: "דני", score: 352, emoji: "🎯🟩🟩🟨🟥", url: "u" })).toContain("דני עשה 352/500");
+    expect(challengeShareText({ name: "דני", score: 352, emoji: "🎯🟩🟩🟨🟥", url: "u" })).toContain("דני: 352/500");
   });
 });

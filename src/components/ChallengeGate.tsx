@@ -29,10 +29,10 @@ export function ChallengeGate({ set, opponent }: { set?: string; opponent?: Oppo
       {opponent ? (
         <>
           <h1 className="mt-3 text-3xl font-black tracking-tight">
-            {opponent.name ?? "מישהו"} מאתגר אותך
+            {opponent.name ? `אתגר מאת ${opponent.name}` : "קיבלת אתגר"}
           </h1>
           <p className="mt-2 text-lg text-ink-2">
-            {opponent.name ?? "הוא"} עשה <b className="num text-ink">{opponent.score}/500</b> על 5 שאלות. אתה מקבל בדיוק את אותן שאלות.
+            התוצאה לנצח: <b className="num text-ink">{opponent.score}/500</b> על 5 שאלות. אתה מקבל בדיוק את אותן שאלות.
           </p>
           <p className="mt-2 text-2xl tracking-widest">{[...opponent.emoji].join("")}</p>
         </>

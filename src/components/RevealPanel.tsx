@@ -7,7 +7,7 @@ import { survives, verdictFor, type Tier } from "@/lib/scoring";
 import type { Reveal } from "@/lib/types";
 import { LogBar, TIER_VAR } from "./LogBar";
 
-function useRolling(target: number, run: boolean, duration = 850) {
+function useRolling(target: number, run: boolean, duration = 650) {
   const [v, setV] = useState(run ? target / 1000 : target);
   useEffect(() => {
     if (!run || window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) {
