@@ -16,7 +16,7 @@
  *   hw <HeWikiTitle> | <evidence>…                  (he.wikipedia.org source)
  *   url <https://…> | <title> | <evidence>…         (any other source)
  *
- * Lines starting with # are comments.
+ * Lines starting with # are comments. Escape a literal pipe inside evidence as \|.
  */
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
@@ -39,7 +39,7 @@ for (const lines of blocks) {
     const sp = line.indexOf(" ");
     const tag = sp === -1 ? line : line.slice(0, sp);
     const val = sp === -1 ? "" : line.slice(sp + 1).trim();
-    const parts = () => val.split("|").map((x) => x.trim()).filter(Boolean);
+    const parts = () => val.split(/(?<!\\)\|/).map((x) => x.replace(/\\\|/g, "|").trim()).filter(Boolean);
     switch (tag) {
       case "@": {
         const [category, diff, kind, year] = val.split(/\s+/);

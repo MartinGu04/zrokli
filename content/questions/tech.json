@@ -1,0 +1,326 @@
+[
+  {
+    "sources": [
+      {
+        "title": "Internet — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Internet",
+        "evidence": [
+          "estimated that 6 billion people, or 74% of the world's population, used the internet"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2025,
+    "question": "כמה בני אדם השתמשו באינטרנט ב-2025, לפי איגוד התקשורת הבינלאומי?",
+    "unit": "אנשים",
+    "answer": 6000000000,
+    "explanation": "כ-6 מיליארד – 74% מאוכלוסיית העולם. וזה אומר שעדיין יש כ-2.2 מיליארד אנשים שמעולם לא ראו סרטון של חתול. מסכנים? או שאולי ברי מזל.",
+    "id": "tech-001",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Google Search — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Google_Search",
+        "evidence": [
+          "by 2012, it handled more than 3.5 billion searches per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2012,
+    "question": "כמה חיפושים ביום טיפל גוגל כבר ב-2012?",
+    "unit": "חיפושים",
+    "answer": 3500000000,
+    "explanation": "יותר מ-3.5 מיליארד חיפושים ביום כבר ב-2012 – ומאז זה רק גדל. חלק מכובד מהם, אפשר להניח, היה 'איך מקפלים סדין עם גומי'.",
+    "id": "tech-002",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "IPhone — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/IPhone",
+        "evidence": [
+          "units sold >3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2025,
+    "question": "כמה מכשירי אייפון נמכרו מאז שהושק ב-2007?",
+    "unit": "מכשירים",
+    "answer": 3000000000,
+    "explanation": "יותר מ-3 מיליארד אייפונים עד יולי 2025. אם נערום את כולם, נקבל מגדל בגובה של עשרות אלפי קילומטרים. וכולם עם סדק במסך.",
+    "id": "tech-003",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Transistor count — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Transistor_count",
+        "evidence": [
+          "184 billion transistors, in apple 's arm -based dual-die m3 ultra soc"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2025,
+    "question": "כמה טרנזיסטורים יש בשבב Apple M3 Ultra?",
+    "unit": "טרנזיסטורים",
+    "answer": 184000000000,
+    "explanation": "184 מיליארד טרנזיסטורים בשבב אחד – יותר מפי 20 ממספר בני האדם בעולם. כל אחד מהם קטן מוירוס.",
+    "id": "tech-004",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "ENIAC — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/ENIAC",
+        "evidence": [
+          "it weighed more than 30 short tons (27 t)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה טונות שקל ENIAC, אחד המחשבים האלקטרוניים הראשונים?",
+    "unit": "טונות",
+    "answer": 27,
+    "explanation": "כ-27 טון, שלושה מטרים גובה, ו-5 מיליון חיבורי הלחמה ביד. היום יש בשעון חכם פי מיליונים יותר כוח חישוב.",
+    "id": "tech-005",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "IBM 350 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/IBM_350",
+        "evidence": [
+          "the 350 stores 5 million 6-bit characters (3.75 mb)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1956,
+    "question": "כמה מגה-בייט יכול היה לאחסן הכונן הקשיח הראשון, IBM 350, מ-1956?",
+    "unit": "מגה-בייט",
+    "answer": 3.75,
+    "explanation": "3.75 מגה-בייט – על חמישים דיסקים בקוטר 61 ס״מ, בארון בגודל של שני מקררים. היום זו תמונה אחת מהטלפון. לא באיכות גבוהה.",
+    "id": "tech-006",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Apollo Guidance Computer — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Apollo_Guidance_Computer",
+        "evidence": [
+          "2048 words ram"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה מילים של זיכרון RAM היו במחשב ההנחיה של אפולו, שהנחית אדם על הירח?",
+    "unit": "מילים",
+    "answer": 2048,
+    "explanation": "2,048 מילים בלבד (16 ביט כל אחת) – בערך 4 קילובייט. מחשבון כיס היום חזק ממנו. ובכל זאת, הוא הנחית בני אדם על הירח.",
+    "id": "tech-007",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "English Wikipedia — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/English_Wikipedia",
+        "evidence": [
+          "the english wikipedia surpassed seven million articles on 28 may 2025"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2025,
+    "question": "כמה ערכים היו בוויקיפדיה האנגלית במאי 2025?",
+    "unit": "ערכים",
+    "answer": 7000000,
+    "explanation": "שבעה מיליון ערכים – אבן דרך שהושגה ב-28 במאי 2025. ועדיין לא נמצא ערך אחד שמסביר למה תמיד נשאר בורג אחד אחרי הרכבה של רהיט.",
+    "id": "tech-008",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "List of most-viewed YouTube videos — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_most-viewed_YouTube_videos",
+        "evidence": [
+          "became the first video to hit 10000000000 views"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2022,
+    "question": "כמה צפיות היו לסרטון 'Baby Shark' כשהפך לראשון שחצה את רף הצפיות העגול?",
+    "unit": "צפיות",
+    "answer": 10000000000,
+    "explanation": "10 מיליארד צפיות – יותר מאוכלוסיית כדור הארץ. כל מי שגידל ילד קטן ב-2018–2022 תרם לזה לפחות אלף צפיות. דו דו דו דו דו דו.",
+    "id": "tech-009",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tetris — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tetris",
+        "evidence": [
+          "having sold 520 million copies as of 2022"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2022,
+    "question": "כמה עותקים של טטריס נמכרו?",
+    "unit": "עותקים",
+    "answer": 520000000,
+    "explanation": "520 מיליון עותקים נכון ל-2022 – כולל הגרסאות לטלפונים. המשחק נוצר ב-1984 בברית המועצות, והקוביות עדיין לא נופלות בדיוק למקום שרציתם.",
+    "id": "tech-010",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Minecraft — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Minecraft",
+        "evidence": [
+          "having sold over 425 million copies worldwide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה עותקים של מיינקראפט נמכרו?",
+    "unit": "עותקים",
+    "answer": 425000000,
+    "explanation": "יותר מ-425 מיליון עותקים – משחק הווידאו הנמכר ביותר בכל הזמנים. כל זה, עם גרפיקה של קוביות. תזכורת שרעיון טוב מנצח פיקסלים.",
+    "id": "tech-011",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "List of Pokémon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Pok%C3%A9mon",
+        "evidence": [
+          "the 1025 pokémon are organized by their number in the national pokédex"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה פוקימונים יש בפוקדקס הלאומי?",
+    "unit": "פוקימונים",
+    "answer": 1025,
+    "explanation": "1,025 פוקימונים! מ-151 המקוריים של 1996. בקצב הזה, 'תפוס את כולם' זו כבר עבודה במשרה מלאה.",
+    "id": "tech-012",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Unicode — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Unicode",
+        "evidence": [
+          "version 18.0 defines 172808 characters and 175 scripts"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה תווים מוגדרים בתקן יוניקוד (גרסה 18.0)?",
+    "unit": "תווים",
+    "answer": 172808,
+    "explanation": "172,808 תווים מ-175 מערכות כתב – כולל עברית, הירוגליפים מצריים, ואלפי אימוג'ים. ועדיין אין אימוג'י של חומוס. עוול.",
+    "id": "tech-013",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bitcoin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bitcoin",
+        "evidence": [
+          "until ₿21 million have been issued in total"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה ביטקוינים יונפקו לכל היותר, אי פעם?",
+    "unit": "ביטקוינים",
+    "answer": 21000000,
+    "explanation": "21 מיליון, לא אחד יותר. הקוד מבטיח את זה. ההערכות הן שמיליונים מהם כבר אבדו לנצח בארנקים שסיסמתם נשכחה.",
+    "id": "tech-014",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Email — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Email",
+        "evidence": [
+          "there were approximately 1.4 billion email users worldwide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2011,
+    "question": "כמה משתמשי דוא\"ל היו בעולם ב-2011?",
+    "unit": "משתמשים",
+    "answer": 1400000000,
+    "explanation": "כ-1.4 מיליארד משתמשי מייל, ששלחו כ-50 מיליארד מיילים שאינם ספאם ביום. ואם תוסיפו ספאם, המספרים הופכים לבדיחה.",
+    "id": "tech-015",
+    "origin": "editorial"
+  }
+]

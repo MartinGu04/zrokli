@@ -1,0 +1,506 @@
+[
+  {
+    "sources": [
+      {
+        "title": "Mount Everest — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+        "evidence": [
+          "elevation 8848.86 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה גובהו של הר האוורסט, במטרים?",
+    "unit": "מטרים",
+    "answer": 8849,
+    "explanation": "8,848.86 מטר לפי המדידה המשותפת של סין ונפאל. מטוסי נוסעים טסים רק כ-2–3 ק״מ מעליו. ובפסגה יש כבר תורים.",
+    "id": "world-001",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Challenger Deep — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Challenger_Deep",
+        "evidence": [
+          "(10840 m; 35580 ft) in depth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה העומק של שקע צ'לנג'ר, הנקודה העמוקה ביותר באוקיינוס, במטרים?",
+    "unit": "מטרים",
+    "answer": 10840,
+    "explanation": "כ-10,840 מטר – אם נשים את האוורסט בתחתית, הפסגה שלו עדיין תהיה יותר מ-2 ק״מ מתחת לפני הים. הלחץ שם: כמו פיל שעומד על בוהן.",
+    "id": "world-002",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Great Wall of China — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+        "evidence": [
+          "size 21196.18 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה אורכה של החומה הסינית, עם כל ענפיה, בקילומטרים?",
+    "unit": "ק\"מ",
+    "answer": 21196,
+    "explanation": "21,196 ק״מ, לפי סקר רשמי מ-2012. יותר מחצי מהיקף כדור הארץ. ולא, רואים אותה מהחלל בעין בלתי מזוינת רק במיתוסים.",
+    "id": "world-003",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Great Pyramid of Giza — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+        "evidence": [
+          "an estimated 2.3 million large blocks, weighing 6 million tonnes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה אבני בנייה גדולות נחצבו כדי לבנות את הפירמידה הגדולה בגיזה?",
+    "unit": "אבנים",
+    "answer": 2300000,
+    "explanation": "כ-2.3 מיליון אבנים במשקל כולל של 6 מיליון טון. ובלי מנוף אחד. הבנאים של היום עדיין מנסים להבין איך הם עמדו בלוח הזמנים.",
+    "id": "world-004",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sahara — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sahara",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"9200000\"}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה שטחה של מדבר סהרה, בקמ\"ר?",
+    "unit": "קמ\"ר",
+    "answer": 9200000,
+    "explanation": "כ-9.2 מיליון קמ״ר – בערך כמו כל ארצות הברית. או 400 פעמים ישראל. מספיק חול לכל ארגז חול בעולם, לנצח.",
+    "id": "world-005",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Vatican City — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vatican_City",
+        "evidence": [
+          "\"population_estimate\":{\"wt\":\"882"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה תושבים יש בוותיקן, המדינה הקטנה בעולם?",
+    "unit": "תושבים",
+    "answer": 882,
+    "explanation": "882 תושבים בלבד, על שטח של כ-0.49 קמ״ר. בבניין מגורים גדול בתל אביב גרים יותר אנשים. ובכל זאת יש להם צבא (טוב, משמר שווייצרי).",
+    "id": "world-006",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Vatican City — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vatican_City",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"0.49"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה שטחה של מדינת הוותיקן, בקמ\"ר?",
+    "unit": "קמ\"ר",
+    "answer": 0.49,
+    "explanation": "0.49 קמ״ר – פחות מחצי קילומטר רבוע. אפשר להקיף את כל המדינה בהליכה של פחות משעה. כולל עצירה לגלידה.",
+    "id": "world-007",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Pacific Ocean — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+        "evidence": [
+          "surface area 165250000 km 2"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה שטח הפנים של האוקיינוס השקט, בקמ\"ר?",
+    "unit": "קמ\"ר",
+    "answer": 165250000,
+    "explanation": "כ-165 מיליון קמ״ר – יותר מכל היבשות של כדור הארץ ביחד. אם תשאלו את כדור הארץ, זה בעצם כוכב לכת של מים עם כמה איים גדולים.",
+    "id": "world-008",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Finland — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Finland",
+        "evidence": [
+          "with over 180000 recorded lakes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה אגמים רשומים יש בפינלנד?",
+    "unit": "אגמים",
+    "answer": 180000,
+    "explanation": "יותר מ-180 אלף אגמים! פינלנד נקראת 'ארץ אלף האגמים', וזו הערכת חסר של פי 180. הפינים צנועים.",
+    "id": "world-009",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Language — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Language",
+        "evidence": [
+          "varies from 6000 to 7000"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שפות חיות מדוברות בעולם, לפי הערכה עליונה?",
+    "unit": "שפות",
+    "answer": 7000,
+    "explanation": "בין 6,000 ל-7,000, תלוי איך מגדירים 'שפה'. כמחצית מהן בסכנת הכחדה. והעברית היא הדוגמה היחידה לשפה שקמה לתחייה כשפה מדוברת.",
+    "id": "world-010",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Colosseum — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Colosseum",
+        "evidence": [
+          "an estimated 50000 to 80000 spectators"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה צופים יכול היה להכיל הקולוסיאום ברומא, לפי הערכה עליונה?",
+    "unit": "צופים",
+    "answer": 80000,
+    "explanation": "בין 50 ל-80 אלף צופים – כמו אצטדיון כדורגל מודרני גדול. היציאה מהקולוסיאום, אגב, הייתה מהירה בהרבה מהיציאה מאצטדיון בימינו.",
+    "id": "world-011",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mona Lisa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mona_Lisa",
+        "evidence": [
+          "dimensions 77 cm × 53 cm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה הגובה של ציור המונה ליזה, בסנטימטרים?",
+    "unit": "ס\"מ",
+    "answer": 77,
+    "explanation": "77 על 53 ס״מ בלבד – בערך כמו פוסטר קטן. מי שמגיע ללובר מגלה שזה ציור קטן מאחורי זכוכית, מאחורי 500 טלפונים.",
+    "id": "world-012",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Statue of Liberty — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+        "evidence": [
+          "from ground level to torch: 305 feet 1 inch (93 meters)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה הגובה של פסל החירות, מפני הקרקע ועד הלפיד, במטרים?",
+    "unit": "מטרים",
+    "answer": 93,
+    "explanation": "93 מטר, כולל הכן. הפסל עצמו 'רק' 46 מטר. והוא היה במקור בצבע נחושת מבריק – הירוק הגיע מחמצון.",
+    "id": "world-013",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Angel Falls — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Angel_Falls",
+        "evidence": [
+          "{{convert|979|m|ft|abbr=on}}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה גובהו של מפל אנחל בוונצואלה, המפל הגבוה בעולם, במטרים?",
+    "unit": "מטרים",
+    "answer": 979,
+    "explanation": "979 מטר – פי 17 בערך ממפלי הניאגרה. המים נופלים מגובה כזה שחלק מהם מתאדה עוד לפני שהם מגיעים למטה.",
+    "id": "world-014",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Lake Baikal — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lake_Baikal",
+        "evidence": [
+          "{{cvt|1642|m}}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה העומק המקסימלי של אגם באיקל, האגם העמוק בעולם, במטרים?",
+    "unit": "מטרים",
+    "answer": 1642,
+    "explanation": "1,642 מטר. והוא מחזיק 22–23% מהמים המתוקים הזמינים על פני כדור הארץ – יותר מכל האגמים הגדולים של צפון אמריקה ביחד.",
+    "id": "world-015",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Lake Baikal — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lake_Baikal",
+        "evidence": [
+          "22–23% of the world's fresh surface water"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה אחוזים מהמים המתוקים שעל פני השטח בעולם נמצאים באגם באיקל?",
+    "unit": "אחוזים",
+    "answer": 22.5,
+    "explanation": "22–23%! כמעט רבע מכל המים המתוקים שעל פני כדור הארץ – באגם אחד בסיביר. כל שאר העולם מסתדר עם השאר.",
+    "id": "world-016",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Venice — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Venice",
+        "evidence": [
+          "situated on a group of 118 small islands that are separated by canals and linked by 438 bridges"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "על כמה איים קטנים בנויה העיר ונציה?",
+    "unit": "איים",
+    "answer": 118,
+    "explanation": "118 איים שמחוברים ב-438 גשרים. אין שם מכוניות בכלל – ולכן גם אין פקקים. רק גונדולות ותיירים.",
+    "id": "world-017",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Panama Canal — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Panama_Canal",
+        "evidence": [
+          "length 82 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה אורכה של תעלת פנמה, בקילומטרים?",
+    "unit": "ק\"מ",
+    "answer": 82,
+    "explanation": "82 ק״מ, והיא חוסכת לספינות הפלגה ארוכה מאוד סביב דרום אמריקה. אחד מקיצורי הדרך הטובים בהיסטוריה.",
+    "id": "world-018",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Suez Canal — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Suez_Canal",
+        "evidence": [
+          "out of 193 km (120 mi)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה אורכה של תעלת סואץ, בקילומטרים?",
+    "unit": "ק\"מ",
+    "answer": 193,
+    "explanation": "193 ק״מ, בין הים התיכון לים סוף. ספינה אחת שנתקעה בה ב-2021 שיבשה את הסחר העולמי לשבוע שלם. לא לחץ בכלל.",
+    "id": "world-019",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Channel Tunnel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Channel_Tunnel",
+        "evidence": [
+          "{{cvt|50.46|km}}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה אורכה של מנהרת התעלה בין אנגליה לצרפת, בקילומטרים?",
+    "unit": "ק\"מ",
+    "answer": 50.5,
+    "explanation": "כ-50.5 ק״מ, מתוכם כ-38 מתחת לים – הקטע התת-ימי הארוך בעולם. 35 דקות ברכבת מבריטניה ליבשת. הברקזיט לקח יותר.",
+    "id": "world-020",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hyperion (tree) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hyperion_(tree)",
+        "evidence": [
+          "height 116.22 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה גובהו של היפריון, העץ הגבוה בעולם, במטרים?",
+    "unit": "מטרים",
+    "answer": 116,
+    "explanation": "יותר מ-116 מטר – גבוה יותר מבניין של 35 קומות. המיקום המדויק שלו בקליפורניה נשמר בסוד כדי להגן עליו מתיירים.",
+    "id": "world-021",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Burj Khalifa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+        "evidence": [
+          "{{convert|828|m|ft|0|abbr=on}}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה הגובה של בורג' ח'ליפה בדובאי, הבניין הגבוה בעולם, במטרים?",
+    "unit": "מטרים",
+    "answer": 828,
+    "explanation": "828 מטר. אפשר לראות את הקצה שלו ממרחק של עשרות קילומטרים. והשקיעה בקומה העליונה מגיעה כמה דקות אחרי השקיעה למטה.",
+    "id": "world-022",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Time in Russia — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Time_in_Russia",
+        "evidence": [
+          "there are 11 time zones in russia"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה אזורי זמן יש ברוסיה?",
+    "unit": "אזורי זמן",
+    "answer": 11,
+    "explanation": "11 אזורי זמן! כשמתחילים לאכול ארוחת ערב בקלינינגרד, בקמצ'טקה כבר מתעוררים למחרת. תיאום זום משפחתי שם הוא סיוט.",
+    "id": "world-023",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Member states of the United Nations — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations",
+        "evidence": [
+          "193 united nations member states"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה מדינות חברות באו\"ם?",
+    "unit": "מדינות",
+    "answer": 193,
+    "explanation": "193 מדינות חברות, ועוד שתי משקיפות (הוותיקן ופלסטין). קשה לדמיין שכולן מסכימות על משהו, אבל זה כבר סיפור אחר.",
+    "id": "world-024",
+    "origin": "editorial"
+  }
+]

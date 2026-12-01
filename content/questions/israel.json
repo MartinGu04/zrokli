@@ -198,11 +198,7 @@
         "title": "Jordan River — Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jordan_River",
         "evidence": [
-          "{{convert",
-          "251",
-          "km",
-          "mi",
-          "abbr=on}}"
+          "{{convert|251|km|mi|abbr=on}}"
         ]
       }
     ],

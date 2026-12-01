@@ -735,6 +735,198 @@
    }
   ]
  },
+ "food-001": {
+  "ok": true,
+  "hash": "95a2c4878d75796a",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Big_Mac",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-002": {
+  "ok": true,
+  "hash": "e0f8781d6328f2c4",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-003": {
+  "ok": true,
+  "hash": "7631fc905fdb3b65",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-004": {
+  "ok": true,
+  "hash": "4eb2c7a145911387",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Saffron",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-005": {
+  "ok": true,
+  "hash": "2d4f49a882cc5424",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Chicken",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-006": {
+  "ok": true,
+  "hash": "41a44fe8dc2d18bd",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/McDonald's",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-007": {
+  "ok": true,
+  "hash": "f25a6a42cd0c8adf",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/McDonald's",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-008": {
+  "ok": true,
+  "hash": "02f6e8df44209bf1",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Rice",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-009": {
+  "ok": true,
+  "hash": "447cb4a6262623d2",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tomato",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-010": {
+  "ok": true,
+  "hash": "7df9944e00f07187",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Cucumber",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-011": {
+  "ok": true,
+  "hash": "40675802ef7e8f56",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pepper_X",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-012": {
+  "ok": true,
+  "hash": "2a1aac59d7094a74",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Carolina_Reaper",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-013": {
+  "ok": true,
+  "hash": "42315a5afb0f420e",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pomegranate",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-014": {
+  "ok": true,
+  "hash": "b9709b49e69a28df",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Cocoa_bean",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-015": {
+  "ok": true,
+  "hash": "4042e549b19fdef4",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Avocado",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-016": {
+  "ok": true,
+  "hash": "66bb0d8c0ef76f6b",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Giant_pumpkin",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "israel-001": {
   "ok": true,
   "hash": "9ea5945b9766ffbc",
@@ -845,7 +1037,7 @@
  },
  "israel-010": {
   "ok": true,
-  "hash": "f1a37a08784135ba",
+  "hash": "b694e2a5ed07e984",
   "checkedAt": "2026-12-01",
   "sources": [
    {
@@ -963,6 +1155,186 @@
    },
    {
     "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-001": {
+  "ok": true,
+  "hash": "5afcf374b7735a4f",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Salvator_Mundi_(Leonardo)",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-002": {
+  "ok": true,
+  "hash": "4a6e782dc41df192",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_films",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-003": {
+  "ok": true,
+  "hash": "7549894b70b101d5",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bitcoin",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-004": {
+  "ok": true,
+  "hash": "34dea5fd3109e61b",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-005": {
+  "ok": true,
+  "hash": "88230d4adab08d12",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-006": {
+  "ok": true,
+  "hash": "301b8e127bc7cbba",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Gold",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-007": {
+  "ok": true,
+  "hash": "ed52a50fe11c59f8",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_most_expensive_cars_sold_at_auction",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-008": {
+  "ok": true,
+  "hash": "b9d9a8329dac7147",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hyperinflation_in_Hungary",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-009": {
+  "ok": true,
+  "hash": "893f37ba9c2b35d7",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Monopoly_(game)",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-010": {
+  "ok": true,
+  "hash": "a98d032e4dbefc5e",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Powerball",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-011": {
+  "ok": true,
+  "hash": "3091c24ab75e6c43",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Israeli_new_shekel",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-012": {
+  "ok": true,
+  "hash": "c69d718b9d1ce81b",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-013": {
+  "ok": true,
+  "hash": "0c7bb3006dd02922",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_circulating_currencies",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-014": {
+  "ok": true,
+  "hash": "6055ec1f3aec7a39",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Nobel_Prize",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-015": {
+  "ok": true,
+  "hash": "4cf6002b92a5a987",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Gross_world_product",
     "status": 200,
     "missing": []
    }
@@ -1263,6 +1635,474 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Jupiter",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-001": {
+  "ok": true,
+  "hash": "df9190ce3a627321",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Internet",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-002": {
+  "ok": true,
+  "hash": "745935cfa864953c",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Google_Search",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-003": {
+  "ok": true,
+  "hash": "ae7a14c7ff0b023d",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/IPhone",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-004": {
+  "ok": true,
+  "hash": "4e53406e8e05ca04",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Transistor_count",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-005": {
+  "ok": true,
+  "hash": "9127383dfac4ce79",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/ENIAC",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-006": {
+  "ok": true,
+  "hash": "6d5f1b4efea73641",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/IBM_350",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-007": {
+  "ok": true,
+  "hash": "b26c1d7e874dc875",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Apollo_Guidance_Computer",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-008": {
+  "ok": true,
+  "hash": "d1075cce78897782",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/English_Wikipedia",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-009": {
+  "ok": true,
+  "hash": "4fa82eb273c7294b",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_most-viewed_YouTube_videos",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-010": {
+  "ok": true,
+  "hash": "eb2e12480bab17f3",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tetris",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-011": {
+  "ok": true,
+  "hash": "232a444491c70c24",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Minecraft",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-012": {
+  "ok": true,
+  "hash": "4d982b205d33ac20",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Pok%C3%A9mon",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-013": {
+  "ok": true,
+  "hash": "c6722e8ee8fba2b4",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Unicode",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-014": {
+  "ok": true,
+  "hash": "ad49751f7befb176",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bitcoin",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-015": {
+  "ok": true,
+  "hash": "e560e0c03cbae9e9",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Email",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-001": {
+  "ok": true,
+  "hash": "91c3eeab8d8132c1",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-002": {
+  "ok": true,
+  "hash": "18e8a2c36522e153",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Challenger_Deep",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-003": {
+  "ok": true,
+  "hash": "6e83a5a6a71c102c",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-004": {
+  "ok": true,
+  "hash": "9c350a92603778de",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-005": {
+  "ok": true,
+  "hash": "6d12e9c0458165e2",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sahara",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-006": {
+  "ok": true,
+  "hash": "9503d3806c3834ed",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Vatican_City",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-007": {
+  "ok": true,
+  "hash": "eb66eb3ba9352893",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Vatican_City",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-008": {
+  "ok": true,
+  "hash": "9f30c23cd391d3c3",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-009": {
+  "ok": true,
+  "hash": "d3a4b7630155dea5",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Finland",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-010": {
+  "ok": true,
+  "hash": "ceafa33af84a9ad2",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Language",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-011": {
+  "ok": true,
+  "hash": "3dec34382a448859",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Colosseum",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-012": {
+  "ok": true,
+  "hash": "4fcde3173fe8bacb",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mona_Lisa",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-013": {
+  "ok": true,
+  "hash": "1aeb9c766acb9b58",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-014": {
+  "ok": true,
+  "hash": "7a5567884fbf50d8",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Angel_Falls",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-015": {
+  "ok": true,
+  "hash": "2c29ce5ee11ca2d0",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Lake_Baikal",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-016": {
+  "ok": true,
+  "hash": "3bcbb4a81b368fd2",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Lake_Baikal",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-017": {
+  "ok": true,
+  "hash": "23af5c6577d4a8bd",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Venice",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-018": {
+  "ok": true,
+  "hash": "24cf2380befc8ed6",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Panama_Canal",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-019": {
+  "ok": true,
+  "hash": "afdddaec09347995",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Suez_Canal",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-020": {
+  "ok": true,
+  "hash": "bb5a707b6cf2be12",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Channel_Tunnel",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-021": {
+  "ok": true,
+  "hash": "f94c518d0621e88f",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hyperion_(tree)",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-022": {
+  "ok": true,
+  "hash": "889fdf3fc268ce85",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-023": {
+  "ok": true,
+  "hash": "4c3710622dd233d8",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Time_in_Russia",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-024": {
+  "ok": true,
+  "hash": "892b2ff46accb7bf",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations",
     "status": 200,
     "missing": []
    }

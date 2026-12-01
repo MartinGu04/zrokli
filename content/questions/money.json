@@ -1,0 +1,327 @@
+[
+  {
+    "sources": [
+      {
+        "title": "Salvator Mundi (Leonardo) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Salvator_Mundi_(Leonardo)",
+        "evidence": [
+          "it sold for $400 million plus $50312500 in fees"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2017,
+    "question": "בכמה דולר נמכר הציור 'סלבטור מונדי' של לאונרדו דה וינצ'י, כולל עמלות?",
+    "unit": "דולר",
+    "answer": 450000000,
+    "explanation": "כ-450 מיליון דולר ב-2017 – הציור היקר ביותר שנמכר אי פעם. לפי דיווחים, היום הוא שוכן ביאכטה של נסיך סעודי. כנראה שקיר בסלון לא הספיק.",
+    "id": "money-001",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "List of highest-grossing films — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_films",
+        "evidence": [
+          "with a worldwide box-office gross of over $2.9 billion, avengers: endgame"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה דולר הכניס בקופות העולמיות הסרט 'הנוקמים: סוף המשחק'?",
+    "unit": "דולר",
+    "answer": 2900000000,
+    "explanation": "יותר מ-2.9 מיליארד דולר. 'אווטאר' עקף אותו מאוחר יותר הודות להקרנות חוזרות. במשפחת מארוול עדיין לא מדברים על זה.",
+    "id": "money-002",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bitcoin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bitcoin",
+        "evidence": [
+          "bought two papa john's pizzas for ₿10000"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2010,
+    "question": "כמה ביטקוינים שילם מתכנת על שתי פיצות ב-2010, בעסקה המפורסמת הראשונה?",
+    "unit": "ביטקוינים",
+    "answer": 10000,
+    "explanation": "10,000 ביטקוינים על שתי פיצות של פאפא ג'ונס. בשערים של השנים האחרונות, אלה כנראה הפיצות היקרות בהיסטוריה – מאות מיליוני דולרים. מקווים שהיו טעימות.",
+    "id": "money-003",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "International Space Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+        "evidence": [
+          "as of 2010, the total cost was us$150 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2010,
+    "question": "כמה דולר עלתה תחנת החלל הבינלאומית, נכון ל-2010?",
+    "unit": "דולר",
+    "answer": 150000000000,
+    "explanation": "כ-150 מיליארד דולר – הפריט היקר ביותר שנבנה אי פעם. וזה עוד לפני שמחשבים את המשלוח.",
+    "id": "money-004",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Burj Khalifa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+        "evidence": [
+          "us$1.5 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה דולר עלתה בניית בורג' ח'ליפה, הבניין הגבוה בעולם?",
+    "unit": "דולר",
+    "answer": 1500000000,
+    "explanation": "כ-1.5 מיליארד דולר. 828 מטרים של גובה – בערך 1.8 מיליון דולר לכל מטר. ועדיין, יש שם מישהו שמתלונן שהמעלית איטית.",
+    "id": "money-005",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Gold — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gold",
+        "evidence": [
+          "a total of around 201296 tonnes of gold exist above ground"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2020,
+    "question": "כמה טונות זהב קיימים מעל פני האדמה, בכל ההיסטוריה?",
+    "unit": "טונות",
+    "answer": 201000,
+    "explanation": "כ-201 אלף טונות, נכון ל-2020. אם יתיכו את כולם לקובייה אחת, צלע הקובייה תהיה כ-22 מטר בלבד. כל זהב העולם נכנס בבניין משרדים קטן.",
+    "id": "money-006",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "List of most expensive cars sold at auction — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_most_expensive_cars_sold_at_auction",
+        "evidence": [
+          "sold in 2022 for €135 million"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2022,
+    "question": "בכמה יורו נמכרה מרצדס 300 SLR מ-1955, המכונית היקרה ביותר שנמכרה במכירה פומבית?",
+    "unit": "יורו",
+    "answer": 135000000,
+    "explanation": "135 מיליון יורו ב-2022, לאספן פרטי. בערך כמו 4,000 מכוניות משפחתיות חדשות. אבל אין בה מושב בטיחות לילדים.",
+    "id": "money-007",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hyperinflation in Hungary — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hyperinflation_in_Hungary",
+        "evidence": [
+          "it took only about 15 hours for prices to double"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 1946,
+    "question": "כל כמה שעות הוכפלו המחירים בהונגריה בשיא ההיפר-אינפלציה של 1946?",
+    "unit": "שעות",
+    "answer": 15,
+    "explanation": "כל 15 שעות בערך! מה שעלה פנגו אחד בבוקר עלה שניים בלילה. זו ההיפר-אינפלציה החמורה ביותר שתועדה אי פעם.",
+    "id": "money-008",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Monopoly (game) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Monopoly_(game)",
+        "evidence": [
+          "included a total of $15140"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה כסף (בדולרים של המשחק) היה בערכת מונופול אמריקאית קלאסית?",
+    "unit": "דולר",
+    "answer": 15140,
+    "explanation": "15,140 דולר של מונופול. ובכל זאת, איכשהו, מישהו תמיד פושט רגל אחרי ששילם על מלון בפארק פלייס.",
+    "id": "money-009",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Powerball — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Powerball",
+        "evidence": [
+          "odds = 292201338 to 1"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "הסיכוי לזכות בפרס הגדול בפאוורבול האמריקאי הוא 1 לכמה?",
+    "unit": "צירופים",
+    "answer": 292201338,
+    "explanation": "1 ל-292 מיליון. יש לכם סיכוי גבוה פי כמה מונים להיפגע מברק במהלך החיים. אבל היי, מישהו כן זוכה.",
+    "id": "money-010",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Israeli new shekel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Israeli_new_shekel",
+        "evidence": [
+          "replaced the hyperinflated old shekel at a ratio of 1000:1"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1986,
+    "question": "כמה שקלים ישנים היה שווה שקל חדש אחד כשהוכנס ב-1986?",
+    "unit": "שקלים ישנים",
+    "answer": 1000,
+    "explanation": "אלף שקלים ישנים! השקל הישן עצמו החליף את הלירה ביחס של 1:10 ב-1980. כלומר שקל חדש שווה 10,000 לירות. סבתא שלכם זוכרת.",
+    "id": "money-011",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "2022 FIFA World Cup — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup",
+        "evidence": [
+          "this edition's total prize pool was $440 million"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2022,
+    "question": "מה היה סך כל כספי הפרסים במונדיאל 2022 בקטאר?",
+    "unit": "דולר",
+    "answer": 440000000,
+    "explanation": "440 מיליון דולר – 40 מיליון יותר מהמונדיאל הקודם. כל נבחרת קיבלה לפחות 9 מיליון. כולל אלה שעפו בשלב הבתים.",
+    "id": "money-012",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "List of circulating currencies — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_circulating_currencies",
+        "evidence": [
+          "there are 180 currencies recognized as legal tender"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה מטבעות מוכרים כהילך חוקי במדינות החברות באו\"ם?",
+    "unit": "מטבעות",
+    "answer": 180,
+    "explanation": "180 מטבעות. השקל החדש הוא אחד מהם, והוא אפילו מהחזקים שבהם בעשור האחרון. מי היה מאמין, בהתחשב בהיסטוריה.",
+    "id": "money-013",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Nobel Prize — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nobel_Prize",
+        "evidence": [
+          "monetary award]] of 12 million"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2026,
+    "question": "כמה כתרים שוודיים מקבל זוכה פרס נובל (נכון ל-2026)?",
+    "unit": "כתרים שוודיים",
+    "answer": 12000000,
+    "explanation": "12 מיליון כתרים – בערך מיליון דולר, ומתחלקים בין הזוכים באותו תחום. לפעמים יוצא שליש פרס נובל. עדיין לא רע לקורות החיים.",
+    "id": "money-014",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Gross world product — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gross_world_product",
+        "evidence": [
+          "approximately $180.0 trillion in 2025"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2025,
+    "question": "מה היה גודל הכלכלה העולמית ב-2025, לפי הבנק העולמי (בדולרים בינלאומיים של 2021)?",
+    "unit": "דולר",
+    "answer": 180000000000000,
+    "explanation": "כ-180 טריליון דולר (בשווי כוח קנייה). אם מחלקים לכל תושבי העולם, יוצא בערך 22 אלף דולר לאדם בשנה. המציאות, כמובן, לא מתחלקת שווה.",
+    "id": "money-015",
+    "origin": "editorial"
+  }
+]

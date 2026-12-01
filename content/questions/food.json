@@ -1,0 +1,341 @@
+[
+  {
+    "sources": [
+      {
+        "title": "Big Mac — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Big_Mac",
+        "evidence": [
+          "energy 580 kcal"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה קלוריות יש בביג מק אחד?",
+    "unit": "קלוריות",
+    "answer": 580,
+    "explanation": "כ-580 קלוריות ב-220 גרם. כדי לשרוף אותן תצטרכו ללכת כ-8 ק״מ. או לרוץ אחרי האוטובוס בערך 90 פעם.",
+    "id": "food-001",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Coca-Cola — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+        "evidence": [
+          "contains 39 grams of sugar"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה גרם סוכר יש בפחית קוקה-קולה רגילה (355 מ\"ל)?",
+    "unit": "גרם",
+    "answer": 39,
+    "explanation": "39 גרם – כמעט 10 כפיות סוכר בפחית אחת. בערך כל המנה היומית המומלצת למבוגר, בשלוש דקות של שתייה.",
+    "id": "food-002",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Coca-Cola — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+        "evidence": [
+          "34 mg of caffeine"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מיליגרם קפאין יש בפחית קוקה-קולה רגילה (355 מ\"ל)?",
+    "unit": "מ\"ג",
+    "answer": 34,
+    "explanation": "34 מ״ג בלבד – פחות משליש ממה שיש בכוס קפה רגילה. אז אם הקולה מעירה אתכם, זה כנראה בעיקר הסוכר.",
+    "id": "food-003",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Saffron — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Saffron",
+        "evidence": [
+          "150000 crocus flowers per kilogram"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה פרחי כרכום צריך לקטוף כדי לייצר קילוגרם אחד של זעפרן?",
+    "unit": "פרחים",
+    "answer": 150000,
+    "explanation": "כ-150 אלף פרחים, כל אחד נקטף ביד, ועוד 40 שעות עבודה. לכן הזעפרן הוא אחד התבלינים היקרים בעולם, יקר יותר מחלק מהמתכות.",
+    "id": "food-004",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Chicken — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chicken",
+        "evidence": [
+          "can lay over 300 eggs per year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה ביצים בשנה יכולה להטיל תרנגולת מגזע מטילות?",
+    "unit": "ביצים",
+    "answer": 300,
+    "explanation": "יותר מ-300 ביצים בשנה – כמעט ביצה ביום. לשם השוואה, תרנגולות בר מטילות רק כמה עשרות. אז כן, החביתה שלכם היא תוצר של הנדסה גנטית עתיקה.",
+    "id": "food-005",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "McDonald's — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/McDonald's",
+        "evidence": [
+          "there are 41800 mcdonald's locations as of 2023"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה סניפים של מקדונלד'ס היו בעולם ב-2023?",
+    "unit": "סניפים",
+    "answer": 41800,
+    "explanation": "כ-41,800 סניפים ביותר מ-100 מדינות, שמגישים ל-68 מיליון לקוחות ביום. זה בערך כמו להאכיל את כל צרפת כל יום.",
+    "id": "food-006",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "McDonald's — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/McDonald's",
+        "evidence": [
+          "serve 68 million customers daily"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה לקוחות מגיעים למקדונלד'ס בעולם בכל יום?",
+    "unit": "לקוחות",
+    "answer": 68000000,
+    "explanation": "68 מיליון לקוחות ביום – כמעט פי 7 מאוכלוסיית ישראל. רובם, סטטיסטית, הזמינו צ'יפס גדול 'רק הפעם'.",
+    "id": "food-007",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Rice — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rice",
+        "evidence": [
+          "in 2023, 800 million tons were produced"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2023,
+    "question": "כמה טונות אורז יוצרו בעולם ב-2023?",
+    "unit": "טונות",
+    "answer": 800000000,
+    "explanation": "כ-800 מיליון טונות, רק אחרי קני סוכר ותירס. זה יותר מ-100 ק״ג לכל אדם על כדור הארץ. אז מי שעוד לא אכל את שלו – יש לו קצת השלמות.",
+    "id": "food-008",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tomato — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tomato",
+        "evidence": [
+          "world 192.3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2023,
+    "question": "כמה טונות עגבניות יוצרו בעולם ב-2023?",
+    "unit": "טונות",
+    "answer": 192000000,
+    "explanation": "כ-192 מיליון טונות, יותר משליש מהן בסין לבדה. וויכוח האם עגבנייה היא פרי או ירק עדיין לא נפתר בשום ארוחה משפחתית.",
+    "id": "food-009",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Cucumber — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cucumber",
+        "evidence": [
+          "cucumber fruits consist of 95% water"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה אחוזים מהמלפפון הם מים?",
+    "unit": "אחוזים",
+    "answer": 95,
+    "explanation": "95% מים! לכן הוא כל כך מרענן – ולכן גם קשה להשביע בו מישהו. מלפפון הוא בעצם בקבוק מים עם קליפה.",
+    "id": "food-010",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Pepper X — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pepper_X",
+        "evidence": [
+          "on average: 2693000 shu"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה יחידות סקוביל (חריפות) יש בממוצע בפלפל X, הפלפל החריף בעולם?",
+    "unit": "יחידות סקוביל",
+    "answer": 2693000,
+    "explanation": "כ-2.7 מיליון יחידות סקוביל. לשם השוואה, ג'לפניו נמצא באזור של כמה אלפים בלבד. מי שאוכל את זה בשביל הכיף – יש לנו כמה שאלות.",
+    "id": "food-011",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Carolina Reaper — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Carolina_Reaper",
+        "evidence": [
+          "scoville scale 1641183 average shu"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה יחידות סקוביל יש בממוצע בפלפל קרולינה ריפר?",
+    "unit": "יחידות סקוביל",
+    "answer": 1641183,
+    "explanation": "כ-1.64 מיליון יחידות סקוביל. הוא החזיק בתואר 'הפלפל החריף בעולם' במשך עשור, עד שהגיע פלפל X של אותו מגדל בדיוק.",
+    "id": "food-012",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Pomegranate — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pomegranate",
+        "evidence": [
+          "the number of seeds in a pomegranate can vary from 200 to about 1400"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה המספר המקסימלי של זרעים שנמצא ברימון אחד?",
+    "unit": "זרעים",
+    "answer": 1400,
+    "explanation": "בין 200 לכ-1,400 זרעים. אז המסורת של 613 זרעים ברימון? יפה, אבל בממוצע לא ממש מדויקת.",
+    "id": "food-013",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Cocoa bean — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cocoa_bean",
+        "evidence": [
+          "global cocoa bean production reached 5.8 million tonnes, with ivory coast leading at 38%"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2024,
+    "question": "כמה טונות פולי קקאו יוצרו בעולם ב-2024?",
+    "unit": "טונות",
+    "answer": 5800000,
+    "explanation": "כ-5.8 מיליון טונות, 38% מהם בחוף השנהב. בפעם הבאה שאתם שוברים קוביית שוקולד – יש מאחוריה שרשרת אספקה בינלאומית שלמה.",
+    "id": "food-014",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Avocado — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Avocado",
+        "evidence": [
+          "supplying 25% of the global harvest of 11.2 million tonnes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה טונות אבוקדו נקטפים בעולם בשנה?",
+    "unit": "טונות",
+    "answer": 11200000,
+    "explanation": "כ-11.2 מיליון טונות, רבע מהם במקסיקו. וכל מי שקנה אבוקדו 'בשל' שהתברר כאבן יודע שזה לא אומר כלום על האיכות.",
+    "id": "food-015",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Giant pumpkin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Giant_pumpkin",
+        "evidence": [
+          "commonly weighing from 68 kilograms (150 lb) to over 910 kilograms"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה קילוגרמים יכולה לשקול דלעת ענק גדולה במיוחד?",
+    "unit": "ק\"ג",
+    "answer": 910,
+    "explanation": "דלעות ענק שוקלות בדרך כלל בין 68 ליותר מ-910 ק״ג. זה יותר מפרה! מה עושים איתה אחר כך? בעיקר מצטלמים.",
+    "id": "food-016",
+    "origin": "editorial"
+  }
+]
