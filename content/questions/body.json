@@ -320,5 +320,299 @@
         ]
       }
     ]
+  },
+  {
+    "sources": [
+      {
+        "title": "Kidney — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kidney",
+        "evidence": [
+          "approximately 180 liters of filtrate a day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה ליטרים של נוזל מסננות הכליות של אדם בוגר ביום?",
+    "unit": "ליטר",
+    "answer": 180,
+    "explanation": "כ-180 ליטר ביום! כמעט כולו נספג בחזרה, ורק כ-1–2 ליטר הופכים לשתן. הכליות הן מפעל המיחזור היעיל ביותר שיש לכם.",
+    "id": "body-015",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Liver — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Liver",
+        "evidence": [
+          "a human liver normally weighs approximately 1.5 kilograms"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שוקל כבד של אדם בוגר, בקילוגרמים?",
+    "unit": "ק\"ג",
+    "answer": 1.5,
+    "explanation": "כ-1.5 ק״ג – האיבר הפנימי הכבד ביותר, והיחיד שמסוגל להתחדש: אפשר להסיר חלק גדול ממנו והוא יגדל בחזרה.",
+    "id": "body-016",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Human skin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_skin",
+        "evidence": [
+          "the skin has a surface area of 1.5–2.0 square metres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה שטח הפנים של העור של אדם בוגר ממוצע, במ\"ר?",
+    "unit": "מ\"ר",
+    "answer": 1.75,
+    "explanation": "בין 1.5 ל-2 מ״ר – בערך כמו מזרן זוגי. העור הוא האיבר הגדול ביותר בגוף, וגם זה שהכי מתלונן בקיץ.",
+    "id": "body-017",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Human microbiome — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_microbiome",
+        "evidence": [
+          "estimated to be around 38 trillion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה תאי חיידקים יש בגוף האדם, לפי ההערכה העדכנית?",
+    "unit": "חיידקים",
+    "answer": 38000000000000,
+    "explanation": "כ-38 טריליון – בערך כמו מספר התאים האנושיים בגוף (30–40 טריליון). אז כשמישהו אומר 'אני', כדאי לשאול: איזה חלק?",
+    "id": "body-018",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Human microbiome — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_microbiome",
+        "evidence": [
+          "the estimate for human cells is around 30 to 40 trillion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה תאים אנושיים יש בגוף האדם, לפי הערכה מקובלת (באמצע הטווח)?",
+    "unit": "תאים",
+    "answer": 35000000000000,
+    "explanation": "בין 30 ל-40 טריליון תאים – פי אלפי מונים ממספר בני האדם בעולם. וכולם, איכשהו, מסכימים ללכת לעבודה בבוקר.",
+    "id": "body-019",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hair loss — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hair_loss",
+        "evidence": [
+          "when more than 100 hairs fall out per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שערות נושרות מהראש ביום בלי שזה ייחשב נשירה חריגה?",
+    "unit": "שערות",
+    "answer": 100,
+    "explanation": "עד כ-100 ביום – נורמלי לגמרי. רובן נמצאות במברשת, בכרית ובמקלחת, וכמה אחרות על הסוודר השחור הכי חגיגי שלכם.",
+    "id": "body-020",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Human brain — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_brain",
+        "evidence": [
+          "the brain consumes a fifth of the body's total energy needs"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "איזה חלק מצריכת האנרגיה של הגוף (באחוזים) צורך המוח כשאנחנו ערים?",
+    "unit": "אחוזים",
+    "answer": 20,
+    "explanation": "חמישית מכל האנרגיה – בערך 20%, למרות שהוא שוקל רק כ-2% מהגוף. לחשוב זה יקר. אולי זה מסביר הרבה.",
+    "id": "body-021",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Body water — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Body_water",
+        "evidence": [
+          "the average adult human is proximately 65% water"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה אחוזים ממשקל גופו של אדם בוגר ממוצע הם מים?",
+    "unit": "אחוזים",
+    "answer": 65,
+    "explanation": "כ-65%, ואצל ילדים אפילו 75%. כלומר, אדם של 70 ק״ג הוא בעצם כ-45 ליטר מים עם אישיות.",
+    "id": "body-022",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Nerve conduction velocity — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nerve_conduction_velocity",
+        "evidence": [
+          "conducting at speeds up to 120 m/s"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "באיזו מהירות מקסימלית עוברים אותות בחלק מתאי העצב, במטרים לשנייה?",
+    "unit": "מטר לשנייה",
+    "answer": 120,
+    "explanation": "עד 120 מטר בשנייה – כ-430 קמ״ש. ובכל זאת, לוקח לכם רבע שנייה להבין שהדלת שלפניכם נפתחת החוצה ולא פנימה.",
+    "id": "body-023",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Eyelash — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eyelash",
+        "evidence": [
+          "typically have 150 lash hairs on the upper lids"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה ריסים יש בדרך כלל בעפעף העליון אצל אסייתים?",
+    "unit": "ריסים",
+    "answer": 150,
+    "explanation": "כ-150 ריסים בעפעף העליון. כל ריס מחזיק כמה חודשים ואז נושר – ולכן יש מנהג להביע משאלה כשמוצאים אחד על הלחי.",
+    "id": "body-024",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Robert Wadlow — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Robert_Wadlow",
+        "evidence": [
+          "wadlow's height was 8 ft 11.1 in (2.72 m)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה היה גובהו של רוברט ואדלו, האדם הגבוה ביותר שתועד, במטרים?",
+    "unit": "מטרים",
+    "answer": 2.72,
+    "explanation": "2.72 מטר! הוא נפטר בגיל 22 ושקל 199 ק״ג. ומשקופי דלתות? עניין של התכופפות קבועה.",
+    "id": "body-025",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Jeanne Calment — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jeanne_Calment",
+        "evidence": [
+          "(aged 122 years, 164 days)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "לאיזה גיל הגיעה ז'אן קלמן, האדם המבוגר ביותר שגילו תועד?",
+    "unit": "שנים",
+    "answer": 122,
+    "explanation": "122 שנים ו-164 ימים. היא נולדה ב-1875, ולדבריה פגשה בנעוריה את ואן גוך. כשהייתה בת 100 עוד רכבה על אופניים.",
+    "id": "body-026",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hand — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hand",
+        "evidence": [
+          "each human hand has 27 bones"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה עצמות יש בכף יד אחת של אדם?",
+    "unit": "עצמות",
+    "answer": 27,
+    "explanation": "27 עצמות בכל יד (לא כולל עצמות ססמואידיות). ביחד עם הרגליים, כמעט מחצית מכל העצמות בגוף נמצאות בכפות הידיים והרגליים.",
+    "id": "body-027",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Skull — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Skull",
+        "evidence": [
+          "consist of 22 bones—eight cranial bones and fourteen facial skeleton bones"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מכמה עצמות מורכבת גולגולת האדם?",
+    "unit": "עצמות",
+    "answer": 22,
+    "explanation": "22 עצמות: 8 של הגולגולת עצמה ו-14 של הפנים. רובן מחוברות בתפרים שלא זזים – חוץ מהלסת, שעובדת שעות נוספות.",
+    "id": "body-028",
+    "origin": "editorial"
   }
 ]

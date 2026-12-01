@@ -665,5 +665,446 @@
     "explanation": "כמעט מיליארד שניות. מי שחוגג 31 ו-8 חודשים חוצה את רף המיליארד – תירוץ מצוין למסיבה נוספת.",
     "id": "absurd-023",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "גיל כדור הארץ: כ-4.54 מיליארד שנה = 86,400 שניות ביממה המדומה",
+      "הומו ספיינס: כ-300 אלף שנה",
+      "‏300,000 ÷ 4,540,000,000 × 86,400 ≈ 5.7 שניות"
+    ],
+    "assumptions": [
+      "גיל המין האנושי לפי הערכה של כ-300 אלף שנה"
+    ],
+    "sources": [
+      {
+        "title": "Age of Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Age_of_Earth",
+        "evidence": [
+          "estimated to be 4.54 ± 0.05 billion years"
+        ]
+      },
+      {
+        "title": "Homo sapiens — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Homo_sapiens",
+        "evidence": [
+          "homo sapiens emerged around 300000 years ago"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "אם כל ההיסטוריה של כדור הארץ הייתה יממה אחת, כמה שניות לפני חצות הופיע ההומו ספיינס?",
+    "unit": "שניות",
+    "answer": 5.7,
+    "explanation": "פחות מ-6 שניות לפני חצות. כל מה שאתם מכירים – פירמידות, מלחמות, פלאפל, טיקטוק – קרה בשבריר מהשנייה האחרונה.",
+    "id": "absurd-024",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "אורך ישראל מצפון לדרום: כ-424 ק״מ",
+      "מהירות התחנה: 7.67 ק״מ בשנייה",
+      "‏424 ÷ 7.67 ≈ 55 שניות"
+    ],
+    "assumptions": [
+      "מסלול שעובר בדיוק לאורך המדינה (בפועל המסלול אלכסוני)"
+    ],
+    "sources": [
+      {
+        "title": "Geography of Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Israel",
+        "evidence": [
+          "israel stretches 424 km (263 mi) from north to south"
+        ]
+      },
+      {
+        "title": "International Space Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+        "evidence": [
+          "orbital speed 7.67 km/s"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שניות לוקח לתחנת החלל הבינלאומית לחלוף מעל ישראל מצפון לדרום?",
+    "unit": "שניות",
+    "answer": 55,
+    "explanation": "פחות מדקה! בזמן שלוקח לכם למצוא חניה, התחנה חצתה את המדינה פעם אחת, ובעוד שעה וחצי תחזור.",
+    "id": "absurd-025",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "מרחק: 4.25 שנות אור × 9.46 טריליון ק״מ ≈ 40 טריליון ק״מ",
+      "‏40 טריליון ÷ 100 קמ״ש = 400 מיליארד שעות",
+      "‏400 מיליארד ÷ 8,766 שעות בשנה ≈ 46 מיליון שנה"
+    ],
+    "assumptions": [
+      "מהירות קבועה של 100 קמ״ש, בלי עצירות"
+    ],
+    "sources": [
+      {
+        "title": "Proxima Centauri — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Proxima_Centauri",
+        "evidence": [
+          "located 4.25 light-years"
+        ]
+      },
+      {
+        "title": "Light-year — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Light-year",
+        "evidence": [
+          "approximately 9.46 trillion kilometres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "estimate",
+    "question": "כמה מיליוני שנים ייקח לנסוע ברכב במהירות 100 קמ\"ש לכוכב הקרוב ביותר, פרוקסימה קנטאורי?",
+    "unit": "מיליוני שנים",
+    "answer": 46,
+    "explanation": "בערך 46 מיליון שנה. כשהדינוזאורים נכחדו, הייתם עוד באמצע הדרך. תביאו חטיפים.",
+    "id": "absurd-026",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "יונק דבש: עד 1,260 פעימות בדקה",
+      "אדם במנוחה: כ-70 פעימות בדקה (טווח 60–100)",
+      "‏1,260 ÷ 70 = 18"
+    ],
+    "assumptions": [
+      "דופק אנושי של 70 במנוחה, דופק מקסימלי של יונק הדבש"
+    ],
+    "sources": [
+      {
+        "title": "Hummingbird — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hummingbird",
+        "evidence": [
+          "can reach as high as 1260 beats per minute"
+        ]
+      },
+      {
+        "title": "Heart rate — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Heart_rate",
+        "evidence": [
+          "normal resting adult human heart rate is 60–100 bpm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה פעימות לב של יונק דבש נכנסות בפעימת לב אחת שלכם?",
+    "unit": "פעימות",
+    "answer": 18,
+    "explanation": "כ-18 פעימות! בזמן שהלב שלכם פעם פעם אחת בנחת, הלב של יונק הדבש כבר רץ מרתון קטן.",
+    "id": "absurd-027",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "שטח ישראל: 22,072 קמ״ר",
+      "שטח הוותיקן: 0.49 קמ״ר",
+      "‏22,072 ÷ 0.49 ≈ 45,000"
+    ],
+    "assumptions": [
+      "שטח ישראל לפי הנתון של 22,072 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Israel",
+        "evidence": [
+          "22072 or 20770"
+        ]
+      },
+      {
+        "title": "Vatican City — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vatican_City",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"0.49"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה מדינות בגודל הוותיקן נכנסות בשטח של ישראל?",
+    "unit": "ותיקנים",
+    "answer": 45000,
+    "explanation": "בערך 45 אלף ותיקנים. כלומר, אם כל עיר בישראל הייתה מכריזה על עצמאות, עדיין היה נשאר מקום לעוד כמה עשרות אלפים.",
+    "id": "absurd-028",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "כ-20 קוודריליון נמלים",
+      "שנה ≈ 31.56 מיליון שניות",
+      "‏20 קוודריליון ÷ 31.56 מיליון ≈ 634 מיליון שנה"
+    ],
+    "assumptions": [
+      "נמלה אחת בשנייה, ללא הפסקות, ומספר נמלים קבוע"
+    ],
+    "sources": [
+      {
+        "title": "Ant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ant",
+        "evidence": [
+          "20 quadrillion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "estimate",
+    "question": "כמה מיליוני שנים ייקח לספור את כל הנמלים בעולם, נמלה אחת בשנייה?",
+    "unit": "מיליוני שנים",
+    "answer": 634,
+    "explanation": "כ-634 מיליון שנה – בערך 14% מגיל כדור הארץ. וזה בהנחה שהן עומדות בשקט בתור. הן לא.",
+    "id": "absurd-029",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "מהירות האור: כ-299,792 ק״מ בשנייה",
+      "היקף כדור הארץ בקו המשווה: 40,075 ק״מ",
+      "‏299,792 ÷ 40,075 ≈ 7.5"
+    ],
+    "assumptions": [
+      "האור מתעקם מסביב לכדור (בפועל הוא נע בקו ישר)"
+    ],
+    "sources": [
+      {
+        "title": "Speed of light — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+        "evidence": [
+          "exactly 299792"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "circumference 40075 .017 km equatorial"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה פעמים בשנייה יכולה קרן אור להקיף את כדור הארץ?",
+    "unit": "פעמים",
+    "answer": 7.5,
+    "explanation": "כ-7.5 פעמים בשנייה. ובכל זאת, ההודעה ששלחתם בוואטסאפ לוקחת שתי שניות להגיע. האור – לא אשם.",
+    "id": "absurd-030",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "שטח: 0.49 קמ״ר = 490,000 מ״ר",
+      "‏490,000 ÷ 0.25 מ״ר לאדם ≈ 2 מיליון"
+    ],
+    "assumptions": [
+      "כל אדם תופס 0.25 מ״ר בעמידה צפופה"
+    ],
+    "sources": [
+      {
+        "title": "Vatican City — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vatican_City",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"0.49"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה אנשים יכולים לעמוד צפופים בכל שטח מדינת הוותיקן?",
+    "unit": "אנשים",
+    "answer": 2000000,
+    "explanation": "כ-2 מיליון אנשים – יותר מאוכלוסיית ירושלים ותל אביב יחד. האפיפיור, כנראה, היה מבקש קצת מרחב אישי.",
+    "id": "absurd-031",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏1,000,000,000 ÷ 1,000 = מיליון ימים",
+      "מיליון ימים ÷ 365 ≈ 2,740 שנה"
+    ],
+    "assumptions": [
+      "הוצאה קבועה של 1,000 דולר ביום, בלי ריבית"
+    ],
+    "sources": [
+      {
+        "title": "1,000,000,000 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1,000,000,000",
+        "evidence": [
+          "1000000000"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה שנים ייקח לבזבז מיליארד דולר, אם מוציאים אלף דולר בכל יום?",
+    "unit": "שנים",
+    "answer": 2740,
+    "explanation": "כ-2,740 שנה. אם הייתם מתחילים בתקופת בית ראשון, הייתם מסיימים בערך עכשיו. ואז נשארים בלי כלום.",
+    "id": "absurd-032",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "41,800 סניפים ÷ 365 ימים ≈ 115 שנה"
+    ],
+    "assumptions": [
+      "מספר סניפים קבוע (2023) וסניף חדש בכל יום"
+    ],
+    "sources": [
+      {
+        "title": "McDonald's — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/McDonald's",
+        "evidence": [
+          "there are 41800 mcdonald's locations as of 2023"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2023,
+    "question": "כמה שנים ייקח לאכול ארוחה אחת בכל סניף מקדונלד'ס בעולם, סניף אחד ביום?",
+    "unit": "שנים",
+    "answer": 115,
+    "explanation": "כ-115 שנה. גם אם תתחילו ביום הולדתכם הראשון, לא תספיקו. וזה עוד לפני שפותחים סניפים חדשים.",
+    "id": "absurd-033",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "פחית אחת: 39 גרם סוכר",
+      "‏39 × 365 × 70 ≈ 996,000 גרם ≈ 1,000 ק״ג"
+    ],
+    "assumptions": [
+      "פחית אחת (355 מ״ל) בכל יום, במשך 70 שנה"
+    ],
+    "sources": [
+      {
+        "title": "Coca-Cola — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+        "evidence": [
+          "contains 39 grams of sugar"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה קילוגרם סוכר תצרכו אם תשתו פחית קולה אחת ביום במשך 70 שנה?",
+    "unit": "ק\"ג",
+    "answer": 1000,
+    "explanation": "כטון סוכר! כמו מכונית קטנה, עשויה כולה מסוכר. רופאי השיניים כבר הזמינו לכם תור.",
+    "id": "absurd-034",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "יותר מ-500 שעות בכל דקה",
+      "‏500 × 1,440 דקות = 720,000 שעות ביום",
+      "‏720,000 ÷ 8,766 שעות בשנה ≈ 82 שנה"
+    ],
+    "assumptions": [
+      "קצב העלאה של 500 שעות לדקה (2019)"
+    ],
+    "sources": [
+      {
+        "title": "YouTube — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/YouTube",
+        "evidence": [
+          "more than 500 hours of video per minute"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2019,
+    "question": "כמה שנים של וידאו עולות ליוטיוב בכל יום?",
+    "unit": "שנים",
+    "answer": 82,
+    "explanation": "בערך 82 שנים של וידאו בכל יום – חיים שלמים של צפייה, כל 24 שעות. אף אחד לא יראה את רובם, כולל מי שהעלה.",
+    "id": "absurd-035",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏20 × 365 = 7,300 שעות"
+    ],
+    "assumptions": [
+      "שינה של 20 שעות בכל יום בשנה"
+    ],
+    "sources": [
+      {
+        "title": "Koala — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Koala",
+        "evidence": [
+          "sleep up to twenty hours a day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שעות בשנה ישנה קואלה שישנה 20 שעות ביממה?",
+    "unit": "שעות",
+    "answer": 7300,
+    "explanation": "7,300 שעות – כ-83% מהשנה. כלומר, קואלה בת 10 בילתה בערך שנתיים בלבד ערה. וגם אז, בעיקר אכלה.",
+    "id": "absurd-036",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏365.25 × 24 × 60 × 60 ≈ 31.6 מיליון שניות"
+    ],
+    "assumptions": [
+      "קריאה אחת בכל שנייה"
+    ],
+    "sources": [
+      {
+        "title": "1,000,000,000 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1,000,000,000",
+        "evidence": [
+          "equal 11574 days"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה פעמים אפשר לקרוא את המילה 'זרוקלי' בשנה אחת, אם קוראים אותו פעם בשנייה בלי הפסקה?",
+    "unit": "פעמים",
+    "answer": 31600000,
+    "explanation": "כ-31.6 מיליון פעמים – מספר השניות בשנה. בערך 11,574 ימים הם מיליארד שניות, אז שנה היא בערך 31.6 מיליון. כן, זו הייתה שאלה טריקית על מספר השניות בשנה.",
+    "id": "absurd-037",
+    "origin": "editorial"
   }
 ]

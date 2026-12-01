@@ -1,0 +1,348 @@
+[
+  {
+    "sources": [
+      {
+        "title": "Pedometer — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pedometer",
+        "evidence": [
+          "a total of 10000 steps per day, equivalent to 8 kilometres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה צעדים ביום ממליצים לעשות לפי היעד המפורסם של מד הצעדים?",
+    "unit": "צעדים",
+    "answer": 10000,
+    "explanation": "10,000 צעדים – כ-8 ק״מ. המספר העגול הזה בכלל נולד כקמפיין שיווקי יפני של מד צעדים בשנות ה-60. ובכל זאת, ללכת זה טוב.",
+    "id": "everyday-001",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Words per minute — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Words_per_minute",
+        "evidence": [
+          "auctioneers can speak at about 250 wpm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מילים בדקה מדבר מכרז פומבי מקצועי, בערך?",
+    "unit": "מילים בדקה",
+    "answer": 250,
+    "explanation": "כ-250 מילים בדקה. דיבור נוח רגיל הוא בסביבות 100–125. ויש מתדיינים בתחרויות ויכוח שמגיעים ליותר מ-500. אף אחד לא מבין אותם, אבל זה כבר לא העניין.",
+    "id": "everyday-002",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "LED lamp — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/LED_lamp",
+        "evidence": [
+          "have a short lifetime, typically 1000 hours"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שעות בממוצע מחזיקה נורת ליבון רגילה?",
+    "unit": "שעות",
+    "answer": 1000,
+    "explanation": "כ-1,000 שעות בלבד – לכן היא נעלמת מהמדפים. נורת LED מחזיקה פי עשרות יותר וצורכת חלק קטן מהחשמל.",
+    "id": "everyday-003",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "ISO/IEC 7810 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/ISO/IEC_7810",
+        "evidence": [
+          "all card sizes have a thickness of 760 ± 80 μm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה העובי של כרטיס אשראי, במילימטרים?",
+    "unit": "מ\"מ",
+    "answer": 0.76,
+    "explanation": "0.76 מ״מ, לפי תקן ISO בינלאומי. כל הכרטיסים בארנק שלכם באותו עובי בדיוק – גם זה של המועדון שאף פעם לא השתמשתם בו.",
+    "id": "everyday-004",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bic Cristal — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bic_Cristal",
+        "evidence": [
+          "with the 100 billionth sold in september 2006"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2006,
+    "question": "כמה עטי ביק קריסטל נמכרו עד ספטמבר 2006?",
+    "unit": "עטים",
+    "answer": 100000000000,
+    "explanation": "100 מיליארד עטים! העט הנמכר בעולם. ובכל זאת, אף אחד לא מצליח למצוא עט אחד כשצריך לחתום על משהו.",
+    "id": "everyday-005",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hand washing — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hand_washing",
+        "evidence": [
+          "recommends washing hands for at least 20 seconds"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שניות לפחות צריך לשטוף ידיים, לפי ארגון הבריאות העולמי?",
+    "unit": "שניות",
+    "answer": 20,
+    "explanation": "לפחות 20 שניות – בערך פעמיים 'יום הולדת שמח'. לפי התחושה, רוב האנשים מסתפקים בשלוש.",
+    "id": "everyday-006",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Drinking water — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Drinking_water",
+        "evidence": [
+          "is 4.0 litres (141 imp fl oz; 135 us fl oz) per day for males older than 18"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה ליטר מים ביום (מכל המקורות, כולל אוכל) צורך גבר בוגר, לפי ההמלצה האמריקאית?",
+    "unit": "ליטר",
+    "answer": 4,
+    "explanation": "4 ליטר ביום, כולל המים שבאוכל. לנשים ההמלצה מעט נמוכה יותר. ובקיץ הישראלי – כנראה תוסיפו.",
+    "id": "everyday-007",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Piano — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Piano",
+        "evidence": [
+          "for a total of 88 keys"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה קלידים יש בפסנתר מודרני רגיל?",
+    "unit": "קלידים",
+    "answer": 88,
+    "explanation": "88 קלידים: 52 לבנים ו-36 שחורים, שבע אוקטבות ועוד קצת. ועדיין הילדים של השכנים מצליחים לנגן רק שלושה מהם.",
+    "id": "everyday-008",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Car — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Car",
+        "evidence": [
+          "there are over 1.6 billion cars in use worldwide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2025,
+    "question": "כמה מכוניות נמצאות בשימוש בעולם?",
+    "unit": "מכוניות",
+    "answer": 1600000000,
+    "explanation": "יותר מ-1.6 מיליארד מכוניות, נכון ל-2025. ונראה שחצי מהן מנסות למצוא חניה בתל אביב ברגע זה.",
+    "id": "everyday-009",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Road traffic safety — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Road_traffic_safety",
+        "evidence": [
+          "more than 1 million people are killed on the world's roads each year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה אנשים נהרגים בתאונות דרכים בעולם בכל שנה, לפי ארגון הבריאות העולמי?",
+    "unit": "אנשים",
+    "answer": 1000000,
+    "explanation": "יותר ממיליון בני אדם בשנה – בערך אחד כל חצי דקה. שאלה פחות מצחיקה, אבל כדאי לזכור אותה בפעם הבאה שבא לכם לבדוק את הטלפון בנהיגה.",
+    "id": "everyday-010",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Airline — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Airline",
+        "evidence": [
+          "in 2017, 4.1 billion passengers have been carried by airlines"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2017,
+    "question": "כמה נוסעים טסו בחברות תעופה בעולם ב-2017?",
+    "unit": "נוסעים",
+    "answer": 4100000000,
+    "explanation": "4.1 מיליארד נוסעים בכ-42 מיליון טיסות. זה יותר ממחצית האנושות – אבל רוב הנוסעים הם בעצם אותם אנשים שטסים שוב ושוב.",
+    "id": "everyday-011",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "פעמיים ביום × 2 דקות = 4 דקות ביום",
+      "4 × 365 = 1,460 דקות ≈ 24 שעות"
+    ],
+    "assumptions": [
+      "צחצוח פעמיים ביום, שתי דקות בכל פעם, כל יום"
+    ],
+    "sources": [
+      {
+        "title": "Tooth brushing — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tooth_brushing",
+        "evidence": [
+          "recommends brushing twice a day for two minutes each time"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה שעות בשנה מבלה אדם בצחצוח שיניים, אם הוא עושה את זה בדיוק לפי ההמלצה?",
+    "unit": "שעות",
+    "answer": 24,
+    "explanation": "בערך 24 שעות – יממה שלמה בשנה עם מברשת בפה. ולאורך החיים: כמעט שלושה חודשים.",
+    "id": "everyday-012",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Microwave oven — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+        "evidence": [
+          "for household purposes, 2.45 ghz"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "באיזה תדר, בג'יגה-הרץ, פועל מיקרוגל ביתי רגיל?",
+    "unit": "ג'יגה-הרץ",
+    "answer": 2.45,
+    "explanation": "2.45 ג'יגה-הרץ – קרוב מאוד לתדר של חלק מרשתות ה-Wi-Fi. לכן לפעמים האינטרנט נחלש כשמחממים פיצה. עכשיו אתם יודעים.",
+    "id": "everyday-013",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sneeze — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sneeze",
+        "evidence": [
+          "the maximum sneeze velocity derived was 4.5m/s"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "מה מהירות האוויר המקסימלית שנמדדה בעיטוש, במטרים לשנייה?",
+    "unit": "מטר לשנייה",
+    "answer": 4.5,
+    "explanation": "כ-4.5 מטר לשנייה (16 קמ״ש) לפי מדידה מדויקת. המיתוס על עיטוש במהירות 150 קמ״ש? כנראה עיטוש של יחסי ציבור.",
+    "id": "everyday-014",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Yawn — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yawn",
+        "evidence": [
+          "duration usually 6 seconds"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שניות נמשך בדרך כלל פיהוק?",
+    "unit": "שניות",
+    "answer": 6,
+    "explanation": "כ-6 שניות. ואם פיהקתם עכשיו רק מלקרוא את המילה 'פיהוק' – זה נורמלי לגמרי. פיהוקים מדבקים.",
+    "id": "everyday-015",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Words per minute — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Words_per_minute",
+        "evidence": [
+          "closer to 100–125 wpm for a comfortable pace"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה מילים בדקה הוא קצב דיבור נוח, לפי הערכה מקובלת (הגבול העליון)?",
+    "unit": "מילים בדקה",
+    "answer": 125,
+    "explanation": "בין 100 ל-125 מילים בדקה. פודקאסטים רבים מדברים מהר יותר, ולכן חצי מהעולם מאזין להם במהירות 1.5.",
+    "id": "everyday-016",
+    "origin": "editorial"
+  }
+]
