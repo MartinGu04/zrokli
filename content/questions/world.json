@@ -1028,5 +1028,26 @@
     "explanation": "כ-17.1 מיליון קמ״ר – כמעט כמו כל שטח הפנים של כוכב הלכת הננסי פלוטו. ו-775 פעמים ישראל.",
     "id": "world-049",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "FIFA World Cup — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup",
+        "evidence": [
+          "about 1.5 billion people watching the final match"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה אנשים צפו, לפי הערכה, בגמר מונדיאל 2022?",
+    "unit": "צופים",
+    "answer": 1500000000,
+    "explanation": "כ-1.5 מיליארד צופים בגמר, ובסך הכול כ-5 מיליארד צפו בטורניר. אם אתם מחפשים זמן שקט לקניות בסופר – זה היה הרגע.",
+    "id": "world-050",
+    "origin": "editorial"
   }
 ]

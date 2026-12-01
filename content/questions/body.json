@@ -762,5 +762,123 @@
     "explanation": "כ-20,000 הרץ, ועם הגיל הגבול יורד. לכן יש צלילים בתדר גבוה שרק צעירים שומעים – וחלק מהמבוגרים מגלים את זה בדרך הקשה.",
     "id": "body-035",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "תפוקת לב במנוחה: כ-5 ליטר לדקה",
+      "‏5 × 1,440 דקות ≈ 7,200 ליטר"
+    ],
+    "assumptions": [
+      "מנוחה לאורך כל היממה (במאמץ התפוקה גבוהה בהרבה)"
+    ],
+    "sources": [
+      {
+        "title": "Cardiac output — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cardiac_output",
+        "evidence": [
+          "the cardiac output at rest averages about 5 l/min"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה ליטר דם שואב הלב של אדם בוגר במנוחה ביממה אחת?",
+    "unit": "ליטר",
+    "answer": 7200,
+    "explanation": "כ-7,200 ליטר ביום – מספיק כדי למלא מיכלית קטנה. משאבה בגודל אגרוף שעובדת 80 שנה בלי טיפול שנתי.",
+    "id": "body-036",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏72 פעימות × 1,440 דקות ≈ 104,000"
+    ],
+    "assumptions": [
+      "דופק מנוחה של כ-72 לאורך כל היממה"
+    ],
+    "sources": [
+      {
+        "title": "Heart — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Heart",
+        "evidence": [
+          "close to 72 beats per minute"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה פעמים פועם לב של אדם בוגר במנוחה ביממה אחת?",
+    "unit": "פעימות",
+    "answer": 104000,
+    "explanation": "כ-104 אלף פעימות ביום, בקצב מנוחה של 72 בדקה. ועוד כמה אלפים בכל פעם שמישהו כותב 'צריך לדבר'.",
+    "id": "body-037",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Human genome — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_genome",
+        "evidence": [
+          "it contains approximately 3.1 billion base pairs"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה זוגות בסיסים יש בגנום האנושי?",
+    "unit": "זוגות בסיסים",
+    "answer": 3100000000,
+    "explanation": "כ-3.1 מיליארד. אם הייתם מדפיסים את הגנום שלכם, זה היה ממלא בערך 100 כרכים עבים. והוראות ההרכבה עדיין לא כוללות סעיף על החזרת מוצרים.",
+    "id": "body-038",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Human genome — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_genome",
+        "evidence": [
+          "between 19000 and 20000 protein-coding genes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה גנים מקודדי חלבון יש בגנום האנושי (הגבול העליון)?",
+    "unit": "גנים",
+    "answer": 20000,
+    "explanation": "בין 19 ל-20 אלף בלבד – בערך כמו לתולעת קטנה. מתברר שהסיבוכיות שלנו נובעת מאיך שהגנים מופעלים, לא מכמה יש.",
+    "id": "body-039",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Vertebral column — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vertebral_column",
+        "evidence": [
+          "there are normally 33 vertebrae"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה חוליות יש בעמוד השדרה של אדם?",
+    "unit": "חוליות",
+    "answer": 33,
+    "explanation": "33 חוליות, כשהתחתונות מתאחות לעצה ולעצם הזנב. אבל אם תשאלו את הגב שלכם אחרי יום עבודה – הוא ירגיש כל אחת בנפרד.",
+    "id": "body-040",
+    "origin": "editorial"
   }
 ]

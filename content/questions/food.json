@@ -640,5 +640,187 @@
     "explanation": "48 – שניים יותר מלבני אדם (46)! לא, זה לא אומר שתפוח אדמה חכם יותר מכם. כנראה.",
     "id": "food-030",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Coffee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coffee",
+        "evidence": [
+          "world production of green coffee beans was 11 million tonnes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2023,
+    "question": "כמה טונות פולי קפה ירוקים יוצרו בעולם ב-2023?",
+    "unit": "טונות",
+    "answer": 11000000,
+    "explanation": "כ-11 מיליון טונות, 31% מהם בברזיל. בהנחה של כ-10 גרם לכוס, זה מספיק לטריליון כוסות. ועדיין, ביום ראשון בבוקר זה מרגיש מעט.",
+    "id": "food-031",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tea — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tea",
+        "evidence": [
+          "china 14.53"
+        ]
+      },
+      {
+        "title": "Tea — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tea",
+        "evidence": [
+          "after plain drinking water , tea is the most widely consumed beverage"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2022,
+    "question": "כמה טונות תה ייצרה סין ב-2022?",
+    "unit": "טונות",
+    "answer": 14530000,
+    "explanation": "כ-14.5 מיליון טונות – הרבה יותר מכל מדינה אחרת (הודו שנייה, עם כ-6). אחרי מים, תה הוא המשקה הנצרך ביותר בעולם.",
+    "id": "food-032",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Beer — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Beer",
+        "evidence": [
+          "more than 133 billion litres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2006,
+    "question": "כמה ליטרים של בירה נמכרים בעולם בשנה (נכון ל-2006)?",
+    "unit": "ליטר",
+    "answer": 133000000000,
+    "explanation": "יותר מ-133 מיליארד ליטר בשנה – בערך 20 ליטר לכל אדם בעולם. כמובן, הממוצע הזה לא מתחלק שווה בין מדינות.",
+    "id": "food-033",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Chickpea — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chickpea",
+        "evidence": [
+          "in 2023, world production of chickpeas was 16.5 million tonnes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2023,
+    "question": "כמה טונות חומוס (גרגירי חומוס) גודלו בעולם ב-2023?",
+    "unit": "טונות",
+    "answer": 16500000,
+    "explanation": "כ-16.5 מיליון טונות, 75% מהם בהודו. וכמה מזה הגיע לצלחת שלכם בשבת? לפי הקצב – לא מספיק.",
+    "id": "food-034",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sesame — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sesame",
+        "evidence": [
+          "world production in 2024 was 6.7 million tonnes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2024,
+    "question": "כמה טונות שומשום (חומר הגלם של הטחינה) יוצרו בעולם ב-2024?",
+    "unit": "טונות",
+    "answer": 6700000,
+    "explanation": "כ-6.7 מיליון טונות. רובו מהודו, מיאנמר וסודן. הטחינה הישראלית היא בעצם תוצר של שרשרת אספקה אפריקאית-אסייתית.",
+    "id": "food-035",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orange (fruit) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orange_(fruit)",
+        "evidence": [
+          "in 2024, 67 million tonnes of oranges were grown worldwide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2024,
+    "question": "כמה טונות תפוזים גודלו בעולם ב-2024?",
+    "unit": "טונות",
+    "answer": 67000000,
+    "explanation": "כ-67 מיליון טונות. 'תפוזי יפו' היו פעם מותג עולמי – היום ברזיל היא המלכה הבלתי מעורערת.",
+    "id": "food-036",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Apple — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Apple",
+        "evidence": [
+          "world production of apples was 98 million tonnes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2024,
+    "question": "כמה טונות תפוחי עץ יוצרו בעולם ב-2024?",
+    "unit": "טונות",
+    "answer": 98000000,
+    "explanation": "כ-98 מיליון טונות, יותר מחצי בסין. תפוח ביום מרחיק את הרופא – אבל צריך הרבה תפוחים כדי להרחיק 8 מיליארד רופאים.",
+    "id": "food-037",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Salt — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Salt",
+        "evidence": [
+          "annual global production of around three hundred million tonnes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה טונות מלח מיוצרים בעולם בשנה?",
+    "unit": "טונות",
+    "answer": 300000000,
+    "explanation": "כ-300 מיליון טונות – ורק חלק קטן ממנו מגיע לשולחן. רובו הולך לתעשייה הכימית ולפיזור על כבישים מושלגים.",
+    "id": "food-038",
+    "origin": "editorial"
   }
 ]

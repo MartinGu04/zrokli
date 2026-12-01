@@ -541,5 +541,49 @@
     "explanation": "200 מיליון דולר – אז הסרט היקר ביותר שהופק. הוא הכניס יותר ממיליארד וחצי. וכן, היה מקום לשניים על הדלת.",
     "id": "money-025",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "1933 double eagle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1933_double_eagle",
+        "evidence": [
+          "for us$ 7.59 million"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2002,
+    "question": "בכמה דולר נמכר מטבע הזהב 'Double Eagle' מ-1933 ב-2002?",
+    "unit": "דולר",
+    "answer": 7590000,
+    "explanation": "7.59 מיליון דולר על מטבע של 20 דולר. כמעט כל המטבעות מהשנה הזו הותכו ולא יצאו למחזור, ולכן הוא נדיר בצורה קיצונית.",
+    "id": "money-026",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Powerball — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Powerball",
+        "evidence": [
+          "highest = $2.04 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2022,
+    "question": "מה היה סכום הזכייה הגבוה ביותר בפאוורבול האמריקאי?",
+    "unit": "דולר",
+    "answer": 2040000000,
+    "explanation": "2.04 מיליארד דולר בהגרלה אחת ב-2022. והסיכוי לזכות היה 1 ל-292 מיליון. זה היה כנראה האדם הכי מופתע בקליפורניה באותו בוקר.",
+    "id": "money-027",
+    "origin": "editorial"
   }
 ]

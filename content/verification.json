@@ -525,6 +525,120 @@
    }
   ]
  },
+ "absurd-039": {
+  "ok": true,
+  "hash": "3faca4dbb5379263",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Blood",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/World_population",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "absurd-040": {
+  "ok": true,
+  "hash": "2bdb5b07f75f752e",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pedometer",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Earth",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "absurd-041": {
+  "ok": true,
+  "hash": "ac47bdb764c6ad7e",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/YouTube",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "absurd-042": {
+  "ok": true,
+  "hash": "468fe25223d0c0a0",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Milk",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "absurd-043": {
+  "ok": true,
+  "hash": "4df892a38981eaa1",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "absurd-044": {
+  "ok": true,
+  "hash": "3c1338c85ef571e2",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Lunar_distance",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Earth",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "absurd-045": {
+  "ok": true,
+  "hash": "e638341903fbcc08",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Barbie",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "animals-001": {
   "ok": true,
   "hash": "c13f4d1d5dd4a930",
@@ -1413,6 +1527,66 @@
    }
   ]
  },
+ "body-036": {
+  "ok": true,
+  "hash": "d53b5bb6bf566efb",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Cardiac_output",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "body-037": {
+  "ok": true,
+  "hash": "cf6724135ef5d579",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Heart",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "body-038": {
+  "ok": true,
+  "hash": "7bce523a8114f651",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Human_genome",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "body-039": {
+  "ok": true,
+  "hash": "08355536fda56877",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Human_genome",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "body-040": {
+  "ok": true,
+  "hash": "dd9e477f02d5d544",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Vertebral_column",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "everyday-001": {
   "ok": true,
   "hash": "305d2f53a429cbf0",
@@ -2116,6 +2290,107 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Potato",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-031": {
+  "ok": true,
+  "hash": "86b11fc54d2d3e72",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Coffee",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-032": {
+  "ok": true,
+  "hash": "c23e640da3b3b209",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tea",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Tea",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-033": {
+  "ok": true,
+  "hash": "a7f2bdbe42604601",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Beer",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-034": {
+  "ok": true,
+  "hash": "48c336c79df85c65",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Chickpea",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-035": {
+  "ok": true,
+  "hash": "a7e9711ccd50932d",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sesame",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-036": {
+  "ok": true,
+  "hash": "09c650ebdf7c5d15",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orange_(fruit)",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-037": {
+  "ok": true,
+  "hash": "268d9008e61b4dbb",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Apple",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-038": {
+  "ok": true,
+  "hash": "2e8af119294b3cb3",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Salt",
     "status": 200,
     "missing": []
    }
@@ -2882,6 +3157,30 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-026": {
+  "ok": true,
+  "hash": "5e4b157efe2c3285",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/1933_double_eagle",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-027": {
+  "ok": true,
+  "hash": "ef8493fc675a838b",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Powerball",
     "status": 200,
     "missing": []
    }
@@ -3787,6 +4086,18 @@
    }
   ]
  },
+ "tech-031": {
+  "ok": true,
+  "hash": "0b30f52317ba9f47",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Wikipedia",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "world-001": {
   "ok": true,
   "hash": "91c3eeab8d8132c1",
@@ -4370,6 +4681,18 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Russia",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-050": {
+  "ok": true,
+  "hash": "ccf7a8b88264b62a",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup",
     "status": 200,
     "missing": []
    }

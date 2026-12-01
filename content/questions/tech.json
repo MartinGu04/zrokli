@@ -642,5 +642,26 @@
     "explanation": "כמעט 60 מיליון. עם מסך ירקרק, ארבע סוללות AA, וטטריס – זה היה הטלפון החכם של שנות ה-90.",
     "id": "tech-030",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Wikipedia — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wikipedia",
+        "evidence": [
+          "wikipedia 321 languages"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "בכמה שפות קיימת ויקיפדיה?",
+    "unit": "שפות",
+    "answer": 321,
+    "explanation": "ב-321 שפות! כולל עברית, יידיש, לטינית ואפילו אספרנטו. וכל אחת נכתבת ונערכת בידי מתנדבים.",
+    "id": "tech-031",
+    "origin": "editorial"
   }
 ]

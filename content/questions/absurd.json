@@ -1128,5 +1128,249 @@
     "explanation": "264.4 שעות – 11 ימים ו-25 דקות בלי שינה, בגיל 17, בשביל פרויקט למדע. לקראת הסוף הוא סבל מהזיות. הורים, אל תראו את זה לילדים בתקופת מבחנים.",
     "id": "absurd-038",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "כ-8.3 מיליארד בני אדם × 5 ליטר ≈ 41.5 מיליארד ליטר",
+      "הכנרת: כ-4 קמ״ק = 4,000 מיליארד ליטר, כלומר הדם הוא כ-1% ממנה"
+    ],
+    "assumptions": [
+      "5 ליטר דם לאדם בממוצע (בפועל ילדים פחות, אז זו הערכת יתר)"
+    ],
+    "sources": [
+      {
+        "title": "Blood — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blood",
+        "evidence": [
+          "blood volume of roughly 5 litres"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "water volume 4 km 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2024,
+    "question": "כמה ליטרים של דם יש בכל בני האדם בעולם ביחד?",
+    "unit": "ליטר",
+    "answer": 41500000000,
+    "explanation": "כ-41.5 מיליארד ליטר – כ-1% מהמים בכנרת. נשמע הרבה, אבל כל הדם של האנושות היה נכנס במאגר מים בינוני. ערפדים – זה התקציב שלכם.",
+    "id": "absurd-039",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10,000 צעדים ≈ 8 ק״מ ביום",
+      "היקף כדור הארץ: 40,075 ק״מ",
+      "‏40,075 ÷ 8 ≈ 5,000 ימים ≈ 13.7 שנים"
+    ],
+    "assumptions": [
+      "הליכה בקו המשווה, כולל מעל המים (גשרים דמיוניים)"
+    ],
+    "sources": [
+      {
+        "title": "Pedometer — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pedometer",
+        "evidence": [
+          "a total of 10000 steps per day, equivalent to 8 kilometres"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "circumference 40075 .017 km equatorial"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שנים ייקח להקיף את כדור הארץ ברגל, אם הולכים 10,000 צעדים ביום?",
+    "unit": "שנים",
+    "answer": 13.7,
+    "explanation": "כמעט 14 שנה של 10 אלף צעדים ביום, בלי יום חופש. אפליקציית הכושר שלכם תשלח כנראה כמה הודעות עידוד בדרך.",
+    "id": "absurd-040",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "יותר ממיליארד שעות צפייה ביום",
+      "‏1,000,000,000 ÷ 8,766 שעות בשנה ≈ 114,000 שנה"
+    ],
+    "assumptions": [
+      "נתוני צפייה של כמיליארד שעות ביום"
+    ],
+    "sources": [
+      {
+        "title": "YouTube — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/YouTube",
+        "evidence": [
+          "watched more than one billion hours of video every day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2019,
+    "question": "כמה שנים של צפייה ביוטיוב צורכים בני האדם בכל יום?",
+    "unit": "שנים",
+    "answer": 114000,
+    "explanation": "כ-114 אלף שנה של צפייה – בכל יום! זה יותר מכל ההיסטוריה של ההומו ספיינס מאז שיצא מאפריקה. בעיקר סרטוני חתולים, כנראה.",
+    "id": "absurd-041",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "כ-730 מיליון טונות חלב ≈ 710 מיליון מ״ק (צפיפות חלב ≈ 1.03)",
+      "בריכה אולימפית: 2,500 מ״ק",
+      "‏710 מיליון ÷ 2,500 ≈ 284,000"
+    ],
+    "assumptions": [
+      "צפיפות חלב של כ-1.03 ק״ג לליטר"
+    ],
+    "sources": [
+      {
+        "title": "Milk — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Milk",
+        "evidence": [
+          "dairy farms produced around 730 million tonnes"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 2011,
+    "question": "כמה בריכות אולימפיות אפשר למלא בכל החלב שמייצרות פרות העולם בשנה?",
+    "unit": "בריכות",
+    "answer": 290000,
+    "explanation": "כ-290 אלף בריכות אולימפיות של חלב, בכל שנה. קורנפלקס – אתם בתמונה.",
+    "id": "absurd-042",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "גובה האוורסט: 8,848.86 מ'",
+      "גובה מגדל אייפל: 330 מ'",
+      "‏8,849 ÷ 330 ≈ 26.8"
+    ],
+    "assumptions": [
+      "מגדלים ערומים מגובה פני הים"
+    ],
+    "sources": [
+      {
+        "title": "Mount Everest — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+        "evidence": [
+          "elevation 8848.86 m"
+        ]
+      },
+      {
+        "title": "Eiffel Tower — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+        "evidence": [
+          "the tower is 330 metres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה מגדלי אייפל צריך לערום כדי להגיע לפסגת האוורסט?",
+    "unit": "מגדלי אייפל",
+    "answer": 27,
+    "explanation": "27 מגדלי אייפל – ואז עוד צריך להיזהר לא לשבור את הקצה. לטפס בצורה הזאת לא יותר קל, אבל לפחות יש מעלית בחלק התחתון.",
+    "id": "absurd-043",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "מרחק ממוצע לירח: 384,399 ק״מ",
+      "קוטר כדור הארץ בקו המשווה: 12,756 ק״מ",
+      "‏384,399 ÷ 12,756 ≈ 30"
+    ],
+    "assumptions": [
+      "קוטר בקו המשווה ומרחק ממוצע"
+    ],
+    "sources": [
+      {
+        "title": "Lunar distance — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lunar_distance",
+        "evidence": [
+          "384399 km (238854 mi), is the moon's average distance to earth"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "equatorial diameter of 12756 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה כדורי ארץ אפשר לסדר בשורה בין כדור הארץ לירח?",
+    "unit": "כדורי ארץ",
+    "answer": 30,
+    "explanation": "בערך 30 כדורי ארץ. ובמרווח הזה, כאמור, נכנסים גם כל כוכבי הלכת האחרים. החלל פשוט ריק להפליא.",
+    "id": "absurd-044",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3 בובות בשנייה × 31.5 מיליון שניות בשנה ≈ 95 מיליון"
+    ],
+    "assumptions": [
+      "קצב מכירות קבוע של 3 בשנייה לאורך כל השנה"
+    ],
+    "sources": [
+      {
+        "title": "Barbie — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Barbie",
+        "evidence": [
+          "three barbie dolls are sold every second"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה בובות ברבי נמכרות בשנה, לפי הקצב שמאטל מצהירה עליו?",
+    "unit": "בובות",
+    "answer": 95000000,
+    "explanation": "כ-95 מיליון בובות בשנה. ואם תשאלו את הילדים – זה עדיין לא מספיק.",
+    "id": "absurd-045",
+    "origin": "editorial"
   }
 ]
