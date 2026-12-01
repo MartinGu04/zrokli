@@ -106,7 +106,7 @@
         "title": "Table tennis — Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Table_tennis",
         "evidence": [
-          "40 mm"
+          "indoor equipment poly, 40 mm"
         ]
       },
       {
@@ -436,7 +436,8 @@
     "answer": 1e+120,
     "explanation": "לפחות 10 בחזקת 120 – הרבה יותר ממספר האטומים ביקום הנצפה. אז כן, כנראה שאף אחד עוד לא שיחק בדיוק את המשחק שלכם.",
     "id": "absurd-015",
-    "origin": "editorial"
+    "origin": "editorial",
+    "manualCheck": "Source gives the Shannon number as 10^120 (rendered \"10 120\" with a superscript)."
   },
   {
     "sources": [
@@ -565,7 +566,7 @@
         "title": "Israel — Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Israel",
         "evidence": [
-          "22072 or 20770"
+          "\"area_km2\":{\"wt\":\"22072"
         ]
       },
       {
@@ -824,7 +825,7 @@
         "title": "Israel — Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Israel",
         "evidence": [
-          "22072 or 20770"
+          "\"area_km2\":{\"wt\":\"22072"
         ]
       },
       {
@@ -952,7 +953,7 @@
         "title": "1,000,000,000 — Wikipedia",
         "url": "https://en.wikipedia.org/wiki/1,000,000,000",
         "evidence": [
-          "1000000000"
+          "indicates 1000000000 times the base unit"
         ]
       }
     ],
@@ -1131,8 +1132,8 @@
   },
   {
     "calculation": [
-      "כ-8.3 מיליארד בני אדם × 5 ליטר ≈ 41.5 מיליארד ליטר",
-      "הכנרת: כ-4 קמ״ק = 4,000 מיליארד ליטר, כלומר הדם הוא כ-1% ממנה"
+      "הכנרת: כ-4 קמ״ק = 4,000 מיליארד ליטר, כך שכל הדם הוא כ-1% ממנה",
+      "כ-8.3 מיליארד בני אדם × 5 ליטר ≈ 41.5 מיליארד ליטר"
     ],
     "assumptions": [
       "5 ליטר דם לאדם בממוצע (בפועל ילדים פחות, אז זו הערכת יתר)"

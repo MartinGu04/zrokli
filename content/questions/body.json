@@ -466,7 +466,8 @@
     "answer": 20,
     "explanation": "חמישית מכל האנרגיה – בערך 20%, למרות שהוא שוקל רק כ-2% מהגוף. לחשוב זה יקר. אולי זה מסביר הרבה.",
     "id": "body-021",
-    "origin": "editorial"
+    "origin": "editorial",
+    "manualCheck": "Source: the awake brain \"consumes a fifth of the body's total energy needs\" = 20%."
   },
   {
     "sources": [
@@ -642,7 +643,7 @@
         "title": "Usain Bolt — Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Usain_Bolt",
         "evidence": [
-          "9.58 (2009"
+          "'''[[100 metres|100 m]]''': 9.58 (2009"
         ]
       }
     ],

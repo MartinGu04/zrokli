@@ -19,7 +19,8 @@
     "answer": 450000000,
     "explanation": "כ-450 מיליון דולר ב-2017 – הציור היקר ביותר שנמכר אי פעם. לפי דיווחים, היום הוא שוכן ביאכטה של נסיך סעודי. כנראה שקיר בסלון לא הספיק.",
     "id": "money-001",
-    "origin": "editorial"
+    "origin": "editorial",
+    "manualCheck": "Source: sold for $400 million plus $50,312,500 in fees = $450.3 million total."
   },
   {
     "sources": [
@@ -144,7 +145,7 @@
     "difficulty": 2,
     "kind": "fact",
     "year": 2022,
-    "question": "בכמה יורו נמכרה מרצדס 300 SLR מ-1955, המכונית היקרה ביותר שנמכרה במכירה פומבית?",
+    "question": "בכמה יורו נמכרה ב-2022 מרצדס 300 SLR מ-1955, המכונית היקרה ביותר שנמכרה במכירה פומבית?",
     "unit": "יורו",
     "answer": 135000000,
     "explanation": "135 מיליון יורו ב-2022, לאספן פרטי. בערך כמו 4,000 מכוניות משפחתיות חדשות. אבל אין בה מושב בטיחות לילדים.",
@@ -592,7 +593,7 @@
         "title": "Bitcoin — Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Bitcoin",
         "evidence": [
-          "100000000"
+          "\"subunit_ratio_3\":{\"wt\":\"{{frac|{{val|100000000}}}}\"},\"subunit_name_3\":{\"wt\":\"{{lang|ja-latn|satoshi"
         ]
       }
     ],

@@ -649,7 +649,8 @@
     "answer": 5.5,
     "explanation": "5.5 מעלות! עבודות ייצוב ב-1993–2001 החזירו אותו לכ-4 מעלות. הוא עדיין נוטה – פשוט פחות דרמטי.",
     "id": "world-031",
-    "origin": "editorial"
+    "origin": "editorial",
+    "year": 1990
   },
   {
     "sources": [
@@ -964,7 +965,8 @@
     "answer": 500000000,
     "explanation": "כ-500 מיליון – שליש מאוכלוסיית העולם אז. מספר המתים הוערך בעשרות מיליונים.",
     "id": "world-046",
-    "origin": "editorial"
+    "origin": "editorial",
+    "year": 1918
   },
   {
     "sources": [
@@ -1048,7 +1050,8 @@
     "answer": 1500000000,
     "explanation": "כ-1.5 מיליארד צופים בגמר, ובסך הכול כ-5 מיליארד צפו בטורניר. אם אתם מחפשים זמן שקט לקניות בסופר – זה היה הרגע.",
     "id": "world-050",
-    "origin": "editorial"
+    "origin": "editorial",
+    "year": 2022
   },
   {
     "sources": [
@@ -1229,7 +1232,8 @@
   },
   {
     "calculation": [
-      "‏21,196 ÷ 40,075 ≈ 0.53"
+      "‏21,196 ÷ 40,075 ≈ 0.53",
+      "0.53 ≈ 53%"
     ],
     "assumptions": [
       "אורך כל הענפים יחד, בקו ישר"
@@ -1280,7 +1284,7 @@
         "title": "Israel — Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Israel",
         "evidence": [
-          "22072 or 20770"
+          "\"area_km2\":{\"wt\":\"22072"
         ]
       }
     ],
@@ -1314,7 +1318,7 @@
         "title": "Israel — Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Israel",
         "evidence": [
-          "22072 or 20770"
+          "\"area_km2\":{\"wt\":\"22072"
         ]
       }
     ],

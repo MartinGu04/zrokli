@@ -17,6 +17,7 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import path from "node:path";
 import { CATEGORIES, CATEGORY_IDS, type CategoryId, type Question } from "../src/lib/types.ts";
 import { htmlToText, normalizeText } from "./text.ts";
+import { checksPass, contentWords, runChecks, type CheckResult } from "./checks.ts";
 import { addDays, DAILY_SIZE, hash32, jerusalemDateKey, LAUNCH_DATE, mulberry32, seededShuffle } from "../src/lib/daily.ts";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
@@ -47,6 +48,7 @@ interface VerificationRecord {
   hash: string;
   checkedAt: string;
   sources: { url: string; status: number | string; missing: string[] }[];
+  checks?: CheckResult;
 }
 type VerificationDb = Record<string, VerificationRecord>;
 
@@ -57,7 +59,7 @@ function loadVerification(): VerificationDb {
 /** Changes to the answer or sources invalidate an earlier verification. */
 function contentHash(q: Question): string {
   const h = createHash("sha256");
-  h.update(JSON.stringify({ a: q.answer, s: q.sources.map((s) => [s.url, s.evidence ?? []]) }));
+  h.update(JSON.stringify({ v: 2, a: q.answer, u: q.unit, k: q.kind, y: q.year, c: q.calculation ?? [], m: (q as Question & { manualCheck?: string }).manualCheck ?? "", s: q.sources.map((s) => [s.url, s.evidence ?? []]) }));
   return h.digest("hex").slice(0, 16);
 }
 
@@ -129,6 +131,10 @@ export function validateQuestion(q: Question): Issue[] {
   if (ex.length < 40 || ex.length > 480) err(`explanation length ${ex.length} outside 40–480`);
   if (/\s{2,}/.test(ex)) warn(`explanation has double spaces`);
 
+  if (/^באיזו שנה|^באיזה עשור|^מתי /.test(text)) err(`date-guessing questions don't work with ratio scoring`);
+  if (!/\d/.test(ex)) warn(`explanation never states a number`);
+  if (q.manualCheck !== undefined && (typeof q.manualCheck !== "string" || q.manualCheck.length < 8)) err(`manualCheck must explain what was verified`);
+
   // estimates must show their work
   if (q.kind === "estimate") {
     if (!q.calculation?.length) err(`estimate requires calculation steps`);
@@ -154,6 +160,7 @@ export function validateQuestion(q: Question): Issue[] {
 export function findDuplicates(qs: Question[]): Issue[] {
   const live = qs.filter((q) => q.status !== "rejected");
   const grams = live.map((q) => ({ q, g: trigrams(normalizeQ(q.question)) }));
+  const cw = new Map(live.map((q) => [q.id, contentWords(q.question)]));
   const out: Issue[] = [];
   for (let i = 0; i < grams.length; i++) {
     for (let j = i + 1; j < grams.length; j++) {
@@ -164,6 +171,19 @@ export function findDuplicates(qs: Question[]): Issue[] {
       else if (sim >= 0.55) out.push({ id: b.id, level: "warn", msg: `similar to ${a.id} (similarity ${sim.toFixed(2)})` });
       if (a.answer === b.answer && a.unit === b.unit && a.category === b.category)
         out.push({ id: b.id, level: "warn", msg: `same answer+unit as ${a.id}` });
+      // same sourced fact asked twice: shared source + identical evidence + answers within 10% + same unit
+      if (a.kind === "fact" && b.kind === "fact" && a.unit === b.unit && Math.abs(a.answer / b.answer - 1) <= 0.1) {
+        const ev = (q: Question) => new Set(q.sources.flatMap((s) => (s.evidence ?? []).map((e) => s.url + "|" + e)));
+        const ea = ev(a);
+        if ([...ev(b)].some((e) => ea.has(e))) out.push({ id: b.id, level: "error", msg: `asks the same sourced fact as ${a.id}` });
+      }
+      // semantic: mostly the same content words and the same unit
+      const wa = cw.get(a.id)!;
+      const wb = cw.get(b.id)!;
+      let inter = 0;
+      for (const w of wa) if (wb.has(w)) inter++;
+      const js = inter / (wa.size + wb.size - inter || 1);
+      if (sim < 0.55 && js >= 0.6 && a.unit === b.unit) out.push({ id: b.id, level: "warn", msg: `semantically similar to ${a.id} (${js.toFixed(2)})` });
     }
   }
   return out;
@@ -235,15 +255,39 @@ async function verifyQuestions(filter: (q: Question) => boolean, refresh: boolea
   );
   let pass = 0;
   for (const q of targets) {
+    const contexts: string[] = [];
+    const evidence: string[] = [];
     const sources = q.sources.map((s) => {
       const page = pages.get(s.url)!;
-      const missing = page.status === 200 ? (s.evidence ?? []).filter((e) => !page.text.includes(normalizeText(e))) : [...(s.evidence ?? [])];
+      const missing: string[] = [];
+      for (const e of s.evidence ?? []) {
+        const ne = normalizeText(e);
+        evidence.push(ne);
+        const at = page.status === 200 ? page.text.indexOf(ne) : -1;
+        if (at < 0) missing.push(e);
+        // context window around the match: the sentence-ish region the claim lives in
+        else contexts.push(page.text.slice(Math.max(0, at - 160), at + ne.length + 160));
+      }
       return { url: s.url, status: page.status, missing };
     });
-    const ok = q.sources.some((s) => s.evidence?.length) && sources.every((s) => s.status === 200 && s.missing.length === 0);
-    db[q.id] = { ok, hash: contentHash(q), checkedAt: new Date().toISOString().slice(0, 10), sources };
+    const found = q.sources.some((s) => s.evidence?.length) && sources.every((s) => s.status === 200 && s.missing.length === 0);
+    const checks = runChecks({
+      question: q.question,
+      unit: q.unit,
+      answer: q.answer,
+      kind: q.kind,
+      year: q.year,
+      calculation: q.calculation,
+      explanation: q.explanation,
+      manualCheck: (q as Question & { manualCheck?: string }).manualCheck,
+      evidence,
+      contexts,
+    });
+    const ok = found && checksPass(checks);
+    db[q.id] = { ok, hash: contentHash(q), checkedAt: new Date().toISOString().slice(0, 10), sources, checks };
     if (ok) pass++;
-    else console.log(`✖ ${q.id}: ${sources.filter((s) => s.status !== 200 || s.missing.length).map((s) => `${s.url} [${s.status}] missing: ${JSON.stringify(s.missing)}`).join(" | ")}`);
+    else if (!found) console.log(`✖ ${q.id}: ${sources.filter((s) => s.status !== 200 || s.missing.length).map((s) => `${s.url} [${s.status}] missing: ${JSON.stringify(s.missing)}`).join(" | ")}`);
+    else console.log(`✖ ${q.id} (checks): ${checks.notes.filter((n) => !n.startsWith("value verified")).join("; ")}`);
   }
   // promote / demote
   let promoted = 0;
@@ -254,7 +298,7 @@ async function verifyQuestions(filter: (q: Question) => boolean, refresh: boolea
       const rec = db[q.id];
       if (!rec || !targets.includes(q)) continue;
       const hasErrors = validateQuestion(q).some((i) => i.level === "error");
-      if (q.status === "reviewed" && rec.ok && !hasErrors) {
+      if ((q.status === "reviewed") && rec.ok && !hasErrors) {
         q.status = "published";
         promoted++;
         changed = true;
@@ -385,6 +429,15 @@ function report() {
   const hosts = new Map<string, number>();
   for (const q of all.filter((q) => pub.has(q.id))) for (const s of q.sources) hosts.set(new URL(s.url).host, (hosts.get(new URL(s.url).host) ?? 0) + 1);
   lines.push(``, `## Source hosts (live questions)`, ``, ...[...hosts].sort((a, b) => b[1] - a[1]).map(([h, n]) => `- ${h}: ${n}`));
+  const live = all.filter((q) => pub.has(q.id));
+  const c = (k: "value" | "unit" | "calc", v: string) => live.filter((q) => db[q.id]?.checks?.[k] === v).length;
+  lines.push(``, `## Verification depth (live questions)`, ``,
+    `Every live question passed: source fetched, every evidence snippet found, plus these semantic checks on the text around it:`, ``,
+    `| Check | Passed | Manual | n/a |`, `|---|---:|---:|---:|`,
+    `| Fact value appears in source context (±7% / range / SI prefix) | ${c("value", "ok")} | ${c("value", "manual")} | ${c("value", "n/a")} |`,
+    `| Unit appears in source context (measurable units) | ${c("unit", "ok")} | – | ${c("unit", "n/a")} |`,
+    `| Estimate: final calculation step reproduces the answer | ${c("calc", "ok")} | – | ${c("calc", "n/a")} |`,
+    ``, `Primary/official hosts among sources: ${live.filter((q) => q.sources.some((s) => !/wikipedia\.org/.test(s.url))).length} questions cite a non-Wikipedia source.`);
   const failing = all.filter((q) => q.status !== "rejected" && db[q.id] && !db[q.id].ok);
   lines.push(``, `## Not live`, ``, `- Failed source verification: ${failing.length}`, `- Validation errors: ${new Set(issues.filter((i) => i.level === "error").map((i) => i.id)).size}`, `- Warnings: ${issues.filter((i) => i.level === "warn").length}`);
   writeFileSync(path.join(ROOT, "content/COVERAGE.md"), lines.join("\n") + "\n");

@@ -34,8 +34,20 @@ Generated 2026-12-01 by `npm run questions:report`.
 - en.wikipedia.org: 542
 - he.wikipedia.org: 8
 
+## Verification depth (live questions)
+
+Every live question passed: source fetched, every evidence snippet found, plus these semantic checks on the text around it:
+
+| Check | Passed | Manual | n/a |
+|---|---:|---:|---:|
+| Fact value appears in source context (±7% / range / SI prefix) | 412 | 5 | 90 |
+| Unit appears in source context (measurable units) | 244 | – | 263 |
+| Estimate: final calculation step reproduces the answer | 90 | – | 417 |
+
+Primary/official hosts among sources: 0 questions cite a non-Wikipedia source.
+
 ## Not live
 
 - Failed source verification: 0
 - Validation errors: 0
-- Warnings: 51
+- Warnings: 64

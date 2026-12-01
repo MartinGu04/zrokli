@@ -186,7 +186,8 @@
     "answer": 22,
     "explanation": "בין שנה וחצי לשנתיים – ההיריון הארוך ביותר בין היונקים. אחרי זה נולד תינוק של כ-100 ק״ג. בהצלחה לכולם.",
     "id": "animals-009",
-    "origin": "editorial"
+    "origin": "editorial",
+    "manualCheck": "Source: gestation lasts 1.5–2 years, i.e. 18–24 months; 22 months is inside that range."
   },
   {
     "sources": [
@@ -1237,7 +1238,7 @@
         "title": "Usain Bolt — Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Usain_Bolt",
         "evidence": [
-          "9.58 (2009"
+          "'''[[100 metres|100 m]]''': 9.58 (2009"
         ]
       },
       {

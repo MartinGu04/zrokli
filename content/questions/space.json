@@ -264,7 +264,7 @@
         "title": "Sun — Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Sun",
         "evidence": [
-          "5772 k"
+          "from 5620 k (9660 °f) to 5772 k"
         ]
       }
     ],
@@ -306,7 +306,7 @@
         "title": "Neptune — Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Neptune",
         "evidence": [
-          "164.8"
+          "* 164.8 [[julian year (astronomy)|yr]]"
         ]
       }
     ],
@@ -516,7 +516,7 @@
         "title": "Jupiter — Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Jupiter",
         "evidence": [
-          "1321"
+          "{{val|fmt=commas|1321|u=× of [[volume of earth|earth's]]}}"
         ]
       }
     ],
@@ -949,7 +949,8 @@
     "answer": 6.022e+23,
     "explanation": "כ-6.022×10²³. אם תיקחו מול של גרגירי פופקורן, הם יכסו את ארה״ב בשכבה בעובי של קילומטרים. ובכל זאת, מול של מים הוא רק 18 מ״ל.",
     "id": "space-045",
-    "origin": "editorial"
+    "origin": "editorial",
+    "manualCheck": "Source: exact value 6.022140 76 × 10^23 mol⁻¹."
   },
   {
     "sources": [
@@ -1232,7 +1233,7 @@
         "title": "Mars — Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Mars",
         "evidence": [
-          "{{ra|24|39|36}}"
+          "{{ra|24|39|36}}\"},\"sidereal_day\""
         ]
       }
     ],
@@ -1245,6 +1246,7 @@
     "answer": 24.66,
     "explanation": "24 שעות ו-39 דקות – כמעט כמו אצלנו! לכן צוותי הרובוטים של נאס״א עבדו לפי 'זמן מאדים' ופשוט הגיעו לעבודה 40 דקות מאוחר יותר כל יום.",
     "id": "space-056",
-    "origin": "editorial"
+    "origin": "editorial",
+    "manualCheck": "Source infobox: solar day 24 h 39 min 36 s = 24.66 hours."
   }
 ]

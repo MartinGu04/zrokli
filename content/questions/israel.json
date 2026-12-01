@@ -405,7 +405,7 @@
         "title": "Israel — Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Israel",
         "evidence": [
-          "22072 or 20770"
+          "\"area_km2\":{\"wt\":\"22072"
         ]
       },
       {
@@ -476,11 +476,7 @@
         "title": "Red Line (Tel Aviv Light Rail) — Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Red_Line_(Tel_Aviv_Light_Rail)",
         "evidence": [
-          "{{convert",
-          "24",
-          "km",
-          "mi",
-          "abbr=on}}"
+          "\"linelength\":{\"wt\":\"{{convert|24|km"
         ]
       }
     ],

@@ -48,6 +48,8 @@ export interface Question {
   year?: number;
   tags?: string[];
   origin?: "editorial" | "community";
+  /** Human note when a value was verified by reading the source (parser can't, e.g. "a fifth"). */
+  manualCheck?: string;
 }
 
 /** What the client sees before answering. No answer, no explanation. */
