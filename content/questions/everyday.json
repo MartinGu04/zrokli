@@ -1258,5 +1258,185 @@
     "origin": "editorial",
     "style": "everyday",
     "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "נפח בלון בקוטר 30 ס״מ: ‎4 ÷ 3 × π × 0.15³ ≈ 0.0141 מ״ק = 14.1 ליטר",
+      "כל ליטר הליום מרים כ-1.114 גרם → 14.1 × 1.114 ≈ 15.7 גרם לבלון",
+      "480,000 ÷ 15.7 ≈ 30,600"
+    ],
+    "assumptions": [
+      "פסנתר כנף לקונצרטים (סטיינווי D) שוקל 480 ק״ג",
+      "בלון צעצוע גדול בקוטר 30 ס״מ, בגובה פני הים",
+      "מתעלמים ממשקל הגומי והחוטים"
+    ],
+    "sources": [
+      {
+        "title": "Grand piano — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Grand_piano",
+        "evidence": [
+          "the steinway concert grand (model d) weighs 480 kg"
+        ]
+      },
+      {
+        "title": "Lifting gas — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lifting_gas",
+        "evidence": [
+          "(1.292 - 0.178) kg/m 3 = 1.114 kg/m 3"
+        ]
+      },
+      {
+        "title": "Balloon (toy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Balloon_(toy)",
+        "evidence": [
+          "most commonly 10 to 30 centimetres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה בלוני הליום צריך כדי להרים פסנתר כנף?",
+    "unit": "בלונים",
+    "answer": 30600,
+    "explanation": "כ-30 אלף בלונים גדולים – ועוד כמה אלפים, כי גם הגומי של הבלון שוקל. מעבר דירה הכי חגיגי שיש.",
+    "id": "everyday-052",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,500,000 ליטר = 2,500,000,000 מ״ל",
+      "2,500,000,000 ÷ 5 = 500,000,000 כפיות = 500,000,000 שניות",
+      "500,000,000 ÷ 31,557,600 ≈ 15.8"
+    ],
+    "assumptions": [
+      "כפית: 5 מ״ל",
+      "כפית בכל שנייה, 24/7"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "3.55–5 × 10 -6 one teaspoon"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שנים ייקח לרוקן בריכה אולימפית בכפית, כפית אחת בכל שנייה?",
+    "unit": "שנים",
+    "answer": 15.8,
+    "explanation": "כמעט 16 שנה, בלי לישון. עד שתסיימו, הילדים כבר יחזרו מהצבא – ויבקשו שתמלאו אותה שוב.",
+    "id": "everyday-053",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "45 דקות = 2,700 שניות",
+      "0.0476 × 2,700 ≈ 128.5"
+    ],
+    "assumptions": [
+      "מהירות סרט בקלטת: 4.76 ס״מ בשנייה",
+      "45 דקות לכל צד"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "compact cassette tape speed"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר סרט מגנטי יש בצד אחד של קלטת של 90 דקות?",
+    "unit": "מטרים",
+    "answer": 130,
+    "explanation": "כ-130 מטר – יותר ממגרש כדורגל של סרט חום. ומי שגדל בשנות ה-90 זוכר בדיוק כמה זמן לוקח לגלגל אותו חזרה עם עיפרון.",
+    "id": "everyday-054",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "speed of the fastest badminton shuttlecock",
+          "maximum speed recorded by a formula one car"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "באיזו מהירות, בקמ״ש, נמדד כדור הנוצה המהיר ביותר בבדמינטון?",
+    "unit": "קמ\"ש",
+    "answer": 565,
+    "explanation": "565 קמ״ש! מהר יותר ממכונית פורמולה 1 בשיא (כ-373 קמ״ש). והכול – עם 16 נוצות של אווז.",
+    "manualCheck": "Source table row: 156.9 m/s = 565 km/h = 351.1 mph, \"speed of the fastest badminton shuttlecock\"; F1 record row 372.6 km/h.",
+    "id": "everyday-055",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8 ק״מ × 365 × 80 = 233,600 ק״מ",
+      "233,600 ÷ 384,399 ≈ 0.61 = 61%"
+    ],
+    "assumptions": [
+      "10,000 צעדים ביום הם כ-8 ק״מ",
+      "כל יום במשך 80 שנה, בלי חופש"
+    ],
+    "sources": [
+      {
+        "title": "Pedometer — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pedometer",
+        "evidence": [
+          "a total of 10000 steps per day, equivalent to 8 kilometres"
+        ]
+      },
+      {
+        "title": "Moon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moon",
+        "evidence": [
+          "semi-major axis 384399 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "אם הולכים 10,000 צעדים כל יום במשך 80 שנה, איזה אחוז מהדרך לירח עוברים?",
+    "unit": "אחוזים",
+    "answer": 61,
+    "explanation": "כ-61% מהדרך לירח! כ-234 אלף ק״מ ברגל. עוד קצת מאמץ ואפשר היה להגיע – אבל אין שם בית קפה.",
+    "id": "everyday-056",
+    "origin": "editorial"
   }
 ]

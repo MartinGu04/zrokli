@@ -1998,5 +1998,360 @@
     "origin": "editorial",
     "style": "absurd",
     "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "0.00275 מ׳ בשנייה × 3,600 ≈ 9.9 מטר בשעה",
+      "478,700 מ׳ ÷ 0.00275 ≈ 174 מיליון שניות",
+      "174,000,000 ÷ 31,557,600 ≈ 5.5"
+    ],
+    "assumptions": [
+      "מהירות השיא העולמי של חילזון, 2.75 מ״מ בשנייה, כל הדרך",
+      "אורך כביש 90: 478.7 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "world record speed of the fastest snail"
+        ]
+      },
+      {
+        "title": "כביש 90 — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%91%D7%99%D7%A9_90",
+        "evidence": [
+          "הכביש הארוך במדינה – 478.7 קילומטר"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שנים ייקח לחילזון הכי מהיר בעולם לזחול את כל כביש 90, ממטולה עד אילת, בלי לעצור?",
+    "unit": "שנים",
+    "answer": 5.5,
+    "explanation": "כ-5.5 שנים, בלי לישון ובלי הפסקות לחסה. השיא העולמי של חלזונות הוא בערך 10 מטר בשעה. בכביש 90 יש גם קטעים של 90 קמ״ש, אבל הוא לא ממהר.",
+    "id": "animals-083",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(238 + 380) ÷ 2 = 309 גרם ליונה",
+      "18,475 ÷ 0.309 ≈ 59,800"
+    ],
+    "assumptions": [
+      "אוטובוס עירוני מרצדס סיטארו במשקל 18,475 ק״ג (הנתון הנמוך)",
+      "יונת סלע ממוצעת: 309 גרם"
+    ],
+    "sources": [
+      {
+        "title": "Rock dove — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rock_dove",
+        "evidence": [
+          "ranges from 238–380 g"
+        ]
+      },
+      {
+        "title": "Mercedes-Benz Citaro — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Citaro",
+        "evidence": [
+          "\"weight\":{\"wt\":\"{{convert|18475|-|29000|kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה יונים צריך כדי לשקול כמו אוטובוס עירוני?",
+    "unit": "יונים",
+    "answer": 60000,
+    "explanation": "כ-60 אלף יונים, כל אחת כ-300 גרם, מול אוטובוס של כ-18.5 טון. ויש להן יתרון: הן לא תקועות בנתיבי איילון.",
+    "id": "animals-084",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(81 + 99) ÷ 2 = 90 ס״מ לאלפקה",
+      "58 ÷ 0.9 ≈ 64"
+    ],
+    "assumptions": [
+      "גובה טירת סינדרלה: 58 מטר",
+      "אלפקה ממוצעת: 90 ס״מ עד הכתף"
+    ],
+    "sources": [
+      {
+        "title": "Cinderella Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cinderella_Castle",
+        "evidence": [
+          "height 189 ft (58 m)"
+        ]
+      },
+      {
+        "title": "Alpaca — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alpaca",
+        "evidence": [
+          "between 81 and 99 centimetres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה אלפקות צריך להעמיד אחת על השנייה כדי להגיע לראש טירת סינדרלה בדיסני?",
+    "unit": "אלפקות",
+    "answer": 64,
+    "explanation": "כ-64 אלפקות. בעשרים האחרונות כבר אפשר לראות את הזיקוקים. ואת הפרצוף של הפקח.",
+    "id": "animals-085",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10,452 ÷ 300 ≈ 35"
+    ],
+    "assumptions": [
+      "צלחת השיא: 10,452 ק״ג חומוס",
+      "פיל אוכל עד 300 ק״ג ביום"
+    ],
+    "sources": [
+      {
+        "title": "Elephant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elephant",
+        "evidence": [
+          "they can eat as much as 300 kg (660 lb) of food"
+        ]
+      },
+      {
+        "title": "חומוס — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%97%D7%95%D7%9E%D7%95%D7%A1",
+        "evidence": [
+          "שהגיש 10452 קילוגרם של חומוס על צלחת קרמיקה"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ימים ייקח לפיל רעב לחסל את צלחת החומוס הגדולה בעולם?",
+    "unit": "ימים",
+    "answer": 35,
+    "explanation": "כ-35 ימים של חומוס בלבד. בלי פיתה, בלי פול, בלי לנגב. פיל מסכן.",
+    "id": "animals-086",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4.5 ק״ג = 4,500,000 מ״ג",
+      "4,500,000 ÷ 21.4 ≈ 210,000"
+    ],
+    "assumptions": [
+      "חתול בית ממוצע: 4.5 ק״ג (אמצע הטווח 4–5)",
+      "זבוב בית: 21.4 מיליגרם"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "adult housefly ( musca domestica , 21.4 milligrams)",
+          "4–5 kg housecat"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה זבובים שוקלים ביחד כמו חתול אחד?",
+    "unit": "זבובים",
+    "answer": 210000,
+    "explanation": "כ-210 אלף זבובים. כלומר החתול שלכם שוקל כמו נחיל שלם. ועדיין, זבוב אחד מספיק כדי להוציא אותו מדעתו.",
+    "id": "animals-087",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(2,700 + 6,000) ÷ 2 = 4,350 ק״ג",
+      "4,350,000 גרם ÷ 30 ≈ 145,000"
+    ],
+    "assumptions": [
+      "פיל בוגר: 4,350 ק״ג (אמצע הטווח)",
+      "עכבר בוגר: 30 גרם (אמצע הטווח 20–40)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "adult mouse ( mus musculus , 20–40 grams)",
+          "2700–6000 kg adult elephant"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה עכברים שוקלים ביחד כמו פיל אחד?",
+    "unit": "עכברים",
+    "answer": 145000,
+    "explanation": "כ-145 אלף עכברים. ולפי האגדה, הפיל מפחד מכל אחד מהם.",
+    "id": "animals-088",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,121 ÷ 180 ≈ 6.2"
+    ],
+    "assumptions": [
+      "גזע העץ גנרל שרמן: 1,121 טון",
+      "הלווייתן הכחול הגדול ביותר: 180 טון"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "trunk of the giant sequoia tree named general sherman , largest living tree by trunk volume (1121 tonnes)",
+          "largest animal ever, a blue whale (180 tonnes)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "הגזע של העץ הגדול בעולם שוקל כמו כמה לווייתנים כחולים?",
+    "unit": "לווייתנים",
+    "answer": 6.2,
+    "explanation": "כ-6 לווייתנים כחולים! הגזע של ״הגנרל שרמן״ בקליפורניה שוקל 1,121 טון. והוא עוד גדל.",
+    "id": "animals-089",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "180 ÷ 4.5 = 40"
+    ],
+    "assumptions": [
+      "אריה זכר: 180 ק״ג",
+      "חתול בית: 4.5 ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "mature lion , female (130 kg) and male (180 kg)",
+          "4–5 kg housecat"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה חתולי בית שוקלים ביחד כמו אריה אחד?",
+    "unit": "חתולים",
+    "answer": 40,
+    "explanation": "כ-40 חתולים. ולמרות זאת, חתול אחד יגרש את האריה מהספה בתוך שתי דקות.",
+    "id": "animals-090",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "478.7 ק״מ = 478,700 מטר = 478,700,000 מ״מ",
+      "478,700,000 ÷ 5 ≈ 95,700,000"
+    ],
+    "assumptions": [
+      "נמלה אדומה ממוצעת: 5 מ״מ",
+      "אורך כביש 90: 478.7 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "5 mm – length of an average red ant"
+        ]
+      },
+      {
+        "title": "כביש 90 — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%91%D7%99%D7%A9_90",
+        "evidence": [
+          "הכביש הארוך במדינה – 478.7 קילומטר"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה נמלים צריך לסדר בשורה כדי למתוח קו ממטולה עד אילת לאורך כביש 90?",
+    "unit": "נמלים",
+    "answer": 96000000,
+    "explanation": "כ-96 מיליון נמלים. בעולם יש בערך 20 קוודריליון, כך שלא תהיה בעיה למצוא מתנדבות.",
+    "id": "animals-091",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "53 ק״מ = 53,000 מטר",
+      "53,000 ÷ 0.08 = 662,500 שניות",
+      "662,500 ÷ 86,400 ≈ 7.7"
+    ],
+    "assumptions": [
+      "מהירות מרבית של עצלן: 0.08 מטר בשנייה, כל הזמן",
+      "קו החוף של הכנרת: כ-53 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "the top speed of a sloth"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "shore length 1 53 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ימים ייקח לעצלן להקיף את כל הכנרת, במהירות המרבית שלו ובלי לעצור?",
+    "unit": "ימים",
+    "answer": 7.7,
+    "explanation": "כמעט 8 ימים, וזה כשהוא ממש ממהר. עצלן אמיתי יעצור באמצע לנמנם, ויגיע לטבריה בשנה הבאה.",
+    "id": "animals-092",
+    "origin": "editorial"
   }
 ]

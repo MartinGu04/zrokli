@@ -4,46 +4,46 @@ Generated 2026-12-01 by `npm run questions:report`.
 
 | | Count |
 |---|---:|
-| Total authored | 697 |
-| **Live (published + source-verified)** | **346** |
-| status: published | 346 |
-| status: reviewed | 1 |
+| Total authored | 742 |
+| **Live (published + source-verified)** | **381** |
+| status: published | 381 |
+| status: reviewed | 0 |
 | status: draft | 0 |
-| status: rejected | 350 |
-| kind: documented fact (live) | 241 |
-| kind: calculated estimate (live) | 105 |
+| status: rejected | 361 |
+| kind: documented fact (live) | 243 |
+| kind: calculated estimate (live) | 138 |
 
 ## By category (live / target)
 
 | Category | Live | Target | Progress | Easy | Medium | Hard |
 |---|---:|---:|---|---:|---:|---:|
-| 🤪 הזוי (`absurd`) | 68 | 350 | ██░░░░░░░░ | 11 | 42 | 15 |
-| 🛒 יומיום (`everyday`) | 25 | 250 | █░░░░░░░░░ | 7 | 17 | 1 |
-| 🇮🇱 ישראל (`israel`) | 44 | 200 | ██░░░░░░░░ | 13 | 29 | 2 |
-| 🫀 גוף האדם (`body`) | 30 | 200 | ██░░░░░░░░ | 8 | 15 | 7 |
-| 🐘 חיות (`animals`) | 36 | 200 | ██░░░░░░░░ | 12 | 18 | 6 |
-| 🪐 מדע וחלל (`space`) | 35 | 200 | ██░░░░░░░░ | 3 | 19 | 13 |
-| 🍕 אוכל ושתייה (`food`) | 29 | 150 | ██░░░░░░░░ | 6 | 18 | 5 |
-| 📱 טכנולוגיה ואינטרנט (`tech`) | 29 | 150 | ██░░░░░░░░ | 8 | 17 | 4 |
+| 🤪 הזוי (`absurd`) | 64 | 350 | ██░░░░░░░░ | 11 | 40 | 13 |
+| 🛒 יומיום (`everyday`) | 29 | 250 | █░░░░░░░░░ | 7 | 20 | 2 |
+| 🇮🇱 ישראל (`israel`) | 48 | 200 | ██░░░░░░░░ | 13 | 31 | 4 |
+| 🫀 גוף האדם (`body`) | 35 | 200 | ██░░░░░░░░ | 8 | 18 | 9 |
+| 🐘 חיות (`animals`) | 46 | 200 | ██░░░░░░░░ | 14 | 26 | 6 |
+| 🪐 מדע וחלל (`space`) | 39 | 200 | ██░░░░░░░░ | 4 | 22 | 13 |
+| 🍕 אוכל ושתייה (`food`) | 36 | 150 | ██░░░░░░░░ | 7 | 22 | 7 |
+| 📱 טכנולוגיה ואינטרנט (`tech`) | 30 | 150 | ██░░░░░░░░ | 8 | 18 | 4 |
 | 💸 כסף וכלכלה (`money`) | 23 | 150 | ██░░░░░░░░ | 2 | 14 | 7 |
-| 🌍 גאוגרפיה והיסטוריה (`world`) | 27 | 150 | ██░░░░░░░░ | 12 | 14 | 1 |
-| **Total** | **346** | **2000** | | | | |
+| 🌍 גאוגרפיה והיסטוריה (`world`) | 31 | 150 | ██░░░░░░░░ | 12 | 17 | 2 |
+| **Total** | **381** | **2000** | | | | |
 
 ## Editorial mix (live)
 
 | Style | Live | Share | Target share |
 |---|---:|---:|---:|
-| Absurd hypotheticals & ridiculous comparisons (`absurd`) | 67 | 19% | 50% |
-| Surprising real facts (`surprising`) | 192 | 55% | 25% |
-| Creative everyday calculations (`everyday`) | 34 | 10% | 15% |
-| Other (`other`) | 53 | 15% | 10% |
-| Hebrew editorial review v1.1 | 346 of 346 | | |
-| Retired in v1.1 review | 349 | | |
+| Absurd hypotheticals & ridiculous comparisons (`absurd`) | 93 | 24% | 50% |
+| Surprising real facts (`surprising`) | 199 | 52% | 25% |
+| Creative everyday calculations (`everyday`) | 36 | 9% | 15% |
+| Other (`other`) | 53 | 14% | 10% |
+| Hebrew editorial review v1.1 | 381 of 381 | | |
+| Retired in v1.1 review | 360 | | |
 
 ## Source hosts (live questions)
 
-- en.wikipedia.org: 395
-- he.wikipedia.org: 14
+- en.wikipedia.org: 447
+- he.wikipedia.org: 19
 
 ## Verification depth (live questions)
 
@@ -51,14 +51,14 @@ Every live question passed: source fetched, every evidence snippet found, plus t
 
 | Check | Passed | Manual | n/a |
 |---|---:|---:|---:|
-| Fact value appears in source context (±7% / range / SI prefix) | 235 | 6 | 105 |
-| Unit appears in source context (measurable units) | 128 | – | 218 |
-| Estimate: final calculation step reproduces the answer | 105 | – | 241 |
+| Fact value appears in source context (±7% / range / SI prefix) | 236 | 7 | 138 |
+| Unit appears in source context (measurable units) | 128 | – | 251 |
+| Estimate: final calculation step reproduces the answer | 138 | – | 243 |
 
 Primary/official hosts among sources: 0 questions cite a non-Wikipedia source.
 
 ## Not live
 
-- Failed source verification: 1
-- Validation errors: 1
-- Warnings: 64
+- Failed source verification: 0
+- Validation errors: 0
+- Warnings: 61

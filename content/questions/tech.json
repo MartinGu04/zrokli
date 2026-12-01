@@ -1525,5 +1525,37 @@
     "year": 2000,
     "style": "other",
     "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "30,000 ÷ 2 = 15,000"
+    ],
+    "assumptions": [
+      "ENIAC שקל כ-30 טון",
+      "מחשב נייד: 2 ק״ג (אמצע הטווח 1–3)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "eniac computer, 1946 (30 tonnes)",
+          "1–3 kg typical laptop computer, 2010"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מחשבים ניידים שוקלים ביחד כמו מחשב ENIAC מ-1946?",
+    "unit": "מחשבים",
+    "answer": 15000,
+    "explanation": "כ-15 אלף מחשבים ניידים. ולכל אחד מהם יש פי מיליונים יותר כוח מחשוב מכל המפלצת של 30 טון.",
+    "id": "tech-062",
+    "origin": "editorial",
+    "year": 1946
   }
 ]

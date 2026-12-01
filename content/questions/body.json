@@ -1507,5 +1507,228 @@
     "origin": "editorial",
     "style": "everyday",
     "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "2,500,000 ליטר ÷ 1.5 ליטר ביום ≈ 1,670,000 ימים",
+      "1,670,000 ÷ 365 ≈ 4,570"
+    ],
+    "assumptions": [
+      "אדם מייצר כ-1.5 ליטר רוק ביום"
+    ],
+    "sources": [
+      {
+        "title": "Saliva — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Saliva",
+        "evidence": [
+          "production is estimated at 1500 ml per day"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שנים ייקח לכם למלא בריכה אולימפית ברוק?",
+    "unit": "שנים",
+    "answer": 4570,
+    "explanation": "כ-4,570 שנה. אם הייתם מתחילים בתקופת הברונזה, עכשיו בדיוק הייתם מסיימים. ואף אחד לא היה נכנס למים.",
+    "id": "body-060",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "100 ÷ 9.58 ≈ 10.4 מטר בשנייה",
+      "10.44 ÷ 0.00275 ≈ 3,800"
+    ],
+    "assumptions": [
+      "מהירות ממוצעת של בולט בשיא העולם ב-100 מטר",
+      "שיא העולם של חלזונות: 2.75 מ״מ בשנייה"
+    ],
+    "sources": [
+      {
+        "title": "Usain Bolt — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Usain_Bolt",
+        "evidence": [
+          "with 9.58 seconds in 2009"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "world record speed of the fastest snail"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה אוסיין בולט מהיר מהחילזון הכי מהיר בעולם?",
+    "unit": "פי",
+    "answer": 3800,
+    "explanation": "פי 3,800 בערך. בזמן שבולט רץ 100 מטר, החילזון מתקדם כ-2.6 ס״מ. וחושב שהוא בכושר.",
+    "id": "body-061",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "17 מצמוצים בדקה × 960 דקות ערות ≈ 16,300 מצמוצים",
+      "16,300 × 0.125 שניות ≈ 2,040 שניות",
+      "2,040 ÷ 60 ≈ 34"
+    ],
+    "assumptions": [
+      "16 שעות ערות ביום",
+      "מצמוץ נמשך בממוצע 125 אלפיות שנייה (אמצע הטווח 100–150)"
+    ],
+    "sources": [
+      {
+        "title": "Blinking — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blinking",
+        "evidence": [
+          "around 17 blinks per minute",
+          "the duration of a blink is on average 100–150 milliseconds"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה דקות ביום העיניים שלכם סגורות רק בגלל מצמוצים?",
+    "unit": "דקות",
+    "answer": 34,
+    "explanation": "כ-34 דקות ביום! 16 אלף מצמוצים, כל אחד כשמינית שנייה. בשנה זה יותר משמונה ימים של עיניים עצומות – באמצע היום.",
+    "id": "body-062",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "100,000 שערות × 1 ס״מ = 100,000 ס״מ",
+      "100,000 ס״מ = 1,000 מטר"
+    ],
+    "assumptions": [
+      "ראש עם כ-100 אלף שערות (שיער שחור)",
+      "כל שערה מתארכת בכ-1 ס״מ בחודש"
+    ],
+    "sources": [
+      {
+        "title": "Hair — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hair",
+        "evidence": [
+          "a black-haired person has 100000",
+          "hair grows about 1 cm per month on average"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר שיער מגדל הראש שלכם בחודש – כל השערות ביחד?",
+    "unit": "מטרים",
+    "answer": 1000,
+    "explanation": "כקילומטר שלם בחודש! 100 אלף שערות, וכל אחת מתארכת בכסנטימטר. בשנה זה כבר 12 קילומטר של שיער.",
+    "id": "body-063",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8,300,000,000 × 1.75 מ״ר ≈ 14,500,000,000 מ״ר = 14,500 קמ״ר",
+      "14,500 ÷ 22,072 ≈ 0.66",
+      "0.66 = 66%"
+    ],
+    "assumptions": [
+      "כ-1.75 מ״ר עור לאדם (אמצע הטווח 1.5–2)",
+      "שטח ישראל כ-22,072 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Human skin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_skin",
+        "evidence": [
+          "the skin has a surface area of 1.5–2.0 square metres"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      },
+      {
+        "title": "Geography of Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Israel",
+        "evidence": [
+          "( syrians ) 1154 22072"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם פורשים את העור של כל בני האדם בעולם, איזה אחוז משטח ישראל הוא יכסה?",
+    "unit": "אחוזים",
+    "answer": 66,
+    "explanation": "כ-66% – שני שלישים מהמדינה, מהגולן ועד אילת בערך. וזה כנראה הדימוי הכי מוזר שתקבלו היום.",
+    "id": "body-064",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,500 ÷ 0.071 ≈ 35,200"
+    ],
+    "assumptions": [
+      "נפח של אדם בוגר: כ-71 ליטר",
+      "אפס רווחים – כאילו האנשים היו נוזל"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "average volume of an adult human"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה בני אדם ״נכנסים״ בבריכה אולימפית, אם דוחסים אותם בלי שום רווח בכלל?",
+    "unit": "אנשים",
+    "answer": 35000,
+    "explanation": "כ-35 אלף אנשים – בערך אצטדיון כדורגל מלא, בבריכה אחת. מציל? אין סיכוי.",
+    "id": "body-065",
+    "origin": "editorial"
   }
 ]

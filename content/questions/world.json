@@ -2019,5 +2019,146 @@
     "origin": "editorial",
     "style": "other",
     "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "6,000,000 ÷ 575 ≈ 10,400"
+    ],
+    "assumptions": [
+      "הפירמידה שוקלת כ-6 מיליון טון",
+      "A380 מלא במשקל המראה מרבי: 575 טון"
+    ],
+    "sources": [
+      {
+        "title": "Great Pyramid of Giza — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+        "evidence": [
+          "weighing 6 million tonnes in total"
+        ]
+      },
+      {
+        "title": "Airbus A380 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Airbus_A380",
+        "evidence": [
+          "maximum take-off weight to 575 t"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטוסי A380 מלאים שוקלים ביחד כמו הפירמידה הגדולה בגיזה?",
+    "unit": "מטוסים",
+    "answer": 10400,
+    "explanation": "כ-10,400 מטוסים. כלומר, אם תרצו להטיס את הפירמידה לחו״ל, תצטרכו את כל צי ה-A380 בעולם – יותר מ-40 פעם.",
+    "id": "world-084",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "600,000,000,000 ק״ג ÷ 6,000,000,000 ק״ג ≈ 100"
+    ],
+    "assumptions": [
+      "המסה הכוללת של כל בני האדם: כ-6×10¹¹ ק״ג",
+      "הפירמידה הגדולה: כ-6×10⁹ ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "total mass of the world's human population"
+        ]
+      },
+      {
+        "title": "Great Pyramid of Giza — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+        "evidence": [
+          "weighing 6 million tonnes in total"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה פירמידות גיזה שוקלים כל בני האדם בעולם ביחד?",
+    "unit": "פירמידות",
+    "answer": 100,
+    "explanation": "בערך 100 פירמידות. כל האנושות ביחד – 600 מיליון טון. נשמע הרבה, עד שזוכרים שהפרעונים הסתדרו עם פירמידה אחת לכל אחד.",
+    "id": "world-085",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1 ק״ג = 1,000,000,000,000 ננוגרם",
+      "1,000,000,000,000 ÷ 350 ≈ 2,860,000,000"
+    ],
+    "assumptions": [
+      "גרגיר חול דק בקוטר 0.063 מ״מ שוקל 350 ננוגרם"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "grain of sand (0.063 mm diameter, 350 nanograms)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה גרגירי חול דק יש בקילו אחד של חול?",
+    "unit": "גרגירים",
+    "answer": 2900000000,
+    "explanation": "כ-2.9 מיליארד גרגירים – בקילו אחד! אז בפעם הבאה שאתם מנערים חול מהנעליים אחרי חוף בבת ים, תדעו שהחזרתם לים מיליונים.",
+    "id": "world-086",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5,200 ÷ 478.7 ≈ 10.9"
+    ],
+    "assumptions": [
+      "המנצח בלה-מאן עובר כ-5,200 ק״מ ב-24 שעות",
+      "מטולה–אילת: 478.7 ק״מ לאורך כביש 90"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "typical distance covered by the winner of the 24 hours of le mans automobile endurance race"
+        ]
+      },
+      {
+        "title": "כביש 90 — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%91%D7%99%D7%A9_90",
+        "evidence": [
+          "הכביש הארוך במדינה – 478.7 קילומטר"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים אפשר לנסוע ממטולה לאילת במרחק שעובר המנצח במרוץ 24 השעות של לה-מאן?",
+    "unit": "פעמים",
+    "answer": 10.9,
+    "explanation": "כמעט 11 פעמים – 5,200 ק״מ ביממה אחת. באותו זמן, בכביש 1 בשעת עומס, מגיעים בקושי למחלף גנות.",
+    "id": "world-087",
+    "origin": "editorial"
   }
 ]

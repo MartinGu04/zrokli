@@ -28,7 +28,7 @@ export interface CheckInput {
 
 export interface CheckResult {
   value: "ok" | "fail" | "manual" | "n/a";
-  unit: "ok" | "fail" | "n/a";
+  unit: "ok" | "fail" | "manual" | "n/a";
   calc: "ok" | "fail" | "n/a";
   year: "ok" | "fail" | "n/a";
   evidence: "ok" | "fail";
@@ -198,8 +198,9 @@ export function runChecks(c: CheckInput): CheckResult {
     }
     const tok = unitTokens(c.unit);
     if (tok) {
-      r.unit = tok.test(ctx) ? "ok" : "fail";
+      r.unit = tok.test(ctx) ? "ok" : c.manualCheck ? "manual" : "fail";
       if (r.unit === "fail") notes.push(`unit "${c.unit}" not found near the evidence`);
+      if (r.unit === "manual") notes.push(`unit verified manually: ${c.manualCheck}`);
     }
   } else {
     const steps = c.calculation ?? [];

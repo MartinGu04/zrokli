@@ -1027,5 +1027,37 @@
     "origin": "editorial",
     "style": "other",
     "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "70 ק״ג = 70,000 גרם = 70,000 שטרות",
+      "70,000 × 100 = 7,000,000"
+    ],
+    "assumptions": [
+      "אדם במשקל 70 ק״ג",
+      "שטר דולר שוקל כגרם אחד, בלי קשר לערכו"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "us dollar bill (1 gram)",
+          "70 kg adult human"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם תקבלו את משקל הגוף שלכם בשטרות של 100 דולר, כמה דולר תקבלו?",
+    "unit": "דולר",
+    "answer": 7000000,
+    "explanation": "כ-7 מיליון דולר, לאדם של 70 ק״ג. עכשיו ברור למה אף אחד לא מציע לשלם לכם לפי משקל.",
+    "id": "money-041",
+    "origin": "editorial"
   }
 ]

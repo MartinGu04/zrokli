@@ -1708,5 +1708,315 @@
     "origin": "editorial",
     "style": "surprising",
     "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "384,399 ק״מ = 384,399,000,000 מ״מ",
+      "384,399,000,000 ÷ 4 ≈ 96,100,000,000"
+    ],
+    "assumptions": [
+      "שניצל וינאי בעובי של כ-4 מ״מ",
+      "המרחק הממוצע לירח, בלי לחשב פירורים"
+    ],
+    "sources": [
+      {
+        "title": "Moon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moon",
+        "evidence": [
+          "semi-major axis 384399 km"
+        ]
+      },
+      {
+        "title": "Wiener schnitzel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wiener_schnitzel",
+        "evidence": [
+          "about 4 mm ( 3 ⁄ 16 in) in thickness"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שניצלים צריך לערום אחד על השני כדי להגיע לירח?",
+    "unit": "שניצלים",
+    "answer": 96000000000,
+    "explanation": "כ-96 מיליארד שניצלים. אם כל ישראלי מטגן שניצל אחד ביום, נגיע לירח בעוד כ-26 שנה. תביאו לימון.",
+    "id": "food-069",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "נפח גרגיר בקוטר 2 מ״מ: ‎π ÷ 6 × 2³ ≈ 4.19 מ״מ³",
+      "2,500 מ״ק × 0.64 = 1,600 מ״ק של קוסקוס",
+      "1,600 מ״ק = 1,600,000,000,000 מ״מ³",
+      "1,600,000,000,000 ÷ 4.19 ≈ 382,000,000,000"
+    ],
+    "assumptions": [
+      "גרגיר קוסקוס כדור בקוטר 2 מ״מ",
+      "גרגירים שנשפכים באקראי ממלאים כ-64% מהנפח"
+    ],
+    "sources": [
+      {
+        "title": "Couscous — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Couscous",
+        "evidence": [
+          "usually about 2 mm ( 1 ⁄ 16 in) in diameter"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      },
+      {
+        "title": "Random close packing — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Random_close_packing",
+        "evidence": [
+          "approximately 64% of the volume of a container is occupied by the spheres"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה גרגירי קוסקוס נכנסים בבריכה אולימפית?",
+    "unit": "גרגירים",
+    "answer": 380000000000,
+    "explanation": "כ-380 מיליארד גרגירים – כ-38 אלף לכל ישראלי. מספיק לארוחת שישי של כל המדינה, לכמה שבועות. רק בלי לשחות.",
+    "id": "food-070",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(2.5 + 4) ÷ 2 = 3.25 ק״ג = 3,250 גרם",
+      "3,250 ÷ 0.5 ≈ 6,500"
+    ],
+    "assumptions": [
+      "תינוק ממוצע ביום הלידה: 3.25 ק״ג",
+      "צימוק אחד: חצי גרם (שני צימוקים שוקלים כגרם)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "two raisins (approximately 1 gram)",
+          "2.5–4 kg newborn human baby"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה צימוקים שוקלים כמו תינוק שרק נולד?",
+    "unit": "צימוקים",
+    "answer": 6500,
+    "explanation": "כ-6,500 צימוקים. סבתא בטח הייתה אומרת שהתינוק ״רזה מדי״ גם אז.",
+    "id": "food-071",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(1,300 + 1,600) ÷ 2 = 1,450 ק״ג",
+      "1,450 ÷ 0.15 ≈ 9,670"
+    ],
+    "assumptions": [
+      "מכונית פרטית: 1,450 ק״ג",
+      "תפוז ממוצע: 150 גרם (אמצע הטווח 100–200)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "an orange (100–200 grams)",
+          "1300–1600 kg typical passenger cars"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה תפוזים שוקלים כמו מכונית משפחתית?",
+    "unit": "תפוזים",
+    "answer": 9700,
+    "explanation": "כ-9,700 תפוזים. מספיק לסחוט מיץ טרי לכל השכונה. או להטביע את המכונית בפרדס.",
+    "id": "food-072",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1 מ״ק × 0.64 = 0.64 מ״ק של אפונים",
+      "0.64 ÷ 0.0000002 = 3,200,000"
+    ],
+    "assumptions": [
+      "מקרר-מקפיא גדול: כמטר מעוקב",
+      "אפונה ממוצעת: 0.2 סמ״ק",
+      "אפונים שנשפכים באקראי ממלאים כ-64% מהנפח"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "average volume of a pea",
+          "volume of a large domestic fridge-freezer"
+        ]
+      },
+      {
+        "title": "Random close packing — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Random_close_packing",
+        "evidence": [
+          "approximately 64% of the volume of a container is occupied by the spheres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה אפונים נכנסים במקרר גדול, אם ממלאים אותו מהרצפה עד התקרה?",
+    "unit": "אפונים",
+    "answer": 3200000,
+    "explanation": "כ-3.2 מיליון אפונים. קציצות של אפונה לכל החיים – ואין מקום אפילו לחלב.",
+    "id": "food-073",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "40,075 ק״מ = 40,075,000 מטר",
+      "40,075,000 ÷ 0.19 ≈ 211,000,000"
+    ],
+    "assumptions": [
+      "בננה באורך 19 ס״מ",
+      "היקף כדור הארץ בקו המשווה: 40,075 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "19 cm = 1.9 dm – length of a banana"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "circumference 40075 .017 km equatorial"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה בננות צריך לסדר בשורה כדי להקיף את כדור הארץ?",
+    "unit": "בננות",
+    "answer": 211000000,
+    "explanation": "כ-211 מיליון בננות. בקצב שבו העולם מגדל בננות, אפשר לעשות את זה שוב ושוב – כמה פעמים ביום.",
+    "id": "food-074",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "15,600 ÷ 2,500 ≈ 6.2"
+    ],
+    "assumptions": [
+      "תפוקת המייפל של קוויבק ב-2001: 15,600 מ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "quebec 's 2001 output of maple syrup"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה בריכות אולימפיות של סירופ מייפל ייצר מחוז קוויבק בשנת 2001 לבדה?",
+    "unit": "בריכות",
+    "answer": 6.2,
+    "explanation": "יותר משש בריכות אולימפיות של סירופ! זה גם המחוז שמחזיק ״עתודה אסטרטגית״ של מייפל. ואין לנו שאלות נוספות.",
+    "id": "food-075",
+    "origin": "editorial",
+    "year": 2001
+  },
+  {
+    "calculation": [
+      "33.1 מ״ק × 0.64 ≈ 21.2 מ״ק של אורז",
+      "21.2 ÷ 0.00000002 ≈ 1,060,000,000"
+    ],
+    "assumptions": [
+      "גרגיר אורז קטן: כ-0.02 סמ״ק (2 מ״מ על 5 מ״מ)",
+      "גרגירים שנשפכים באקראי ממלאים כ-64% מהנפח"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "volume of a small grain of rice 2 mm wide by 5 mm long",
+          "which has a capacity of 33.1 cubic metres"
+        ]
+      },
+      {
+        "title": "Random close packing — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Random_close_packing",
+        "evidence": [
+          "approximately 64% of the volume of a container is occupied by the spheres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה גרגירי אורז נכנסים במכולת משלוח רגילה, של 20 רגל?",
+    "unit": "גרגירים",
+    "answer": 1060000000,
+    "explanation": "כמיליארד גרגירים. מספיק למנת סושי לכל אחד בסין. ועוד כמה לאורז של סבתא.",
+    "id": "food-076",
+    "origin": "editorial"
   }
 ]

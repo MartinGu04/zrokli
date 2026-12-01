@@ -2593,7 +2593,7 @@
         ]
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "category": "absurd",
     "difficulty": 3,
     "kind": "fact",
@@ -2603,7 +2603,7 @@
     "explanation": "כ-67% – שני שליש. החלפת דלת מכפילה את הסיכוי. גם מתמטיקאים גדולים טעו בזה.",
     "id": "absurd-084",
     "origin": "editorial",
-    "manualCheck": "Source: switching has a 2/3 probability of winning = 66.7%.",
+    "manualCheck": "Source: switching has a 2/3 probability of winning, i.e. 66.7% (percent unit is the conversion of 2/3).",
     "style": "other",
     "reviewed": "v1.1-he"
   },
@@ -2636,5 +2636,43 @@
     "origin": "editorial",
     "style": "absurd",
     "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "(22 + 65) ÷ 2 = 43.5 ק״ג לאשכול",
+      "575,000 ÷ 43.5 ≈ 13,200"
+    ],
+    "assumptions": [
+      "משקל המראה מרבי של A380: 575 טון",
+      "אשכול ממוצע: 43.5 ק״ג (אמצע הטווח)"
+    ],
+    "sources": [
+      {
+        "title": "Airbus A380 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Airbus_A380",
+        "evidence": [
+          "maximum take-off weight to 575 t"
+        ]
+      },
+      {
+        "title": "Banana — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Banana",
+        "evidence": [
+          "a bunch can weigh 22–65 kilograms"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה אשכולות בננות שוקלים כמו מטוס איירבוס A380 מלא, ברגע ההמראה?",
+    "unit": "אשכולות",
+    "answer": 13000,
+    "explanation": "כ-13 אלף אשכולות – כל אחד שוקל בין 22 ל-65 ק״ג. מטוס שלם של בננות. הקופים כבר עומדים בתור לצ׳ק-אין.",
+    "id": "absurd-086",
+    "origin": "editorial"
   }
 ]

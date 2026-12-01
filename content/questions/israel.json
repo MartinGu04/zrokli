@@ -2684,5 +2684,180 @@
     "origin": "editorial",
     "style": "other",
     "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "4 חודשים ≈ 120 ימים × 1,440 דקות = 172,800 דקות",
+      "50,000,000 ÷ 172,800 ≈ 290"
+    ],
+    "assumptions": [
+      "יותר מ-50 מיליון קרמבו בשנה, כולם בעונה של ארבעה חודשים"
+    ],
+    "sources": [
+      {
+        "title": "Krembo — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krembo",
+        "evidence": [
+          "over 50 million krembos sold each year",
+          "sold only four months a year, from october to february"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה קרמבו נאכלים בישראל בכל דקה, בעונת הקרמבו?",
+    "unit": "קרמבו",
+    "answer": 290,
+    "explanation": "כ-290 בכל דקה, יום ולילה, ארבעה חודשים ברצף. בזמן שקראתם את השאלה – עוד חמישה נעלמו.",
+    "id": "israel-103",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "660,000 טון = 660,000,000 ק״ג",
+      "660,000,000 ÷ 70 ≈ 9,430,000"
+    ],
+    "assumptions": [
+      "מכלית הנפט סיוויז ג׳איינט, עמוסה: 660 אלף טון",
+      "אדם ממוצע: 70 ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "seawise giant , when fully loaded (660000 tonnes)",
+          "70 kg adult human"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ישראלים צריך כדי לשקול כמו האונייה הגדולה בהיסטוריה, כשהיא עמוסה?",
+    "unit": "אנשים",
+    "answer": 9400000,
+    "explanation": "כ-9.4 מיליון – כמעט כל המדינה! אז אם כל ישראל תעלה על המשקל ביחד, תהיה תיקו עם מכלית נפט אחת.",
+    "id": "israel-104",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "211,890 מ״ק ÷ 0.006 מ״ק ≈ 35,300,000"
+    ],
+    "assumptions": [
+      "נפח הגז בהינדנבורג: 211,890 מ״ק",
+      "ריאות של גבר בוגר: כ-6 ליטר בנשימה מלאה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "volume of gas in the hindenburg zeppelin",
+          "average total volume of the lungs of a male human"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ישראלים צריכים לנשוף כל אחד נשימה מלאה אחת כדי למלא את ספינת האוויר הינדנבורג?",
+    "unit": "אנשים",
+    "answer": 35000000,
+    "explanation": "כ-35 מיליון – כלומר כל ישראל צריכה לנשוף בערך שלוש וחצי פעמים. הבעיה הקטנה: זה אוויר, לא מימן, אז היא לא תמריא.",
+    "id": "israel-105",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "478.7 ק״מ = 478,700 מטר",
+      "478,700 ÷ 5.78 ≈ 82,800 שניות",
+      "82,800 ÷ 3,600 ≈ 23"
+    ],
+    "assumptions": [
+      "קצב שיא העולם במרתון: 5.78 מטר בשנייה, כל הדרך",
+      "אורך כביש 90: 478.7 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "world record time marathon"
+        ]
+      },
+      {
+        "title": "כביש 90 — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%91%D7%99%D7%A9_90",
+        "evidence": [
+          "הכביש הארוך במדינה – 478.7 קילומטר"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שעות ייקח לשיאן העולם במרתון לרוץ את כל כביש 90, בקצב השיא שלו?",
+    "unit": "שעות",
+    "answer": 23,
+    "explanation": "כ-23 שעות – יממה כמעט שלמה, בלי שתייה ובלי לעצור בצומת ערבה. ובאילת מחכה לו מקלחת.",
+    "id": "israel-106",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "114 קמ״ק = 114,000,000,000,000 ליטר",
+      "כל ליטר שוקל 1.24 ק״ג, ומתוכו 34.2% מלח → כ-0.424 ק״ג מלח לליטר",
+      "114,000,000,000,000 × 0.424 ≈ 48,300,000,000,000 ק״ג = 48.3 מיליארד טון",
+      "48,300,000,000 ÷ 300,000,000 ≈ 161"
+    ],
+    "assumptions": [
+      "כל המלח המומס בים המלח, בלי להתחשב באגן הדרומי ובבריכות האידוי",
+      "ייצור מלח עולמי: כ-300 מיליון טון בשנה"
+    ],
+    "sources": [
+      {
+        "title": "Dead Sea — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dead_Sea",
+        "evidence": [
+          "with a salinity of 342 g/kg, or 34.2%",
+          "has a density of 1.24 kg/l",
+          "water volume 114 km 3"
+        ]
+      },
+      {
+        "title": "Salt — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Salt",
+        "evidence": [
+          "in 2018, total world production of salt was 300 million tonnes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שנים יוכל כל העולם להשתמש רק במלח שיש בים המלח?",
+    "unit": "שנים",
+    "answer": 160,
+    "explanation": "כ-160 שנה! ים המלח מחזיק כ-48 מיליארד טון מלח, והעולם מפיק כ-300 מיליון טון בשנה. פלפל, לעומת זאת, תצטרכו להביא מהבית.",
+    "id": "israel-107",
+    "origin": "editorial"
   }
 ]
