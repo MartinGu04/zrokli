@@ -1,0 +1,324 @@
+[
+  {
+    "id": "body-001",
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "question": "כמה עצמות יש בשלד של אדם בוגר?",
+    "unit": "עצמות",
+    "answer": 206,
+    "kind": "fact",
+    "explanation": "תינוקות נולדים עם כ-270 עצמות, ועם הזמן חלק מהן מתאחות. כלומר, כולנו איבדנו בערך 64 עצמות בדרך לבגרות ואף אחד לא הודיע לנו.",
+    "sources": [
+      {
+        "title": "Human skeleton — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_skeleton",
+        "evidence": [
+          "around 270 bones at birth",
+          "around 206 bones by adulthood"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "body-002",
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "question": "עם כמה עצמות (בערך) נולד תינוק?",
+    "unit": "עצמות",
+    "answer": 270,
+    "kind": "fact",
+    "explanation": "יותר ממבוגר! הרבה עצמות של תינוקות, למשל בגולגולת, מתחילות כחלקים נפרדים ומתאחות עם השנים לכ-206 עצמות.",
+    "sources": [
+      {
+        "title": "Human skeleton — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_skeleton",
+        "evidence": [
+          "around 270 bones at birth"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "body-003",
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "question": "כמה ליטרים של דם יש בגוף של אדם בוגר ממוצע?",
+    "unit": "ליטר",
+    "answer": 5,
+    "kind": "fact",
+    "explanation": "בערך 5 ליטר – כמו שני בקבוקי קולה גדולים וחצי. כמחצית מזה היא פלזמה, נוזל צהבהב שרוב האנשים לא יודעים שהוא קיים.",
+    "sources": [
+      {
+        "title": "Blood — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blood",
+        "evidence": [
+          "blood volume of roughly 5 litres"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "body-004",
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "question": "כמה נוירונים (תאי עצב) יש במוח האנושי?",
+    "unit": "נוירונים",
+    "answer": 86000000000,
+    "kind": "fact",
+    "explanation": "בערך 86 מיליארד – יותר מפי עשרה ממספר בני האדם על כדור הארץ. ולצדם עוד מספר דומה של תאי תמך. ובכל זאת שכחת איפה שמת את המפתחות.",
+    "sources": [
+      {
+        "title": "Human brain — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_brain",
+        "evidence": [
+          "more than 86 billion neurons"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "body-005",
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "question": "כמה שוקל בממוצע מוח של אדם בוגר, בגרמים?",
+    "unit": "גרם",
+    "answer": 1300,
+    "kind": "fact",
+    "explanation": "בין 1.2 ל-1.4 ק\"ג – בערך 2% ממשקל הגוף, אבל הוא שורף כ-20% מהאנרגיה. האיבר הכי יקר לתחזוקה שיש לך.",
+    "sources": [
+      {
+        "title": "Human brain — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_brain",
+        "evidence": [
+          "weighs on average about 1.2–1.4 kg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "body-006",
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "question": "כמה שערות יש בממוצע על הראש של אדם עם שיער שחור?",
+    "unit": "שערות",
+    "answer": 100000,
+    "kind": "fact",
+    "explanation": "בערך 100 אלף. לבלונדינים יש יותר (סביב 150 אלף), ולג'ינג'ים פחות (סביב 90 אלף) – אבל השערות שלהם עבות יותר.",
+    "sources": [
+      {
+        "title": "Hair — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hair",
+        "evidence": [
+          "a black-haired person has 100000",
+          "a redhead has 90000"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "body-007",
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "question": "כמה סנטימטרים גדל שיער הראש בשנה, בממוצע?",
+    "unit": "ס\"מ בשנה",
+    "answer": 12,
+    "kind": "estimate",
+    "explanation": "בערך סנטימטר לחודש, כלומר כ-12 ס\"מ בשנה. מי שמחכה שהשיער יגיע לכתפיים אחרי תספורת קצרה – שיתכונן לשנתיים.",
+    "calculation": [
+      "קצב גדילה מקובל: כ-1 ס\"מ לחודש",
+      "1 × 12 חודשים ≈ 12 ס\"מ בשנה"
+    ],
+    "assumptions": [
+      "קצב גדילה ממוצע; בפועל נמדדו בין 0.6 ל-3.36 ס\"מ לחודש"
+    ],
+    "sources": [
+      {
+        "title": "Hair — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hair",
+        "evidence": [
+          "hair grows about 1 cm per month on average",
+          "between 0.6 cm and 3.36 cm per month"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "body-008",
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "question": "כמה ימים חי בממוצע תא דם אדום?",
+    "unit": "ימים",
+    "answer": 115,
+    "kind": "fact",
+    "explanation": "בין 100 ל-120 יום. אחר כך הוא מפורק ומרכיביו ממוחזרים. כלומר, כל הדם האדום שלך מתחלף בערך שלוש פעמים בשנה.",
+    "sources": [
+      {
+        "title": "Red blood cell — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Red_blood_cell",
+        "evidence": [
+          "circulate for about 100–120 days"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "body-009",
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "question": "מה אורך המעי הדק של אדם בוגר, במטרים?",
+    "unit": "מטרים",
+    "answer": 6.5,
+    "kind": "fact",
+    "explanation": "כ-6.5 מטר של צינור מקופל בתוך הבטן – יותר מגובה של שתי קומות. ועדיין קוראים לו 'דק'.",
+    "sources": [
+      {
+        "title": "Small intestine — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Small_intestine",
+        "evidence": [
+          "the small intestine is about 6.5 metres"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "body-010",
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "question": "כמה פעמים אדם ממוצע ממצמץ בשעה ערה אחת?",
+    "unit": "מצמוצים",
+    "answer": 1000,
+    "kind": "estimate",
+    "explanation": "בערך 17 מצמוצים בדקה, כלומר כאלף בשעה. כשמרוכזים במסך הקצב צונח לכ-4–5 בדקה – ולכן העיניים מתייבשות מול הטלפון.",
+    "calculation": [
+      "כ-17 מצמוצים בדקה",
+      "17 × 60 ≈ 1,000 בשעה"
+    ],
+    "assumptions": [
+      "קצב מנוחה ממוצע כפי שנמדד במעבדה"
+    ],
+    "sources": [
+      {
+        "title": "Blinking — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blinking",
+        "evidence": [
+          "around 17 blinks per minute"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "body-011",
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "question": "כמה פעמים פועם הלב במהלך חיים של 80 שנה?",
+    "unit": "פעימות",
+    "answer": 3000000000,
+    "kind": "estimate",
+    "explanation": "בערך 3 מיליארד פעימות, בלי הפסקה אחת לקפה. וכן, זה כולל את כל הפעמים שהוא דפק חזק בגלל הודעה ממספר לא מוכר.",
+    "calculation": [
+      "דופק מנוחה ממוצע: כ-70 פעימות בדקה",
+      "70 × 60 × 24 × 365 ≈ 36.8 מיליון פעימות בשנה",
+      "36.8 מיליון × 80 שנה ≈ 2.9 מיליארד"
+    ],
+    "assumptions": [
+      "דופק ממוצע של 70 לאורך כל החיים (טווח תקין: 60–100)",
+      "חיים של 80 שנה"
+    ],
+    "sources": [
+      {
+        "title": "Heart rate — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Heart_rate",
+        "evidence": [
+          "normal resting adult human heart rate is 60–100 bpm"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "body-012",
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "question": "כמה נשימות לוקח אדם בוגר במנוחה ביממה אחת?",
+    "unit": "נשימות",
+    "answer": 20000,
+    "kind": "estimate",
+    "explanation": "בערך 20 אלף נשימות ביום, ואת רובן אתה לא זוכר. עכשיו, כשקראת את זה, אתה נושם ידנית. סליחה.",
+    "calculation": [
+      "קצב נשימה במנוחה: 12–15 בדקה",
+      "כ-14 × 60 × 24 ≈ 20,000 ביממה"
+    ],
+    "assumptions": [
+      "קצב נשימה במנוחה לאורך כל היממה; פעילות גופנית מעלה את המספר"
+    ],
+    "sources": [
+      {
+        "title": "Respiratory rate — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Respiratory_rate",
+        "evidence": [
+          "at rest is 12–15 breaths per minute"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "body-013",
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "question": "כמה ליטר רוק מייצר אדם ביממה?",
+    "unit": "ליטר",
+    "answer": 1.5,
+    "kind": "fact",
+    "explanation": "כ-1.5 ליטר ביום – בקבוק מים גדול של רוק. רובו נבלע בלי שנשים לב, וזה כנראה לטובה.",
+    "sources": [
+      {
+        "title": "Saliva — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Saliva",
+        "evidence": [
+          "production is estimated at 1500 ml per day"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "body-014",
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "question": "כמה ליטר רוק מייצר אדם במהלך חיים של 80 שנה?",
+    "unit": "ליטר",
+    "answer": 44000,
+    "kind": "estimate",
+    "explanation": "בערך 44 אלף ליטר – מספיק כדי למלא בריכה ביתית קטנה. אל תדמיינו את זה. מאוחר מדי.",
+    "calculation": [
+      "ייצור יומי: כ-1.5 ליטר",
+      "1.5 × 365 ≈ 550 ליטר בשנה",
+      "550 × 80 ≈ 44,000 ליטר"
+    ],
+    "assumptions": [
+      "ייצור יומי קבוע של 1.5 ליטר לאורך החיים",
+      "חיים של 80 שנה"
+    ],
+    "sources": [
+      {
+        "title": "Saliva — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Saliva",
+        "evidence": [
+          "production is estimated at 1500 ml per day"
+        ]
+      }
+    ]
+  }
+]
