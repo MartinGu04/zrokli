@@ -1,0 +1,669 @@
+[
+  {
+    "calculation": [
+      "טווח תקין: 8–20 פעמים ביום, ממוצע של כ-14",
+      "14 × 365 ≈ 5,100 בשנה"
+    ],
+    "assumptions": [
+      "ממוצע של 14 פעמים ביום לאורך כל השנה"
+    ],
+    "sources": [
+      {
+        "title": "Flatulence — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Flatulence",
+        "evidence": [
+          "the normal range is given as 8–20 per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה פעמים בשנה מפליץ אדם ממוצע?",
+    "unit": "פעמים",
+    "answer": 5000,
+    "explanation": "בערך 14 פעמים ביום, כלומר כ-5,000 בשנה. וזה נחשב טווח תקין לגמרי מבחינה רפואית. אז לא, זה לא היה הכלב.",
+    "id": "absurd-001",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Ant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ant",
+        "evidence": [
+          "a conservative estimate of the ants at about 20 × 10 15 (20 quadrillion)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2022,
+    "question": "כמה נמלים חיות על כדור הארץ, לפי הערכה מדעית מ-2022?",
+    "unit": "נמלים",
+    "answer": 20000000000000000,
+    "explanation": "כ-20 קוודריליון נמלים – 2 ואחריו 16 אפסים. הנמלים ביחד שוקלות יותר מכל ציפורי הבר והיונקים הבריים גם יחד. הן פשוט לא מתלוננות על זה.",
+    "id": "absurd-002",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "כ-20 קוודריליון נמלים ÷ כ-8 מיליארד בני אדם ≈ 2.5 מיליון"
+    ],
+    "assumptions": [
+      "הערכת 20 קוודריליון נמלים (2022) ואוכלוסייה של כ-8 מיליארד"
+    ],
+    "sources": [
+      {
+        "title": "Ant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ant",
+        "evidence": [
+          "20 quadrillion"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "exceeded 8 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2022,
+    "question": "כמה נמלים יש בעולם על כל בן אדם?",
+    "unit": "נמלים",
+    "answer": 2500000,
+    "explanation": "בערך 2.5 מיליון נמלים לכל אחד מאיתנו. אם כל אחד ייקח את המנה שלו, תקבלו בערך מושבה אחת ענקית במטבח.",
+    "id": "absurd-003",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "נפח בריכה אולימפית: 2,500 מ״ק (50 × 25 × 2 מ')",
+      "קוטר כדור: 40 מ״מ, נפח ≈ 33.5 סמ״ק",
+      "2,500 מ״ק × 64% ÷ 33.5 סמ״ק ≈ 48 מיליון"
+    ],
+    "assumptions": [
+      "עומק נומינלי של 2 מטר",
+      "אריזה אקראית צפופה: כ-64% מהנפח"
+    ],
+    "sources": [
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      },
+      {
+        "title": "Table tennis — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Table_tennis",
+        "evidence": [
+          "40 mm"
+        ]
+      },
+      {
+        "title": "Random close pack — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Random_close_pack",
+        "evidence": [
+          "approximately 64% of the volume of a container is occupied by the spheres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "estimate",
+    "question": "כמה כדורי פינג-פונג נכנסים לבריכה אולימפית?",
+    "unit": "כדורים",
+    "answer": 48000000,
+    "explanation": "בערך 48 מיליון כדורים. כדורים עגולים לא מתמלאים בצורה מושלמת – רק כ-64% מהנפח מתמלא, והשאר אוויר. כן, מישהו חישב גם את זה.",
+    "id": "absurd-004",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "כ-8.3 מיליארד אנשים × 0.25 מ״ר לאדם ≈ 2.1 מיליארד מ״ר",
+      "2.1 מיליארד מ״ר ≈ 2,100 קמ״ר"
+    ],
+    "assumptions": [
+      "כל אדם תופס 0.25 מ״ר (חצי מטר על חצי מטר) בעמידה צפופה"
+    ],
+    "sources": [
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "the world population is approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "אם כל בני האדם בעולם יעמדו צפופים כתף אל כתף, כמה קמ\"ר הם יתפסו?",
+    "unit": "קמ\"ר",
+    "answer": 2000,
+    "explanation": "בערך 2,000 קמ״ר – פחות מעשירית משטח ישראל. כל האנושות הייתה נכנסת בנוחות (טוב, לא בנוחות) לשטח של מחוז אחד.",
+    "id": "absurd-005",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "מיליארד שניות = 11,574 ימים",
+      "11,574 ÷ 365.25 ≈ 31.7 שנים"
+    ],
+    "assumptions": [
+      "שנייה אחת לכל מספר, ללא הפסקות"
+    ],
+    "sources": [
+      {
+        "title": "1,000,000,000 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1,000,000,000",
+        "evidence": [
+          "10 9 seconds (1 gigasecond) equal 11574 days"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה שנים ייקח לספור עד מיליארד, מספר אחד בשנייה, בלי הפסקה?",
+    "unit": "שנים",
+    "answer": 32,
+    "explanation": "כמעט 32 שנה, בלי לישון, לאכול או ללכת לשירותים. ובפועל, ספירה של 'שבע מאות שמונים ושבעה מיליון…' לוקחת הרבה יותר משנייה.",
+    "id": "absurd-006",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "גובה מסלול: כ-413–422 ק״מ, נניח 420",
+      "גובה מגדל אייפל: 330 מ'",
+      "420,000 ÷ 330 ≈ 1,270"
+    ],
+    "assumptions": [
+      "גובה מסלול ממוצע של כ-420 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "International Space Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+        "evidence": [
+          "perigee altitude 413 km",
+          "apogee altitude 422 km"
+        ]
+      },
+      {
+        "title": "Eiffel Tower — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+        "evidence": [
+          "the tower is 330 metres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה מגדלי אייפל צריך לערום אחד על השני כדי להגיע לגובה של תחנת החלל הבינלאומית?",
+    "unit": "מגדלי אייפל",
+    "answer": 1300,
+    "explanation": "בערך 1,300 מגדלי אייפל. תחנת החלל מקיפה בגובה של כ-420 ק״מ – קרוב יותר ממה שנראה, ובכל זאת הנסיעה לשם עולה עשרות מיליוני דולרים.",
+    "id": "absurd-007",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "מרחק ממוצע לירח: 384,399 ק״מ",
+      "384,399 ÷ 5 קמ״ש ≈ 76,900 שעות",
+      "76,900 ÷ 24 ÷ 365 ≈ 8.8 שנים"
+    ],
+    "assumptions": [
+      "מהירות הליכה של 5 קמ״ש (טווח מקובל: 4–5.9 קמ״ש)",
+      "קיים כביש לירח"
+    ],
+    "sources": [
+      {
+        "title": "Lunar distance — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lunar_distance",
+        "evidence": [
+          "384399 km (238854 mi), is the moon's average distance to earth"
+        ]
+      },
+      {
+        "title": "Preferred walking speed — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Preferred_walking_speed",
+        "evidence": [
+          "1.10 metres per second (4.0 km/h",
+          "1.65 metres per second (5.9 km/h"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שנים ייקח ללכת ברגל לירח, בקצב הליכה רגיל ובלי עצירות?",
+    "unit": "שנים",
+    "answer": 8.8,
+    "explanation": "כמעט 9 שנים של הליכה רצופה בלי לישון. בקצב הליכה רגיל זה עדיין מהר יותר מחלק מפרויקטי התשתית בארץ.",
+    "id": "absurd-008",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "500 שעות וידאו לדקה",
+      "500 ÷ 24 ≈ 21 ימים"
+    ],
+    "assumptions": [
+      "צפייה רצופה במהירות רגילה, בלי שינה"
+    ],
+    "sources": [
+      {
+        "title": "YouTube — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/YouTube",
+        "evidence": [
+          "more than 500 hours of video per minute"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2019,
+    "question": "כמה ימים ייקח לצפות בכל הסרטונים שעולים ליוטיוב בדקה אחת בלבד?",
+    "unit": "ימים",
+    "answer": 21,
+    "explanation": "בכל דקה עולים יותר מ-500 שעות וידאו. כדי לצפות בדקה אחת של העלאות תצטרכו שלושה שבועות רצופים. עד שתסיימו, הצטברו עוד 15 מיליון שעות.",
+    "id": "absurd-009",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hiccup — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hiccup",
+        "evidence": [
+          "had hiccups for 68 years, from 1922 to 1990"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שנים סבל צ'רלס אוסבורן, בעל השיא העולמי, מהשיהוקים?",
+    "unit": "שנים",
+    "answer": 68,
+    "explanation": "68 שנים, מ-1922 עד 1990! הוא שיהק בערך 430 מיליון פעמים, התחתן פעמיים והביא לעולם שמונה ילדים. השיהוקים הפסיקו שנה לפני מותו.",
+    "id": "absurd-010",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "כ-26.5 מיליארד תרנגולות ÷ כ-8.3 מיליארד בני אדם ≈ 3.2"
+    ],
+    "assumptions": [
+      "נתוני 2023 לתרנגולות ואוכלוסייה עדכנית של כ-8.3 מיליארד"
+    ],
+    "sources": [
+      {
+        "title": "Chicken — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chicken",
+        "evidence": [
+          "the global live population of chicken exceeded 26.5 billion"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2023,
+    "question": "כמה תרנגולות חיות בעולם על כל בן אדם?",
+    "unit": "תרנגולות",
+    "answer": 3.2,
+    "explanation": "בערך 3 תרנגולות לכל אדם – יש בעולם יותר מ-26.5 מיליארד תרנגולות. הן כנראה כבר הרוב הדמוגרפי בהרבה מקומות.",
+    "id": "absurd-011",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "יותר מ-50 מיליארד בשנה",
+      "שנה = כ-31.5 מיליון שניות",
+      "50 מיליארד ÷ 31.5 מיליון ≈ 1,600"
+    ],
+    "assumptions": [
+      "קצב שחיטה אחיד לאורך השנה"
+    ],
+    "sources": [
+      {
+        "title": "Chicken — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chicken",
+        "evidence": [
+          "more than 50 billion birds slaughtered annually"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2023,
+    "question": "כמה תרנגולות נשחטות בעולם בכל שנייה?",
+    "unit": "תרנגולות",
+    "answer": 1600,
+    "explanation": "בערך 1,600 בכל שנייה – יותר מ-50 מיליארד בשנה. עד שסיימתם לקרוא את המשפט הזה, כמה אלפים כבר בדרך לשניצל.",
+    "id": "absurd-012",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mathematics of paper folding — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mathematics_of_paper_folding",
+        "evidence": [
+          "folded a 4000-foot-long (1200 m) piece of toilet paper twelve times in the same direction"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2002,
+    "question": "כמה פעמים הצליחה תלמידת תיכון לקפל נייר לחצי, באותו כיוון, ושברה את המיתוס?",
+    "unit": "קיפולים",
+    "answer": 12,
+    "explanation": "12 פעמים! בריטני גאליוון השתמשה בגליל נייר טואלט באורך 1.2 ק״מ. המיתוס אמר שאי אפשר יותר מ-7. המיתוס התקפל ראשון.",
+    "id": "absurd-013",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Rubik's Cube — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rubik's_Cube",
+        "evidence": [
+          "43252003274489856000 or about 43 quintillion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה מצבים אפשריים יש לקוביה הונגרית רגילה?",
+    "unit": "מצבים",
+    "answer": 43000000000000000000,
+    "explanation": "בערך 43 קווינטיליון (4.3×10¹⁹). אם תנסו מצב חדש כל שנייה, תסיימו בעוד יותר מטריליון שנה. ובכל זאת אפשר לפתור כל מצב ב-20 מהלכים לכל היותר.",
+    "id": "absurd-014",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Shannon number — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shannon_number",
+        "evidence": [
+          "conservative lower bound of the game-tree complexity of chess of 10120"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "לפי מספר שאנון, כמה משחקי שחמט אפשריים יש לפחות?",
+    "unit": "משחקים",
+    "answer": 1e+120,
+    "explanation": "לפחות 10 בחזקת 120 – הרבה יותר ממספר האטומים ביקום הנצפה. אז כן, כנראה שאף אחד עוד לא שיחק בדיוק את המשחק שלכם.",
+    "id": "absurd-015",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Shuffling — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shuffling",
+        "evidence": [
+          "approximately 8.0658 × 10 67"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "בכמה סדרים שונים אפשר לסדר חפיסת קלפים רגילה של 52 קלפים?",
+    "unit": "סידורים",
+    "answer": 8.07e+67,
+    "explanation": "בערך 8×10⁶⁷. כמעט בוודאות, כל פעם שמישהו טורף חפיסה כמו שצריך – הסדר הזה מעולם לא הופיע בהיסטוריה. כולל עכשיו.",
+    "id": "absurd-016",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "כ-8.3 מיליארד אנשים ÷ 365.25 ימים ≈ 22.7 מיליון"
+    ],
+    "assumptions": [
+      "ימי הולדת מתפלגים בערך באופן אחיד לאורך השנה"
+    ],
+    "sources": [
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה אנשים בעולם חוגגים יום הולדת באותו יום כמוך?",
+    "unit": "אנשים",
+    "answer": 23000000,
+    "explanation": "בערך 23 מיליון אנשים – יותר משתי מדינות ישראל. אז בפעם הבאה שמישהו אומר 'יום ההולדת שלי מיוחד', יש לכם נתונים.",
+    "id": "absurd-017",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8.3 מיליארד × 1.7 מ' ≈ 14.1 מיליון ק״מ",
+      "היקף כדור הארץ בקו המשווה: 40,075 ק״מ",
+      "14.1 מיליון ÷ 40,075 ≈ 350"
+    ],
+    "assumptions": [
+      "גובה ממוצע של 1.7 מטר לאדם (כולל ילדים זה פחות, אז זו הערכה נדיבה)"
+    ],
+    "sources": [
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "circumference 40075 .017 km equatorial"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "אם נשכיב את כל בני האדם בשורה אחת, ראש לרגליים, כמה פעמים נקיף את קו המשווה?",
+    "unit": "פעמים",
+    "answer": 350,
+    "explanation": "בערך 350 פעמים מסביב לכדור הארץ. ומישהו עדיין יתלונן שהשכן בשורה דוחף.",
+    "id": "absurd-018",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "נפח הכנרת: כ-4 קמ״ק = 4 טריליון ליטר",
+      "4 טריליון ÷ 1.5 ≈ 2.7 טריליון בקבוקים"
+    ],
+    "assumptions": [
+      "נפח ממוצע של 4 קמ״ק (הנפח משתנה עם המפלס)"
+    ],
+    "sources": [
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "water volume 4 km 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "estimate",
+    "question": "כמה בקבוקים של 1.5 ליטר צריך כדי למלא את הכנרת?",
+    "unit": "בקבוקים",
+    "answer": 2700000000000,
+    "explanation": "בערך 2.7 טריליון בקבוקים. בקצב של בקבוק בשנייה, הייתם מסיימים בעוד כ-85 אלף שנה. עד אז אולי הקו האדום כבר לא יהיה רלוונטי.",
+    "id": "absurd-019",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "שטח ישראל: כ-22,072 קמ״ר",
+      "מגרש 105 × 68 מ' ≈ 0.00714 קמ״ר",
+      "22,072 ÷ 0.00714 ≈ 3.1 מיליון"
+    ],
+    "assumptions": [
+      "מגרש בגודל המקובל במקצוענים: 105 על 68 מטר",
+      "שטח ישראל לפי הנתון של 22,072 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Israel",
+        "evidence": [
+          "22072 or 20770"
+        ]
+      },
+      {
+        "title": "Association football pitch — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Association_football_pitch",
+        "evidence": [
+          "(105 by 68 metres)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה מגרשי כדורגל נכנסים בשטח של מדינת ישראל?",
+    "unit": "מגרשים",
+    "answer": 3100000,
+    "explanation": "בערך 3.1 מיליון מגרשים. מספיק כדי שלכל שלושה ישראלים יהיה מגרש פרטי – ועדיין יתווכחו מי השוער.",
+    "id": "absurd-020",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "מרחק ממוצע לשמש: כ-149.6 מיליון ק״מ",
+      "149.6 מיליון ÷ 100 = 1.496 מיליון שעות",
+      "1.496 מיליון ÷ 24 ÷ 365 ≈ 171 שנים"
+    ],
+    "assumptions": [
+      "מהירות קבועה של 100 קמ״ש"
+    ],
+    "sources": [
+      {
+        "title": "Astronomical unit — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Astronomical_unit",
+        "evidence": [
+          "149597870.700 kilometres (exactly)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שנים ייקח לנסוע במכונית לשמש במהירות של 100 קמ\"ש?",
+    "unit": "שנים",
+    "answer": 171,
+    "explanation": "בערך 171 שנה בלי עצירות לדלק או לשירותים. לטובת העניין, הניחו שיש מזגן חזק מאוד.",
+    "id": "absurd-021",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Nathan's Hot Dog Eating Contest — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nathan's_Hot_Dog_Eating_Contest",
+        "evidence": [
+          "joey chestnut breaks the world record with 76 hdb"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2021,
+    "question": "מה השיא העולמי לאכילת נקניקיות בתחרות נייתן'ס, ב-10 דקות?",
+    "unit": "נקניקיות",
+    "answer": 76,
+    "explanation": "76 נקניקיות כולל לחמניות, בעשר דקות – ג'ואי צ'סטנאט ב-2021. זה בערך נקניקייה כל 8 שניות. אל תנסו את זה בבית. או בכלל.",
+    "id": "absurd-022",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "מיליארד שניות = 11,574 ימים ≈ 31.7 שנים",
+      "30 ÷ 31.7 × מיליארד ≈ 946 מיליון שניות"
+    ],
+    "assumptions": [
+      "שנה ממוצעת של 365.25 ימים"
+    ],
+    "sources": [
+      {
+        "title": "1,000,000,000 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1,000,000,000",
+        "evidence": [
+          "equal 11574 days"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "בערך כמה שניות חי אדם עד יום הולדתו ה-30?",
+    "unit": "שניות",
+    "answer": 950000000,
+    "explanation": "כמעט מיליארד שניות. מי שחוגג 31 ו-8 חודשים חוצה את רף המיליארד – תירוץ מצוין למסיבה נוספת.",
+    "id": "absurd-023",
+    "origin": "editorial"
+  }
+]

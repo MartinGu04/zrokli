@@ -15,7 +15,8 @@
     "questions:import": "NODE_NO_WARNINGS=1 node --experimental-strip-types scripts/questions.ts import",
     "assets": "node scripts/generate-assets.mjs",
     "questions:verify": "NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1 node --experimental-strip-types scripts/questions.ts verify",
-    "questions:peek": "NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1 node --experimental-strip-types scripts/peek.ts"
+    "questions:peek": "NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1 node --experimental-strip-types scripts/peek.ts",
+    "questions:batch": "NODE_NO_WARNINGS=1 node --experimental-strip-types scripts/batch.ts"
   },
   "engines": {
     "node": ">=22"

@@ -267,7 +267,7 @@ export function parseGuess(raw: string): ParseResult {
   if (value === 0) return { ok: false, error: "אפס? אין דבר כזה כאן. כל התשובות חיוביות." };
   if (value < 0) return { ok: false, error: "רק מספרים חיוביים, בבקשה." };
   if (value < 1e-12) return { ok: false, error: "זה קטן מדי. כל התשובות גדולות מזה." };
-  if (value > 1e60) return { ok: false, error: "זה גדול מדי. אף תשובה לא מתקרבת לזה." };
+  if (value > 1e200) return { ok: false, error: "זה גדול מדי. אף תשובה לא מתקרבת לזה." };
   return { ok: true, value };
 }
 

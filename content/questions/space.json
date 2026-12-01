@@ -1,0 +1,534 @@
+[
+  {
+    "sources": [
+      {
+        "title": "Lunar distance — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lunar_distance",
+        "evidence": [
+          "384399 km (238854 mi), is the moon's average distance to earth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה המרחק הממוצע מכדור הארץ לירח, בקילומטרים?",
+    "unit": "ק\"מ",
+    "answer": 384399,
+    "explanation": "כ-384 אלף ק״מ. נשמע רחוק, אבל אפשר להכניס ביניהם את כל כוכבי הלכת של מערכת השמש, עם קצת מקום פנוי.",
+    "id": "space-001",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sunlight — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sunlight",
+        "evidence": [
+          "sunlight takes about 8.3 minutes to reach earth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה דקות לוקח לאור של השמש להגיע לכדור הארץ?",
+    "unit": "דקות",
+    "answer": 8.3,
+    "explanation": "כ-8.3 דקות. כלומר, כשאתם מסתכלים על השמש (אל תסתכלו על השמש), אתם רואים אותה כפי שהייתה לפני 8 דקות.",
+    "id": "space-002",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "קוטר השמש ≈ פי 109 מקוטר כדור הארץ",
+      "נפח ∝ קוטר בחזקת 3: ‏109³ ≈ 1.3 מיליון"
+    ],
+    "assumptions": [
+      "מתייחסים לנפח בלבד, בלי רווחים בין הכדורים"
+    ],
+    "sources": [
+      {
+        "title": "Sun — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sun",
+        "evidence": [
+          "around 109 times that of earth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה כדורי ארץ אפשר להכניס בתוך השמש?",
+    "unit": "כדורי ארץ",
+    "answer": 1300000,
+    "explanation": "בערך 1.3 מיליון. הקוטר של השמש גדול פי 109 משל כדור הארץ, והנפח עולה בחזקה שלישית. ועדיין זה כוכב בגודל ממוצע לגמרי.",
+    "id": "space-003",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sun — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sun",
+        "evidence": [
+          "the sun's mass is around 330000 times that of earth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "פי כמה מסת השמש גדולה ממסת כדור הארץ?",
+    "unit": "פי",
+    "answer": 330000,
+    "explanation": "פי 330 אלף בערך. השמש מחזיקה 99.86% מכל המסה של מערכת השמש. כל השאר, כולל אנחנו, זה בעצם פירורים.",
+    "id": "space-004",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Light-year — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Light-year",
+        "evidence": [
+          "approximately 9.46 trillion kilometres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קילומטרים יש בשנת אור אחת?",
+    "unit": "ק\"מ",
+    "answer": 9460000000000,
+    "explanation": "כ-9.46 טריליון ק״מ. וגם הכוכב הקרוב אלינו (אחרי השמש) נמצא במרחק של יותר מ-4 שנות אור. אז לא, לא נגיע לשם בחופשה הבאה.",
+    "id": "space-005",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Milky Way — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Milky_Way",
+        "evidence": [
+          "estimated to contain 100–400 billion stars"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה כוכבים יש בגלקסיית שביל החלב, לפי ההערכות?",
+    "unit": "כוכבים",
+    "answer": 200000000000,
+    "explanation": "בין 100 ל-400 מיליארד כוכבים, ולפחות אותו מספר של כוכבי לכת. אחד מהם – כוכב בגודל בינוני לגמרי – זה השמש שלנו.",
+    "id": "space-006",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Observable universe — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Observable_universe",
+        "evidence": [
+          "as many as an estimated 2 trillion galaxies"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה גלקסיות יש ביקום הנצפה, לפי הערכה מקובלת?",
+    "unit": "גלקסיות",
+    "answer": 2000000000000,
+    "explanation": "עד כ-2 טריליון גלקסיות, ובהן אולי 10²⁴ כוכבים – יותר מגרגירי החול בכל החופים בעולם. תרגישו קטנים בכיף.",
+    "id": "space-007",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "International Space Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+        "evidence": [
+          "orbits per day 15.5"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה פעמים ביממה מקיפה תחנת החלל הבינלאומית את כדור הארץ?",
+    "unit": "הקפות",
+    "answer": 15.5,
+    "explanation": "15.5 הקפות ביום – כל אחת לוקחת קצת יותר משעה וחצי. האסטרונאוטים רואים 16 זריחות ושקיעות ביום, ועדיין צריכים להתעורר בבוקר.",
+    "id": "space-008",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "International Space Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+        "evidence": [
+          "7.67 km/s; 27600 km/h"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "באיזו מהירות טסה תחנת החלל הבינלאומית, בקמ\"ש?",
+    "unit": "קמ\"ש",
+    "answer": 27600,
+    "explanation": "כ-27,600 קמ״ש – 7.67 ק״מ בכל שנייה. מתל אביב לאילת בפחות מ-40 שניות.",
+    "id": "space-009",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Age of the universe — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Age_of_the_universe",
+        "evidence": [
+          "the age of the universe is 13.8 billion years"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "בן כמה היקום, במיליארדי שנים?",
+    "unit": "מיליארד שנים",
+    "answer": 13.8,
+    "explanation": "13.8 מיליארד שנה. אם כל ההיסטוריה של היקום הייתה שנה אחת, בני האדם הופיעו בשעה 23:52 בערב השנה החדשה.",
+    "id": "space-010",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Age of Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Age_of_Earth",
+        "evidence": [
+          "estimated to be 4.54 ± 0.05 billion years"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "בן כמה כדור הארץ, במיליארדי שנים?",
+    "unit": "מיליארד שנים",
+    "answer": 4.54,
+    "explanation": "כ-4.54 מיליארד שנה. הגיל נקבע בעיקר לפי בידוד רדיואקטיבי של מטאוריטים וסלעים עתיקים. מחזיק מעמד לא רע לגילו.",
+    "id": "space-011",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sun — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sun",
+        "evidence": [
+          "a temperature of close to 15.7 million kelvins"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "מה הטמפרטורה בליבת השמש, בקלווין?",
+    "unit": "קלווין",
+    "answer": 15700000,
+    "explanation": "כ-15.7 מיליון מעלות. בפני השטח 'רק' כ-5,800. ובקיץ בתל אביב זה מרגיש איפשהו באמצע.",
+    "id": "space-012",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sun — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sun",
+        "evidence": [
+          "5772 k"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה הטמפרטורה האפקטיבית של פני השמש, בקלווין?",
+    "unit": "קלווין",
+    "answer": 5772,
+    "explanation": "5,772 קלווין – כ-5,500 מעלות צלזיוס. מספיק חם כדי להתיך כל חומר שאנחנו מכירים, ועדיין 'קר' לעומת הליבה.",
+    "id": "space-013",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Venus — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Venus",
+        "evidence": [
+          "venusian sidereal day , 243 earth days, lasts longer than a venusian year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה ימי כדור ארץ נמשך סיבוב אחד של נוגה סביב צירה?",
+    "unit": "ימים",
+    "answer": 243,
+    "explanation": "243 ימים – יותר מהשנה של נוגה עצמה (224.7 ימים)! כלומר, על נוגה היום ארוך יותר מהשנה. נסו להסביר את זה למעסיק.",
+    "id": "space-014",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Neptune — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Neptune",
+        "evidence": [
+          "164.8"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שנות כדור ארץ לוקח לנפטון להשלים הקפה אחת סביב השמש?",
+    "unit": "שנים",
+    "answer": 164.8,
+    "explanation": "כמעט 165 שנה. מאז שגילו אותו ב-1846, הוא השלים בדיוק הקפה אחת (ב-2011). יום הולדת ראשון שמח, נפטון.",
+    "id": "space-015",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Apollo program — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Apollo_program",
+        "evidence": [
+          "twelve people walked on the moon"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה בני אדם הלכו על הירח?",
+    "unit": "אנשים",
+    "answer": 12,
+    "explanation": "12 אנשים, כולם אמריקאים, כולם בין 1969 ל-1972. מאז – אף אחד. כנראה ששמעו על המחירים.",
+    "id": "space-016",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Proxima Centauri — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Proxima_Centauri",
+        "evidence": [
+          "located 4.25 light-years"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שנות אור רחוק הכוכב הקרוב ביותר אלינו אחרי השמש, פרוקסימה קנטאורי?",
+    "unit": "שנות אור",
+    "answer": 4.25,
+    "explanation": "4.25 שנות אור – כ-40 טריליון ק״מ. בחללית המהירה ביותר שבנינו, הנסיעה הייתה לוקחת אלפי שנים.",
+    "id": "space-017",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Earth's rotation — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth's_rotation",
+        "evidence": [
+          "earth's rotational speed is about 1674.7 km/h"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "באיזו מהירות מסתובב כדור הארץ סביב צירו בקו המשווה, בקמ\"ש?",
+    "unit": "קמ\"ש",
+    "answer": 1675,
+    "explanation": "כ-1,675 קמ״ש – מהר יותר ממטוס נוסעים. ובכל זאת הקפה על השולחן לא נשפכת. פיזיקה, אחי.",
+    "id": "space-018",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Earth's orbit — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth's_orbit",
+        "evidence": [
+          "earth's orbital speed averages 29.78 km/s"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "באיזו מהירות טס כדור הארץ במסלולו סביב השמש, בקמ\"ש?",
+    "unit": "קמ\"ש",
+    "answer": 107000,
+    "explanation": "כ-107 אלף קמ״ש (29.78 ק״מ בשנייה). בזמן שקראתם את המשפט הזה, עברתם בערך 150 ק״מ. בלי לזוז מהספה.",
+    "id": "space-019",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Neutron star — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Neutron_star",
+        "evidence": [
+          "would have a mass over 5.5 × 10 12 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה קילוגרמים שוקלת כפית אחת של חומר מכוכב נייטרונים?",
+    "unit": "ק\"ג",
+    "answer": 5500000000000,
+    "explanation": "יותר מ-5.5 טריליון ק״ג – בערך פי 900 ממסת הפירמידה הגדולה בגיזה. בכפית אחת. אל תנסו לערבב עם זה סוכר.",
+    "id": "space-020",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Lightning — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lightning",
+        "evidence": [
+          "approximately 44 (± 5) times per second"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה פעמים בשנייה מכה ברק במקום כלשהו על כדור הארץ?",
+    "unit": "פעמים בשנייה",
+    "answer": 44,
+    "explanation": "בערך 44 פעמים בכל שנייה – כמעט 1.4 מיליארד ברקים בשנה. רובם בכלל לא מגיעים לקרקע.",
+    "id": "space-021",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Lightning — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lightning",
+        "evidence": [
+          "rapidly heats to temperatures of about 30000 °c"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "לאיזו טמפרטורה מתחמם האוויר בערוץ של ברק, במעלות צלזיוס?",
+    "unit": "מעלות צלזיוס",
+    "answer": 30000,
+    "explanation": "כ-30 אלף מעלות – חם פי חמישה מפני השמש. ההתחממות הפתאומית הזאת מרחיבה את האוויר בפיצוץ, וזה הרעם.",
+    "id": "space-022",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Speed of sound — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Speed_of_sound",
+        "evidence": [
+          "the speed of sound in air is about 343 m/s"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה מהירות הקול באוויר בטמפרטורה של 20 מעלות, במטרים לשנייה?",
+    "unit": "מטר לשנייה",
+    "answer": 343,
+    "explanation": "343 מטר בשנייה – כקילומטר בשלוש שניות. ככה יודעים כמה רחוק הברק: סופרים שניות עד הרעם ומחלקים ב-3.",
+    "id": "space-023",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Periodic table — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Periodic_table",
+        "evidence": [
+          "the first 118 elements were known"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה יסודות כימיים יש בטבלה המחזורית המלאה (שבעה מחזורים)?",
+    "unit": "יסודות",
+    "answer": 118,
+    "explanation": "118 יסודות, והשורה השביעית הושלמה ב-2010. רק כ-90 מהם מופיעים בטבע, השאר נוצרו במעבדה – חלקם לשברירי שנייה.",
+    "id": "space-024",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Jupiter — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jupiter",
+        "evidence": [
+          "1321"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה כדורי ארץ נכנסים בנפח של צדק?",
+    "unit": "כדורי ארץ",
+    "answer": 1321,
+    "explanation": "כ-1,321. וכל זה בעיקר מימן והליום – צדק כמעט נהיה כוכב בעצמו. כמעט.",
+    "id": "space-025",
+    "origin": "editorial"
+  }
+]

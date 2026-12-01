@@ -1,0 +1,443 @@
+[
+  {
+    "sources": [
+      {
+        "title": "Blue whale — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blue_whale",
+        "evidence": [
+          "with estimates of up to 199 t"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה טונות שוקל לווייתן כחול גדול במיוחד, לפי ההערכות?",
+    "unit": "טונות",
+    "answer": 199,
+    "explanation": "עד כ-199 טון – בערך כמו 130 מכוניות פרטיות. זה בעל החיים הכבד ביותר שחי אי פעם על כדור הארץ, כולל כל הדינוזאורים.",
+    "id": "animals-001",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Cheetah — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cheetah",
+        "evidence": [
+          "capable of running at 93–104 km/h"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה קמ\"ש מגיע ברדלס בריצה מלאה?",
+    "unit": "קמ\"ש",
+    "answer": 100,
+    "explanation": "בין 93 ל-104 קמ״ש – החיה היבשתית המהירה בעולם. הבעיה: הוא מחזיק את זה רק כמה מאות מטרים, ואז צריך מנוחה ארוכה. מכירים את ההרגשה.",
+    "id": "animals-002",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hummingbird — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hummingbird",
+        "evidence": [
+          "can reach as high as 1260 beats per minute"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה הדופק המקסימלי שנמדד אצל יונק דבש, בפעימות לדקה?",
+    "unit": "פעימות לדקה",
+    "answer": 1260,
+    "explanation": "עד 1,260 פעימות בדקה – כ-21 פעימות בשנייה. הלב שלכם, לשם השוואה, מתעייף מהמשפט הזה.",
+    "id": "animals-003",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Koala — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Koala",
+        "evidence": [
+          "sleep up to twenty hours a day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שעות ביממה יכולה קואלה לישון?",
+    "unit": "שעות",
+    "answer": 20,
+    "explanation": "עד 20 שעות ביום. התזונה שלה (עלי אקליפטוס) כל כך דלה באנרגיה, שהיא פשוט חייבת לחסוך. הסבר מצוין גם לבני אדם בשבת בצהריים.",
+    "id": "animals-004",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Greenland shark — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Greenland_shark",
+        "evidence": [
+          "aged approximately 272 to 510 years"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה שנים (לפחות) חי הכריש הגרינלנדי הזקן ביותר שנמדד?",
+    "unit": "שנים",
+    "answer": 272,
+    "explanation": "לפחות 272 שנה ואולי אפילו 510! הוא נולד אולי עוד לפני שנפוליאון. הכרישים האלה גדלים כסנטימטר בשנה ומגיעים לבגרות מינית רק סביב גיל 150.",
+    "id": "animals-005",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bowhead whale — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bowhead_whale",
+        "evidence": [
+          "reach an age of more than 200 years"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "לאיזה גיל יכול להגיע לווייתן גרינלנד (באו־הד)?",
+    "unit": "שנים",
+    "answer": 200,
+    "explanation": "יותר מ-200 שנה – הוא היונק ארוך החיים ביותר. נמצאו בגופם של לווייתנים כאלה ראשי צלצל מהמאה ה-19.",
+    "id": "animals-006",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "African bush elephant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/African_bush_elephant",
+        "evidence": [
+          "weigh 6.0 t (6.6 short tons) on average"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה טונות שוקל בממוצע זכר בוגר של פיל אפריקני?",
+    "unit": "טונות",
+    "answer": 6,
+    "explanation": "בערך 6 טון בממוצע, והגדול ביותר שתועד הגיע ל-10.4 טון. ובכל זאת הם הולכים כמעט בשקט, על כריות רכות בכפות הרגליים.",
+    "id": "animals-007",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Elephant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elephant",
+        "evidence": [
+          "they can eat as much as 300 kg (660 lb) of food and drink 40 l"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קילוגרם אוכל יכול פיל לאכול ביום אחד?",
+    "unit": "ק\"ג",
+    "answer": 300,
+    "explanation": "עד 300 ק״ג אוכל ו-40 ליטר מים ביום. רוב היום שלו הוא בעצם ארוחה אחת ארוכה. חלום.",
+    "id": "animals-008",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Elephant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elephant",
+        "evidence": [
+          "gestation in elephants typically lasts between one and a half and two years"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה זמן נמשך היריון של פילה, בחודשים?",
+    "unit": "חודשים",
+    "answer": 22,
+    "explanation": "בין שנה וחצי לשנתיים – ההיריון הארוך ביותר בין היונקים. אחרי זה נולד תינוק של כ-100 ק״ג. בהצלחה לכולם.",
+    "id": "animals-009",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Giraffe — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Giraffe",
+        "evidence": [
+          "fully grown giraffes stand 4.3–5.7 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה הגובה של ג'ירפה בוגרת גבוהה במיוחד, במטרים?",
+    "unit": "מטרים",
+    "answer": 5.7,
+    "explanation": "עד 5.7 מטר – כמו בניין של כמעט שתי קומות. ועם כל זה, יש לה בצוואר אותו מספר חוליות כמו לכם.",
+    "id": "animals-010",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Flea — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Flea",
+        "evidence": [
+          "a flea can jump 60 times its length in height and 110 times its length in distance"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "פי כמה מאורך גופו יכול פרעוש לקפוץ לגובה?",
+    "unit": "פי",
+    "answer": 60,
+    "explanation": "פי 60 מאורך הגוף לגובה, ופי 110 למרחק. אם הייתם פרעוש, הייתם קופצים מעל בניין של 30 קומות. בלי מעלית.",
+    "id": "animals-011",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Peregrine falcon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peregrine_falcon",
+        "evidence": [
+          "stooping at a top speed of 389 km/h"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה המהירות הגבוהה ביותר שנמדדה לבז נודד בצלילה, בקמ\"ש?",
+    "unit": "קמ\"ש",
+    "answer": 389,
+    "explanation": "389 קמ״ש בצלילה – מהר יותר ממכונית פורמולה 1 בישורת. הבז הוא בעל החיים המהיר ביותר על פני כדור הארץ.",
+    "id": "animals-012",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Arctic tern — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Arctic_tern",
+        "evidence": [
+          "covered 70900 km (38300 nmi) on average in a year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה קילומטרים עפה בממוצע שחפית קוטב בנדידה של שנה אחת?",
+    "unit": "ק\"מ",
+    "answer": 70900,
+    "explanation": "כ-70,900 ק״מ בשנה – מהקוטב הצפוני לדרומי ובחזרה. לאורך חייה זה בערך כמו שלוש נסיעות הלוך-חזור לירח.",
+    "id": "animals-013",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Cat — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cat",
+        "evidence": [
+          "estimated 600 million domestic cats worldwide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה חתולי בית יש בעולם, לפי ההערכות?",
+    "unit": "חתולים",
+    "answer": 600000000,
+    "explanation": "בערך 600 מיליון, מתוכם כ-400 מיליון באסיה. ולכל אחד מהם בטוח שהבית שלו.",
+    "id": "animals-014",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Cat — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cat",
+        "evidence": [
+          "usually between 12 and 16 hours, with 13 to 14 being the average"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שעות ביממה ישן חתול בית בממוצע?",
+    "unit": "שעות",
+    "answer": 13.5,
+    "explanation": "בין 12 ל-16 שעות, עם ממוצע של 13–14. בקיצור: יותר ממחצית החיים שלו. השאר מוקדש להפלת דברים מהשולחן.",
+    "id": "animals-015",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Saltwater crocodile — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Saltwater_crocodile",
+        "evidence": [
+          "with a value of 16414 n (3690 lbf)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "מה כוח הנשיכה הגבוה ביותר שנמדד אצל תנין מים מלוחים, בניוטון?",
+    "unit": "ניוטון",
+    "answer": 16400,
+    "explanation": "16,414 ניוטון – הנשיכה החזקה ביותר שנמדדה אי פעם בבעל חיים במעבדה. לשם השוואה, נשיכה אנושית חזקה היא בערך 1,000 ניוטון. אל תשוו.",
+    "id": "animals-016",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Beetle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Beetle",
+        "evidence": [
+          "with about 400000 described species"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מינים מתוארים של חיפושיות מכירים המדענים?",
+    "unit": "מינים",
+    "answer": 400000,
+    "explanation": "בערך 400 אלף מינים – כ-40% מכל מיני פרוקי הרגליים המתוארים. אם אלוהים היה מעצב משהו, כנראה שזה היה חיפושיות.",
+    "id": "animals-017",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Lion — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lion",
+        "evidence": [
+          "a sound that can be heard from a distance of 8 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שומעים שאגה של אריה, במרחק של עד כמה קילומטרים?",
+    "unit": "ק\"מ",
+    "answer": 8,
+    "explanation": "עד 8 ק״מ. האריות שואגים בעיקר בלילה – כדי להודיע לכל השכונה שהם כאן. בעצם כמו שכן עם מערכת סטריאו.",
+    "id": "animals-018",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Octopus — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Octopus",
+        "evidence": [
+          "they have three hearts"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה לבבות יש לתמנון?",
+    "unit": "לבבות",
+    "answer": 3,
+    "explanation": "שלושה! אחד לגוף ושניים לזימים. והדם שלו כחול. ותשעה מוחות (בערך). התמנון הוא בעצם חייזר שעבר לגור בים.",
+    "id": "animals-019",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Insect — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Insect",
+        "evidence": [
+          "with more than a million described species"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה מינים מתוארים של חרקים ידועים למדע?",
+    "unit": "מינים",
+    "answer": 1000000,
+    "explanation": "יותר ממיליון מינים מתוארים – יותר ממחצית מכל מיני בעלי החיים. ולפי ההערכות, רוב המינים עוד לא התגלו בכלל.",
+    "id": "animals-020",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Common ostrich — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Common_ostrich",
+        "evidence": [
+          "up to 154 kg (340 lb) in weight"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קילוגרם שוקל יען זכר מהתת-מין הגדול ביותר?",
+    "unit": "ק\"ג",
+    "answer": 154,
+    "explanation": "עד 154 ק״ג וגובה של 2.74 מטר. היען לא עף, אבל רץ מהר יותר מסוס מרוץ. סדרי עדיפויות.",
+    "id": "animals-021",
+    "origin": "editorial"
+  }
+]
