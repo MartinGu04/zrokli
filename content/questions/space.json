@@ -1095,5 +1095,93 @@
     "explanation": "כ-240 גלקסיות לכל אחד – כל אחת עם מיליארדי כוכבים. ויש עדיין אנשים שמתווכחים על מקום חניה.",
     "id": "space-050",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏27,600 קמ״ש × 24 שעות ≈ 662,400 ק״מ"
+    ],
+    "assumptions": [
+      "מהירות מסלול קבועה"
+    ],
+    "sources": [
+      {
+        "title": "International Space Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+        "evidence": [
+          "7.67 km/s; 27600 km/h"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה קילומטרים עוברת תחנת החלל הבינלאומית ביממה אחת?",
+    "unit": "ק\"מ",
+    "answer": 662000,
+    "explanation": "כ-662 אלף ק״מ ביום – כמעט כמו נסיעה לירח וחזרה, כל יום. ובכל זאת, האסטרונאוטים מתלוננים שאין להם לאן לצאת.",
+    "id": "space-051",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏29.78 ק״מ בשנייה × 86,400 שניות ≈ 2.57 מיליון ק״מ"
+    ],
+    "assumptions": [
+      "מהירות מסלול ממוצעת"
+    ],
+    "sources": [
+      {
+        "title": "Earth's orbit — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth's_orbit",
+        "evidence": [
+          "earth's orbital speed averages 29.78 km/s"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה קילומטרים עובר כדור הארץ במסלולו סביב השמש ביממה אחת?",
+    "unit": "ק\"מ",
+    "answer": 2570000,
+    "explanation": "כ-2.57 מיליון ק״מ ביום! גם ביום שבו לא יצאתם מהמיטה, עברתם מרחק של יותר משש נסיעות לירח.",
+    "id": "space-052",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏424 ק״מ ÷ 299,792 ק״מ בשנייה ≈ 0.0014 שניות"
+    ],
+    "assumptions": [
+      "קו ישר מצפון לדרום"
+    ],
+    "sources": [
+      {
+        "title": "Geography of Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Israel",
+        "evidence": [
+          "israel stretches 424 km (263 mi) from north to south"
+        ]
+      },
+      {
+        "title": "Speed of light — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+        "evidence": [
+          "exactly 299792"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "question": "כמה מילישניות לוקח לאור לחצות את ישראל מצפון לדרום?",
+    "unit": "מילישניות",
+    "answer": 1.4,
+    "explanation": "כ-1.4 מילישניות – אלפית וחצי השנייה. הרכבת מנהריה לאילת לוקחת קצת יותר. (טוב, אין רכבת לאילת.)",
+    "id": "space-053",
+    "origin": "editorial"
   }
 ]

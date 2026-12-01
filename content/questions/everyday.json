@@ -695,5 +695,40 @@
     "explanation": "כ-88 שעות – כמעט ארבעה ימים בלי שינה. רוב האנשים עשו את זה לפחות פעמיים. בלי להודות.",
     "id": "everyday-032",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "כ-88.5 שעות צפייה × 60 × 72 פעימות ≈ 382,000"
+    ],
+    "assumptions": [
+      "דופק מנוחה של 72 לאורך כל הצפייה"
+    ],
+    "sources": [
+      {
+        "title": "List of Friends episodes — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Friends_episodes",
+        "evidence": [
+          "with 236 episodes",
+          "the episodes are 22–23 minutes"
+        ]
+      },
+      {
+        "title": "Heart — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Heart",
+        "evidence": [
+          "close to 72 beats per minute"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה פעמים פועם הלב במהלך צפייה רצופה בכל פרקי 'חברים'?",
+    "unit": "פעימות",
+    "answer": 380000,
+    "explanation": "כ-380 אלף פעימות – וזה בלי לספור את הפרק שבו רוס ורייצ'ל נפרדים, שבו הדופק עולה.",
+    "id": "everyday-033",
+    "origin": "editorial"
   }
 ]

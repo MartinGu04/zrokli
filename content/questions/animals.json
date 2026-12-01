@@ -1194,5 +1194,69 @@
     "explanation": "כ-75,600 פעימות בשעה – יותר ממה שהלב שלכם פועם בשבע-עשרה שעות. מעניין אם הוא אי פעם נרגע.",
     "id": "animals-056",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏100 קמ״ש ≈ 27.8 מטר בשנייה",
+      "‏100 ÷ 27.8 ≈ 3.6 שניות"
+    ],
+    "assumptions": [
+      "מהירות שיא מהרגע הראשון (בלי זמן האצה)"
+    ],
+    "sources": [
+      {
+        "title": "Cheetah — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cheetah",
+        "evidence": [
+          "capable of running at 93–104 km/h"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה שניות לוקח לברדלס לרוץ 100 מטר במהירות שיא של 100 קמ\"ש?",
+    "unit": "שניות",
+    "answer": 3.6,
+    "explanation": "כ-3.6 שניות – פחות מחצי מהשיא של אוסיין בולט (9.58). האולימפיאדה לא מרשה לברדלסים להשתתף. עכשיו אתם יודעים למה.",
+    "id": "animals-057",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "בולט: 100 מטר ב-9.58 שניות ≈ 10.4 מ' לשנייה ≈ 37.6 קמ״ש",
+      "ברדלס: כ-100 קמ״ש",
+      "‏100 ÷ 37.6 ≈ 2.7"
+    ],
+    "assumptions": [
+      "מהירות שיא קבועה של הברדלס"
+    ],
+    "sources": [
+      {
+        "title": "Usain Bolt — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Usain_Bolt",
+        "evidence": [
+          "9.58 (2009"
+        ]
+      },
+      {
+        "title": "Cheetah — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cheetah",
+        "evidence": [
+          "capable of running at 93–104 km/h"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "פי כמה מהיר ברדלס במהירות שיא ממהירות הממוצעת של אוסיין בולט בשיא העולם ב-100 מטר?",
+    "unit": "פי",
+    "answer": 2.7,
+    "explanation": "פי 2.7 בערך. בולט רץ בממוצע כ-37.6 קמ״ש לאורך 100 מטר. ברדלס ב-100 קמ״ש היה מסיים, שותה מים, ומחכה לו בקו הסיום.",
+    "id": "animals-058",
+    "origin": "editorial"
   }
 ]

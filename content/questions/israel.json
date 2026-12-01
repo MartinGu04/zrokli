@@ -945,5 +945,308 @@
     "explanation": "כ-20 דקות מקצה לקצה! לעומת כשעתיים במכונית בלי פקקים. ובשעת עומס? אל תשאלו.",
     "id": "israel-042",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hula Valley — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hula_Valley",
+        "evidence": [
+          "an estimated 500 million migrating birds now pass through the hula valley every"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה ציפורים נודדות עוברות בעמק החולה בכל שנה, לפי ההערכה?",
+    "unit": "ציפורים",
+    "answer": 500000000,
+    "explanation": "כחצי מיליארד ציפורים בשנה! ישראל יושבת על צומת הנדידה בין אירופה, אסיה ואפריקה. אין פלא שבסתיו החולה נראית כמו שדה תעופה בינלאומי לעגורים.",
+    "id": "israel-043",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hebrew University of Jerusalem — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hebrew_University_of_Jerusalem",
+        "evidence": [
+          "\"students\":{\"wt\":\"23000\"}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה סטודנטים לומדים באוניברסיטה העברית בירושלים?",
+    "unit": "סטודנטים",
+    "answer": 23000,
+    "explanation": "כ-23 אלף סטודנטים. בין מייסדיה ומנהליה הראשונים היו אלברט איינשטיין וזיגמונד פרויד, ואיינשטיין גם הוריש לה את הארכיון שלו.",
+    "id": "israel-044",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Weizmann Institute of Science — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Weizmann_Institute_of_Science",
+        "evidence": [
+          "\"students\":{\"wt\":\"1700 (2025)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2025,
+    "question": "כמה סטודנטים לומדים במכון ויצמן למדע?",
+    "unit": "סטודנטים",
+    "answer": 1700,
+    "explanation": "כ-1,700 סטודנטים, כולם לתארים מתקדמים בלבד. קטן, אבל מוביל עולמית במחקר. איכות על פני כמות.",
+    "id": "israel-045",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Rishon LeZion — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rishon_LeZion",
+        "evidence": [
+          "total 259275"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2024,
+    "question": "כמה תושבים יש בראשון לציון?",
+    "unit": "תושבים",
+    "answer": 259000,
+    "explanation": "כ-259 אלף תושבים ב-2024 – העיר הרביעית בגודלה בישראל. ויקב כרמל-ראשון שבה הוא מהוותיקים בארץ.",
+    "id": "israel-046",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Safed — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Safed",
+        "evidence": [
+          "\"elevation_m\":{\"wt\":\"850\"}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "באיזה גובה מעל פני הים נמצאת העיר צפת, במטרים?",
+    "unit": "מטרים",
+    "answer": 850,
+    "explanation": "כ-850 מטר – מהערים הגבוהות בישראל. לכן גם בקיץ יש שם ערבים נעימים, ובחורף – לפעמים שלג על הסמטאות העתיקות.",
+    "id": "israel-047",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mount Carmel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Carmel",
+        "evidence": [
+          "\"elevation_m\":{\"wt\":\"525.4\"}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה גובהה של הנקודה הגבוהה ביותר ברכס הכרמל, במטרים?",
+    "unit": "מטרים",
+    "answer": 525,
+    "explanation": "כ-525 מטר. ומחיפה זה נראה הרבה יותר גבוה – כי העיר נבנתה ממש על המדרון ועד לים.",
+    "id": "israel-048",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Israel Museum — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Israel_Museum",
+        "evidence": [
+          "\"collection_size\":{\"wt\":\"approx. 500000 (2021)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2021,
+    "question": "כמה פריטים יש באוסף של מוזיאון ישראל בירושלים?",
+    "unit": "פריטים",
+    "answer": 500000,
+    "explanation": "כחצי מיליון פריטים, ממגילות ים המלח ועד אמנות עכשווית. אם תתעכבו 10 שניות על כל פריט, תצטרכו כחודשיים בלי הפסקה.",
+    "id": "israel-049",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Yad Vashem — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yad_Vashem",
+        "evidence": [
+          "visitors about 925000 (2017)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2017,
+    "question": "כמה מבקרים הגיעו ליד ושם ב-2017?",
+    "unit": "מבקרים",
+    "answer": 925000,
+    "explanation": "כ-925 אלף מבקרים בשנה – מהאתרים המתוירים בישראל. מנהיגים מכל העולם עוברים בו כחלק מכל ביקור רשמי.",
+    "id": "israel-050",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "max. length 21 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה אורכה המרבי של הכנרת, בקילומטרים?",
+    "unit": "ק\"מ",
+    "answer": 21,
+    "explanation": "כ-21 ק״מ אורך ו-13 ק״מ רוחב. במילים אחרות: אפשר לראות את הגדה השנייה, אבל לשחות אליה זה כבר סיפור אחר.",
+    "id": "israel-051",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Dead Sea — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dead_Sea",
+        "evidence": [
+          "has a density of 1.24 kg/l"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה צפיפות המים בים המלח, בקילוגרם לליטר?",
+    "unit": "ק\"ג לליטר",
+    "answer": 1.24,
+    "explanation": "1.24 ק״ג לליטר – לכן צפים בו כמו פקק. לעומת מים מתוקים (1.0), כל ליטר כבד בכרבע. העיתון על הבטן הוא לא קישוט – הוא פיזיקה.",
+    "id": "israel-052",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Israel Defense Forces — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Israel_Defense_Forces",
+        "evidence": [
+          "\"conscription\":{\"wt\":\"24–34 months\"}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה חודשים (הגבול העליון) נמשך שירות החובה בצה\"ל?",
+    "unit": "חודשים",
+    "answer": 34,
+    "explanation": "בין 24 ל-34 חודשים, תלוי בתפקיד ובמגדר. כלומר, עד כמעט שלוש שנים – שמספיקות כדי ללמוד לישון בכל מקום, בכל תנוחה.",
+    "id": "israel-053",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏21 ק״מ ÷ 7.67 ק״מ בשנייה ≈ 2.7 שניות"
+    ],
+    "assumptions": [
+      "מסלול שחולף בדיוק לאורך הכנרת"
+    ],
+    "sources": [
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "max. length 21 km"
+        ]
+      },
+      {
+        "title": "International Space Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+        "evidence": [
+          "orbital speed 7.67 km/s"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה שניות לוקח לתחנת החלל לחלוף מעל הכנרת לכל אורכה?",
+    "unit": "שניות",
+    "answer": 2.7,
+    "explanation": "פחות משלוש שניות. בזמן שלוקח לכם לומר 'תראה, הכנרת!', היא כבר מעל הגולן.",
+    "id": "israel-054",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏0.9 קמ״ר ÷ 0.00714 קמ״ר למגרש ≈ 126"
+    ],
+    "assumptions": [
+      "מגרש בגודל 105 על 68 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Old City (Jerusalem) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Old_City_(Jerusalem)",
+        "evidence": [
+          "is a 0.9-square-kilometre"
+        ]
+      },
+      {
+        "title": "Association football pitch — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Association_football_pitch",
+        "evidence": [
+          "(105 by 68 metres)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה מגרשי כדורגל נכנסים בשטח העיר העתיקה בירושלים?",
+    "unit": "מגרשים",
+    "answer": 126,
+    "explanation": "כ-126 מגרשים. בשטח הזה מצטופפים ארבעה רובעים, אלפי שנות היסטוריה ושלוש דתות. ואין מקום לאף מגרש אחד.",
+    "id": "israel-055",
+    "origin": "editorial"
   }
 ]

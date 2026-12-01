@@ -692,5 +692,34 @@
     "explanation": "כ-5,590 שנה. כלומר, אם הייתם מתחילים בתקופת האבות, עדיין היה לכם קצת כסף לקפה. ובלי לחשב ריבית.",
     "id": "money-031",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏200 מיליון ÷ 1,000 = 200,000 ימים",
+      "‏200,000 ÷ 365 ≈ 548 שנה"
+    ],
+    "assumptions": [
+      "הוצאה קבועה, בלי ריבית ובלי אינפלציה"
+    ],
+    "sources": [
+      {
+        "title": "Titanic (1997 film) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+        "evidence": [
+          "\"budget\":{\"wt\":\"$200"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 1,
+    "kind": "estimate",
+    "year": 1997,
+    "question": "כמה שנים ייקח לבזבז את תקציב הסרט 'טיטאניק' בקצב של 1,000 דולר ליום?",
+    "unit": "שנים",
+    "answer": 548,
+    "explanation": "כ-548 שנה. הסרט עצמו נמשך שלוש שעות ו-15 דקות – אז לפחות קיבלתם תמורה לכסף.",
+    "id": "money-032",
+    "origin": "editorial"
   }
 ]

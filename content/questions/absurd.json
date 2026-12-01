@@ -1597,5 +1597,68 @@
     "explanation": "כ-6,300 שנה – אם הייתם מתחילים כשהומצא הכתב, עדיין לא הייתם מסיימים. ואז מחכה לכם גלקסיית אנדרומדה.",
     "id": "absurd-054",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏0.49 קמ״ר ÷ 0.00714 קמ״ר למגרש ≈ 69"
+    ],
+    "assumptions": [
+      "מגרש בגודל 105 על 68 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Vatican City — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vatican_City",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"0.49"
+        ]
+      },
+      {
+        "title": "Association football pitch — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Association_football_pitch",
+        "evidence": [
+          "(105 by 68 metres)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה מגרשי כדורגל נכנסים בשטח מדינת הוותיקן?",
+    "unit": "מגרשים",
+    "answer": 69,
+    "explanation": "כ-69 מגרשים. מדינה שלמה, עם צבא, דואר וכספומט בלטינית, בשטח של ליגת כדורגל שכונתית.",
+    "id": "absurd-055",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏500 שעות בדקה × 525,600 דקות בשנה ≈ 262.8 מיליון שעות",
+      "‏262.8 מיליון ÷ 8,766 שעות בשנה ≈ 30,000 שנה"
+    ],
+    "assumptions": [
+      "קצב העלאה קבוע של 500 שעות בדקה"
+    ],
+    "sources": [
+      {
+        "title": "YouTube — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/YouTube",
+        "evidence": [
+          "more than 500 hours of video per minute"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2019,
+    "question": "כמה שנים ייקח לצפות בכל הווידאו שעולה ליוטיוב במשך שנה אחת?",
+    "unit": "שנים",
+    "answer": 30000,
+    "explanation": "כ-30 אלף שנה. תתחילו עכשיו, ותסיימו בערך כשהקרחונים יחזרו. וגם אז, תצטרכו להתחיל את השנה הבאה.",
+    "id": "absurd-056",
+    "origin": "editorial"
   }
 ]

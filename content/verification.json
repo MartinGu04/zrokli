@@ -757,6 +757,35 @@
    }
   ]
  },
+ "absurd-055": {
+  "ok": true,
+  "hash": "43d460f396b3f802",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Vatican_City",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Association_football_pitch",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "absurd-056": {
+  "ok": true,
+  "hash": "b8f7d2be6dc5735e",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/YouTube",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "animals-001": {
   "ok": true,
   "hash": "c13f4d1d5dd4a930",
@@ -1424,6 +1453,35 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Hummingbird",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-057": {
+  "ok": true,
+  "hash": "edd5ad36df4f7d4b",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Cheetah",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-058": {
+  "ok": true,
+  "hash": "7ee82e79ae8bfee3",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Usain_Bolt",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Cheetah",
     "status": 200,
     "missing": []
    }
@@ -2348,6 +2406,23 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/List_of_Friends_episodes",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "everyday-033": {
+  "ok": true,
+  "hash": "5543b729de817b8e",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_Friends_episodes",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Heart",
     "status": 200,
     "missing": []
    }
@@ -3369,6 +3444,172 @@
    }
   ]
  },
+ "israel-043": {
+  "ok": true,
+  "hash": "e24a31c75b46486d",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hula_Valley",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-044": {
+  "ok": true,
+  "hash": "a4f5c90e87e5038f",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hebrew_University_of_Jerusalem",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-045": {
+  "ok": true,
+  "hash": "32f0abb7e6b43e15",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Weizmann_Institute_of_Science",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-046": {
+  "ok": true,
+  "hash": "398d5cf8100817af",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Rishon_LeZion",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-047": {
+  "ok": true,
+  "hash": "2aecb18edd1813a4",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Safed",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-048": {
+  "ok": true,
+  "hash": "9b08a3353b32f454",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mount_Carmel",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-049": {
+  "ok": true,
+  "hash": "6c5c33991c5dcd72",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Israel_Museum",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-050": {
+  "ok": true,
+  "hash": "a7eab82160889999",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Yad_Vashem",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-051": {
+  "ok": true,
+  "hash": "71022d797c413b14",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-052": {
+  "ok": true,
+  "hash": "10d6694a8af13a57",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Dead_Sea",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-053": {
+  "ok": true,
+  "hash": "ead09fdf344376c5",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Israel_Defense_Forces",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-054": {
+  "ok": true,
+  "hash": "416b0e69f126d1b7",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-055": {
+  "ok": true,
+  "hash": "c490667a1f58d0c6",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Old_City_(Jerusalem)",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Association_football_pitch",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "money-001": {
   "ok": true,
   "hash": "5afcf374b7735a4f",
@@ -3741,6 +3982,18 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Powerball",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-032": {
+  "ok": true,
+  "hash": "6f3f1ccdbeb773b9",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
     "status": 200,
     "missing": []
    }
@@ -4356,6 +4609,47 @@
    },
    {
     "url": "https://en.wikipedia.org/wiki/World_population",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-051": {
+  "ok": true,
+  "hash": "ff3eecce61f27ecf",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-052": {
+  "ok": true,
+  "hash": "7b24b4c271e99478",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Earth's_orbit",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-053": {
+  "ok": true,
+  "hash": "72108305b5f6a109",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Geography_of_Israel",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Speed_of_light",
     "status": 200,
     "missing": []
    }
@@ -5477,6 +5771,40 @@
    },
    {
     "url": "https://en.wikipedia.org/wiki/Earth",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-060": {
+  "ok": true,
+  "hash": "b02fcbe75b639f97",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Russia",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Israel",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-061": {
+  "ok": true,
+  "hash": "f11fe29415d2eb4b",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sahara",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Israel",
     "status": 200,
     "missing": []
    }

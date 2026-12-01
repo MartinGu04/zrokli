@@ -1260,5 +1260,73 @@
     "explanation": "כ-53% – כלומר, אם היו מיישרים אותה, היא הייתה מגיעה לחצי הדרך מסביב לעולם. בנייה מרשימה, גם בלי תוכנית בנייה עירונית.",
     "id": "world-059",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏17,098,246 ÷ 22,072 ≈ 775"
+    ],
+    "assumptions": [
+      "שטח ישראל לפי הנתון של 22,072 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Russia — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Russia",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"17098246"
+        ]
+      },
+      {
+        "title": "Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Israel",
+        "evidence": [
+          "22072 or 20770"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "פי כמה רוסיה גדולה משטח ישראל?",
+    "unit": "פי",
+    "answer": 775,
+    "explanation": "פי 775 בערך. ברוסיה יש 11 אזורי זמן; בישראל יש בעיקר ויכוחים על שעון קיץ.",
+    "id": "world-060",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏9,200,000 ÷ 22,072 ≈ 417"
+    ],
+    "assumptions": [
+      "שטח ישראל לפי הנתון של 22,072 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Sahara — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sahara",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"9200000\"}"
+        ]
+      },
+      {
+        "title": "Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Israel",
+        "evidence": [
+          "22072 or 20770"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "פי כמה מדבר סהרה גדול מכל שטח ישראל?",
+    "unit": "פי",
+    "answer": 417,
+    "explanation": "פי 417 בערך. ובכל זאת, מדבר יהודה לבדו מספיק כדי לאבד את הדרך בלי ווייז.",
+    "id": "world-061",
+    "origin": "editorial"
   }
 ]
