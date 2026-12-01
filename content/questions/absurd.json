@@ -2057,5 +2057,132 @@
     "explanation": "כ-507 בורג' ח'ליפות. או, בקיצור, טיל אחד. זה יוצא זול יותר.",
     "id": "absurd-068",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Roy Sullivan — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Roy_Sullivan",
+        "evidence": [
+          "getting struck by lightning seven times"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה פעמים נפגע שומר היערות האמריקאי רוי סאליבן מברק – ושרד?",
+    "unit": "פעמים",
+    "answer": 7,
+    "explanation": "שבע פעמים! ושרד את כולן. בשלב מסוים אנשים פשוט פחדו לעמוד לידו בסופה. ובצדק.",
+    "id": "absurd-069",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Vesna Vulović — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vesna_Vulovi%C4%87",
+        "evidence": [
+          "survived the highest fall without a parachute : 10160 metres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מאיזה גובה, במטרים, נפלה דיילת יוגוסלבית בלי מצנח – ושרדה?",
+    "unit": "מטרים",
+    "answer": 10160,
+    "explanation": "10,160 מטר! וסנה ווּלוביץ' הייתה הניצולה היחידה מהתרסקות מטוס ב-1972, ונכנסה לספר השיאים. היא אפילו לא זכרה את הנפילה.",
+    "id": "absurd-070",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Valentina Vassilyeva — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Valentina_Vassilyeva",
+        "evidence": [
+          "children 69"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה ילדים ילדה ולנטינה וסילייבה, האישה שמחזיקה בשיא הלידות המתועד?",
+    "unit": "ילדים",
+    "answer": 69,
+    "explanation": "69 ילדים, ברוסיה של המאה ה-18 – כולל 16 זוגות תאומים, 7 שלישיות ו-4 רביעיות. ארוחות שישי שם היו כנראה אירוע לוגיסטי.",
+    "id": "absurd-071",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Pac-Man — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pac-Man",
+        "evidence": [
+          "causes the 256th level to load improperly"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "באיזה שלב (מספר שלב) משחק הפקמן המקורי קורס בגלל באג?",
+    "unit": "שלב",
+    "answer": 256,
+    "explanation": "שלב 256 – גלישת מספר בקוד הופכת את חצי המסך לבלגן של סימנים, ואי אפשר לסיים אותו. 255 שלבים מושלמים, ואז קיר של בינארי.",
+    "id": "absurd-072",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Xie Qiuping — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Xie_Qiuping",
+        "evidence": [
+          "her hair was measured to be 5.627 met"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מטרים היה אורך השיער של שיה צ'יופינג, בעלת השיער הארוך בעולם (נמדד ב-2004)?",
+    "unit": "מטרים",
+    "answer": 5.627,
+    "explanation": "5.627 מטר – יותר מגובה של ג'ירפה! היא גידלה אותו מגיל 13. ייבוש עם פן? כנראה כמה שעות.",
+    "id": "absurd-073",
+    "origin": "editorial",
+    "year": 2004
+  },
+  {
+    "sources": [
+      {
+        "title": "Juliane Koepcke — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Juliane_Koepcke",
+        "evidence": [
+          "she fell 3000 m (10000 ft) while strapped to her seat"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מאיזה גובה נפלה ג'וליאן קופקה כשהיא קשורה למושב, ושרדה ביער האמזונס?",
+    "unit": "מטרים",
+    "answer": 3000,
+    "explanation": "3,000 מטר, אחרי שברק פגע במטוס ב-1971. היא שרדה, הלכה 11 ימים ביער – ובגרה להיות ביולוגית שחוקרת בדיוק את היער הזה.",
+    "id": "absurd-074",
+    "origin": "editorial"
   }
 ]

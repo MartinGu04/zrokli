@@ -1518,6 +1518,126 @@
    "notes": []
   }
  },
+ "absurd-069": {
+  "ok": true,
+  "hash": "85bdc82b2a2c0846",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Roy_Sullivan",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "absurd-070": {
+  "ok": true,
+  "hash": "ed2542fd08014baa",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Vesna_Vulovi%C4%87",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "absurd-071": {
+  "ok": true,
+  "hash": "c46b42fe96db675f",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Valentina_Vassilyeva",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "absurd-072": {
+  "ok": true,
+  "hash": "517c0312e5e57082",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pac-Man",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "absurd-073": {
+  "ok": true,
+  "hash": "7df30b03c0f9ec13",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Xie_Qiuping",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "absurd-074": {
+  "ok": true,
+  "hash": "f20fb44ea30c1e42",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Juliane_Koepcke",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "animals-001": {
   "ok": true,
   "hash": "852d8b2c921996ba",
@@ -4052,6 +4172,46 @@
    "notes": []
   }
  },
+ "body-055": {
+  "ok": true,
+  "hash": "1888b61cbcb899b0",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sultan_K%C3%B6sen",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "body-056": {
+  "ok": true,
+  "hash": "479ee50bb4d5034c",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Jyoti_Amge",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "everyday-001": {
   "ok": true,
   "hash": "748f6c2591e47681",
@@ -4862,6 +5022,86 @@
    "value": "n/a",
    "unit": "n/a",
    "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "everyday-041": {
+  "ok": true,
+  "hash": "c3fa006fbeb563b3",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Cigarette",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "everyday-042": {
+  "ok": true,
+  "hash": "9596b70d7aac051a",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Michael_Phelps",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "everyday-043": {
+  "ok": true,
+  "hash": "f8d0483e4dbe2947",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Lionel_Messi",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "everyday-044": {
+  "ok": true,
+  "hash": "e8036001e527605b",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Wayne_Gretzky",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
    "year": "n/a",
    "evidence": "ok",
    "notes": []
@@ -6035,6 +6275,168 @@
    "year": "n/a",
    "evidence": "ok",
    "notes": []
+  }
+ },
+ "food-058": {
+  "ok": true,
+  "hash": "00401b315357ebc4",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Takeru_Kobayashi",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "food-059": {
+  "ok": true,
+  "hash": "596bf2215adfa75d",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Maple_syrup",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "food-060": {
+  "ok": true,
+  "hash": "01ae1f3dba3f19ae",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Oreo",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "food-061": {
+  "ok": true,
+  "hash": "a1c71ea8200e7971",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Cavendish_banana",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "food-062": {
+  "ok": true,
+  "hash": "4eccb83ff7be68f7",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Wheat",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "food-063": {
+  "ok": true,
+  "hash": "2c799b68a3718503",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Starbucks",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "food-064": {
+  "ok": true,
+  "hash": "43053bf2bc9f328e",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Subway_(restaurant)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "food-065": {
+  "ok": true,
+  "hash": "1c98517534e52e2c",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Spam_(food)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "manual",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": [
+    "value verified manually: Source: \"the billionth can of spam was sold in 1959\" = 1,000,000,000 cans by 1959."
+   ]
   }
  },
  "israel-001": {
@@ -8454,6 +8856,26 @@
    "notes": []
   }
  },
+ "money-040": {
+  "ok": true,
+  "hash": "b9a7b269f2da6ce9",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Apple_Inc.",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "space-001": {
   "ok": true,
   "hash": "cf6e7a8911bfdae9",
@@ -10831,6 +11253,106 @@
    "notes": []
   }
  },
+ "tech-052": {
+  "ok": true,
+  "hash": "106453833719bbe4",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/El_Capitan_(supercomputer)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "tech-053": {
+  "ok": true,
+  "hash": "7ab7693e5eb52a0e",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Android_(operating_system)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "tech-054": {
+  "ok": true,
+  "hash": "000b176c73a8a241",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Steam_(service)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "tech-055": {
+  "ok": true,
+  "hash": "012942a10b5e83be",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Roblox",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "tech-056": {
+  "ok": true,
+  "hash": "71f2514fab77a3ee",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "world-001": {
   "ok": true,
   "hash": "97513aa0ffb23782",
@@ -12372,6 +12894,86 @@
    "unit": "n/a",
    "calc": "ok",
    "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-077": {
+  "ok": true,
+  "hash": "c210c6dbc96f54d0",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hartsfield%E2%80%93Jackson_Atlanta_International_Airport",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-078": {
+  "ok": true,
+  "hash": "3b4d10d81a732626",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Shinjuku_Station",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-079": {
+  "ok": true,
+  "hash": "3a03e94b89f0709d",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Louvre",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-080": {
+  "ok": true,
+  "hash": "70f21c1cce247625",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "ok",
    "evidence": "ok",
    "notes": []
   }

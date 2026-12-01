@@ -1263,5 +1263,47 @@
     "explanation": "כ-207 מיליארד ביום – יותר מפי 25 ממספר בני האדם על כדור הארץ. כל יום, בלי חופשה.",
     "id": "body-054",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sultan Kösen — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sultan_K%C3%B6sen",
+        "evidence": [
+          "height 251 cm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה גובהו של סולטן קוסן, הגבר הגבוה ביותר בחיים, בסנטימטרים?",
+    "unit": "ס\"מ",
+    "answer": 251,
+    "explanation": "251 ס״מ. הוא צריך לכופף את הראש כמעט בכל דלת – ואת המיטה, כמובן, הזמינו במיוחד.",
+    "id": "body-055",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Jyoti Amge — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jyoti_Amge",
+        "evidence": [
+          "jyoti measures 54 cm (2 ft) tall"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה גובהה של ג'יוטי אמגה, האישה הנמוכה ביותר בחיים, בסנטימטרים?",
+    "unit": "ס\"מ",
+    "answer": 54,
+    "explanation": "כ-54 ס״מ (שתי רגליים בשיטה האמריקאית) – קצת יותר מחמישית מגובהו של סולטן קוסן. השניים אפילו הצטלמו יחד.",
+    "id": "body-056",
+    "origin": "editorial"
   }
 ]

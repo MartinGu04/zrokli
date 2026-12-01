@@ -911,5 +911,89 @@
     "explanation": "כמעט 10 לכל ישראלי – ורובם, כנראה, לא שרדו את שבוע המבחנים.",
     "id": "everyday-040",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Cigarette — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cigarette",
+        "evidence": [
+          "approximately 5.6 trillion cigarettes are smoked every year worldwide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה סיגריות מעשנים בעולם בשנה?",
+    "unit": "סיגריות",
+    "answer": 5600000000000,
+    "explanation": "כ-5.6 טריליון. והבדלים שלהן הם סוג הפסולת הנפוץ ביותר בעולם. שאלה מצחיקה פחות, אבל מספר שקשה לשכוח.",
+    "id": "everyday-041",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Michael Phelps — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Michael_Phelps",
+        "evidence": [
+          "a total of 28 medals across four olympic games"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה מדליות אולימפיות זכה השחיין מייקל פלפס בסך הכול?",
+    "unit": "מדליות",
+    "answer": 28,
+    "explanation": "28 מדליות, 23 מהן זהב – הכי הרבה בהיסטוריה. אם פלפס היה מדינה, הוא היה מדורג גבוה מעשרות מדינות בטבלת המדליות של כל הזמנים.",
+    "id": "everyday-042",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Lionel Messi — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lionel_Messi",
+        "evidence": [
+          "including eight ballons d'or"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה פעמים זכה ליונל מסי בכדור הזהב?",
+    "unit": "פעמים",
+    "answer": 8,
+    "explanation": "שמונה כדורי זהב – שיא של כל הזמנים. בזמן שרוב השחקנים חולמים על אחד, מסי צריך מדף רק בשבילם.",
+    "id": "everyday-043",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Wayne Gretzky — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wayne_Gretzky",
+        "evidence": [
+          "gretzky amassed 894 goals, 1963 assists"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שערים כבש וויין גרצקי בליגת ההוקי NHL בעונות הסדירות?",
+    "unit": "שערים",
+    "answer": 894,
+    "explanation": "894 שערים ו-1,963 בישולים – כלומר, גם בלי אף שער היה מחזיק בשיא הנקודות. קוראים לו 'The Great One' לא סתם.",
+    "id": "everyday-044",
+    "origin": "editorial"
   }
 ]

@@ -1681,5 +1681,92 @@
     "explanation": "פי 7.9 בערך. במפה רגילה הן נראות כמעט באותו גודל – תודה להיטל מרקטור שמותח הכול ליד הקטבים.",
     "id": "world-076",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hartsfield–Jackson Atlanta International Airport — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hartsfield%E2%80%93Jackson_Atlanta_International_Airport",
+        "evidence": [
+          "\"stat1_data\":{\"wt\":\"106302208"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה נוסעים עברו בשדה התעופה של אטלנטה, העמוס בעולם, בשנה האחרונה בנתונים?",
+    "unit": "נוסעים",
+    "answer": 106300000,
+    "explanation": "כ-106 מיליון נוסעים – פי 5.5 מנתב״ג. אם אתם טסים דרך אטלנטה, תביאו נעלי ריצה.",
+    "id": "world-077",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Shinjuku Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shinjuku_Station",
+        "evidence": [
+          "an average of 3.59 million people per day in 2018"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2018,
+    "question": "כמה אנשים עברו בממוצע ביום בתחנת שינג'וקו בטוקיו, התחנה העמוסה בעולם?",
+    "unit": "אנשים",
+    "answer": 3590000,
+    "explanation": "כ-3.59 מיליון ביום – יותר משליש מאוכלוסיית ישראל, בתחנה אחת. ואיכשהו, הרכבות מגיעות בזמן.",
+    "id": "world-078",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Louvre — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Louvre",
+        "evidence": [
+          "\"visitors\":{\"wt\":\"9.0 million (2025)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2025,
+    "question": "כמה מבקרים הגיעו ללובר בפריז ב-2025?",
+    "unit": "מבקרים",
+    "answer": 9000000,
+    "explanation": "כ-9 מיליון מבקרים – ורובם רצים ישר למונה ליזה, מצלמים אותה מעל ראשים של 200 אנשים, והולכים.",
+    "id": "world-079",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Eiffel Tower — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+        "evidence": [
+          "the tower received 5889000 visitors in 2022"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2022,
+    "question": "כמה מבקרים עלו למגדל אייפל ב-2022?",
+    "unit": "מבקרים",
+    "answer": 5889000,
+    "explanation": "כ-5.9 מיליון מבקרים – המונומנט בתשלום המתויר בעולם. בכל יום כ-16 אלף איש מטפסים או עולים במעלית.",
+    "id": "world-080",
+    "origin": "editorial"
   }
 ]

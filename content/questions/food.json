@@ -1319,5 +1319,180 @@
     "explanation": "כ-3.6 ק״ג שום לאדם בשנה – בערך 70 ראשי שום. הערפדים בהחלט בצרות.",
     "id": "food-057",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Takeru Kobayashi — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Takeru_Kobayashi",
+        "evidence": [
+          "he ate 50 hot dogs in 12 minutes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2001,
+    "question": "כמה נקניקיות אכל טאקרו קובאיאשי בתחרות הראשונה שלו, ב-2001?",
+    "unit": "נקניקיות",
+    "answer": 50,
+    "explanation": "50 נקניקיות ב-12 דקות – יותר מפי שניים מהשיא הקודם. הקהל לא האמין, והתחרות לא נראתה אותו דבר מאז.",
+    "id": "food-058",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Maple syrup — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maple_syrup",
+        "evidence": [
+          "quebec alone accounting for 72% of global output"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "איזה אחוז מתפוקת סירופ המייפל העולמית מגיע ממחוז קוויבק בלבד?",
+    "unit": "אחוזים",
+    "answer": 72,
+    "explanation": "72%! מחוז אחד בקנדה מחזיק את רוב הסירופ בעולם – ויש לו אפילו 'עתודה אסטרטגית' של סירופ. כן, זה דבר אמיתי.",
+    "id": "food-059",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Oreo — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oreo",
+        "evidence": [
+          "over 450 billion oreos had been sold worldwide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה עוגיות אוראו נמכרו בעולם מאז שהומצאו, לפי הנתון המצוטט?",
+    "unit": "עוגיות",
+    "answer": 450000000000,
+    "explanation": "יותר מ-450 מיליארד – מספיק כדי להגיע לירח וחזרה כמה פעמים, בערימה. רובן, כמובן, פורקו לשני חצאים לפני האכילה.",
+    "id": "food-060",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Cavendish banana — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cavendish_banana",
+        "evidence": [
+          "cavendish bananas accounted for 47% of global banana production"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה אחוזים מייצור הבננות העולמי היוו בננות 'קוונדיש' (1998–2000)?",
+    "unit": "אחוזים",
+    "answer": 47,
+    "explanation": "47% – כמעט חצי מכל הבננות בעולם הן אותו זן, וכולן שיבוטים גנטיים. לכן מחלה אחת יכולה לאיים על כל הבננות בסופר.",
+    "id": "food-061",
+    "origin": "editorial",
+    "year": 2000
+  },
+  {
+    "sources": [
+      {
+        "title": "Wheat — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wheat",
+        "evidence": [
+          "in 2024, world wheat production was 799 million tonnes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2024,
+    "question": "כמה טונות חיטה יוצרו בעולם ב-2024?",
+    "unit": "טונות",
+    "answer": 799000000,
+    "explanation": "כ-799 מיליון טונות – הגידול השני בעולם אחרי תירס. רוב הלחם, הפיתות והבורקס של העולם מתחילים כאן.",
+    "id": "food-062",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Starbucks — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Starbucks",
+        "evidence": [
+          "the company had 35711 stores in 80 countries"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2022,
+    "question": "כמה סניפים היו לסטארבקס בעולם בנובמבר 2022?",
+    "unit": "סניפים",
+    "answer": 35711,
+    "explanation": "35,711 סניפים ב-80 מדינות. בישראל, לעומת זאת, הרשת סגרה את כל הסניפים ב-2003. הישראלים לא ויתרו על ה'הפוך' שלהם.",
+    "id": "food-063",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Subway (restaurant) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Subway_(restaurant)",
+        "evidence": [
+          "has over 37000 locations"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2023,
+    "question": "כמה סניפים יש לרשת סאבוויי בעולם?",
+    "unit": "סניפים",
+    "answer": 37000,
+    "explanation": "יותר מ-37 אלף סניפים ביותר מ-100 מדינות – בתקופות מסוימות יותר מכל רשת אוכל אחרת. בכל סניף, כנראה, מישהו מתלבט על סוג הלחם.",
+    "id": "food-064",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Spam (food) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Spam_(food)",
+        "evidence": [
+          "the billionth can of spam was sold in 1959"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1959,
+    "question": "כמה פחיות ספאם נמכרו עד שנת 1959?",
+    "unit": "פחיות",
+    "answer": 1000000000,
+    "explanation": "מיליארד פחיות כבר ב-1959! הבשר המשומר הזה האכיל צבאות שלמים במלחמת העולם השנייה – ונתן את השם לדואר הזבל.",
+    "id": "food-065",
+    "origin": "editorial",
+    "manualCheck": "Source: \"the billionth can of spam was sold in 1959\" = 1,000,000,000 cans by 1959."
   }
 ]

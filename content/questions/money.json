@@ -924,5 +924,27 @@
     "explanation": "כ-34 שעות בלבד. מיליארד החלקות כרטיס – בפחות מיום וחצי. הארנק שלכם תורם את חלקו.",
     "id": "money-039",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Apple Inc. — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Apple_Inc.",
+        "evidence": [
+          "\"num_employees\":{\"wt\":\"166000\""
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2025,
+    "question": "כמה עובדים מעסיקה חברת אפל?",
+    "unit": "עובדים",
+    "answer": 166000,
+    "explanation": "כ-166 אלף עובדים – פחות ממה שנדמה בהתחשב בשווי שלה. כל עובד 'שווה' לחברה עשרות מיליוני דולרים.",
+    "id": "money-040",
+    "origin": "editorial"
   }
 ]

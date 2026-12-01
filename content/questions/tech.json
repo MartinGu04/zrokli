@@ -1175,5 +1175,111 @@
     "explanation": "כ-7 דקות לאדם ביום. כלומר, מישהו צופה בחלק שלכם – או שאתם צופים בחלק של עשרה אנשים אחרים.",
     "id": "tech-051",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "El Capitan (supercomputer) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/El_Capitan_(supercomputer)",
+        "evidence": [
+          "exaflops]] (rmax)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה אקסה-פלופס (מיליארד מיליארד חישובים בשנייה) מגיע מחשב-העל El Capitan במבחן הרשמי?",
+    "unit": "אקסה-פלופס",
+    "answer": 1.809,
+    "explanation": "כ-1.8 אקסה-פלופס – כ-1.8 מיליארד מיליארד פעולות בשנייה. אם כל בני האדם היו מחשבים פעולה בשנייה, היה לוקח להם כשבע שנים לעשות את מה שהוא עושה בשנייה אחת.",
+    "id": "tech-052",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Android (operating system) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Android_(operating_system)",
+        "evidence": [
+          "with over three billion monthly active users"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה משתמשים פעילים בחודש יש לאנדרואיד?",
+    "unit": "משתמשים",
+    "answer": 3000000000,
+    "explanation": "יותר משלושה מיליארד – מערכת ההפעלה הנפוצה בעולם, בכל המכשירים. iPhone? פופולרי, אבל במיעוט עולמי.",
+    "id": "tech-053",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Steam (service) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Steam_(service)",
+        "evidence": [
+          "a peak of 14 million concurrent players"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2017,
+    "question": "כמה שחקנים היו מחוברים בו-זמנית ל-Steam בשיא של אוגוסט 2017?",
+    "unit": "שחקנים",
+    "answer": 14000000,
+    "explanation": "14 מיליון בו זמנית – כמעט כמו ישראל ופורטוגל ביחד, כולם מול המסך באותו רגע. ההורים קראו לארוחת ערב כמה פעמים.",
+    "id": "tech-054",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Roblox — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Roblox",
+        "evidence": [
+          "an average of 85.3 million daily active users"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה משתמשים פעילים ביום יש לרובלוקס, בממוצע?",
+    "unit": "משתמשים",
+    "answer": 85300000,
+    "explanation": "כ-85.3 מיליון ביום. רובם, ככל הנראה, צעירים ממשלם המיסים הממוצע. ואחראים לחלק מכובד מהכסף בכרטיסי האשראי של ההורים.",
+    "id": "tech-055",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Nintendo Switch — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "evidence": [
+          "{{nowrap|157.20 million}}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה יחידות של נינטנדו סוויץ' שווקו בעולם?",
+    "unit": "יחידות",
+    "answer": 157200000,
+    "explanation": "כ-157 מיליון – מהקונסולות הנמכרות בהיסטוריה. כמעט כמו הפלייסטיישן 2, שעד היום מחזיק בכתר בקושי.",
+    "id": "tech-056",
+    "origin": "editorial"
   }
 ]
