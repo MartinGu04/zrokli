@@ -513,6 +513,18 @@
    }
   ]
  },
+ "absurd-038": {
+  "ok": true,
+  "hash": "8293ae9a71eb2b14",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Randy_Gardner_sleep_deprivation_experiment",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "animals-001": {
   "ok": true,
   "hash": "c13f4d1d5dd4a930",
@@ -945,6 +957,42 @@
    }
   ]
  },
+ "animals-037": {
+  "ok": true,
+  "hash": "ef704b8cc753f0b8",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Creme_Puff_(cat)",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-038": {
+  "ok": true,
+  "hash": "963e06f65ccb003a",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Giraffe",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-039": {
+  "ok": true,
+  "hash": "dad86d854360803c",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pronghorn",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "body-001": {
   "ok": true,
   "hash": "6a1badbb80b67c24",
@@ -1281,6 +1329,90 @@
    }
   ]
  },
+ "body-029": {
+  "ok": true,
+  "hash": "d19a4ef8c6e42210",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Jon_Brower_Minnoch",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "body-030": {
+  "ok": true,
+  "hash": "03f468107ffd9564",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Usain_Bolt",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "body-031": {
+  "ok": true,
+  "hash": "5a72d1d53aa3a9c8",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Red_blood_cell",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "body-032": {
+  "ok": true,
+  "hash": "62b04841e34bc0f6",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Stomach",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "body-033": {
+  "ok": true,
+  "hash": "fff91245c707908e",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Rod_cell",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "body-034": {
+  "ok": true,
+  "hash": "37d40c0b18f1d8d6",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Rod_cell",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "body-035": {
+  "ok": true,
+  "hash": "8576b14dd1534102",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hearing_range",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "everyday-001": {
   "ok": true,
   "hash": "305d2f53a429cbf0",
@@ -1468,6 +1600,162 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Words_per_minute",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "everyday-017": {
+  "ok": true,
+  "hash": "020d1e32d75d2788",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Lego",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "everyday-018": {
+  "ok": true,
+  "hash": "b70b7d17e7e0cf79",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Barbie",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "everyday-019": {
+  "ok": true,
+  "hash": "b3587b86e1f9b162",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bicycle",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "everyday-020": {
+  "ok": true,
+  "hash": "a35af623b88bc2a6",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Dishwasher",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "everyday-021": {
+  "ok": true,
+  "hash": "e7e116541d234020",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Refrigerator",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "everyday-022": {
+  "ok": true,
+  "hash": "18147eb4e7f27d71",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Plastic_bag",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "everyday-023": {
+  "ok": true,
+  "hash": "506f271562543254",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Plastic_bottle",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "everyday-024": {
+  "ok": true,
+  "hash": "fea4d5efb0672140",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pizza_delivery",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "everyday-025": {
+  "ok": true,
+  "hash": "ccd5f96423e5bc31",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Elevator",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "everyday-026": {
+  "ok": true,
+  "hash": "fa731041a0872382",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Washing_machine",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "everyday-027": {
+  "ok": true,
+  "hash": "fa6d58d76b31c151",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Harry_Potter",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "everyday-028": {
+  "ok": true,
+  "hash": "32eca37a18ff7dc2",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Monopoly_(game)",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "everyday-029": {
+  "ok": true,
+  "hash": "76483e5d90af586d",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/The_Beatles",
     "status": 200,
     "missing": []
    }
@@ -2510,6 +2798,18 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Apple_Inc.",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-025": {
+  "ok": true,
+  "hash": "411a660477aa1596",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
     "status": 200,
     "missing": []
    }
@@ -3818,6 +4118,18 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Venice",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-043": {
+  "ok": true,
+  "hash": "4a51838dc4a2804a",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
     "status": 200,
     "missing": []
    }

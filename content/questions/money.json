@@ -519,5 +519,27 @@
     "explanation": "טריליון דולר – אפל הייתה הראשונה שחצתה אותו, ב-2018. מאז היא כבר הוכפלה כמה פעמים. מתברר שאנשים באמת אוהבים לקנות מטענים חדשים.",
     "id": "money-024",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Titanic (1997 film) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+        "evidence": [
+          "\"budget\":{\"wt\":\"$200"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 1997,
+    "question": "מה היה תקציב ההפקה של הסרט 'טיטאניק' מ-1997?",
+    "unit": "דולר",
+    "answer": 200000000,
+    "explanation": "200 מיליון דולר – אז הסרט היקר ביותר שהופק. הוא הכניס יותר ממיליארד וחצי. וכן, היה מקום לשניים על הדלת.",
+    "id": "money-025",
+    "origin": "editorial"
   }
 ]

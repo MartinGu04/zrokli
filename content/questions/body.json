@@ -614,5 +614,153 @@
     "explanation": "22 עצמות: 8 של הגולגולת עצמה ו-14 של הפנים. רובן מחוברות בתפרים שלא זזים – חוץ מהלסת, שעובדת שעות נוספות.",
     "id": "body-028",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Jon Brower Minnoch — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jon_Brower_Minnoch",
+        "evidence": [
+          "(1400 lb or 635 kg or 100 st )"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה קילוגרמים שקל ג'ון ברואר מינוק, האדם הכבד ביותר שתועד?",
+    "unit": "ק\"ג",
+    "answer": 635,
+    "explanation": "כ-635 ק״ג בשיאו. מרביתם היו נוזלים שהצטברו בגוף בגלל מחלה.",
+    "id": "body-029",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Usain Bolt — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Usain_Bolt",
+        "evidence": [
+          "9.58 (2009"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2009,
+    "question": "כמה שניות לקח לאוסיין בולט לרוץ 100 מטר בשיא העולם שלו?",
+    "unit": "שניות",
+    "answer": 9.58,
+    "explanation": "9.58 שניות, ב-2009, והשיא עדיין עומד. במהירות הזאת הוא חלף על פני כל קהל האצטדיון לפני שהספיקו לפתוח את המצלמה.",
+    "id": "body-030",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Red blood cell — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Red_blood_cell",
+        "evidence": [
+          "the 20–30 trillion red blood cells"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה תאי דם אדומים יש בגוף האדם (באמצע הטווח)?",
+    "unit": "תאים",
+    "answer": 25000000000000,
+    "explanation": "בין 20 ל-30 טריליון – כ-84% מכל התאים בגוף! אז רוב 'אתם' הם בעצם שליחויות חמצן קטנות.",
+    "id": "body-031",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Stomach — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stomach",
+        "evidence": [
+          "can normally expand to hold about one litre of food"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה ליטרים של אוכל יכולה הקיבה להכיל כשהיא מתרחבת?",
+    "unit": "ליטר",
+    "answer": 1,
+    "explanation": "בערך ליטר. הקיבה גמישה מאוד ומתמתחת לפי הצורך. מה שמסביר כיצד מישהו תמיד מוצא מקום לקינוח.",
+    "id": "body-032",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Rod cell — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rod_cell",
+        "evidence": [
+          "approximately 92 million rod cells (vs ~4.6 million cones)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה תאי מוט (רגישים לאור חלש) יש ברשתית של אדם, בממוצע?",
+    "unit": "תאים",
+    "answer": 92000000,
+    "explanation": "כ-92 מיליון תאי מוט, לעומת כ-4.6 מיליון מדוכים שרואים צבע. לכן בלילה העולם נראה אפור – תאי הצבע פשוט לא עובדים בחושך.",
+    "id": "body-033",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Rod cell — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rod_cell",
+        "evidence": [
+          "(vs ~4.6 million cones)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה מדוכים (תאים שרואים צבע) יש ברשתית של אדם, בממוצע?",
+    "unit": "תאים",
+    "answer": 4600000,
+    "explanation": "כ-4.6 מיליון בלבד – פי 20 פחות מתאי המוט. ובכל זאת הם אחראים לכל הצבעים שאתם רואים. עבודה של צוות קטן ויעיל.",
+    "id": "body-034",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hearing range — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hearing_range",
+        "evidence": [
+          "20 to 20000 hz"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה התדר הגבוה ביותר (בהרץ) שאוזן אנושית צעירה שומעת, לפי הטווח המקובל?",
+    "unit": "הרץ",
+    "answer": 20000,
+    "explanation": "כ-20,000 הרץ, ועם הגיל הגבול יורד. לכן יש צלילים בתדר גבוה שרק צעירים שומעים – וחלק מהמבוגרים מגלים את זה בדרך הקשה.",
+    "id": "body-035",
+    "origin": "editorial"
   }
 ]

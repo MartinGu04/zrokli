@@ -1106,5 +1106,27 @@
     "explanation": "כ-31.6 מיליון פעמים – מספר השניות בשנה. בערך 11,574 ימים הם מיליארד שניות, אז שנה היא בערך 31.6 מיליון. כן, זו הייתה שאלה טריקית על מספר השניות בשנה.",
     "id": "absurd-037",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Randy Gardner sleep deprivation experiment — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Randy_Gardner_sleep_deprivation_experiment",
+        "evidence": [
+          "stayed awake for 11 days and 25 minutes (264.4 hours)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1964,
+    "question": "כמה שעות רצופות נשאר ער רנדי גרדנר בניסוי המפורסם ב-1964?",
+    "unit": "שעות",
+    "answer": 264.4,
+    "explanation": "264.4 שעות – 11 ימים ו-25 דקות בלי שינה, בגיל 17, בשביל פרויקט למדע. לקראת הסוף הוא סבל מהזיות. הורים, אל תראו את זה לילדים בתקופת מבחנים.",
+    "id": "absurd-038",
+    "origin": "editorial"
   }
 ]

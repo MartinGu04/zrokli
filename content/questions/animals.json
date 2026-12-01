@@ -754,5 +754,68 @@
     "explanation": "בין 22 ל-45 ק״ג, וגובה של עד מטר. הזכרים צמים חודשים שלמים בחורף האנטארקטי כדי לחמם את הביצה. אבות השנה.",
     "id": "animals-036",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Creme Puff (cat) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Creme_Puff_(cat)",
+        "evidence": [
+          "when she died at the age of 38 years and 3 days"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "לאיזה גיל הגיעה קרם פאף, החתולה הוותיקה ביותר שתועדה?",
+    "unit": "שנים",
+    "answer": 38,
+    "explanation": "38 שנים ושלושה ימים! בשנות אדם זה בערך 170. לפי הבעלים, היא אכלה בייקון, ביצים וברוקולי. ותמיד נראתה מרוצה מעצמה.",
+    "id": "animals-037",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Giraffe — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Giraffe",
+        "evidence": [
+          "a giraffe's tongue is about 45 cm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה אורך הלשון של ג'ירפה, בסנטימטרים?",
+    "unit": "ס\"מ",
+    "answer": 45,
+    "explanation": "כ-45 ס״מ, והיא שחורה – אולי כדי להגן מכוויות שמש בזמן שהיא מלקטת עלים בין קוצים. ג'ירפות גם מנקות איתה את האוזניים. כן.",
+    "id": "animals-038",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Pronghorn — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pronghorn",
+        "evidence": [
+          "running speeds up to 55 mph (88.5 km/h)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה מהירות הריצה המרבית של אנטילופת הפרונגהורן, בקמ\"ש?",
+    "unit": "קמ\"ש",
+    "answer": 88.5,
+    "explanation": "עד 88.5 קמ״ש – החיה היבשתית המהירה ביבשת אמריקה. והיא מסוגלת להחזיק מהירות גבוהה הרבה יותר זמן מהברדלס.",
+    "id": "animals-039",
+    "origin": "editorial"
   }
 ]

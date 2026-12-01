@@ -881,5 +881,26 @@
     "explanation": "438 גשרים! הכי מפורסם הוא גשר ריאלטו. ובוונציה גם מזמינים מונית – רק שהיא סירה.",
     "id": "world-042",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Vincent van Gogh — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
+        "evidence": [
+          "including around 860 oil paintings"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה ציורי שמן צייר וינסנט ואן גוך?",
+    "unit": "ציורים",
+    "answer": 860,
+    "explanation": "כ-860 ציורי שמן, רובם בשנתיים האחרונות לחייו, מתוך כ-2,100 יצירות. בחייו הוא כמעט לא הצליח למכור. היום כל אחד מהם שווה הון.",
+    "id": "world-043",
+    "origin": "editorial"
   }
 ]
