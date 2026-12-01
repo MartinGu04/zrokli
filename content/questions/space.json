@@ -1880,5 +1880,67 @@
     "explanation": "פי 3 בערך! השיער מתארך בכ-12 ס״מ בשנה, והירח בורח בכ-3.8 ס״מ בשנה. כלומר הספר שלכם עובד יותר קשה מכוח המשיכה.",
     "id": "space-073",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,000,000,000 ÷ 8,400,000 ≈ 119"
+    ],
+    "assumptions": [
+      "ברק ממוצע: כמיליארד ג׳אול",
+      "צריכה יומית מומלצת (2,000 קלוריות): 8.4 מיליון ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "energy in an average lightning bolt (thunder)",
+          "recommended food energy intake per day for a moderately active woman (2000 food calories)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ימים אפשר לחיות על כל האנרגיה של ברק אחד, אם הייתה אפשרות לאכול אותה?",
+    "unit": "ימים",
+    "answer": 119,
+    "explanation": "כ-119 ימים – כמעט ארבעה חודשים של אוכל, מברק אחד. חבל שאי אפשר למרוח אותו על לחם.",
+    "id": "space-074",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "170,000,000,000,000,000 ÷ 8,400,000 ≈ 20,200,000,000"
+    ],
+    "assumptions": [
+      "כל אנרגיית השמש שפוגעת בכדור הארץ בשנייה: 1.7×10¹⁷ ג׳אול",
+      "אדם צורך 2,000 קלוריות (8.4 מיליון ג׳אול) ביום"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "total energy from the sun that strikes the face of the earth each second",
+          "recommended food energy intake per day for a moderately active woman (2000 food calories)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה אנשים אפשר להאכיל ליום שלם מהאנרגיה שהשמש שולחת לכדור הארץ בשנייה אחת?",
+    "unit": "אנשים",
+    "answer": 20000000000,
+    "explanation": "כ-20 מיליארד – פי 2.4 מכל האנושות, מכל שנייה של אור שמש. השמש היא בעצם מסעדה ענקית. רק שהצמחים מבשלים.",
+    "id": "space-075",
+    "origin": "editorial"
   }
 ]

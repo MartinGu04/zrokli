@@ -2466,5 +2466,88 @@
     "explanation": "כ-2 שניות! הבז הנודד צולל במהירות של כ-320 קמ״ש – העוף המהיר בעולם. המעלית בעזריאלי, לשם השוואה, עדיין סוגרת דלתות.",
     "id": "animals-095",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "3 m – length of a giant gippsland earthworm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר אורכה של תולעת האדמה הענקית שחיה באוסטרליה?",
+    "unit": "מטרים",
+    "answer": 3,
+    "explanation": "3 מטר! תולעת אדמה ארוכה יותר מתנין קטן, שחיה מתחת לאדמה בדרום-מזרח אוסטרליה. אומרים שאפשר לשמוע אותה ״מגרגרת״ כשהיא זוחלת.",
+    "id": "animals-096",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "3.63 m – the record wingspan for living birds (a wandering albatross individual)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר מוטת הכנפיים הגדולה ביותר שנמדדה אצל ציפור חיה?",
+    "unit": "מטרים",
+    "answer": 3.63,
+    "explanation": "3.63 מטר – אלבטרוס נודד. רחב יותר מחדר שינה ממוצע. והוא יכול לדאות שעות בלי להניף כנף.",
+    "id": "animals-097",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "21,000 מטר ÷ 1,500 מטר בשנייה = 14"
+    ],
+    "assumptions": [
+      "קול עובר במים כ-1.5 ק״מ בשנייה",
+      "אורך הכנרת: כ-21 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "1.5 km – distance sound travels in water in one second"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "max. length 21 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שניות לוקח לקול של לווייתן לעבור מתחת למים את כל אורך הכנרת?",
+    "unit": "שניות",
+    "answer": 14,
+    "explanation": "כ-14 שניות בלבד. במים הקול טס פי ארבעה מבאוויר. אז אם היה לווייתן בכנרת, כל טבריה הייתה שומעת עליו לפני ארוחת הבוקר.",
+    "id": "animals-098",
+    "origin": "editorial"
   }
 ]

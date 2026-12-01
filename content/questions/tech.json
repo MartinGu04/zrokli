@@ -1605,5 +1605,36 @@
     "explanation": "340 ק״ג, בגובה של כמעט 1.8 מטר, עם קירור במים! אז לא בדיוק חיממו בו פיתה במשרד.",
     "id": "tech-064",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,200,000 ÷ 9,000 ≈ 133"
+    ],
+    "assumptions": [
+      "סוללת AA אלקליין: כ-9,000 ג׳אול",
+      "סניקרס: כ-1.2 מיליון ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "energy in an alkaline aa battery",
+          "approximate food energy of a snack such as a snickers bar (280 food calories)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה סוללות AA צריך כדי לאגור את האנרגיה של חטיף סניקרס אחד?",
+    "unit": "סוללות",
+    "answer": 133,
+    "explanation": "כ-133 סוללות! השלט של הטלוויזיה היה עובד עליהן עשורים. ואתם שורפים את זה בחצי שעה של ריצה.",
+    "id": "tech-065",
+    "origin": "editorial"
   }
 ]

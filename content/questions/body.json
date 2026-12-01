@@ -1862,5 +1862,136 @@
     "explanation": "כ-8,600 פעימות. ובסרט אימה – הרבה יותר. אולי בגלל זה הפופקורן נגמר כל כך מהר.",
     "id": "body-069",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "caloric energy consumed by olympian michael phelps on a daily basis during olympic training"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה קלוריות ביום אכל מייקל פלפס בתקופת האימונים לאולימפיאדה?",
+    "unit": "קלוריות",
+    "answer": 10000,
+    "explanation": "כ-10,000 קלוריות ביום – פי חמישה מאדם רגיל. ובכל זאת, הוא כנראה לא היה צריך לחשוב פעמיים על קינוח.",
+    "manualCheck": "Source row: \"4.2×10^7 J caloric energy consumed by olympian michael phelps on a daily basis during olympic training\"; 4.2×10^7 J ÷ 4,184 J/kcal ≈ 10,000 kcal.",
+    "id": "body-070",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3,300,000,000 ÷ 2,000,000,000 ≈ 1.65"
+    ],
+    "assumptions": [
+      "אנרגיה שמשקיע שריר הלב במשך 80 שנה: 3.3 מיליארד ג׳אול",
+      "מיכל של 61 ליטר בנזין: כ-2 מיליארד ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "approximate average amount of energy expended by a human heart muscle over an 80-year lifetime",
+          "combustion energy of 61 litres (16 us gal) of gasoline in a standard fuel tank of a car"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "הלב שלכם משקיע במשך 80 שנה אנרגיה כמו כמה מיכלי דלק של מכונית?",
+    "unit": "מיכלים",
+    "answer": 1.65,
+    "explanation": "רק כמיכל וחצי! 80 שנה של פעימות, בלי חופש, על פחות משני מילויים בתחנת דלק. הלב שלכם הוא הרכב החסכוני בעולם.",
+    "id": "body-071",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10,000,000 × 7.5 מטר = 75,000,000 מטר = 75,000 ק״מ",
+      "75,000 ÷ 40,075 ≈ 1.87"
+    ],
+    "assumptions": [
+      "מערכת עיכול באורך של כ-7.5 מטר לאדם",
+      "10 מיליון תושבים"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "7.5 m – approximate length of the human gastrointestinal tract"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "circumference 40075 .017 km equatorial"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם פורשים לאורך את מערכות העיכול של כל תושבי ישראל, כמה פעמים הן יקיפו את כדור הארץ?",
+    "unit": "פעמים",
+    "answer": 1.9,
+    "explanation": "כמעט פעמיים! 75 אלף קילומטר של מעיים, רק מישראל. תחשבו על זה בפעם הבאה שמישהו אומר ״יש לי תחושת בטן״.",
+    "id": "body-072",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3.05 − 2.72 = 0.33 מטר = 33"
+    ],
+    "assumptions": [
+      "גובה הסל: 3.05 מטר",
+      "רוברט וודלו: 2.72 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "2.72 m – (8 feet 11 inches) – tallest-known human ( robert wadlow )",
+          "3.05 m – (10 feet) height of the basket in basketball"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה סנטימטר היו חסרים לאדם הגבוה בהיסטוריה כדי שראשו יגיע לגובה של סל כדורסל?",
+    "unit": "ס\"מ",
+    "answer": 33,
+    "explanation": "רק 33 ס״מ! רוברט וודלו התנשא ל-2.72 מטר. עם קפיצה קטנה, הוא היה מטביע בלי מאמץ.",
+    "id": "body-073",
+    "origin": "editorial"
   }
 ]

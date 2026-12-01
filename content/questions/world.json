@@ -2260,5 +2260,97 @@
     "manualCheck": "Source row \"2.28 ks: the duration of the anglo-zanzibar war, the shortest war in recorded history\"; 2,280 s = 38 minutes.",
     "id": "world-090",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "approximate distance the tropical circles of latitude are moving towards the equator"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בכמה מטרים זזים בכל שנה קווי חוג הסרטן וחוג הגדי לכיוון קו המשווה?",
+    "unit": "מטרים",
+    "answer": 15,
+    "explanation": "כ-15 מטר בשנה! כדור הארץ מתנדנד לאט על הציר שלו, אז גם הקווים ״הקבועים״ במפה זזים. השלטים שמסמנים אותם בשטח כבר לא במקום.",
+    "id": "world-091",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "70 metres – length of the bayeux tapestry"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר אורכו של שטיח באייה – רקמה מימי הביניים שמספרת את סיפור הכיבוש של אנגליה?",
+    "unit": "מטרים",
+    "answer": 70,
+    "explanation": "כ-70 מטר של רקמה ביד! כמו קומיקס ענק בן כמעט אלף שנה. ויש בו אפילו שביט שעובר בשמיים.",
+    "id": "world-092",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "225 metres — length of the bagger 293"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר אורכו של כלי הרכב היבשתי הגדול בעולם – מחפר ענק במכרה בגרמניה?",
+    "unit": "מטרים",
+    "answer": 225,
+    "explanation": "225 מטר – יותר משני מגרשי כדורגל. המחפר ״באגר 293״ זוחל לאט מאוד, וכנראה אף פעם לא מחפש חניה.",
+    "id": "world-093",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "182 metres – height of the statue of unity , the world's tallest statue"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר גובהו של הפסל הגבוה בעולם, בהודו?",
+    "unit": "מטרים",
+    "answer": 182,
+    "explanation": "182 מטר – כמעט פי 2 מפסל החירות, כולל הכן. ״פסל האחדות״ גבוה כמעט כמו מגדל עזריאלי העגול.",
+    "id": "world-094",
+    "origin": "editorial"
   }
 ]

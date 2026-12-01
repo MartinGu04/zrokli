@@ -1502,5 +1502,91 @@
     "explanation": "כ-530 אלף שנה, בלי הפסקה. ואל תשכחו ללחוץ ״התחל״ שוב כל 30 שניות.",
     "id": "everyday-058",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,000,000,000 ÷ 1,200,000 ≈ 1,670"
+    ],
+    "assumptions": [
+      "מיכל דלק של 61 ליטר בנזין: כ-2 מיליארד ג׳אול",
+      "חטיף סניקרס (280 קלוריות): כ-1.2 מיליון ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "combustion energy of 61 litres (16 us gal) of gasoline in a standard fuel tank of a car",
+          "approximate food energy of a snack such as a snickers bar (280 food calories)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה חטיפי סניקרס שווים באנרגיה למיכל דלק מלא של מכונית?",
+    "unit": "חטיפים",
+    "answer": 1670,
+    "explanation": "כ-1,670 סניקרס. אז תיאורטית, אפשר לנסוע מתל אביב לאילת על שוקולד. אבל הנהג כנראה לא יחזיק מעמד.",
+    "id": "everyday-059",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2.45 − 2.0 = 0.45 מטר = 45"
+    ],
+    "assumptions": [
+      "גובה דלת רגילה: 2 מטר",
+      "שיא העולם בקפיצה לגובה: 2.45 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "2.45 m – highest high jump by a human ( javier sotomayor )",
+          "2 m – typical height of an average door"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "בכמה סנטימטר גבוה שיא העולם בקפיצה לגובה מדלת רגילה בבית?",
+    "unit": "ס\"מ",
+    "answer": 45,
+    "explanation": "ב-45 ס״מ! חוויאר סוטומאיור קפץ 2.45 מטר. כלומר הוא יכול לעבור מעל הדלת שלכם – בלי לפתוח אותה.",
+    "id": "everyday-060",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "height of the falcon's flight , the tallest roller coaster as of october 2026"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2026,
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר גובהה של רכבת ההרים הגבוהה בעולם, נכון לסוף 2026?",
+    "unit": "מטרים",
+    "answer": 162,
+    "explanation": "162 מטר – גבוה יותר מהפירמידה הגדולה בגיזה (138.8 מטר). וחלק מהאנשים עולים עליה מרצון.",
+    "id": "everyday-061",
+    "origin": "editorial"
   }
 ]

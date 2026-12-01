@@ -2180,5 +2180,36 @@
     "explanation": "כ-126 אלף ליטר! הוניל הוא אחד הגידולים ״הצמאים״ ביותר בעולם – פי 8 מבשר בקר. וכל זה בשביל כמה טיפות בעוגה.",
     "id": "food-081",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,200,000 ÷ 4,200 ≈ 286"
+    ],
+    "assumptions": [
+      "סניקרס: כ-1.2 מיליון ג׳אול",
+      "גרם TNT משחרר כ-4,200 ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "approximate food energy of a snack such as a snickers bar (280 food calories)",
+          "energy released by explosion of 1 gram of tnt"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה גרם חומר נפץ TNT יש באנרגיה של חטיף סניקרס אחד?",
+    "unit": "גרם",
+    "answer": 286,
+    "explanation": "כ-286 גרם TNT! לחטיף שוקולד יש יותר אנרגיה מכמעט שליש קילו של חומר נפץ. ההבדל: TNT משחרר אותה בבת אחת, ואתם – לאט, על הספה.",
+    "id": "food-082",
+    "origin": "editorial"
   }
 ]

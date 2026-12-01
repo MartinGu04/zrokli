@@ -2898,5 +2898,43 @@
     "explanation": "כ-660 ליטר מים, רק בביצים – יותר מארבע אמבטיות. ועוד לא דיברנו על העגבניות והפיתה.",
     "id": "israel-108",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "21 ק״מ = 21,000 מטר",
+      "21,000 ÷ 8.95 ≈ 2,346"
+    ],
+    "assumptions": [
+      "קפיצה בשיא העולם: 8.95 מטר (מייק פאוול)",
+      "אורך הכנרת: כ-21 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "8.95 m – longest long jump by a human ( mike powell )"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "max. length 21 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קפיצות לרוחק בשיא העולם צריך כדי לעבור את הכנרת לאורכה?",
+    "unit": "קפיצות",
+    "answer": 2350,
+    "explanation": "כ-2,350 קפיצות של 8.95 מטר. וכל אחת מהן מסתיימת – כמובן – במים.",
+    "id": "israel-109",
+    "origin": "editorial"
   }
 ]
