@@ -1,0 +1,147 @@
+# v1.1 batch 11 — steel, omelettes, Everest on Big Macs, short wars
+
+@ world 2 estimate 2023
+s absurd
+? כמה מגדלי אייפל אפשר לבנות בכל יום מהפלדה שהעולם מייצר?
+u מגדלים
+a 710
+e כ-710 מגדלי אייפל ביום! כלומר בזמן ארוחת צהריים, העולם מייצר מספיק פלדה לעוד 25 מגדלים. פריז, תתכונני.
+c 1,900,000,000 טון ÷ 365 ≈ 5,200,000 טון ביום
+c 5,200,000 ÷ 7,300 ≈ 712
+h ייצור פלדה עולמי ב-2023: כמעט 1.9 מיליארד טון
+h שלד הברזל של מגדל אייפל שוקל 7,300 טון
+w List_of_countries_by_steel_production | total world crude steel production was nearly 1.9 billion tons
+w Eiffel_Tower | the puddle iron (wrought iron) of the eiffel tower weighs 7300 tonnes
+
+@ food 3 estimate
+s absurd
+? כמה ביצים צריך כדי להכין חביתה אחת בגודל הכנרת, בעובי של סנטימטר?
+u ביצים
+a 33000000000
+e כ-33 מיליארד ביצים. כל התרנגולות בעולם יצטרכו להטיל יותר מביצה כל אחת רק בשביל הארוחה הזאת. ומחבת? נדבר על זה אחר כך.
+c 166 קמ״ר = 166,000,000 מ״ר
+c 166,000,000 × 0.01 מטר = 1,660,000 מ״ק ≈ 1,660,000,000 ק״ג ביצה
+c 1,660,000,000 ÷ 0.05 ≈ 33,200,000,000
+h שטח הכנרת: 166 קמ״ר
+h ביצה גדולה בלי קליפה: 50 גרם, ונוזל ביצה שוקל בערך כמו מים
+w Sea_of_Galilee | surface area 166 km 2
+w Egg_as_food | yields 50 grams of egg without shell
+w Chicken | the global live population of chicken exceeded 26.5 billion
+
+@ body 3 estimate
+s absurd
+? כמה ביג מקים של אנרגיה צריך, תיאורטית, כדי להרים אדם מגובה הים לפסגת האוורסט?
+u ביג מקים
+a 2.5
+e רק כ-2.5 ביג מקים – אם הגוף היה מכונה מושלמת. בפועל השרירים מבזבזים את רוב האנרגיה על חום, אז תארזו לפחות עשרה. ושוקולד.
+c 70 ק״ג × 9.81 × 8,849 מטר ≈ 6,080,000 ג׳אול
+c 6,080,000 ÷ 4,184 ≈ 1,450 קילו-קלוריות
+c 1,450 ÷ 580 ≈ 2.5
+h אדם במשקל 70 ק״ג, בלי ציוד
+h רק אנרגיית ההרמה (mgh), בלי חום, בלי נשימה ובלי ירידה
+h ביג מק: 580 קילו-קלוריות
+w Mount_Everest | elevation 8848.86 m
+w Big_Mac | energy 580 kcal
+w Orders_of_magnitude_(mass) | 70 kg adult human
+
+@ world 1 estimate
+s surprising
+? כמה עצים יש על כדור הארץ לכל בן אדם?
+u עצים
+a 370
+e כ-370 עצים לכל אחד! אז בפעם הבאה שמבקשים מכם לנטוע עץ בט״ו בשבט – יש לכם כבר יער קטן משלכם.
+c 3,040,000,000,000 ÷ 8,300,000,000 ≈ 366
+h הערכה של 3.04 טריליון עצים (2015)
+h כ-8.3 מיליארד בני אדם
+w Orders_of_magnitude_(numbers) | an estimate says there were 3.04 × 10 12 trees on earth in 2015
+w World_population | approximately 8.3 billion
+
+@ body 2 fact
+s surprising
+? כמה חיידקים חיים אצלכם בפה, בערך?
+u חיידקים
+a 10000000000
+e כ-10 מיליארד – יותר מכל בני האדם על כדור הארץ. בפה אחד. אז כשאתם מדברים, אתם אף פעם לא לבד.
+m Source lists "roughly 10^10 bacteria in the human mouth" (rendered as "10 10") = 10 billion.
+w Orders_of_magnitude_(numbers) | there are roughly 10 10 bacteria in the human mouth
+
+@ world 2 fact
+s surprising
+? כמה דקות נמשכה המלחמה הקצרה בהיסטוריה?
+u דקות
+a 38
+e 38 דקות! המלחמה בין בריטניה לזנזיבר ב-1896. פחות זמן מפרק של סדרה עם פרסומות.
+m Source row "2.28 ks: the duration of the anglo-zanzibar war, the shortest war in recorded history"; 2,280 s = 38 minutes.
+w Orders_of_magnitude_(time) | the duration of the anglo-zanzibar war , the shortest war in recorded history
+
+@ body 3 fact
+s surprising
+? כמה דקות הצליח אדם להחזיק את הנשימה, בשיא העולם?
+u דקות
+a 24.6
+e כמעט 25 דקות! (אחרי נשימה של חמצן טהור.) רוב האנשים מתחילים להיכנס ללחץ אחרי דקה.
+m Source row "1.477 ks: the longest period in which a person has not taken a breath"; 1,477 s = 24.6 minutes.
+w Orders_of_magnitude_(time) | the longest period in which a person has not taken a breath
+
+@ space 2 fact
+s surprising
+? כמה שעות נמשך יום אחד על צדק?
+u שעות
+a 9.9
+e פחות מ-10 שעות! צדק, הכוכב הכי גדול, הוא גם הכי מהיר להסתובב. שם בקושי מספיקים לסיים יום עבודה.
+m Source row "35.73 ks: the rotational period of planet jupiter, fastest planet to rotate"; 35,730 s = 9.93 hours.
+w Orders_of_magnitude_(time) | the rotational period of planet jupiter, fastest planet to rotate
+
+@ body 1 estimate
+s everyday
+? כמה פעמים הלב שלכם פועם במהלך סרט באורך שעתיים?
+u פעימות
+a 8600
+e כ-8,600 פעימות. ובסרט אימה – הרבה יותר. אולי בגלל זה הפופקורן נגמר כל כך מהר.
+c 72 פעימות בדקה × 120 דקות = 8,640
+h דופק במנוחה: 72 בדקה
+h סרט באורך שעתיים
+w Heart | close to 72 beats per minute
+w Orders_of_magnitude_(time) | 7.2 ks (2 h): the typical length of feature films
+
+@ tech 2 fact 2026
+s other
+? כמה פעמים נערכה ויקיפדיה האנגלית מאז שהוקמה, נכון לדצמבר 2026?
+u עריכות
+a 1400000000
+e כ-1.4 מיליארד עריכות. ובכל רגע, מישהו מתווכח שם על פסיק.
+m Source: "as of december 1, 2026, the english wikipedia has been edited approximately 1.4 billion times".
+w Orders_of_magnitude_(numbers) | the english wikipedia has been edited approximately 1.4 billion times
+
+@ space 1 fact
+s surprising
+? כמה סנטימטר עובר האור בננו-שנייה אחת?
+u ס"מ
+a 30
+e רק 30 ס״מ – בערך אורך של סרגל. זו גם הסיבה שבמעבדים מהירים, אורך החוטים בתוך השבב באמת משנה.
+w Orders_of_magnitude_(time) | 1 ns : the time light takes to travel 30 cm
+
+@ animals 2 estimate
+s absurd
+? הלב של לווייתן כחול שוקל כמו כמה תינוקות שרק נולדו?
+u תינוקות
+a 55
+e כ-55 תינוקות! לב אחד שוקל 180 ק״ג. ותינוק לווייתן, אגב, שוקל כבר בלידה כמה טונות.
+c (2.5 + 4) ÷ 2 = 3.25 ק״ג לתינוק
+c 180 ÷ 3.25 ≈ 55
+h לב של לווייתן כחול: 180 ק״ג
+h תינוק ממוצע ביום הלידה: 3.25 ק״ג
+w Blue_whale | the weight of the heart of a stranded north atlantic blue whale was 180 kg
+w Orders_of_magnitude_(mass) | 2.5–4 kg newborn human baby
+
+@ animals 2 estimate
+s absurd
+? כמה שנים ייקח לפיל לשתות בריכה אולימפית שלמה?
+u שנים
+a 171
+e כ-171 שנה – יותר מכל חיי הפיל, פי שניים ויותר. אז הוא יצטרך עזרה מהנכדים. ומהנינים.
+c 2,500,000 ליטר ÷ 40 ליטר ביום = 62,500 ימים
+c 62,500 ÷ 365 ≈ 171
+h פיל שותה כ-40 ליטר ביום
+w Elephant | they can eat as much as 300 kg (660 lb) of food and drink 40 l
+w Olympic-size_swimming_pool | volume 2500000 l (2500 m 3

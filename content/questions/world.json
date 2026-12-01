@@ -2160,5 +2160,105 @@
     "explanation": "כמעט 11 פעמים – 5,200 ק״מ ביממה אחת. באותו זמן, בכביש 1 בשעת עומס, מגיעים בקושי למחלף גנות.",
     "id": "world-087",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,900,000,000 טון ÷ 365 ≈ 5,200,000 טון ביום",
+      "5,200,000 ÷ 7,300 ≈ 712"
+    ],
+    "assumptions": [
+      "ייצור פלדה עולמי ב-2023: כמעט 1.9 מיליארד טון",
+      "שלד הברזל של מגדל אייפל שוקל 7,300 טון"
+    ],
+    "sources": [
+      {
+        "title": "List of countries by steel production — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_countries_by_steel_production",
+        "evidence": [
+          "total world crude steel production was nearly 1.9 billion tons"
+        ]
+      },
+      {
+        "title": "Eiffel Tower — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+        "evidence": [
+          "the puddle iron (wrought iron) of the eiffel tower weighs 7300 tonnes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2023,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מגדלי אייפל אפשר לבנות בכל יום מהפלדה שהעולם מייצר?",
+    "unit": "מגדלים",
+    "answer": 710,
+    "explanation": "כ-710 מגדלי אייפל ביום! כלומר בזמן ארוחת צהריים, העולם מייצר מספיק פלדה לעוד 25 מגדלים. פריז, תתכונני.",
+    "id": "world-088",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3,040,000,000,000 ÷ 8,300,000,000 ≈ 366"
+    ],
+    "assumptions": [
+      "הערכה של 3.04 טריליון עצים (2015)",
+      "כ-8.3 מיליארד בני אדם"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "an estimate says there were 3.04 × 10 12 trees on earth in 2015"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה עצים יש על כדור הארץ לכל בן אדם?",
+    "unit": "עצים",
+    "answer": 370,
+    "explanation": "כ-370 עצים לכל אחד! אז בפעם הבאה שמבקשים מכם לנטוע עץ בט״ו בשבט – יש לכם כבר יער קטן משלכם.",
+    "id": "world-089",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "the duration of the anglo-zanzibar war , the shortest war in recorded history"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה דקות נמשכה המלחמה הקצרה בהיסטוריה?",
+    "unit": "דקות",
+    "answer": 38,
+    "explanation": "38 דקות! המלחמה בין בריטניה לזנזיבר ב-1896. פחות זמן מפרק של סדרה עם פרסומות.",
+    "manualCheck": "Source row \"2.28 ks: the duration of the anglo-zanzibar war, the shortest war in recorded history\"; 2,280 s = 38 minutes.",
+    "id": "world-090",
+    "origin": "editorial"
   }
 ]

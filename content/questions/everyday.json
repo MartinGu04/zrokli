@@ -1438,5 +1438,69 @@
     "explanation": "כ-61% מהדרך לירח! כ-234 אלף ק״מ ברגל. עוד קצת מאמץ ואפשר היה להגיע – אבל אין שם בית קפה.",
     "id": "everyday-056",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Water footprint — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Water_footprint",
+        "evidence": [
+          "liters per person per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה ליטר מים ״צורך״ אדם ממוצע ביום, אם סופרים גם את המים שהושקעו באוכל ובמוצרים שלו?",
+    "unit": "ליטר",
+    "answer": 3800,
+    "explanation": "כ-3,800 ליטר ביום – פי 1,900 ממה שאתם שותים. 92% מזה מסתתר במזון. אז הסלט הוא בעצם משקה.",
+    "manualCheck": "Source: \"an average amount per capita of 1.385 billion m3/yr, or 3.800 liters per person per day\" (European thousands separator = 3,800 L).",
+    "id": "everyday-057",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4 קמ״ק מים = 4,000,000,000,000 ק״ג",
+      "4,000,000,000,000 × 4,184 ג׳אול ≈ 16,700,000,000,000,000 ג׳אול",
+      "16,700,000,000,000,000 ÷ 1,000 ואט ≈ 16,700,000,000,000 שניות",
+      "16,700,000,000,000 ÷ 31,557,600 ≈ 530,000"
+    ],
+    "assumptions": [
+      "מיקרוגל ביתי בהספק 1,000 ואט, ואף טיפת חום לא הולכת לאיבוד",
+      "חימום של ליטר מים במעלה אחת דורש כ-4,184 ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "water volume 4 km 3"
+        ]
+      },
+      {
+        "title": "Microwave oven — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+        "evidence": [
+          "household microwave ovens usually come with a cooking power of between 600 and 1200 watts"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שנים ייקח למיקרוגל ביתי לחמם את כל הכנרת במעלה אחת?",
+    "unit": "שנים",
+    "answer": 530000,
+    "explanation": "כ-530 אלף שנה, בלי הפסקה. ואל תשכחו ללחוץ ״התחל״ שוב כל 30 שניות.",
+    "id": "everyday-058",
+    "origin": "editorial"
   }
 ]

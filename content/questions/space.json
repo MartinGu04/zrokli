@@ -1795,5 +1795,90 @@
     "explanation": "כ-96 פילים, שטסים מעל הראש שלכם במהירות של 27 אלף קמ״ש. ואף אחד מהם לא שילם על הכרטיס.",
     "id": "space-070",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "the rotational period of planet jupiter, fastest planet to rotate"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה שעות נמשך יום אחד על צדק?",
+    "unit": "שעות",
+    "answer": 9.9,
+    "explanation": "פחות מ-10 שעות! צדק, הכוכב הכי גדול, הוא גם הכי מהיר להסתובב. שם בקושי מספיקים לסיים יום עבודה.",
+    "manualCheck": "Source row \"35.73 ks: the rotational period of planet jupiter, fastest planet to rotate\"; 35,730 s = 9.93 hours.",
+    "id": "space-071",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "1 ns : the time light takes to travel 30 cm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה סנטימטר עובר האור בננו-שנייה אחת?",
+    "unit": "ס\"מ",
+    "answer": 30,
+    "explanation": "רק 30 ס״מ – בערך אורך של סרגל. זו גם הסיבה שבמעבדים מהירים, אורך החוטים בתוך השבב באמת משנה.",
+    "id": "space-072",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1 ס״מ בחודש × 12 = 12 ס״מ בשנה",
+      "120 מ״מ ÷ 38 מ״מ ≈ 3.2"
+    ],
+    "assumptions": [
+      "שיער מתארך בכ-1 ס״מ בחודש",
+      "הירח מתרחק בכ-38 מ״מ בשנה"
+    ],
+    "sources": [
+      {
+        "title": "Hair — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hair",
+        "evidence": [
+          "hair grows about 1 cm per month on average"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "average rate of the moon receding from the earth (approx. 38 mm/yr)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה השיער שלכם צומח מהר יותר מהקצב שבו הירח מתרחק מאיתנו?",
+    "unit": "פי",
+    "answer": 3.2,
+    "explanation": "פי 3 בערך! השיער מתארך בכ-12 ס״מ בשנה, והירח בורח בכ-3.8 ס״מ בשנה. כלומר הספר שלכם עובד יותר קשה מכוח המשיכה.",
+    "id": "space-073",
+    "origin": "editorial"
   }
 ]

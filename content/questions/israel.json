@@ -2859,5 +2859,44 @@
     "explanation": "כ-160 שנה! ים המלח מחזיק כ-48 מיליארד טון מלח, והעולם מפיק כ-300 מיליון טון בשנה. פלפל, לעומת זאת, תצטרכו להביא מהבית.",
     "id": "israel-107",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4 ביצים × 50 גרם = 200 גרם = 0.2 ק״ג",
+      "0.2 × 3,300 ליטר לקילו = 660"
+    ],
+    "assumptions": [
+      "ביצה גדולה בלי קליפה: 50 גרם",
+      "טביעת מים עולמית ממוצעת של ביצים: 3,300 ליטר לקילו"
+    ],
+    "sources": [
+      {
+        "title": "Water footprint — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Water_footprint",
+        "evidence": [
+          "product global average water footprint, l/kg",
+          "eggs 3300"
+        ]
+      },
+      {
+        "title": "Egg as food — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Egg_as_food",
+        "evidence": [
+          "yields 50 grams of egg without shell"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה ליטר מים ״עולה״ לעולם שקשוקה של ארבע ביצים?",
+    "unit": "ליטר",
+    "answer": 660,
+    "explanation": "כ-660 ליטר מים, רק בביצים – יותר מארבע אמבטיות. ועוד לא דיברנו על העגבניות והפיתה.",
+    "id": "israel-108",
+    "origin": "editorial"
   }
 ]

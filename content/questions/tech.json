@@ -1557,5 +1557,53 @@
     "id": "tech-062",
     "origin": "editorial",
     "year": 1946
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "the english wikipedia has been edited approximately 1.4 billion times"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2026,
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים נערכה ויקיפדיה האנגלית מאז שהוקמה, נכון לדצמבר 2026?",
+    "unit": "עריכות",
+    "answer": 1400000000,
+    "explanation": "כ-1.4 מיליארד עריכות. ובכל רגע, מישהו מתווכח שם על פסיק.",
+    "manualCheck": "Source: \"as of december 1, 2026, the english wikipedia has been edited approximately 1.4 billion times\".",
+    "id": "tech-063",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Microwave oven — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+        "evidence": [
+          "weighed 340 kilograms (750 lb)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילו שקל אחד מתנורי המיקרוגל המסחריים הראשונים?",
+    "unit": "ק\"ג",
+    "answer": 340,
+    "explanation": "340 ק״ג, בגובה של כמעט 1.8 מטר, עם קירור במים! אז לא בדיוק חיממו בו פיתה במשרד.",
+    "id": "tech-064",
+    "origin": "editorial"
   }
 ]

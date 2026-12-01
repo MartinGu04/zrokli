@@ -2018,5 +2018,167 @@
     "explanation": "כמיליארד גרגירים. מספיק למנת סושי לכל אחד בסין. ועוד כמה לאורז של סבתא.",
     "id": "food-076",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "166 קמ״ר = 166,000,000 מ״ר",
+      "166,000,000 × 0.01 מטר = 1,660,000 מ״ק ≈ 1,660,000,000 ק״ג ביצה",
+      "1,660,000,000 ÷ 0.05 ≈ 33,200,000,000"
+    ],
+    "assumptions": [
+      "שטח הכנרת: 166 קמ״ר",
+      "ביצה גדולה בלי קליפה: 50 גרם, ונוזל ביצה שוקל בערך כמו מים"
+    ],
+    "sources": [
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "surface area 166 km 2"
+        ]
+      },
+      {
+        "title": "Egg as food — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Egg_as_food",
+        "evidence": [
+          "yields 50 grams of egg without shell"
+        ]
+      },
+      {
+        "title": "Chicken — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chicken",
+        "evidence": [
+          "the global live population of chicken exceeded 26.5 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ביצים צריך כדי להכין חביתה אחת בגודל הכנרת, בעובי של סנטימטר?",
+    "unit": "ביצים",
+    "answer": 33000000000,
+    "explanation": "כ-33 מיליארד ביצים. כל התרנגולות בעולם יצטרכו להטיל יותר מביצה כל אחת רק בשביל הארוחה הזאת. ומחבת? נדבר על זה אחר כך.",
+    "id": "food-077",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Water footprint — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Water_footprint",
+        "evidence": [
+          "product global average water footprint, l/kg",
+          "beef 15415"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה ליטר מים צריך, בממוצע עולמי, כדי לייצר קילו אחד של בשר בקר?",
+    "unit": "ליטר",
+    "answer": 15415,
+    "explanation": "כ-15,400 ליטר – בערך 100 אמבטיות מלאות, בשביל קילו אחד. רוב המים הולכים לגדל את המזון של הפרה. בתיאבון.",
+    "id": "food-078",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "17,196 ליטר לקילו × 0.1 ק״ג ≈ 1,720"
+    ],
+    "assumptions": [
+      "טבלת שוקולד של 100 גרם",
+      "טביעת מים עולמית ממוצעת של שוקולד: 17,196 ליטר לקילו"
+    ],
+    "sources": [
+      {
+        "title": "Water footprint — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Water_footprint",
+        "evidence": [
+          "product global average water footprint, l/kg",
+          "chocolate 17196"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה ליטר מים ״מסתתרים״ בטבלת שוקולד אחת של 100 גרם?",
+    "unit": "ליטר",
+    "answer": 1720,
+    "explanation": "כ-1,720 ליטר – יותר מעשר אמבטיות, בשביל טבלה אחת. ובכל זאת, אף אחד לא קורא לזה ״שתייה״.",
+    "id": "food-079",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,500,000 ÷ 15,415 ≈ 162"
+    ],
+    "assumptions": [
+      "טביעת מים עולמית ממוצעת של בשר בקר: 15,415 ליטר לקילו"
+    ],
+    "sources": [
+      {
+        "title": "Water footprint — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Water_footprint",
+        "evidence": [
+          "product global average water footprint, l/kg",
+          "beef 15415"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילו בשר בקר צריך לייצר כדי ״להשתמש״ במים של בריכה אולימפית שלמה?",
+    "unit": "ק\"ג",
+    "answer": 162,
+    "explanation": "רק כ-162 ק״ג בשר – בערך מנגל של חתונה בינונית. בריכה אולימפית שלמה של מים, בשביל קבב.",
+    "id": "food-080",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Water footprint — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Water_footprint",
+        "evidence": [
+          "product global average water footprint, l/kg",
+          "vanilla beans 126505"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה ליטר מים צריך, בממוצע, כדי לגדל קילו אחד של וניל?",
+    "unit": "ליטר",
+    "answer": 126505,
+    "explanation": "כ-126 אלף ליטר! הוניל הוא אחד הגידולים ״הצמאים״ ביותר בעולם – פי 8 מבשר בקר. וכל זה בשביל כמה טיפות בעוגה.",
+    "id": "food-081",
+    "origin": "editorial"
   }
 ]

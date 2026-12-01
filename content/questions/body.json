@@ -1730,5 +1730,137 @@
     "explanation": "כ-35 אלף אנשים – בערך אצטדיון כדורגל מלא, בבריכה אחת. מציל? אין סיכוי.",
     "id": "body-065",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "70 ק״ג × 9.81 × 8,849 מטר ≈ 6,080,000 ג׳אול",
+      "6,080,000 ÷ 4,184 ≈ 1,450 קילו-קלוריות",
+      "1,450 ÷ 580 ≈ 2.5"
+    ],
+    "assumptions": [
+      "אדם במשקל 70 ק״ג, בלי ציוד",
+      "רק אנרגיית ההרמה (mgh), בלי חום, בלי נשימה ובלי ירידה",
+      "ביג מק: 580 קילו-קלוריות"
+    ],
+    "sources": [
+      {
+        "title": "Mount Everest — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+        "evidence": [
+          "elevation 8848.86 m"
+        ]
+      },
+      {
+        "title": "Big Mac — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Big_Mac",
+        "evidence": [
+          "energy 580 kcal"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "70 kg adult human"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ביג מקים של אנרגיה צריך, תיאורטית, כדי להרים אדם מגובה הים לפסגת האוורסט?",
+    "unit": "ביג מקים",
+    "answer": 2.5,
+    "explanation": "רק כ-2.5 ביג מקים – אם הגוף היה מכונה מושלמת. בפועל השרירים מבזבזים את רוב האנרגיה על חום, אז תארזו לפחות עשרה. ושוקולד.",
+    "id": "body-066",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "there are roughly 10 10 bacteria in the human mouth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה חיידקים חיים אצלכם בפה, בערך?",
+    "unit": "חיידקים",
+    "answer": 10000000000,
+    "explanation": "כ-10 מיליארד – יותר מכל בני האדם על כדור הארץ. בפה אחד. אז כשאתם מדברים, אתם אף פעם לא לבד.",
+    "manualCheck": "Source lists \"roughly 10^10 bacteria in the human mouth\" (rendered as \"10 10\") = 10 billion.",
+    "id": "body-067",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "the longest period in which a person has not taken a breath"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה דקות הצליח אדם להחזיק את הנשימה, בשיא העולם?",
+    "unit": "דקות",
+    "answer": 24.6,
+    "explanation": "כמעט 25 דקות! (אחרי נשימה של חמצן טהור.) רוב האנשים מתחילים להיכנס ללחץ אחרי דקה.",
+    "manualCheck": "Source row \"1.477 ks: the longest period in which a person has not taken a breath\"; 1,477 s = 24.6 minutes.",
+    "id": "body-068",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "72 פעימות בדקה × 120 דקות = 8,640"
+    ],
+    "assumptions": [
+      "דופק במנוחה: 72 בדקה",
+      "סרט באורך שעתיים"
+    ],
+    "sources": [
+      {
+        "title": "Heart — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Heart",
+        "evidence": [
+          "close to 72 beats per minute"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "7.2 ks (2 h): the typical length of feature films"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים הלב שלכם פועם במהלך סרט באורך שעתיים?",
+    "unit": "פעימות",
+    "answer": 8600,
+    "explanation": "כ-8,600 פעימות. ובסרט אימה – הרבה יותר. אולי בגלל זה הפופקורן נגמר כל כך מהר.",
+    "id": "body-069",
+    "origin": "editorial"
   }
 ]

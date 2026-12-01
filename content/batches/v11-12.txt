@@ -1,0 +1,110 @@
+# v1.1 batch 12 — hidden water, microwaves, falcons
+
+@ food 2 fact
+s surprising
+? כמה ליטר מים צריך, בממוצע עולמי, כדי לייצר קילו אחד של בשר בקר?
+u ליטר
+a 15415
+e כ-15,400 ליטר – בערך 100 אמבטיות מלאות, בשביל קילו אחד. רוב המים הולכים לגדל את המזון של הפרה. בתיאבון.
+w Water_footprint | product global average water footprint, l/kg | beef 15415
+
+@ food 2 estimate
+s everyday
+? כמה ליטר מים ״מסתתרים״ בטבלת שוקולד אחת של 100 גרם?
+u ליטר
+a 1720
+e כ-1,720 ליטר – יותר מעשר אמבטיות, בשביל טבלה אחת. ובכל זאת, אף אחד לא קורא לזה ״שתייה״.
+c 17,196 ליטר לקילו × 0.1 ק״ג ≈ 1,720
+h טבלת שוקולד של 100 גרם
+h טביעת מים עולמית ממוצעת של שוקולד: 17,196 ליטר לקילו
+w Water_footprint | product global average water footprint, l/kg | chocolate 17196
+
+@ food 2 estimate
+s absurd
+? כמה קילו בשר בקר צריך לייצר כדי ״להשתמש״ במים של בריכה אולימפית שלמה?
+u ק"ג
+a 162
+e רק כ-162 ק״ג בשר – בערך מנגל של חתונה בינונית. בריכה אולימפית שלמה של מים, בשביל קבב.
+c 2,500,000 ÷ 15,415 ≈ 162
+h טביעת מים עולמית ממוצעת של בשר בקר: 15,415 ליטר לקילו
+w Water_footprint | product global average water footprint, l/kg | beef 15415
+w Olympic-size_swimming_pool | volume 2500000 l (2500 m 3
+
+@ israel 2 estimate
+s everyday
+? כמה ליטר מים ״עולה״ לעולם שקשוקה של ארבע ביצים?
+u ליטר
+a 660
+e כ-660 ליטר מים, רק בביצים – יותר מארבע אמבטיות. ועוד לא דיברנו על העגבניות והפיתה.
+c 4 ביצים × 50 גרם = 200 גרם = 0.2 ק״ג
+c 0.2 × 3,300 ליטר לקילו = 660
+h ביצה גדולה בלי קליפה: 50 גרם
+h טביעת מים עולמית ממוצעת של ביצים: 3,300 ליטר לקילו
+w Water_footprint | product global average water footprint, l/kg | eggs 3300
+w Egg_as_food | yields 50 grams of egg without shell
+
+@ food 3 fact
+s surprising
+? כמה ליטר מים צריך, בממוצע, כדי לגדל קילו אחד של וניל?
+u ליטר
+a 126505
+e כ-126 אלף ליטר! הוניל הוא אחד הגידולים ״הצמאים״ ביותר בעולם – פי 8 מבשר בקר. וכל זה בשביל כמה טיפות בעוגה.
+w Water_footprint | product global average water footprint, l/kg | vanilla beans 126505
+
+@ everyday 2 fact
+s surprising
+? כמה ליטר מים ״צורך״ אדם ממוצע ביום, אם סופרים גם את המים שהושקעו באוכל ובמוצרים שלו?
+u ליטר
+a 3800
+e כ-3,800 ליטר ביום – פי 1,900 ממה שאתם שותים. 92% מזה מסתתר במזון. אז הסלט הוא בעצם משקה.
+m Source: "an average amount per capita of 1.385 billion m3/yr, or 3.800 liters per person per day" (European thousands separator = 3,800 L).
+w Water_footprint | liters per person per day
+
+@ everyday 3 estimate
+s absurd
+? כמה שנים ייקח למיקרוגל ביתי לחמם את כל הכנרת במעלה אחת?
+u שנים
+a 530000
+e כ-530 אלף שנה, בלי הפסקה. ואל תשכחו ללחוץ ״התחל״ שוב כל 30 שניות.
+c 4 קמ״ק מים = 4,000,000,000,000 ק״ג
+c 4,000,000,000,000 × 4,184 ג׳אול ≈ 16,700,000,000,000,000 ג׳אול
+c 16,700,000,000,000,000 ÷ 1,000 ואט ≈ 16,700,000,000,000 שניות
+c 16,700,000,000,000 ÷ 31,557,600 ≈ 530,000
+h מיקרוגל ביתי בהספק 1,000 ואט, ואף טיפת חום לא הולכת לאיבוד
+h חימום של ליטר מים במעלה אחת דורש כ-4,184 ג׳אול
+w Sea_of_Galilee | water volume 4 km 3
+w Microwave_oven | household microwave ovens usually come with a cooking power of between 600 and 1200 watts
+
+@ tech 2 fact
+s surprising
+? כמה קילו שקל אחד מתנורי המיקרוגל המסחריים הראשונים?
+u ק"ג
+a 340
+e 340 ק״ג, בגובה של כמעט 1.8 מטר, עם קירור במים! אז לא בדיוק חיממו בו פיתה במשרד.
+w Microwave_oven | weighed 340 kilograms (750 lb)
+
+@ space 2 estimate
+s surprising
+? פי כמה השיער שלכם צומח מהר יותר מהקצב שבו הירח מתרחק מאיתנו?
+u פי
+a 3.2
+e פי 3 בערך! השיער מתארך בכ-12 ס״מ בשנה, והירח בורח בכ-3.8 ס״מ בשנה. כלומר הספר שלכם עובד יותר קשה מכוח המשיכה.
+c 1 ס״מ בחודש × 12 = 12 ס״מ בשנה
+c 120 מ״מ ÷ 38 מ״מ ≈ 3.2
+h שיער מתארך בכ-1 ס״מ בחודש
+h הירח מתרחק בכ-38 מ״מ בשנה
+w Hair | hair grows about 1 cm per month on average
+w Orders_of_magnitude_(speed) | average rate of the moon receding from the earth (approx. 38 mm/yr)
+
+@ animals 2 estimate
+s absurd
+? כמה שניות לוקח לבז נודד בצלילה לעבור את כל הגובה של מגדל עזריאלי העגול?
+u שניות
+a 2.1
+e כ-2 שניות! הבז הנודד צולל במהירות של כ-320 קמ״ש – העוף המהיר בעולם. המעלית בעזריאלי, לשם השוואה, עדיין סוגרת דלתות.
+c 320 קמ״ש ÷ 3.6 ≈ 88.9 מטר בשנייה
+c 187 ÷ 88.9 ≈ 2.1
+h מהירות צלילה של בז נודד: 320 קמ״ש
+h גובה המגדל העגול: 187 מטר
+w Orders_of_magnitude_(speed) | a diving peregrine falcon —fastest bird
+w Azrieli_Center | height roof circular: 187 m

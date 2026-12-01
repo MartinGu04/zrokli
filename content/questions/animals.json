@@ -2353,5 +2353,118 @@
     "explanation": "כמעט 8 ימים, וזה כשהוא ממש ממהר. עצלן אמיתי יעצור באמצע לנמנם, ויגיע לטבריה בשנה הבאה.",
     "id": "animals-092",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(2.5 + 4) ÷ 2 = 3.25 ק״ג לתינוק",
+      "180 ÷ 3.25 ≈ 55"
+    ],
+    "assumptions": [
+      "לב של לווייתן כחול: 180 ק״ג",
+      "תינוק ממוצע ביום הלידה: 3.25 ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Blue whale — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blue_whale",
+        "evidence": [
+          "the weight of the heart of a stranded north atlantic blue whale was 180 kg"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "2.5–4 kg newborn human baby"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "הלב של לווייתן כחול שוקל כמו כמה תינוקות שרק נולדו?",
+    "unit": "תינוקות",
+    "answer": 55,
+    "explanation": "כ-55 תינוקות! לב אחד שוקל 180 ק״ג. ותינוק לווייתן, אגב, שוקל כבר בלידה כמה טונות.",
+    "id": "animals-093",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,500,000 ליטר ÷ 40 ליטר ביום = 62,500 ימים",
+      "62,500 ÷ 365 ≈ 171"
+    ],
+    "assumptions": [
+      "פיל שותה כ-40 ליטר ביום"
+    ],
+    "sources": [
+      {
+        "title": "Elephant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elephant",
+        "evidence": [
+          "they can eat as much as 300 kg (660 lb) of food and drink 40 l"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שנים ייקח לפיל לשתות בריכה אולימפית שלמה?",
+    "unit": "שנים",
+    "answer": 171,
+    "explanation": "כ-171 שנה – יותר מכל חיי הפיל, פי שניים ויותר. אז הוא יצטרך עזרה מהנכדים. ומהנינים.",
+    "id": "animals-094",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "320 קמ״ש ÷ 3.6 ≈ 88.9 מטר בשנייה",
+      "187 ÷ 88.9 ≈ 2.1"
+    ],
+    "assumptions": [
+      "מהירות צלילה של בז נודד: 320 קמ״ש",
+      "גובה המגדל העגול: 187 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "a diving peregrine falcon —fastest bird"
+        ]
+      },
+      {
+        "title": "Azrieli Center — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Azrieli_Center",
+        "evidence": [
+          "height roof circular: 187 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שניות לוקח לבז נודד בצלילה לעבור את כל הגובה של מגדל עזריאלי העגול?",
+    "unit": "שניות",
+    "answer": 2.1,
+    "explanation": "כ-2 שניות! הבז הנודד צולל במהירות של כ-320 קמ״ש – העוף המהיר בעולם. המעלית בעזריאלי, לשם השוואה, עדיין סוגרת דלתות.",
+    "id": "animals-095",
+    "origin": "editorial"
   }
 ]
