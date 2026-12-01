@@ -5,7 +5,7 @@ import { allQuestions } from "@/server/bank";
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = siteUrl();
   const now = new Date();
-  const pages = ["", "/daily", "/friend", "/play/hardcore", "/play/absurd", "/play/israel", "/party", "/about", "/submit"].map((p) => ({
+  const pages = ["", "/daily", "/friend", "/play/hardcore", "/party", "/about", "/submit"].map((p) => ({
     url: base + p,
     lastModified: now,
     changeFrequency: (p === "/daily" ? "daily" : "weekly") as "daily" | "weekly",

@@ -2,24 +2,61 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { jerusalemDateKey } from "@/lib/daily";
-import { IconChart, IconMoon, IconSun } from "./icons";
 import { AudioControls } from "./AudioControls";
+import { IconMenu, IconMoon, IconSun } from "./icons";
 import { installAudioUnlock } from "./sound";
 import { setStore, useHydrated, useStore } from "./store";
 import { Toasts } from "./Toasts";
 import { Wordmark } from "./Wordmark";
 
-export const NAV = [
-  { href: "/", label: "זרוק חופשי", short: "חופשי" },
-  { href: "/daily", label: "הזריקה היומית", short: "יומית" },
-  { href: "/friend", label: "זרוק על חבר", short: "על חבר" },
-  { href: "/play/hardcore", label: "ללא רחמים", short: "ללא רחמים" },
-  { href: "/play/absurd", label: "זרוק הזוי", short: "הזוי" },
-  { href: "/play/israel", label: "זרוק ישראלי", short: "ישראלי" },
-  { href: "/party", label: "זרוק במסיבה", short: "מסיבה" },
+/** Secondary modes live in one small menu; free play is simply the home page. */
+const MENU = [
+  { href: "/friend", label: "זרוק על חבר", emoji: "🥊" },
+  { href: "/party", label: "זרוק במסיבה", emoji: "🎉" },
+  { href: "/play/hardcore", label: "ללא רחמים", emoji: "💀" },
+  { href: "/stats", label: "השיאים וההישגים שלי", emoji: "🏆" },
+  { href: "/about", label: "איך משחקים", emoji: "❓" },
+  { href: "/submit", label: "יש לי שאלה מטורפת", emoji: "✍️" },
 ];
+
+function ModesMenu() {
+  const [open, setOpen] = useState(false);
+  const wrap = useRef<HTMLDivElement>(null);
+  const path = usePathname();
+  useEffect(() => setOpen(false), [path]);
+  useEffect(() => {
+    if (!open) return;
+    const onDoc = (e: MouseEvent) => wrap.current && !wrap.current.contains(e.target as Node) && setOpen(false);
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+    document.addEventListener("mousedown", onDoc);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("mousedown", onDoc);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [open]);
+  return (
+    <div ref={wrap} className="relative">
+      <button type="button" onClick={() => setOpen((o) => !o)} className="rounded-full p-2 hover:bg-card hover:text-ink" aria-label="עוד" aria-expanded={open} title="עוד">
+        <IconMenu />
+      </button>
+      {open && (
+        <nav aria-label="עוד" className="anim-rise absolute top-11 left-0 z-40 w-60 overflow-hidden rounded-2xl border border-line bg-card py-1.5 shadow-[var(--shadow)]">
+          {MENU.map((m) => (
+            <Link key={m.href} href={m.href} className="flex items-center gap-3 px-4 py-2.5 text-[15px] text-ink hover:bg-card-2" aria-current={path === m.href ? "page" : undefined}>
+              <span aria-hidden className="w-6 text-center">
+                {m.emoji}
+              </span>
+              {m.label}
+            </Link>
+          ))}
+        </nav>
+      )}
+    </div>
+  );
+}
 
 export function Shell({ children }: { children: ReactNode }) {
   const store = useStore();
@@ -27,6 +64,7 @@ export function Shell({ children }: { children: ReactNode }) {
   const path = usePathname();
   const theme = store.settings.theme === "light" ? "light" : "dark";
   const dailyDone = hydrated && store.stats.daily.last === jerusalemDateKey();
+  const onDaily = path === "/daily";
 
   useEffect(() => {
     if (hydrated) document.documentElement.dataset.theme = theme;
@@ -37,15 +75,23 @@ export function Shell({ children }: { children: ReactNode }) {
     if (hydrated) installAudioUnlock();
   }, [hydrated]);
 
-  const active = (href: string) => (href === "/" ? path === "/" || path.startsWith("/q/") : path === href || (href !== "/friend" ? false : path.startsWith("/c/")));
-
   return (
     <div className="mx-auto flex min-h-dvh w-full max-w-[620px] flex-col px-4 pb-10">
-      <header className="flex items-center justify-between pt-4 pb-2">
-        <Link href="/" className="rounded-lg text-[28px] text-ink" aria-label="זרוקלי – לעמוד הראשי">
+      <header className="mb-4 flex items-center justify-between gap-2 pt-4 pb-1">
+        <Link href="/" className="rounded-lg text-[28px] text-ink" aria-label="זרוקלי – משחק חופשי" aria-current={path === "/" ? "page" : undefined}>
           <Wordmark />
         </Link>
         <div className="flex items-center gap-1 text-ink-2">
+          <Link
+            href={onDaily ? "/" : "/daily"}
+            className={`relative me-1 rounded-full border px-3 py-1.5 text-sm font-bold whitespace-nowrap transition ${
+              onDaily ? "border-lime bg-lime text-lime-ink" : "border-line text-ink hover:border-ink-3"
+            }`}
+            aria-current={onDaily ? "page" : undefined}
+          >
+            {onDaily ? "חזרה לזריקות" : "היומית"}
+            {hydrated && !dailyDone && !onDaily && <span className="absolute -top-0.5 -left-0.5 h-2.5 w-2.5 rounded-full bg-lime ring-2 ring-bg" aria-label="(עוד לא שיחקת היום)" />}
+          </Link>
           <AudioControls />
           <button
             type="button"
@@ -56,35 +102,11 @@ export function Shell({ children }: { children: ReactNode }) {
           >
             {hydrated && theme === "light" ? <IconMoon /> : <IconSun />}
           </button>
-          <Link href="/stats" className="rounded-full p-2 hover:bg-card hover:text-ink" aria-label="סטטיסטיקות והישגים" title="סטטיסטיקות והישגים">
-            <IconChart />
-          </Link>
+          <ModesMenu />
         </div>
       </header>
-      <nav aria-label="מצבי משחק" className="no-scrollbar -mx-4 mb-4 flex gap-1.5 overflow-x-auto px-4 py-1">
-        {NAV.map((n) => (
-          <Link
-            key={n.href}
-            href={n.href}
-            aria-current={active(n.href) ? "page" : undefined}
-            className={`relative shrink-0 rounded-full border px-3.5 py-1.5 text-sm font-medium whitespace-nowrap transition ${
-              active(n.href) ? "border-lime bg-lime text-lime-ink" : "border-line text-ink-2 hover:border-ink-3 hover:text-ink"
-            }`}
-          >
-            {n.label}
-            {n.href === "/daily" && hydrated && !dailyDone && !active(n.href) && (
-              <span className="absolute -top-0.5 -left-0.5 h-2.5 w-2.5 rounded-full bg-lime ring-2 ring-bg" aria-label="(חדש היום)" />
-            )}
-          </Link>
-        ))}
-      </nav>
       <main className="flex flex-1 flex-col">{children}</main>
-      <footer className="mt-12 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-xs text-ink-3">
-        <Link href="/about" className="hover:text-ink">איך משחקים</Link>
-        <Link href="/about#sources" className="hover:text-ink">מאיפה המספרים</Link>
-        <Link href="/submit" className="hover:text-ink">הצע שאלה</Link>
-        <span>אין לך מושג? זרוק מספר.</span>
-      </footer>
+      <footer className="mt-12 text-center text-xs text-ink-3">אין לך מושג? זרוק מספר.</footer>
       <Toasts />
     </div>
   );

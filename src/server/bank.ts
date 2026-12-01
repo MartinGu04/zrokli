@@ -59,15 +59,30 @@ export function poolSize(f: PoolFilter): number {
   return bank.questions.filter((q) => inPool(q, f)).length;
 }
 
+/** Relative weight of a question for the current streak: difficulty is a soft bias, never a filter. */
+export function difficultyWeight(difficulty: number, streak: number): number {
+  const target = targetDifficulty(streak);
+  const d = Math.abs(difficulty - target);
+  return d === 0 ? 1 : d === 1 ? 0.45 : 0.15;
+}
+
 /**
- * Picks the next survival question: unseen first, closest difficulty to the ramp,
- * and a different category from the previous question when possible.
+ * Picks the next survival question by weighted random sampling over the WHOLE eligible pool.
+ *
+ * - Unseen questions only, until the pool is exhausted; after that, everything except the
+ *   most recently seen ones (so a recycled bank never repeats back-to-back).
+ * - Difficulty ramps softly (easy → hard) but every difficulty stays possible.
+ * - Questions from the last couple of categories are down-weighted, never excluded, so there
+ *   are no category streaks and no predictable alternation.
+ * - Uses an unseeded random source: every session, device and refresh gets an independent draw.
  */
 export function pickNext(opts: {
   seen: Set<string>;
+  recent?: string[]; // most recent ids, oldest → newest
   streak: number;
   filter: PoolFilter;
   lastCategory?: string;
+  recentCategories?: string[];
   rand?: () => number;
 }): { question: Question; exhausted: boolean } | null {
   const rand = opts.rand ?? Math.random;
@@ -75,13 +90,20 @@ export function pickNext(opts: {
   if (!pool.length) return null;
   let candidates = pool.filter((q) => !opts.seen.has(q.id));
   const exhausted = candidates.length === 0;
-  if (exhausted) candidates = pool;
-  const target = targetDifficulty(opts.streak);
-  const score = (q: Question) =>
-    Math.abs(q.difficulty - target) * 10 + (q.category === opts.lastCategory && opts.filter.categories?.length !== 1 ? 5 : 0);
-  const best = Math.min(...candidates.map(score));
-  const top = candidates.filter((q) => score(q) === best);
-  return { question: top[Math.floor(rand() * top.length)], exhausted };
+  if (exhausted) {
+    const keepOut = new Set((opts.recent ?? []).slice(-Math.min(60, Math.floor(pool.length / 2))));
+    candidates = pool.filter((q) => !keepOut.has(q.id));
+    if (!candidates.length) candidates = pool;
+  }
+  const recentCats = new Set([...(opts.recentCategories ?? []), ...(opts.lastCategory ? [opts.lastCategory] : [])]);
+  const weights = candidates.map((q) => difficultyWeight(q.difficulty, opts.streak) * (recentCats.has(q.category) ? 0.35 : 1));
+  const total = weights.reduce((a, b) => a + b, 0);
+  let r = rand() * total;
+  for (let k = 0; k < candidates.length; k++) {
+    r -= weights[k];
+    if (r <= 0) return { question: candidates[k], exhausted };
+  }
+  return { question: candidates[candidates.length - 1], exhausted };
 }
 
 const RAMP: Difficulty[] = [1, 1, 2, 2, 3];

@@ -11,6 +11,13 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   agentRules: false,
   reactStrictMode: true,
+  async redirects() {
+    // v1.1: category modes were retired in favour of one big unpredictable pool.
+    return [
+      { source: "/play/absurd", destination: "/", permanent: false },
+      { source: "/play/israel", destination: "/", permanent: false },
+    ];
+  },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
   },

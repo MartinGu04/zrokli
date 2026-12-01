@@ -85,20 +85,61 @@ describe("challenges", () => {
   });
 });
 
-describe("survival selection", () => {
-  it("avoids repeats while unseen questions remain", () => {
+describe("survival selection (whole-pool weighted random)", () => {
+  it("avoids repeats while unseen questions remain, then keeps recent ones out", () => {
     const seen = new Set<string>();
+    const order: string[] = [];
     const n = allQuestions().length;
     for (let i = 0; i < n; i++) {
-      const p = pickNext({ seen, streak: i, filter: {} })!;
+      const p = pickNext({ seen, recent: order, streak: i % 20, filter: {} })!;
       expect(p.exhausted).toBe(false);
       expect(seen.has(p.question.id)).toBe(false);
       seen.add(p.question.id);
+      order.push(p.question.id);
     }
-    expect(pickNext({ seen, streak: 0, filter: {} })!.exhausted).toBe(true);
+    const after = pickNext({ seen, recent: order, streak: 0, filter: {} })!;
+    expect(after.exhausted).toBe(true);
+    expect(order.slice(-60)).not.toContain(after.question.id);
   });
-  it("ramps difficulty: easy first", () => {
-    const p = pickNext({ seen: new Set(), streak: 0, filter: {} })!;
-    expect(p.question.difficulty).toBe(1);
+
+  it("independent sessions get independent first questions drawn from the whole bank", () => {
+    const firsts = new Map<string, number>();
+    for (let i = 0; i < 400; i++) {
+      const id = pickNext({ seen: new Set(), streak: 0, filter: {} })!.question.id;
+      firsts.set(id, (firsts.get(id) ?? 0) + 1);
+    }
+    expect(firsts.size).toBeGreaterThan(220); // not a small hard-coded subset
+    expect(Math.max(...firsts.values())).toBeLessThan(8);
+    const ids = [...firsts.keys()];
+    const qs = allQuestions().filter((q) => ids.includes(q.id));
+    expect(new Set(qs.map((q) => q.difficulty)).size).toBe(3); // difficulty is a bias, not a filter
+  });
+
+  it("still ramps difficulty softly", () => {
+    const easyShare = (streak: number) => {
+      let easy = 0;
+      for (let i = 0; i < 1500; i++) if (pickNext({ seen: new Set(), streak, filter: {} })!.question.difficulty === 1) easy++;
+      return easy / 1500;
+    };
+    expect(easyShare(0)).toBeGreaterThan(easyShare(12) + 0.15);
+  });
+
+  it("does not produce category streaks", () => {
+    const seen = new Set<string>();
+    const cats: string[] = [];
+    for (let i = 0; i < 300; i++) {
+      const q = pickNext({ seen, streak: 5, filter: {}, recentCategories: cats.slice(-3) })!.question;
+      seen.add(q.id);
+      cats.push(q.category);
+    }
+    let runs3 = 0;
+    for (let i = 2; i < cats.length; i++) if (cats[i] === cats[i - 1] && cats[i] === cats[i - 2]) runs3++;
+    expect(runs3).toBeLessThan(6);
+  });
+
+  it("is reproducible only when a seed is injected (daily/challenge use seeded picks, free play doesn't)", () => {
+    const a = pickNext({ seen: new Set(), streak: 0, filter: {}, rand: mulberry32(1) })!.question.id;
+    const b = pickNext({ seen: new Set(), streak: 0, filter: {}, rand: mulberry32(1) })!.question.id;
+    expect(a).toBe(b);
   });
 });

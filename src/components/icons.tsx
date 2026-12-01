@@ -28,3 +28,6 @@ export const IconWhatsApp = ({ className }: P) => (
 export const IconMusic = ({ className }: P) => (
   <svg {...base} className={className}><path d="M9 18V5l12-2v13" /><circle cx="6" cy="18" r="3" /><circle cx="18" cy="16" r="3" /></svg>
 );
+export const IconMenu = ({ className }: P) => (
+  <svg {...base} className={className}><circle cx="5" cy="12" r="1.6" /><circle cx="12" cy="12" r="1.6" /><circle cx="19" cy="12" r="1.6" /></svg>
+);

@@ -1,21 +1,11 @@
 "use client";
 
 import type { ReactNode, Ref } from "react";
-import { CATEGORIES, type PublicQuestion, type Reveal } from "@/lib/types";
+import type { PublicQuestion, Reveal } from "@/lib/types";
 import { GuessInput, type GuessInputHandle } from "./GuessInput";
 import { RevealPanel } from "./RevealPanel";
 
 export type Phase = "loading" | "asking" | "submitting" | "revealed";
-
-function Dots({ n }: { n: number }) {
-  return (
-    <span className="inline-flex gap-1" role="img" aria-label={`רמת קושי ${n} מתוך 3`} title={["", "קל", "בינוני", "קשה"][n]}>
-      {[1, 2, 3].map((i) => (
-        <span key={i} className={`h-1.5 w-4 rounded-full ${i <= n ? "bg-ink-2" : "bg-line"}`} />
-      ))}
-    </span>
-  );
-}
 
 export function QuestionStage(props: {
   question: PublicQuestion | null;
@@ -37,20 +27,7 @@ export function QuestionStage(props: {
   const showReveal = phase === "revealed" && reveal;
   return (
     <article className="relative rounded-[28px] border border-line bg-card p-5 shadow-[var(--shadow)] sm:p-7">
-      <div className="flex items-center justify-between gap-3 text-sm text-ink-2">
-        {q ? (
-          <span className="inline-flex items-center gap-1.5 font-medium">
-            <span aria-hidden>{CATEGORIES[q.category].emoji}</span>
-            {CATEGORIES[q.category].name}
-            <span className="ms-2">
-              <Dots n={q.difficulty} />
-            </span>
-          </span>
-        ) : (
-          <span className="h-4 w-24 animate-pulse rounded bg-card-2" />
-        )}
-        <span className="num font-medium">{props.status}</span>
-      </div>
+      <div className="num flex min-h-5 items-center justify-between gap-3 text-sm font-medium text-ink-2">{props.status}</div>
 
       {q ? (
         <h1

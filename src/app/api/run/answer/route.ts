@@ -1,3 +1,4 @@
+export const dynamic = "force-dynamic";
 import { parseGuess } from "@/lib/parse";
 import { bad, json, readBody } from "@/server/http";
 import { answerRun } from "@/server/runs";

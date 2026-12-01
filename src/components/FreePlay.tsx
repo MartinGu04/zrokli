@@ -59,6 +59,7 @@ export function FreePlay({ mode, first }: { mode: FreeModeId; first?: PublicQues
   const proxyRef = useRef<HTMLInputElement>(null);
   const started = useRef(false);
   const recordAnnounced = useRef(false);
+  const recentCats = useRef<string[]>([]);
   const pendingRecord = useRef(false);
 
   const persist = useCallback(
@@ -69,8 +70,10 @@ export function FreePlay({ mode, first }: { mode: FreeModeId; first?: PublicQues
   const fetchNext = useCallback(
     async (s: number, last?: string): Promise<PublicQuestion> => {
       const seen = getStore().seen[info.pool] ?? [];
-      const res = await api.next({ mode, seen, streak: s, last });
-      if (res.exhausted) setStore((st) => ({ ...st, seen: { ...st.seen, [info.pool]: [] } }));
+      const res = await api.next({ mode, seen, streak: s, last, recentCats: recentCats.current });
+      // bank exhausted: start a new cycle but remember the most recent ones so they don't repeat right away
+      if (res.exhausted) setStore((st) => ({ ...st, seen: { ...st.seen, [info.pool]: (st.seen[info.pool] ?? []).slice(-60) } }));
+      recentCats.current = [...recentCats.current, res.question.category].slice(-3);
       return res.question;
     },
     [mode, info.pool],
@@ -90,31 +93,30 @@ export function FreePlay({ mode, first }: { mode: FreeModeId; first?: PublicQues
     [persist],
   );
 
-  // Start or restore once storage is available.
+  // Start once storage is available. Every visit/refresh draws a NEW random question:
+  // - an answered question that survived keeps its streak (same as pressing "next");
+  // - a revealed loss stays lost (streak 0);
+  // - an unanswered question abandoned mid-streak forfeits the streak, so refreshing can't skip a hard one.
   useEffect(() => {
     if (!hydrated || started.current) return;
     started.current = true;
     const saved = getStore().free;
-    if (saved && saved.mode === mode && (!first || saved.question.id === first.id)) {
-      setQuestion(saved.question);
-      setStreak(saved.streak);
-      if (saved.reveal) {
-        setReveal(saved.reveal);
-        setAlive(saved.alive ?? true);
-        setReaction(pickReaction(saved.reveal.assessment, saved.alive ?? true));
-        setAnimate(false);
-        setLanded(true);
-        setPhase("revealed");
-        prefetch.current = fetchNext(saved.alive ? saved.streak : 0, saved.question.category);
-      } else setPhase("asking");
-      return;
+    let s0 = 0;
+    if (saved && saved.mode === mode) {
+      if (saved.reveal && saved.alive) s0 = saved.streak;
+      else if (saved.reveal || saved.streak > 0) {
+        setStore((st) => ({ ...st, stats: { ...st.stats, runs: st.stats.runs + 1 } }));
+        if (!saved.reveal && saved.streak > 0) setTimeout(() => toast(`רענון באמצע רצף מתחיל רצף חדש. השיא שלך נשמר.`, "🔄"), 400);
+      }
+      if (saved.question?.category) recentCats.current = [saved.question.category];
     }
+    setStreak(s0);
     if (first) {
-      showQuestion(first, 0);
+      showQuestion(first, s0);
       return;
     }
-    fetchNext(0)
-      .then((q) => showQuestion(q, 0))
+    fetchNext(s0, saved?.question?.category)
+      .then((q) => showQuestion(q, s0))
       .catch((e) => setFatal(e instanceof ApiError ? e.message : "משהו השתבש"));
   }, [hydrated, mode, first, fetchNext, showQuestion]);
 

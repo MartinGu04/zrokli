@@ -1,3 +1,4 @@
+export const dynamic = "force-dynamic";
 import { getQuestion, pickNext, toPublic } from "@/server/bank";
 import { bad, json, readBody } from "@/server/http";
 import { FREE_MODES, isFreeMode } from "@/server/modes";
@@ -11,10 +12,12 @@ export async function POST(req: Request) {
     const q = getQuestion(body.first);
     if (q && (!cfg.categories || cfg.categories.includes(q.category))) return json({ question: toPublic(q), exhausted: false });
   }
-  const seen = new Set(Array.isArray(body.seen) ? body.seen.filter((x): x is string => typeof x === "string").slice(-5000) : []);
+  const seenList = Array.isArray(body.seen) ? body.seen.filter((x): x is string => typeof x === "string").slice(-5000) : [];
+  const seen = new Set(seenList);
   const streak = typeof body.streak === "number" && body.streak >= 0 ? Math.min(body.streak, 10_000) : 0;
   const lastCategory = typeof body.last === "string" ? body.last : undefined;
-  const picked = pickNext({ seen, streak, filter: { categories: cfg.categories as never }, lastCategory });
+  const recentCategories = Array.isArray(body.recentCats) ? body.recentCats.filter((x): x is string => typeof x === "string").slice(-3) : [];
+  const picked = pickNext({ seen, recent: seenList, streak, filter: { categories: cfg.categories as never }, lastCategory, recentCategories });
   if (!picked) return bad("אין שאלות זמינות", 503);
   return json({ question: toPublic(picked.question), exhausted: picked.exhausted });
 }

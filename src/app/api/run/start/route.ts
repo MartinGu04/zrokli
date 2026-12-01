@@ -1,3 +1,4 @@
+export const dynamic = "force-dynamic";
 import { bad, json, readBody } from "@/server/http";
 import { startRun } from "@/server/runs";
 

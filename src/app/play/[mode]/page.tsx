@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { FreePlay } from "@/components/FreePlay";
 import { FREE_MODE_INFO } from "@/lib/modes";
 
-const MODES = ["hardcore", "absurd", "israel"] as const;
+const MODES = ["hardcore"] as const;
 type M = (typeof MODES)[number];
 
 export function generateStaticParams() {
