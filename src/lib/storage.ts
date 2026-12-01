@@ -60,7 +60,16 @@ export interface RunState {
 
 export interface Store {
   version: 1;
-  settings: { sound: boolean; theme: "system" | "dark" | "light"; name?: string };
+  settings: {
+    /** Legacy (v1.0) single switch; superseded by the fields below. */
+    sound: boolean;
+    fxVolume: number; // 0..1
+    musicVolume: number; // 0..1
+    muted: boolean;
+    audioHintShown?: boolean;
+    theme: "system" | "dark" | "light";
+    name?: string;
+  };
   stats: Stats;
   achievements: Record<string, number>;
   seen: Record<string, string[]>; // per pool
@@ -92,7 +101,7 @@ export function emptyStats(): Stats {
 export function emptyStore(): Store {
   return {
     version: STORAGE_VERSION,
-    settings: { sound: false, theme: "system" },
+    settings: { sound: true, fxVolume: 0.8, musicVolume: 0.4, muted: false, theme: "system" },
     stats: emptyStats(),
     achievements: {},
     seen: {},
@@ -111,8 +120,13 @@ export function migrate(raw: unknown): Store {
   if (raw.version !== STORAGE_VERSION) return base;
 
   const s = isObj(raw.settings) ? raw.settings : {};
+  const vol = (v: unknown, d: number) => (typeof v === "number" && Number.isFinite(v) ? Math.max(0, Math.min(1, v)) : d);
   base.settings = {
-    sound: s.sound === true,
+    sound: s.sound !== false,
+    fxVolume: vol(s.fxVolume, 0.8),
+    musicVolume: vol(s.musicVolume, 0.4),
+    muted: s.muted === true,
+    audioHintShown: s.audioHintShown === true,
     theme: s.theme === "dark" || s.theme === "light" ? s.theme : "system",
     name: typeof s.name === "string" ? s.name.slice(0, 16) : undefined,
   };

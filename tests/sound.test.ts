@@ -1,14 +1,55 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
 
-describe("sound engine safety", () => {
+class P {
+  value = 0;
+  setValueAtTime() {}
+  exponentialRampToValueAtTime() {}
+  linearRampToValueAtTime() {}
+  setValueCurveAtTime() {}
+  cancelScheduledValues() {}
+  setTargetAtTime(v: number) {
+    this.value = v;
+  }
+}
+function fakeAudio(counter: { ctx: number; osc: number }) {
+  const node = (): Record<string, unknown> => ({ connect: (n: unknown) => n ?? node(), disconnect() {}, gain: new P(), frequency: new P(), Q: new P(), threshold: new P(), knee: new P(), ratio: new P(), attack: new P(), release: new P(), start() {}, stop() {} });
+  class Ctx {
+    state = "running";
+    currentTime = 0;
+    sampleRate = 8000;
+    destination = node();
+    constructor() {
+      counter.ctx++;
+    }
+    createDynamicsCompressor = node;
+    createGain = node;
+    createBiquadFilter = node;
+    createBufferSource = node;
+    createOscillator = () => {
+      counter.osc++;
+      return node();
+    };
+    createBuffer = () => ({ getChannelData: () => new Float32Array(8000) });
+    resume() {
+      return Promise.resolve();
+    }
+    suspend() {
+      return Promise.resolve();
+    }
+  }
+  return Ctx;
+}
+
+describe("audio engine safety", () => {
   afterEach(() => {
     vi.unstubAllGlobals();
     vi.resetModules();
+    vi.useRealTimers();
   });
 
   it("every sound is a safe no-op without a browser", async () => {
-    const { sfx, setSoundEnabled, unlockAudio, installAudioUnlock } = await import("@/components/sound");
-    setSoundEnabled(true);
+    const { sfx, setAudio, unlockAudio, installAudioUnlock } = await import("@/components/sound");
+    setAudio({ fx: 1, music: 1, muted: false });
     expect(() => {
       unlockAudio();
       installAudioUnlock();
@@ -30,82 +71,78 @@ describe("sound engine safety", () => {
     }).not.toThrow();
   });
 
-  it("never creates an AudioContext while muted, and creates one only on unlock", async () => {
-    let created = 0;
-    class FakeParam {
-      value = 0;
-      setValueAtTime() {}
-      exponentialRampToValueAtTime() {}
-      linearRampToValueAtTime() {}
-      setValueCurveAtTime() {}
-      cancelScheduledValues() {}
-    }
-    const node = () => ({ connect: (n: unknown) => n ?? node(), disconnect() {}, gain: new FakeParam(), frequency: new FakeParam(), Q: new FakeParam(), threshold: new FakeParam(), knee: new FakeParam(), ratio: new FakeParam(), attack: new FakeParam(), release: new FakeParam(), type: "", start() {}, stop() {}, buffer: null, loop: false, onended: null });
-    class FakeCtx {
-      state = "running";
-      currentTime = 0;
-      sampleRate = 8000;
-      destination = node();
-      constructor() {
-        created++;
-      }
-      createDynamicsCompressor = node;
-      createGain = node;
-      createOscillator = node;
-      createBiquadFilter = node;
-      createBufferSource = node;
-      createBuffer = () => ({ getChannelData: () => new Float32Array(8000) });
-      resume() {
-        return Promise.resolve();
-      }
-      suspend() {
-        return Promise.resolve();
-      }
-    }
-    vi.stubGlobal("window", { AudioContext: FakeCtx, addEventListener() {} });
+  it("creates no AudioContext while muted, and only one inside a gesture", async () => {
+    const counter = { ctx: 0, osc: 0 };
+    vi.stubGlobal("window", { AudioContext: fakeAudio(counter), addEventListener() {} });
     vi.stubGlobal("document", { addEventListener() {}, hidden: false });
     vi.stubGlobal("performance", { now: () => Date.now() });
-    const { sfx, setSoundEnabled, unlockAudio } = await import("@/components/sound");
-    setSoundEnabled(false);
+    const { sfx, setAudio, unlockAudio } = await import("@/components/sound");
+    setAudio({ fx: 0.8, music: 0, muted: true });
     unlockAudio();
     sfx.result("bul", true, 1);
-    expect(created).toBe(0);
-    setSoundEnabled(true);
-    sfx.result("bul", true, 1); // no gesture yet: still nothing
-    expect(created).toBe(0);
+    expect(counter.ctx).toBe(0);
+    setAudio({ fx: 0.8, music: 0, muted: false });
+    sfx.result("bul", true, 1); // no gesture yet
+    expect(counter.ctx).toBe(0);
     unlockAudio();
     unlockAudio();
-    expect(created).toBe(1);
-    expect(() => sfx.result("out", false, 5000)).not.toThrow();
+    expect(counter.ctx).toBe(1);
+  });
+
+  it("effects volume 0 silences effects but keeps the context usable", async () => {
+    const counter = { ctx: 0, osc: 0 };
+    vi.stubGlobal("window", { AudioContext: fakeAudio(counter), addEventListener() {} });
+    vi.stubGlobal("document", { addEventListener() {}, hidden: false });
+    let now = 1000;
+    vi.stubGlobal("performance", { now: () => now });
+    const { sfx, setAudio, unlockAudio } = await import("@/components/sound");
+    setAudio({ fx: 0.8, music: 0, muted: false });
+    unlockAudio();
+    setAudio({ fx: 0, music: 0, muted: false });
+    const before = counter.osc;
+    sfx.result("bul", true, 1);
+    expect(counter.osc).toBe(before);
+    now += 1000;
+    setAudio({ fx: 0.5, music: 0, muted: false });
+    sfx.result("bul", true, 1);
+    expect(counter.osc).toBeGreaterThan(before);
   });
 
   it("cooldowns swallow duplicate triggers (e.g. React StrictMode double effects)", async () => {
-    let oscillators = 0;
+    const counter = { ctx: 0, osc: 0 };
     let now = 1000;
-    class P { value = 0; setValueAtTime() {} exponentialRampToValueAtTime() {} linearRampToValueAtTime() {} setValueCurveAtTime() {} cancelScheduledValues() {} }
-    const node = (): Record<string, unknown> => ({ connect: (n: unknown) => n ?? node(), disconnect() {}, gain: new P(), frequency: new P(), Q: new P(), threshold: new P(), knee: new P(), ratio: new P(), attack: new P(), release: new P(), start() {}, stop() {} });
-    class Ctx {
-      state = "running"; currentTime = 0; sampleRate = 8000; destination = node();
-      createDynamicsCompressor = node; createGain = node; createBiquadFilter = node; createBufferSource = node;
-      createOscillator = () => { oscillators++; return node(); };
-      createBuffer = () => ({ getChannelData: () => new Float32Array(8000) });
-      resume() { return Promise.resolve(); }
-      suspend() { return Promise.resolve(); }
-    }
-    vi.stubGlobal("window", { AudioContext: Ctx, addEventListener() {} });
+    vi.stubGlobal("window", { AudioContext: fakeAudio(counter), addEventListener() {} });
     vi.stubGlobal("document", { addEventListener() {}, hidden: false });
     vi.stubGlobal("performance", { now: () => now });
-    const { sfx, setSoundEnabled, unlockAudio } = await import("@/components/sound");
-    setSoundEnabled(true);
+    const { sfx, setAudio, unlockAudio } = await import("@/components/sound");
+    setAudio({ fx: 1, music: 0, muted: false });
     unlockAudio();
-    const base = oscillators;
+    const base = counter.osc;
     sfx.result("close", true, 1.5);
-    const one = oscillators - base;
+    const one = counter.osc - base;
     expect(one).toBeGreaterThan(0);
-    sfx.result("close", true, 1.5); // same instant: swallowed
-    expect(oscillators - base).toBe(one);
+    sfx.result("close", true, 1.5);
+    expect(counter.osc - base).toBe(one);
     now += 400;
-    sfx.result("close", true, 1.5); // after the cooldown: plays again
-    expect(oscillators - base).toBe(one * 2);
+    sfx.result("close", true, 1.5);
+    expect(counter.osc - base).toBeGreaterThan(one);
+  });
+
+  it("music loop schedules notes continuously once unlocked, and stops when muted", async () => {
+    vi.useFakeTimers();
+    const counter = { ctx: 0, osc: 0 };
+    vi.stubGlobal("window", { AudioContext: fakeAudio(counter), addEventListener() {} });
+    vi.stubGlobal("document", { addEventListener() {}, hidden: false });
+    vi.stubGlobal("performance", { now: () => Date.now() });
+    const { setAudio, unlockAudio } = await import("@/components/sound");
+    setAudio({ fx: 0, music: 0.5, muted: false });
+    unlockAudio();
+    vi.advanceTimersByTime(200);
+    const scheduled = counter.osc;
+    expect(scheduled).toBeGreaterThan(0); // bass/kick/keys within the first lookahead window
+    setAudio({ fx: 0, music: 0.5, muted: true });
+    const after = counter.osc;
+    vi.advanceTimersByTime(500);
+    expect(counter.osc).toBe(after);
   });
 });

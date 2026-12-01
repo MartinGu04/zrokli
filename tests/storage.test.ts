@@ -13,10 +13,12 @@ describe("storage", () => {
     const st = memStorage();
     const s = emptyStore();
     s.stats.answered = 7;
-    s.settings.sound = true;
+    s.settings.musicVolume = 0.15;
+    s.settings.muted = true;
     saveStore(s, st);
     expect(loadStore(st).stats.answered).toBe(7);
-    expect(loadStore(st).settings.sound).toBe(true);
+    expect(loadStore(st).settings.musicVolume).toBe(0.15);
+    expect(loadStore(st).settings.muted).toBe(true);
   });
   it("survives corrupt JSON and backs it up", () => {
     const st = memStorage({ [STORAGE_KEY]: "{not json" });
@@ -24,8 +26,10 @@ describe("storage", () => {
     expect(st.m.get(STORAGE_KEY + ":corrupt")).toBe("{not json");
   });
   it("repairs wrong types and ignores unknown versions", () => {
-    const s = migrate({ version: 1, settings: { sound: "yes", theme: "neon" }, stats: { answered: "lots", bul: 3, bestStreak: { free: 9, hardcore: "x" } } });
-    expect(s.settings.sound).toBe(false);
+    const s = migrate({ version: 1, settings: { sound: "yes", theme: "neon", fxVolume: 7, musicVolume: "loud", muted: "no" }, stats: { answered: "lots", bul: 3, bestStreak: { free: 9, hardcore: "x" } } });
+    expect(s.settings.fxVolume).toBe(1); // clamped
+    expect(s.settings.musicVolume).toBe(0.4); // default
+    expect(s.settings.muted).toBe(false);
     expect(s.settings.theme).toBe("system");
     expect(s.stats.answered).toBe(0);
     expect(s.stats.bul).toBe(3);
