@@ -1,7 +1,9 @@
 "use client";
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
-import { TIER_LIMITS, type Tier } from "@/lib/scoring";
+import { BAR_L as L, BAR_R0 as R0, barRange, barZones, crossedThresholds, fillSpans } from "@/lib/bar";
+import type { Tier } from "@/lib/scoring";
+import { sfx } from "./sound";
 
 /**
  * The logarithmic accuracy bar. Always LTR: smaller on the left, larger on the right.
@@ -18,17 +20,9 @@ export interface BarMarker {
   primary?: boolean;
 }
 
-const R0 = 1.25;
 const PAD = 18;
 const TRACK_Y = 50;
 const TRACK_H = 12;
-
-const L = {
-  bul: Math.log10(TIER_LIMITS.bul),
-  direct: Math.log10(TIER_LIMITS.direct),
-  close: Math.log10(TIER_LIMITS.close),
-  alive: Math.log10(TIER_LIMITS.alive),
-};
 
 export const TIER_VAR: Record<Tier, string> = {
   bul: "var(--t-bul)",
@@ -71,6 +65,7 @@ export function LogBar({
   animate = true,
   tolerance = 10,
   delay = 150,
+  sound = true,
   onLanded,
   ariaLabel,
 }: {
@@ -78,6 +73,8 @@ export function LogBar({
   animate?: boolean;
   tolerance?: number;
   delay?: number;
+  /** Play whoosh / sweep / threshold sounds synchronized with the marker. */
+  sound?: boolean;
   onLanded?: () => void;
   ariaLabel: string;
 }) {
@@ -97,15 +94,29 @@ export function LogBar({
     }
     const extra = Math.max(0, maxAbs - R0);
     const duration = 950 + Math.min(900, extra * 160);
+    const lead = markers.find((m) => m.primary) ?? [...markers].sort((a, b) => Math.abs(b.log10) - Math.abs(a.log10))[0];
+    const target = Math.abs(lead?.log10 ?? 0);
+    // thresholds the marker flies past, in order: ×1.1, ×2, ×10, ×100, ×1000…
+    const marks = crossedThresholds(target);
+    let next = 0;
     let raf = 0;
     let start = 0;
+    if (sound) sfx.whoosh();
     const tick = (now: number) => {
-      if (!start) start = now;
+      if (!start) {
+        start = now;
+        if (sound && target > L.bul) sfx.sweepStart(duration, Math.sign(lead?.log10 ?? 1), target);
+      }
       const t = Math.min(1, (now - start) / duration);
       setP(t);
+      if (sound) {
+        const cur = target * easeOut(t);
+        while (next < marks.length && cur >= marks[next]) sfx.cross(next++);
+      }
       if (t < 1) raf = requestAnimationFrame(tick);
       else if (!landedRef.current) {
         landedRef.current = true;
+        if (sound) sfx.sweepStop();
         onLanded?.();
       }
     };
@@ -113,13 +124,14 @@ export function LogBar({
     return () => {
       clearTimeout(timer);
       cancelAnimationFrame(raf);
+      if (sound) sfx.sweepStop();
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [animate, maxAbs]);
 
   const e = easeOut(p);
   const pos = markers.map((m) => m.log10 * e);
-  const R = Math.max(R0, Math.max(0, ...pos.map(Math.abs)) + 0.3);
+  const R = barRange(pos);
   const half = W / 2 - PAD;
   const x = (l: number) => W / 2 + (Math.max(-R, Math.min(R, l)) / R) * half;
   const landed = p >= 1;
@@ -129,20 +141,25 @@ export function LogBar({
   const TOP = extraRows * 26;
   const H = 116;
 
-  // zone bands (symmetric)
-  const zones: { from: number; to: number; tier: Tier }[] = [
-    { from: -R, to: -L.alive, tier: "out" },
-    { from: -L.alive, to: -L.close, tier: "alive" },
-    { from: -L.close, to: -L.direct, tier: "close" },
-    { from: -L.direct, to: -L.bul, tier: "direct" },
-    { from: -L.bul, to: L.bul, tier: "bul" },
-    { from: L.bul, to: L.direct, tier: "direct" },
-    { from: L.direct, to: L.close, tier: "close" },
-    { from: L.close, to: L.alive, tier: "alive" },
-    { from: L.alive, to: R, tier: "out" },
-  ];
-  const hitTier = landed ? primary?.tier : undefined;
-  const hitSide = primary ? Math.sign(primary.log10) : 0;
+  const zones = barZones(R);
+
+  // Directional fill segments for each marker: the part of every zone that lies between 0 and the marker.
+  // Exact guesses (≤×1.02) get no fill; multiplayer fills are drawn farthest-first, closer on top.
+  const multi = markers.length > 1;
+  const fills = markers
+    .map((m, i) => ({ m, end: pos[i] }))
+    .filter(({ m }) => m.tier !== "bul")
+    .sort((a, b) => Math.abs(b.end) - Math.abs(a.end))
+    .map(({ m, end }) => {
+      const segments = fillSpans(end, zones)
+        .map((z) => ({ tier: z.tier, x1: x(z.from), x2: x(z.to), hit: false }))
+        .filter((z) => z.x2 - z.x1 > 0.05);
+      if (landed && segments.length) {
+        const outer = end < 0 ? segments[0] : segments[segments.length - 1];
+        outer.hit = true;
+      }
+      return { key: m.key, segments, opacity: multi ? 0.55 : 1 };
+    });
 
   // tick labels with greedy collision avoidance (row 1)
   type Lbl = { x: number; text: string; w: number; tick: boolean };
@@ -175,25 +192,42 @@ export function LogBar({
       <svg width={W} height={H + TOP} viewBox={`0 ${-TOP} ${W} ${H + TOP}`} className="block overflow-visible">
         {/* track */}
         <rect x={PAD - 6} y={TRACK_Y} width={Math.max(0, W - 2 * PAD + 12)} height={TRACK_H} rx={TRACK_H / 2} fill="var(--card-2)" />
+        {/* neutral, muted threshold segments: the bar's structure without colour */}
         {zones.map((z, i) => {
-          const x1 = x(z.from);
-          const x2 = x(z.to);
-          if (x2 - x1 <= 0.2) return null;
-          const isHit = z.tier === hitTier && (z.tier === "bul" || Math.sign(z.from + z.to) === hitSide || hitSide === 0);
-          return (
-            <rect
-              key={i}
-              x={x1}
-              y={TRACK_Y + (isHit ? -2 : 0)}
-              width={x2 - x1}
-              height={TRACK_H + (isHit ? 4 : 0)}
-              rx={z.tier === "out" ? TRACK_H / 2 : 2}
-              fill={TIER_VAR[z.tier]}
-              opacity={isHit ? 1 : z.tier === "out" ? 0.14 : 0.42}
-              style={{ transition: "opacity 300ms, y 300ms, height 300ms" }}
-            />
-          );
+          const x1 = x(z.from) + 0.75;
+          const x2 = x(z.to) - 0.75;
+          if (x2 - x1 <= 0.3) return null;
+          return <rect key={i} x={x1} y={TRACK_Y} width={x2 - x1} height={TRACK_H} rx={z.tier === "out" ? TRACK_H / 2 : 1.5} fill="var(--ink-3)" opacity={z.tier === "out" ? 0.1 : 0.2} />;
         })}
+        {/* directional fill: colour only the span between the answer (centre) and each guess */}
+        {fills.map((f) => (
+          <g key={"f" + f.key} opacity={f.opacity}>
+            {f.segments.map((sg, j) => (
+              <rect
+                key={j}
+                x={sg.x1}
+                y={TRACK_Y - (sg.hit ? 2 : 0)}
+                width={Math.max(0, sg.x2 - sg.x1)}
+                height={TRACK_H + (sg.hit ? 4 : 0)}
+                rx={1.5}
+                fill={TIER_VAR[sg.tier]}
+                style={{ transition: "y 250ms, height 250ms" }}
+              />
+            ))}
+          </g>
+        ))}
+        {/* exact guess: no fill, celebrate at the centre */}
+        {landed && primary?.tier === "bul" && (
+          <g>
+            <circle cx={W / 2} cy={TRACK_Y + TRACK_H / 2} r={18} fill="var(--t-bul)" opacity={0.12} style={{ transformOrigin: `${W / 2}px ${TRACK_Y + TRACK_H / 2}px`, animation: "pulse-ring 1100ms ease-out 3" }} />
+            {Array.from({ length: 8 }, (_, k) => {
+              const a = (k / 8) * Math.PI * 2;
+              const cx = W / 2;
+              const cy = TRACK_Y + TRACK_H / 2;
+              return <line key={k} x1={cx + Math.cos(a) * 14} y1={cy + Math.sin(a) * 14} x2={cx + Math.cos(a) * 24} y2={cy + Math.sin(a) * 24} stroke="var(--t-bul)" strokeWidth={2.5} strokeLinecap="round" className="anim-burst" style={{ transformOrigin: `${cx}px ${cy}px` }} />;
+            })}
+          </g>
+        )}
         {/* survival boundary (e.g. hardcore ×2) */}
         {[-survival, survival].map((l) => (
           <line key={l} x1={x(l)} x2={x(l)} y1={TRACK_Y - 5} y2={TRACK_Y + TRACK_H + 5} stroke="var(--ink-2)" strokeWidth={1.5} strokeDasharray="2 2" />

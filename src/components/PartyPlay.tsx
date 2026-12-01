@@ -7,10 +7,12 @@ import { parseGuess } from "@/lib/parse";
 import { assess, TIER_EMOJI, type Assessment } from "@/lib/scoring";
 import { CATEGORIES, type PublicQuestion, type Reveal } from "@/lib/types";
 import { landEffects } from "./FreePlay";
+import { celebrate } from "./celebrate";
 import { api, ApiError } from "./client-api";
 import { GuessInput, type GuessInputHandle } from "./GuessInput";
 import { LogBar, TIER_VAR } from "./LogBar";
 import { getStore, setStore } from "./store";
+import { sfx } from "./sound";
 
 const ROUNDS = 5;
 type Player = { name: string; total: number };
@@ -65,6 +67,7 @@ export function PartyPlay() {
   const onGuess = async (raw: string) => {
     const p = parseGuess(raw);
     if (!p.ok || !question) return;
+    sfx.submit();
     const all = [...guesses, { raw, value: p.value }];
     setGuesses(all);
     if (turn + 1 < players.length) {
@@ -88,7 +91,13 @@ export function PartyPlay() {
   };
 
   const nextRound = () => {
-    if (round + 1 >= ROUNDS) return setStage("final");
+    sfx.next();
+    if (round + 1 >= ROUNDS) {
+      setStage("final");
+      sfx.challengeComplete("win");
+      void celebrate("direct");
+      return;
+    }
     setRound(round + 1);
     void loadQuestion();
   };
@@ -200,7 +209,7 @@ export function PartyPlay() {
             markers={players.map((p, i) => ({ key: p.name, log10: results[i].log10Ratio, tier: results[i].tier, label: p.name, primary: false }))}
             onLanded={() => {
               setLanded(true);
-              landEffects(order[0].a.tier, true, getStore().settings.sound);
+              landEffects(order[0].a.tier, true, order[0].a.factor);
             }}
             ariaLabel={order.map((o) => `${o.p.name}: ${directionText(o.a)}`).join(". ")}
           />

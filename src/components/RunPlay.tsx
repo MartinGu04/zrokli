@@ -12,12 +12,13 @@ import { challengeShareText, dailyShareText, pad3 } from "@/lib/shareText";
 import type { RunState } from "@/lib/storage";
 import { api, ApiError } from "./client-api";
 import { announceUnlocks, landEffects } from "./FreePlay";
+import { celebrate } from "./celebrate";
 import type { GuessInputHandle } from "./GuessInput";
 import { TIER_VAR } from "./LogBar";
 import { QuestionStage, type Phase } from "./QuestionStage";
 import { origin } from "./share";
 import { ShareButtons } from "./ShareButtons";
-import { play } from "./sound";
+import { sfx } from "./sound";
 import { getStore, setStore, useHydrated } from "./store";
 import { useEnterToAdvance } from "./useEnter";
 
@@ -42,6 +43,7 @@ export function RunPlay({ kind, set, opponent }: { kind: "daily" | "challenge"; 
   const [animate, setAnimate] = useState(true);
   const [reaction, setReaction] = useState("");
   const [showSummary, setShowSummary] = useState(false);
+  const [freshSummary, setFreshSummary] = useState(false);
   const inputRef = useRef<GuessInputHandle>(null);
   const nextRef = useRef<HTMLButtonElement>(null);
   const proxyRef = useRef<HTMLInputElement>(null);
@@ -94,8 +96,7 @@ export function RunPlay({ kind, set, opponent }: { kind: "daily" | "challenge"; 
     if (!run || phase !== "asking" || run.reveals.length >= run.questions.length) return;
     setPhase("submitting");
     setError(null);
-    const sound = getStore().settings.sound;
-    play("throw", sound);
+    sfx.submit();
     try {
       const res = await api.answerRun({ token: run.token, guess: raw, name: getStore().settings.name });
       const q = run.questions[res.index];
@@ -121,7 +122,7 @@ export function RunPlay({ kind, set, opponent }: { kind: "daily" | "challenge"; 
       setLanded(false);
       setAnimate(true);
       setPhase("revealed");
-      announceUnlocks(unlocked, sound);
+      announceUnlocks(unlocked);
     } catch (e) {
       setError(e instanceof ApiError ? e.message : "משהו השתבש");
       setPhase("asking");
@@ -131,19 +132,21 @@ export function RunPlay({ kind, set, opponent }: { kind: "daily" | "challenge"; 
 
   const onLanded = () => {
     setLanded(true);
-    if (reveal) landEffects(reveal.assessment.tier, true, getStore().settings.sound);
+    if (reveal) landEffects(reveal.assessment.tier, true, reveal.assessment.factor);
     setTimeout(() => nextRef.current?.focus({ preventScroll: true }), 30);
   };
 
   const next = () => {
     if (!run || phase !== "revealed" || !landed) return;
     if (run.reveals.length >= run.questions.length) {
+      setFreshSummary(true);
       setShowSummary(true);
       setPhase("asking");
       window.scrollTo({ top: 0, behavior: "smooth" });
       return;
     }
     proxyRef.current?.focus({ preventScroll: true });
+    sfx.next();
     setPhase("asking");
     setLanded(false);
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -161,7 +164,7 @@ export function RunPlay({ kind, set, opponent }: { kind: "daily" | "challenge"; 
       </div>
     );
 
-  if (run && showSummary && run.result) return <RunSummary run={run} opponent={opponent} />;
+  if (run && showSummary && run.result) return <RunSummary run={run} opponent={opponent} fresh={freshSummary} />;
 
   const total = run?.questions.length ?? 5;
   return (
@@ -251,21 +254,36 @@ function Countdown() {
   return <span className="num font-bold text-ink">{formatCountdown(ms)}</span>;
 }
 
-function useCountUp(target: number) {
-  const [v, setV] = useState(0);
+/** Score count-up with arcade ticks every 20 points and a callback when it settles. */
+function useCountUp(target: number, withSound: boolean, onDone?: () => void) {
+  const [v, setV] = useState(withSound ? 0 : target);
+  const done = useRef(onDone);
+  done.current = onDone;
   useEffect(() => {
-    if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return setV(target);
+    if (!withSound || window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) {
+      setV(target);
+      if (withSound) done.current?.();
+      return;
+    }
     let raf = 0;
     let start = 0;
+    let lastStep = 0;
     const step = (now: number) => {
       if (!start) start = now;
       const t = Math.min(1, (now - start) / 1100);
-      setV(Math.round(target * (1 - Math.pow(1 - t, 3))));
+      const val = Math.round(target * (1 - Math.pow(1 - t, 3)));
+      setV(val);
+      const k = Math.floor(val / 20);
+      if (k > lastStep) {
+        lastStep = k;
+        sfx.tick(k);
+      }
       if (t < 1) raf = requestAnimationFrame(step);
+      else done.current?.();
     };
     raf = requestAnimationFrame(step);
     return () => cancelAnimationFrame(raf);
-  }, [target]);
+  }, [target, withSound]);
   return v;
 }
 
@@ -278,10 +296,16 @@ function verdictForScore(score: number) {
   return "היית בכיוון, רק בכוכב לכת אחר.";
 }
 
-export function RunSummary({ run, opponent }: { run: RunState; opponent?: Opponent }) {
+export function RunSummary({ run, opponent, fresh = false }: { run: RunState; opponent?: Opponent; fresh?: boolean }) {
   const result = run.result!;
-  const shown = useCountUp(result.score);
   const isDaily = run.kind === "daily";
+  const shown = useCountUp(result.score, fresh, () => {
+    if (isDaily) sfx.dailyComplete(result.score);
+    else if (!opponent) sfx.challengeComplete("done");
+    else sfx.challengeComplete(result.score > opponent.score ? "win" : result.score < opponent.score ? "lose" : "tie");
+    if (isDaily && result.score >= 400) void celebrate("bul");
+    if (!isDaily && opponent && result.score > opponent.score) void celebrate("direct");
+  });
   const shareUrl = isDaily ? `${origin()}/daily` : `${origin()}/c/${run.set}?r=${encodeURIComponent(result.token)}`;
   const text = isDaily
     ? dailyShareText({ number: run.number ?? 1, emoji: result.emoji, score: result.score, url: shareUrl })

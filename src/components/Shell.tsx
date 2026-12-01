@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, type ReactNode } from "react";
 import { jerusalemDateKey } from "@/lib/daily";
 import { IconChart, IconMoon, IconSoundOff, IconSoundOn, IconSun } from "./icons";
+import { installAudioUnlock, setSoundEnabled, sfx, unlockAudio } from "./sound";
 import { setStore, useHydrated, useStore } from "./store";
 import { Toasts } from "./Toasts";
 import { Wordmark } from "./Wordmark";
@@ -30,6 +31,13 @@ export function Shell({ children }: { children: ReactNode }) {
     if (hydrated) document.documentElement.dataset.theme = theme;
   }, [theme, hydrated]);
 
+  // Audio: preference from storage; the context itself is only created inside a user gesture.
+  useEffect(() => {
+    if (!hydrated) return;
+    setSoundEnabled(store.settings.sound);
+    installAudioUnlock();
+  }, [hydrated, store.settings.sound]);
+
   const active = (href: string) => (href === "/" ? path === "/" || path.startsWith("/q/") : path === href || (href !== "/friend" ? false : path.startsWith("/c/")));
 
   return (
@@ -41,7 +49,15 @@ export function Shell({ children }: { children: ReactNode }) {
         <div className="flex items-center gap-1 text-ink-2">
           <button
             type="button"
-            onClick={() => setStore((s) => ({ ...s, settings: { ...s.settings, sound: !s.settings.sound } }))}
+            onClick={() => {
+              const on = !store.settings.sound;
+              setStore((s) => ({ ...s, settings: { ...s.settings, sound: on } }));
+              setSoundEnabled(on);
+              if (on) {
+                unlockAudio(); // we are inside the click gesture
+                sfx.toggleOn();
+              }
+            }}
             className="rounded-full p-2 hover:bg-card hover:text-ink"
             aria-label={store.settings.sound ? "השתק צלילים" : "הפעל צלילים"}
             aria-pressed={store.settings.sound}

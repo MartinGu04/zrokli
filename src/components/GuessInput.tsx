@@ -3,6 +3,7 @@
 import { forwardRef, useImperativeHandle, useMemo, useRef, useState } from "react";
 import { formatFull, formatHuman } from "@/lib/format";
 import { parseGuess } from "@/lib/parse";
+import { sfx } from "./sound";
 
 const CHIPS: { label: string; word: string }[] = [
   { label: "אלף", word: "אלף" },
@@ -47,6 +48,7 @@ export const GuessInput = forwardRef<
   const submit = () => {
     if (busy) return;
     if (!parsed.ok) {
+      sfx.invalid();
       setShowError(true);
       setShakeKey((k) => k + 1);
       inputRef.current?.focus();
@@ -56,6 +58,7 @@ export const GuessInput = forwardRef<
   };
 
   const applyChip = (word: string) => {
+    sfx.chip();
     const base = raw.replace(MAG_TAIL, "").trim();
     setRaw(base ? `${base} ${word}` : word);
     setShowError(false);

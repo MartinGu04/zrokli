@@ -14,31 +14,28 @@ import type { GuessInputHandle } from "./GuessInput";
 import { QuestionStage, type Phase } from "./QuestionStage";
 import { origin } from "./share";
 import { ShareButtons } from "./ShareButtons";
-import { play } from "./sound";
+import { sfx } from "./sound";
 import { getStore, setStore, useHydrated, useStore } from "./store";
 import { toast } from "./Toasts";
 import { useEnterToAdvance } from "./useEnter";
 
 
-export function announceUnlocks(unlocked: Achievement[], sound: boolean) {
+/** Achievement toasts land after the verdict sound so the two never collide. */
+export function announceUnlocks(unlocked: Achievement[], delay = 1400) {
   unlocked.forEach((a, i) =>
     setTimeout(() => {
       toast(`הישג חדש: ${a.name}`, a.emoji);
-      play("unlock", sound);
-    }, 1200 + i * 700),
+      sfx.achievement();
+    }, delay + i * 800),
   );
 }
 
-export function landEffects(tier: Tier, alive: boolean, sound: boolean) {
-  if (!alive) return play("out", sound);
-  if (tier === "bul") {
-    play("bul", sound);
-    void celebrate("bul");
-  } else if (tier === "direct") {
-    play("bul", sound);
-    void celebrate("direct");
-  } else if (tier === "close") play("good", sound);
-  else play("ok", sound);
+/** Verdict sound + celebration, fired the instant the marker lands. */
+export function landEffects(tier: Tier, alive: boolean, factor: number) {
+  sfx.result(tier, alive, factor);
+  if (!alive) return;
+  if (tier === "bul") void celebrate("bul");
+  else if (tier === "direct") void celebrate("direct");
 }
 
 export function FreePlay({ mode, first }: { mode: FreeModeId; first?: PublicQuestion }) {
@@ -61,6 +58,8 @@ export function FreePlay({ mode, first }: { mode: FreeModeId; first?: PublicQues
   const nextRef = useRef<HTMLButtonElement>(null);
   const proxyRef = useRef<HTMLInputElement>(null);
   const started = useRef(false);
+  const recordAnnounced = useRef(false);
+  const pendingRecord = useRef(false);
 
   const persist = useCallback(
     (q: PublicQuestion, s: number, r?: Reveal, a?: boolean) => setStore((st) => ({ ...st, free: { mode, streak: s, question: q, reveal: r, alive: a } })),
@@ -123,7 +122,7 @@ export function FreePlay({ mode, first }: { mode: FreeModeId; first?: PublicQues
     if (!question || phase !== "asking") return;
     setPhase("submitting");
     setError(null);
-    play("throw", getStore().settings.sound);
+    sfx.submit();
     try {
       const { reveal: r } = await api.reveal({ id: question.id, guess: raw });
       const ok = survives(r.assessment.factor, info.tolerance);
@@ -140,6 +139,12 @@ export function FreePlay({ mode, first }: { mode: FreeModeId; first?: PublicQues
         return { unlocked: unlockedList };
       })();
       setNewRecord(!ok && streak > 0 && streak > prevBest);
+      // Announce a new personal best once per run, the moment it is first beaten.
+      const beatRecord = ok && prevBest >= 3 && s > prevBest && !recordAnnounced.current;
+      if (beatRecord) {
+        recordAnnounced.current = true;
+        pendingRecord.current = true;
+      }
       setReveal(r);
       setAlive(ok);
       setStreak(s);
@@ -147,7 +152,7 @@ export function FreePlay({ mode, first }: { mode: FreeModeId; first?: PublicQues
       setLanded(false);
       setAnimate(true);
       setPhase("revealed");
-      announceUnlocks(unlocked, getStore().settings.sound);
+      announceUnlocks(unlocked, beatRecord ? 2200 : 1400);
       prefetch.current = fetchNext(ok ? s : 0, question.category);
       prefetch.current.catch(() => {});
     } catch (e) {
@@ -159,15 +164,26 @@ export function FreePlay({ mode, first }: { mode: FreeModeId; first?: PublicQues
 
   const onLanded = () => {
     setLanded(true);
-    if (reveal) landEffects(alive ? reveal.assessment.tier : "out", alive, getStore().settings.sound);
+    if (reveal) {
+      landEffects(alive ? reveal.assessment.tier : "out", alive, reveal.assessment.factor);
+      if (pendingRecord.current) {
+        pendingRecord.current = false;
+        setTimeout(() => {
+          sfx.record();
+          toast(`שיא אישי חדש: רצף ${streak}!`, "🏆");
+        }, 900);
+      }
+    }
     setTimeout(() => nextRef.current?.focus({ preventScroll: true }), 30);
   };
 
   const next = async () => {
     if (phase !== "revealed" || !landed || !question) return;
     proxyRef.current?.focus({ preventScroll: true }); // keeps the mobile keyboard open
+    sfx.next();
     const s = alive ? streak : 0;
     if (!alive) {
+      recordAnnounced.current = false;
       setStreak(0);
       setStore((st) => ({ ...st, stats: { ...st.stats, runs: st.stats.runs + 1 } }));
     }
