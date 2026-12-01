@@ -337,5 +337,287 @@
     "explanation": "דלעות ענק שוקלות בדרך כלל בין 68 ליותר מ-910 ק״ג. זה יותר מפרה! מה עושים איתה אחר כך? בעיקר מצטלמים.",
     "id": "food-016",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Honey — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Honey",
+        "evidence": [
+          "a hive will produce about 29 kilograms (65 lb) of honey per year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה קילוגרם דבש מייצרת כוורת ממוצעת בשנה?",
+    "unit": "ק\"ג",
+    "answer": 29,
+    "explanation": "כ-29 ק״ג בשנה. כל דבורה תורמת לאורך חייה רק כמות זעירה, אז בכל צנצנת יש עבודה של אלפי דבורים. תחשבו על זה כשאתם מטבלים תפוח בראש השנה.",
+    "id": "food-017",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Banana — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Banana",
+        "evidence": [
+          "world production of bananas and plantains combined was 179 million tonnes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2022,
+    "question": "כמה טונות בננות (כולל פלנטיין) יוצרו בעולם ב-2022?",
+    "unit": "טונות",
+    "answer": 179000000,
+    "explanation": "כ-179 מיליון טונות. הבננה היא אחד הפירות הנאכלים בעולם, והזן הנפוץ (קוונדיש) הוא בעצם שיבוט אחד ענק. כל הבננות בסופר הן תאומות.",
+    "id": "food-018",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sugarcane — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sugarcane",
+        "evidence": [
+          "totalling 1.9 billion tonnes in 2020"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2020,
+    "question": "כמה טונות קני סוכר יוצרו בעולם ב-2020, הגידול הגדול בעולם?",
+    "unit": "טונות",
+    "answer": 1900000000,
+    "explanation": "1.9 מיליארד טונות – הגידול החקלאי הגדול בעולם לפי כמות, 40% מזה בברזיל. חלק גדול הולך לדלק ביולוגי. וחלק לקולה שלכם.",
+    "id": "food-019",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Maize — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maize",
+        "evidence": [
+          "in 2020, world production was 1.1 billion tonnes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2020,
+    "question": "כמה טונות תירס יוצרו בעולם ב-2020?",
+    "unit": "טונות",
+    "answer": 1100000000,
+    "explanation": "1.1 מיליארד טונות – יותר מכל דגן אחר. רוב התירס בכלל לא נאכל ישירות על ידי בני אדם אלא הולך למספוא ולדלק.",
+    "id": "food-020",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Potato — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Potato",
+        "evidence": [
+          "china 94.8"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2024,
+    "question": "כמה טונות תפוחי אדמה גידלה סין ב-2024?",
+    "unit": "טונות",
+    "answer": 94800000,
+    "explanation": "כ-94.8 מיליון טונות – היצרנית הגדולה בעולם. אם מחלקים לכל תושב, יוצא כ-67 ק״ג. זה הרבה צ'יפס.",
+    "id": "food-021",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Watermelon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Watermelon",
+        "evidence": [
+          "weighing 159 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קילוגרם שקל האבטיח הכבד ביותר שתועד?",
+    "unit": "ק\"ג",
+    "answer": 159,
+    "explanation": "159 ק״ג – כמו שני גברים בוגרים. הזן נקרא 'קרולינה קרוס'. בקיץ הישראלי הוא היה מספיק לכל המשפחה המורחבת, ועוד היה נשאר.",
+    "id": "food-022",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Coca-Cola — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+        "evidence": [
+          "more than 1.8 billion company beverage servings each day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2013,
+    "question": "כמה מנות של משקאות קוקה-קולה שותים בעולם בכל יום?",
+    "unit": "מנות",
+    "answer": 1800000000,
+    "explanation": "יותר מ-1.8 מיליארד מנות ביום, ביותר מ-200 מדינות וטריטוריות. זה בערך מנה לכל ארבעה בני אדם, כל יום.",
+    "id": "food-023",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Pizza — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pizza",
+        "evidence": [
+          "in 2017, the world pizza market was us$128 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2017,
+    "question": "כמה דולר היה שווה שוק הפיצה העולמי ב-2017?",
+    "unit": "דולר",
+    "answer": 128000000000,
+    "explanation": "כ-128 מיליארד דולר. רק בארה״ב היו 76 אלף פיצריות. ולא, פיצה עם אננס לא נספרת. (סתם, היא כן.)",
+    "id": "food-024",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Milk — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Milk",
+        "evidence": [
+          "dairy farms produced around 730 million tonnes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2011,
+    "question": "כמה טונות חלב ייצרו המשקים בעולם ב-2011?",
+    "unit": "טונות",
+    "answer": 730000000,
+    "explanation": "כ-730 מיליון טונות, מ-260 מיליון פרות. בממוצע כ-2.8 טון חלב לפרה בשנה. מספיק לכמה מיליארדי קפוצ'ינו.",
+    "id": "food-025",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Milk — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Milk",
+        "evidence": [
+          "from 260 million dairy cows"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2011,
+    "question": "כמה פרות חלב היו בעולם ב-2011?",
+    "unit": "פרות",
+    "answer": 260000000,
+    "explanation": "כ-260 מיליון פרות חלב. ביחד הן מייצרות מאות מיליוני טונות חלב בשנה. ויש להן מעט מאוד ימי חופש.",
+    "id": "food-026",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Peanut — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peanut",
+        "evidence": [
+          "was 54 million tonnes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה טונות בוטנים יוצרו בעולם בשנה (לפי נתוני FAO)?",
+    "unit": "טונות",
+    "answer": 54000000,
+    "explanation": "כ-54 מיליון טונות, יותר משליש בסין. ובישראל, כמובן, חלק מכובד מהם הופך לבמבה.",
+    "id": "food-027",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tabasco sauce — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tabasco_sauce",
+        "evidence": [
+          "scoville scale 2500–5000 shu"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה יחידות סקוביל (הגבול העליון) יש ברוטב טבסקו?",
+    "unit": "יחידות סקוביל",
+    "answer": 5000,
+    "explanation": "בין 2,500 ל-5,000 יחידות סקוביל – חריף-בינוני. לעומת פלפל X עם 2.7 מיליון, טבסקו הוא בעצם מיץ עגבניות עם עצבים.",
+    "id": "food-028",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Egg as food — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Egg_as_food",
+        "evidence": [
+          "the united states produced 9.41 billion eggs"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2019,
+    "question": "כמה ביצים ייצרה ארה\"ב בחודש ינואר 2019 לבדו?",
+    "unit": "ביצים",
+    "answer": 9410000000,
+    "explanation": "9.41 מיליארד ביצים בחודש אחד! כמעט 30 ביצים לכל אמריקאי. וזה רק ינואר.",
+    "id": "food-029",
+    "origin": "editorial"
   }
 ]

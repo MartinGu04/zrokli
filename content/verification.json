@@ -1665,6 +1665,162 @@
    }
   ]
  },
+ "food-017": {
+  "ok": true,
+  "hash": "a5fa527a4aa8df01",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Honey",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-018": {
+  "ok": true,
+  "hash": "f0fa0b970ec8254a",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Banana",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-019": {
+  "ok": true,
+  "hash": "7efd2141c33ba5a6",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sugarcane",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-020": {
+  "ok": true,
+  "hash": "543211af2ab04d5d",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Maize",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-021": {
+  "ok": true,
+  "hash": "0a4639a82bdd2a74",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Potato",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-022": {
+  "ok": true,
+  "hash": "f1f840b6093f79ea",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Watermelon",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-023": {
+  "ok": true,
+  "hash": "1033a73bb423c11b",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-024": {
+  "ok": true,
+  "hash": "2239c3374de251d7",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pizza",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-025": {
+  "ok": true,
+  "hash": "dca50bd629ba49f6",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Milk",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-026": {
+  "ok": true,
+  "hash": "ae2c3c07047d881f",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Milk",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-027": {
+  "ok": true,
+  "hash": "efa636ba755b752c",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Peanut",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-028": {
+  "ok": true,
+  "hash": "2686187132e90dcd",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tabasco_sauce",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-029": {
+  "ok": true,
+  "hash": "fa8ec8929e67c0b2",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Egg_as_food",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "israel-001": {
   "ok": true,
   "hash": "9ea5945b9766ffbc",
@@ -2246,6 +2402,114 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Gross_world_product",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-016": {
+  "ok": true,
+  "hash": "32c75f207b0e2b37",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mona_Lisa",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-017": {
+  "ok": true,
+  "hash": "42ace5c98f66f647",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Cullinan_Diamond",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-018": {
+  "ok": true,
+  "hash": "405645a0d2fd8d42",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Neymar",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-019": {
+  "ok": true,
+  "hash": "ed88e38a5cf53221",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-020": {
+  "ok": true,
+  "hash": "02d5fb8a33d12d4a",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hyperinflation_in_Zimbabwe",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-021": {
+  "ok": true,
+  "hash": "d88f0515fc3cacdf",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tulip_mania",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-022": {
+  "ok": true,
+  "hash": "cb783b4aee02581e",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Super_Bowl_advertising",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-023": {
+  "ok": true,
+  "hash": "64f32560c9773391",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Penny_(United_States_coin)",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-024": {
+  "ok": true,
+  "hash": "e058dd1c038a64c3",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Apple_Inc.",
     "status": 200,
     "missing": []
    }
@@ -2870,6 +3134,186 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Email",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-016": {
+  "ok": true,
+  "hash": "a837650793c0cc8a",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Facebook",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-017": {
+  "ok": true,
+  "hash": "d14e2e89828b7dc2",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Spotify",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-018": {
+  "ok": true,
+  "hash": "4f2b22f31025cd9c",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Netflix",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-019": {
+  "ok": true,
+  "hash": "8b4a401648e56e03",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Wikipedia",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-020": {
+  "ok": true,
+  "hash": "e2d60237bdb2b6e4",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Twitter",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-021": {
+  "ok": true,
+  "hash": "7c784d5354f8f05d",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Smartphone",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-022": {
+  "ok": true,
+  "hash": "2227e9bc2c22aa0b",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/QR_code",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-023": {
+  "ok": true,
+  "hash": "765a00d38bc264b4",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Compact_disc",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-024": {
+  "ok": true,
+  "hash": "12402f117f394025",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-025": {
+  "ok": true,
+  "hash": "46f30194829906c1",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-026": {
+  "ok": true,
+  "hash": "bff14d6999746cb5",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Nokia_3310",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-027": {
+  "ok": true,
+  "hash": "b9b71bc2eb117a66",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/PlayStation_2",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-028": {
+  "ok": true,
+  "hash": "3d60e1fa6ae50e7c",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Rubik's_Cube",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-029": {
+  "ok": true,
+  "hash": "c454386baf6f9250",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Moore's_law",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "tech-030": {
+  "ok": true,
+  "hash": "b8dd3ac36160a7d1",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Game_Boy",
     "status": 200,
     "missing": []
    }

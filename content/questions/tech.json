@@ -322,5 +322,325 @@
     "explanation": "כ-1.4 מיליארד משתמשי מייל, ששלחו כ-50 מיליארד מיילים שאינם ספאם ביום. ואם תוסיפו ספאם, המספרים הופכים לבדיחה.",
     "id": "tech-015",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Facebook — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Facebook",
+        "evidence": [
+          "3.07&nbsp;billion monthly active users"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2026,
+    "question": "כמה משתמשים פעילים בחודש היו לפייסבוק במרץ 2026?",
+    "unit": "משתמשים",
+    "answer": 3070000000,
+    "explanation": "כ-3.07 מיליארד – יותר משליש מהאנושות. והרבה מהם נכנסים בעיקר כדי לראות מי חוגג יום הולדת.",
+    "id": "tech-016",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Spotify — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Spotify",
+        "evidence": [
+          "over 788 million monthly active users comprising 306 million paying subscribers"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה משתמשים פעילים בחודש יש לספוטיפיי?",
+    "unit": "משתמשים",
+    "answer": 788000000,
+    "explanation": "יותר מ-788 מיליון משתמשים, מתוכם כ-306 מיליון מנויים משלמים. וכולם, כמובן, בטוחים שיש להם את הטעם המוזיקלי הכי טוב.",
+    "id": "tech-017",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Netflix — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Netflix",
+        "evidence": [
+          "with 325 million paid memberships in more than 190 countries as of 2026"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2026,
+    "question": "כמה מנויים משלמים היו לנטפליקס ב-2026?",
+    "unit": "מנויים",
+    "answer": 325000000,
+    "explanation": "כ-325 מיליון מנויים ביותר מ-190 מדינות. ובכל בית יש לפחות שלושה אנשים שמשתמשים באותה סיסמה.",
+    "id": "tech-018",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Wikipedia — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wikipedia",
+        "evidence": [
+          "15 million edits per month (about five edits per second on average)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה עריכות בחודש מתבצעות בוויקיפדיה?",
+    "unit": "עריכות",
+    "answer": 15000000,
+    "explanation": "כ-15 מיליון עריכות בחודש – בערך חמש בכל שנייה. רובן תיקוני פסיקים, וחלקן ויכוחים של שנים על נושאים שאיש לא שמע עליהם.",
+    "id": "tech-019",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Twitter — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Twitter",
+        "evidence": [
+          "340 million daily tweets"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2012,
+    "question": "כמה ציוצים ביום נכתבו בטוויטר כבר ב-2012?",
+    "unit": "ציוצים",
+    "answer": 340000000,
+    "explanation": "340 מיליון ציוצים ביום מ-100 מיליון משתמשים. בממוצע 3.4 ציוצים לאדם ביום. רובם, כנראה, תלונות על מזג האוויר.",
+    "id": "tech-020",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Smartphone — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Smartphone",
+        "evidence": [
+          "in 2019 alone, 1.54 billion s"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2019,
+    "question": "כמה סמארטפונים נמכרו בעולם ב-2019?",
+    "unit": "סמארטפונים",
+    "answer": 1540000000,
+    "explanation": "1.54 מיליארד בשנה אחת – כ-4 מיליון ביום. וכמעט כולם יגיעו למגירת 'הטלפונים הישנים שאולי נצטרך'.",
+    "id": "tech-021",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "QR code — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/QR_code",
+        "evidence": [
+          "numeric only 7089"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה ספרות (מספרים בלבד) אפשר לקודד בקוד QR אחד בגודל המרבי?",
+    "unit": "ספרות",
+    "answer": 7089,
+    "explanation": "עד 7,089 ספרות! או 4,296 תווים אלפאנומריים. מספיק לכתוב סיפור קצר ולהדביק על הדלת.",
+    "id": "tech-022",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Compact disc — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Compact_disc",
+        "evidence": [
+          "typically hold up to 74 minutes of audio"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה דקות של שמע מכיל בדרך כלל תקליטור (CD) רגיל?",
+    "unit": "דקות",
+    "answer": 74,
+    "explanation": "עד 74 דקות, לפי השמועה כדי שתיכנס הסימפוניה התשיעית של בטהובן. בתקליטור יש כ-650 מגה-בייט – פחות מסרטון אחד בטיקטוק באיכות גבוהה.",
+    "id": "tech-023",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Super Mario Bros. — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+        "evidence": [
+          "with more than 58 million copies sold worldwide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה עותקים של 'סופר מריו ברוס' המקורי נמכרו?",
+    "unit": "עותקים",
+    "answer": 58000000,
+    "explanation": "יותר מ-58 מיליון עותקים. השרברב האיטלקי הציל את תעשיית משחקי הווידאו אחרי המשבר של 1983. והנסיכה עדיין בטירה אחרת.",
+    "id": "tech-024",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Grand Theft Auto V — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V",
+        "evidence": [
+          "us$1 billion in its first three days"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה דולר הכניס GTA V בשלושת הימים הראשונים למכירתו?",
+    "unit": "דולר",
+    "answer": 1000000000,
+    "explanation": "מיליארד דולר בשלושה ימים – מוצר הבידור הנמכר ביותר בהיסטוריה עד אז. 800 מיליון כבר ביום הראשון.",
+    "id": "tech-025",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Nokia 3310 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nokia_3310",
+        "evidence": [
+          "with 126 million units sold worldwide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה מכשירי נוקיה 3310 נמכרו?",
+    "unit": "מכשירים",
+    "answer": 126000000,
+    "explanation": "126 מיליון יחידות! הטלפון שאי אפשר לשבור, עם סוללה לשבוע ומשחק נחש. יש אנשים שעדיין מחפשים את המטען שלו.",
+    "id": "tech-026",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "PlayStation 2 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/PlayStation_2",
+        "evidence": [
+          "having sold 160 million units worldwide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה יחידות של פלייסטיישן 2 נמכרו – הקונסולה הנמכרת בכל הזמנים?",
+    "unit": "יחידות",
+    "answer": 160000000,
+    "explanation": "160 מיליון יחידות – כמעט פי שלושה מכל המתחרות של אותו דור ביחד. והרבה מהן עדיין עובדות במחסנים של הורים.",
+    "id": "tech-027",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Rubik's Cube — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rubik's_Cube",
+        "evidence": [
+          "around 500 million cubes had been sold worldwide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2024,
+    "question": "כמה קוביות הונגריות נמכרו בעולם (נכון לינואר 2024)?",
+    "unit": "קוביות",
+    "answer": 500000000,
+    "explanation": "כ-500 מיליון קוביות – משחק הפאזל הנמכר בעולם. ורובן, סטטיסטית, נפתרו פעם אחת: כשהוציאו אותן מהאריזה.",
+    "id": "tech-028",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Moore's law — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moore's_law",
+        "evidence": [
+          "nearly doubling every two years"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כל כמה שנים מכפיל את עצמו מספר הטרנזיסטורים בשבב, לפי חוק מור?",
+    "unit": "שנים",
+    "answer": 2,
+    "explanation": "בערך כל שנתיים – תחזית מ-1965 שמחזיקה מעמד עשרות שנים. לכן הטלפון שלכם חזק יותר מכל המחשבים של נאס״א בזמן הנחיתה על הירח.",
+    "id": "tech-029",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Game Boy — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Game_Boy",
+        "evidence": [
+          "over 59.89 million units of the various monochrome game boy models"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה יחידות של מכשירי גיים בוי בשחור-לבן נמכרו?",
+    "unit": "יחידות",
+    "answer": 59890000,
+    "explanation": "כמעט 60 מיליון. עם מסך ירקרק, ארבע סוללות AA, וטטריס – זה היה הטלפון החכם של שנות ה-90.",
+    "id": "tech-030",
+    "origin": "editorial"
   }
 ]

@@ -323,5 +323,201 @@
     "explanation": "כ-180 טריליון דולר (בשווי כוח קנייה). אם מחלקים לכל תושבי העולם, יוצא בערך 22 אלף דולר לאדם בשנה. המציאות, כמובן, לא מתחלקת שווה.",
     "id": "money-015",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mona Lisa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mona_Lisa",
+        "evidence": [
+          "highest known painting insurance valuation in history at us$100 million in 1962"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1962,
+    "question": "בכמה דולר בוטחה המונה ליזה ב-1962?",
+    "unit": "דולר",
+    "answer": 100000000,
+    "explanation": "100 מיליון דולר – שיא גינס לביטוח ציור, שבערכים של היום שווה הרבה יותר. ובכל זאת, הלובר לא מוכר. שאלנו.",
+    "id": "money-016",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Cullinan Diamond — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cullinan_Diamond",
+        "evidence": [
+          "weight 3106 carats (621.2 g)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קראטים שקל יהלום קולינן, היהלום הגולמי הגדול ביותר שנמצא?",
+    "unit": "קראט",
+    "answer": 3106,
+    "explanation": "3,106 קראט – כ-621 גרם, יותר מחצי קילו של יהלום! ממנו נחתכו 105 אבנים, כולל שתיים שמשובצות בתכשיטי הכתר הבריטי.",
+    "id": "money-017",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Neymar — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Neymar",
+        "evidence": [
+          "in a world-record €222 million transfer"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2017,
+    "question": "בכמה יורו עבר ניימאר לפריז סן-ז'רמן ב-2017, שיא העברות עולמי?",
+    "unit": "יורו",
+    "answer": 222000000,
+    "explanation": "222 מיליון יורו – שיא שעדיין לא נשבר. זה יותר מהתקציב השנתי של לא מעט קבוצות בליגה. ביחד.",
+    "id": "money-018",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "IPhone (1st generation) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
+        "evidence": [
+          "at the price of $499 for the 4 gb model"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2007,
+    "question": "כמה דולר עלה האייפון הראשון בדגם הבסיסי (4GB) ב-2007?",
+    "unit": "דולר",
+    "answer": 499,
+    "explanation": "499 דולר, ועוד חוזה לשנתיים. היום זה נשמע זול, אבל אז אנשים אמרו 'מי צריך טלפון בלי מקשים?'",
+    "id": "money-019",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hyperinflation in Zimbabwe — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hyperinflation_in_Zimbabwe",
+        "evidence": [
+          "zimbabwe's inflation of almost 250000% in 2007"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2007,
+    "question": "מה היה שיעור האינפלציה בזימבבואה ב-2007, באחוזים?",
+    "unit": "אחוזים",
+    "answer": 250000,
+    "explanation": "כמעט 250 אלף אחוז! ובהמשך זה הפך לגרוע הרבה יותר, עד שהודפס שטר של 100 טריליון דולר זימבבואי. שווה יותר כמזכרת מאשר ככסף.",
+    "id": "money-020",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tulip mania — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tulip_mania",
+        "evidence": [
+          "sold for ƒ10000 (in guilders"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה גילדנים עלה פקעת הצבעוני היקרה ביותר בשיא 'שגעון הצבעונים' בהולנד?",
+    "unit": "גילדנים",
+    "answer": 10000,
+    "explanation": "10,000 גילדנים – כ-135 אלף יורו בערכים של היום, על פקעת אחת. הבועה הפיננסית הראשונה המתועדת. מזכיר משהו?",
+    "id": "money-021",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Super Bowl advertising — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Super_Bowl_advertising",
+        "evidence": [
+          "from $37500"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1967,
+    "question": "כמה דולר עלתה פרסומת בסופרבול הראשון, ב-1967?",
+    "unit": "דולר",
+    "answer": 37500,
+    "explanation": "37,500 דולר בלבד. היום מחיר של כמה שניות בסופרבול מגיע למיליוני דולרים. האינפלציה של הפרסומות עלתה על כל מדד.",
+    "id": "money-022",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Penny (United States coin) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Penny_(United_States_coin)",
+        "evidence": [
+          "penny costs 2.06 cents to make in 2018"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2018,
+    "question": "כמה סנטים עלה למטבעה האמריקאית לייצר מטבע של סנט אחד ב-2018?",
+    "unit": "סנטים",
+    "answer": 2.06,
+    "explanation": "2.06 סנטים – פי שניים מהערך שלו! כל סנט שיוצא מהמפעל הוא הפסד.",
+    "id": "money-023",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Apple Inc. — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Apple_Inc.",
+        "evidence": [
+          "the first publicly traded us company to be valued at over $1 trillion in 2018"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2018,
+    "question": "באיזה שווי שוק (בדולרים) הפכה אפל לחברה האמריקאית הציבורית הראשונה שחצתה את הרף ב-2018?",
+    "unit": "דולר",
+    "answer": 1000000000000,
+    "explanation": "טריליון דולר – אפל הייתה הראשונה שחצתה אותו, ב-2018. מאז היא כבר הוכפלה כמה פעמים. מתברר שאנשים באמת אוהבים לקנות מטענים חדשים.",
+    "id": "money-024",
+    "origin": "editorial"
   }
 ]
