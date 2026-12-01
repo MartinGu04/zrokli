@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 type Toast = { id: number; text: string; emoji?: string };
 let seq = 0;
@@ -11,24 +11,45 @@ export function toast(text: string, emoji?: string) {
   listeners.forEach((l) => l(t));
 }
 
+const SHOW_MS = 2600;
+
+/**
+ * One toast at a time, over the header strip: it never covers the question,
+ * the answer cards or the "next" button. Further toasts wait in a short queue.
+ */
 export function Toasts() {
-  const [items, setItems] = useState<Toast[]>([]);
+  const [current, setCurrent] = useState<Toast | null>(null);
+  const queue = useRef<Toast[]>([]);
+  const busy = useRef(false);
+
   useEffect(() => {
+    const showNext = () => {
+      const t = queue.current.shift();
+      if (!t) {
+        busy.current = false;
+        setCurrent(null);
+        return;
+      }
+      busy.current = true;
+      setCurrent(t);
+      setTimeout(showNext, SHOW_MS);
+    };
     const l = (t: Toast) => {
-      setItems((xs) => [...xs, t]);
-      setTimeout(() => setItems((xs) => xs.filter((x) => x.id !== t.id)), 3600);
+      queue.current = [...queue.current, t].slice(-4);
+      if (!busy.current) showNext();
     };
     listeners.add(l);
     return () => void listeners.delete(l);
   }, []);
+
   return (
-    <div aria-live="polite" className="pointer-events-none fixed inset-x-0 bottom-[max(1rem,env(safe-area-inset-bottom))] z-50 flex flex-col-reverse items-center gap-2 px-4">
-      {items.map((t) => (
-        <div key={t.id} className="anim-toast flex items-center gap-2 rounded-full border border-line bg-card px-4 py-2.5 text-sm font-medium text-ink shadow-[var(--shadow)]">
-          {t.emoji && <span className="text-lg">{t.emoji}</span>}
-          <span>{t.text}</span>
+    <div aria-live="polite" className="pointer-events-none fixed inset-x-0 top-2 z-50 flex justify-center px-4">
+      {current && (
+        <div key={current.id} className="anim-toast flex max-w-[560px] items-center gap-2 rounded-full border border-line bg-card px-4 py-2.5 text-sm font-medium text-ink shadow-[var(--shadow)]">
+          {current.emoji && <span className="text-lg">{current.emoji}</span>}
+          <span>{current.text}</span>
         </div>
-      ))}
+      )}
     </div>
   );
 }
