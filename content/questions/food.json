@@ -822,5 +822,70 @@
     "explanation": "כ-300 מיליון טונות – ורק חלק קטן ממנו מגיע לשולחן. רובו הולך לתעשייה הכימית ולפיזור על כבישים מושלגים.",
     "id": "food-038",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Instant noodles — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Instant_noodles",
+        "evidence": [
+          "approximately 103 billion servings of instant noodles were eaten worldwide every year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2018,
+    "question": "כמה מנות נודלס אינסטנט נאכלות בעולם בשנה?",
+    "unit": "מנות",
+    "answer": 103000000000,
+    "explanation": "כ-103 מיליארד מנות בשנה – כ-13 לכל אדם. ארוחת הסטודנטים הלאומית של כוכב הלכת.",
+    "id": "food-039",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Pineapple — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pineapple",
+        "evidence": [
+          "after 12 to 20 months, the stem grows into a spike-like inflorescence"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה חודשים (הגבול העליון) לוקח לצמח האננס לגדול עד שמתחילה להיווצר הפרי?",
+    "unit": "חודשים",
+    "answer": 20,
+    "explanation": "12–20 חודשים עד שהתפרחת מופיעה, ועוד כמה חודשים עד שהפרי מבשיל. וכל צמח מייצר בדרך כלל פרי אחד בכל פעם. סבלנות טרופית.",
+    "id": "food-040",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Garlic — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Garlic",
+        "evidence": [
+          "world production of garlic was 30 million tonnes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2024,
+    "question": "כמה טונות שום יוצרו בעולם ב-2024?",
+    "unit": "טונות",
+    "answer": 30000000,
+    "explanation": "כ-30 מיליון טונות, 73% מהם בסין. מספיק כדי להרחיק את כל הערפדים בגלקסיה. ואת כל המשתתפים בפגישה שאחרי ארוחת הצהריים.",
+    "id": "food-041",
+    "origin": "editorial"
   }
 ]

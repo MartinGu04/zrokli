@@ -585,5 +585,47 @@
     "explanation": "2.04 מיליארד דולר בהגרלה אחת ב-2022. והסיכוי לזכות היה 1 ל-292 מיליון. זה היה כנראה האדם הכי מופתע בקליפורניה באותו בוקר.",
     "id": "money-027",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bitcoin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bitcoin",
+        "evidence": [
+          "100000000"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "לכמה סאטושי (היחידה הקטנה ביותר) מתחלק ביטקוין אחד?",
+    "unit": "סאטושי",
+    "answer": 100000000,
+    "explanation": "100 מיליון סאטושי בכל ביטקוין. כלומר, גם אם ביטקוין שווה הון, אפשר לקנות שבריר זעיר ממנו. הקפה שלכם – עדיין יקר.",
+    "id": "money-028",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Walmart — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Walmart",
+        "evidence": [
+          "the largest private employer in the world, with 2.1 million employees"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה עובדים מעסיקה וולמארט, המעסיק הפרטי הגדול בעולם?",
+    "unit": "עובדים",
+    "answer": 2100000,
+    "explanation": "כ-2.1 מיליון עובדים – יותר מכל אוכלוסיית ירושלים ותל אביב ביחד. ניהול משמרות ברמה של מדינה קטנה.",
+    "id": "money-029",
+    "origin": "editorial"
   }
 ]

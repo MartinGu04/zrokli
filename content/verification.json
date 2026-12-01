@@ -1179,6 +1179,54 @@
    }
   ]
  },
+ "animals-040": {
+  "ok": true,
+  "hash": "ce3976f6a19a98f7",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sperm_whale",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-041": {
+  "ok": true,
+  "hash": "dda35d0b44bba658",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Dragonfly",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-042": {
+  "ok": true,
+  "hash": "33ed3e7903147e36",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hippopotamus",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-043": {
+  "ok": true,
+  "hash": "6f664a30d0b5a5a6",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Polar_bear",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "body-001": {
   "ok": true,
   "hash": "6a1badbb80b67c24",
@@ -1654,6 +1702,30 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Vertebral_column",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "body-041": {
+  "ok": true,
+  "hash": "29bfb1c05be176bc",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pregnancy",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "body-042": {
+  "ok": true,
+  "hash": "fd5d2cd5731aa1a0",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Handedness",
     "status": 200,
     "missing": []
    }
@@ -2480,6 +2552,42 @@
    }
   ]
  },
+ "food-039": {
+  "ok": true,
+  "hash": "41e66647e51e1a06",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Instant_noodles",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-040": {
+  "ok": true,
+  "hash": "028f48568877f868",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pineapple",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "food-041": {
+  "ok": true,
+  "hash": "cf9b9adaa39ec2ae",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Garlic",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "israel-001": {
   "ok": true,
   "hash": "9ea5945b9766ffbc",
@@ -3294,6 +3402,30 @@
    }
   ]
  },
+ "money-028": {
+  "ok": true,
+  "hash": "fdb3fee5ee82dae9",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bitcoin",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "money-029": {
+  "ok": true,
+  "hash": "a18b67fcc3f18734",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Walmart",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "space-001": {
   "ok": true,
   "hash": "389bb93fb8fc4e75",
@@ -3829,6 +3961,30 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Avogadro_constant",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-046": {
+  "ok": true,
+  "hash": "f3e5dc2f2ad657c4",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Voyager_1",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-047": {
+  "ok": true,
+  "hash": "836922c6319745aa",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Galactic_year",
     "status": 200,
     "missing": []
    }
@@ -4849,6 +5005,78 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Titanic",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-052": {
+  "ok": true,
+  "hash": "9622ed21653fd9b5",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Caspian_Sea",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-053": {
+  "ok": true,
+  "hash": "1705d1cc41eaad25",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Death_Valley",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-054": {
+  "ok": true,
+  "hash": "51c7c2dd4511f125",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/San_Marino",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-055": {
+  "ok": true,
+  "hash": "05d59662715bd1c8",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Japan",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-056": {
+  "ok": true,
+  "hash": "e300a4ea201dec0f",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Antarctica",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-057": {
+  "ok": true,
+  "hash": "46ee5500a789e5c7",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mount_Everest",
     "status": 200,
     "missing": []
    }

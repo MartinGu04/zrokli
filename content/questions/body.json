@@ -880,5 +880,47 @@
     "explanation": "33 חוליות, כשהתחתונות מתאחות לעצה ולעצם הזנב. אבל אם תשאלו את הגב שלכם אחרי יום עבודה – הוא ירגיש כל אחת בנפרד.",
     "id": "body-040",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Pregnancy — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pregnancy",
+        "evidence": [
+          "duration ~40 weeks from the last menstrual period"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שבועות נמשך היריון ממוצע (מהווסת האחרונה)?",
+    "unit": "שבועות",
+    "answer": 40,
+    "explanation": "כ-40 שבועות, כלומר כ-280 ימים. ה'תשעה חודשים' המפורסמים הם בעצם קצת יותר מתשעה. כל הורה ישמח לספר לכם כמה זה מרגיש.",
+    "id": "body-041",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Handedness — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Handedness",
+        "evidence": [
+          "approximately 10% of people are left-handed"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה אחוזים מבני האדם הם שמאליים?",
+    "unit": "אחוזים",
+    "answer": 10,
+    "explanation": "כ-10%. בעבר ניסו 'לתקן' ילדים שמאליים ולהכריח אותם לכתוב ביד ימין. היום הם בעיקר נאבקים במספריים ובפותחני קופסאות.",
+    "id": "body-042",
+    "origin": "editorial"
   }
 ]

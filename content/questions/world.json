@@ -1070,5 +1070,133 @@
     "explanation": "כ-269 מטר – כמעט שלושה מגרשי כדורגל באורך. בזמנה הייתה הספינה הגדולה ביותר בעולם. לא, היא לא הייתה 'בלתי ניתנת לטביעה'.",
     "id": "world-051",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Caspian Sea — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Caspian_Sea",
+        "evidence": [
+          "{{cvt|389000|km2|0}}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה שטחו של הים הכספי, הגוף המים הסגור הגדול בעולם, בקמ\"ר?",
+    "unit": "קמ\"ר",
+    "answer": 389000,
+    "explanation": "כ-389 אלף קמ״ר – יותר מגרמניה כולה. ויכוח של עשרות שנים: האם זה ים או אגם? התשובה המשפטית משפיעה על זכויות לנפט.",
+    "id": "world-052",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Death Valley — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Death_Valley",
+        "evidence": [
+          "recorded a temperature of 134 °f (56.7 °c) at furnace creek"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1913,
+    "question": "מה הטמפרטורה הגבוהה ביותר שנמדדה בעמק המוות בקליפורניה, במעלות צלזיוס?",
+    "unit": "מעלות צלזיוס",
+    "answer": 56.7,
+    "explanation": "56.7 מעלות, ב-1913 – שיא העולם הרשמי. בימי קיץ רגילים מגיעים שם לכ-47. אנשים באים במיוחד כדי להצטלם עם המדחום.",
+    "id": "world-053",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "San Marino — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/San_Marino",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"61.19\"}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה שטחה של סן מרינו, אחת המדינות הקטנות באירופה, בקמ\"ר?",
+    "unit": "קמ\"ר",
+    "answer": 61,
+    "explanation": "כ-61 קמ״ר – בערך כמו עיר בינונית. היא אחת הרפובליקות העתיקות בעולם, ומוקפת כולה באיטליה.",
+    "id": "world-054",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Japan — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Japan",
+        "evidence": [
+          "over 14000 smaller islands"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה איים קטנים (מלבד ארבעת הגדולים) יש ביפן?",
+    "unit": "איים",
+    "answer": 14000,
+    "explanation": "יותר מ-14 אלף איים קטנים לצד ארבעת האיים הגדולים. רובם לא מיושבים. ובכל זאת, בטוקיו קשה למצוא דירה.",
+    "id": "world-055",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Antarctica — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Antarctica",
+        "evidence": [
+          "antarctica covers more than 14.2 million km 2"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה שטחה של אנטארקטיקה, בקמ\"ר?",
+    "unit": "קמ\"ר",
+    "answer": 14200000,
+    "explanation": "יותר מ-14.2 מיליון קמ״ר – כמעט כפול מאוסטרליה. ואין בה אף תושב קבע. רק חוקרים, פינגווינים ושקט.",
+    "id": "world-056",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mount Everest — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+        "evidence": [
+          "as of may 2024, 340 people have died on everest"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2024,
+    "question": "כמה בני אדם מתו בניסיונות לטפס על האוורסט, נכון למאי 2024?",
+    "unit": "אנשים",
+    "answer": 340,
+    "explanation": "340 בני אדם, ויותר מ-200 גופות עדיין נמצאות על ההר – קשה ומסוכן מדי להוריד אותן. האוורסט מזכיר שהטבע לא סולח.",
+    "id": "world-057",
+    "origin": "editorial"
   }
 ]

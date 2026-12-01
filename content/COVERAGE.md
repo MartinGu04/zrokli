@@ -4,38 +4,38 @@ Generated 2026-12-01 by `npm run questions:report`.
 
 | | Count |
 |---|---:|
-| Total authored | 275 |
-| **Live (published + source-verified)** | **275** |
-| status: published | 275 |
+| Total authored | 395 |
+| **Live (published + source-verified)** | **394** |
+| status: published | 394 |
 | status: reviewed | 0 |
 | status: draft | 0 |
-| status: rejected | 0 |
-| kind: documented fact (live) | 236 |
-| kind: calculated estimate (live) | 39 |
+| status: rejected | 1 |
+| kind: documented fact (live) | 346 |
+| kind: calculated estimate (live) | 48 |
 
 ## By category (live / target)
 
 | Category | Live | Target | Progress | Easy | Medium | Hard |
 |---|---:|---:|---|---:|---:|---:|
-| 🤪 הזוי (`absurd`) | 37 | 350 | █░░░░░░░░░ | 9 | 21 | 7 |
-| 🛒 יומיום (`everyday`) | 16 | 250 | █░░░░░░░░░ | 7 | 8 | 1 |
-| 🇮🇱 ישראל (`israel`) | 33 | 200 | ██░░░░░░░░ | 13 | 19 | 1 |
-| 🫀 גוף האדם (`body`) | 28 | 200 | █░░░░░░░░░ | 8 | 15 | 5 |
-| 🐘 חיות (`animals`) | 36 | 200 | ██░░░░░░░░ | 11 | 21 | 4 |
-| 🪐 מדע וחלל (`space`) | 37 | 200 | ██░░░░░░░░ | 8 | 21 | 8 |
-| 🍕 אוכל ושתייה (`food`) | 16 | 150 | █░░░░░░░░░ | 3 | 9 | 4 |
-| 📱 טכנולוגיה ואינטרנט (`tech`) | 15 | 150 | █░░░░░░░░░ | 4 | 8 | 3 |
-| 💸 כסף וכלכלה (`money`) | 15 | 150 | █░░░░░░░░░ | 3 | 8 | 4 |
-| 🌍 גאוגרפיה והיסטוריה (`world`) | 42 | 150 | ███░░░░░░░ | 19 | 21 | 2 |
-| **Total** | **275** | **2000** | | | | |
+| 🤪 הזוי (`absurd`) | 50 | 350 | █░░░░░░░░░ | 10 | 31 | 9 |
+| 🛒 יומיום (`everyday`) | 30 | 250 | █░░░░░░░░░ | 14 | 15 | 1 |
+| 🇮🇱 ישראל (`israel`) | 40 | 200 | ██░░░░░░░░ | 16 | 22 | 2 |
+| 🫀 גוף האדם (`body`) | 40 | 200 | ██░░░░░░░░ | 12 | 18 | 10 |
+| 🐘 חיות (`animals`) | 39 | 200 | ██░░░░░░░░ | 12 | 23 | 4 |
+| 🪐 מדע וחלל (`space`) | 45 | 200 | ██░░░░░░░░ | 9 | 24 | 12 |
+| 🍕 אוכל ושתייה (`food`) | 38 | 150 | ███░░░░░░░ | 7 | 25 | 6 |
+| 📱 טכנולוגיה ואינטרנט (`tech`) | 34 | 150 | ██░░░░░░░░ | 11 | 20 | 3 |
+| 💸 כסף וכלכלה (`money`) | 27 | 150 | ██░░░░░░░░ | 4 | 15 | 8 |
+| 🌍 גאוגרפיה והיסטוריה (`world`) | 51 | 150 | ███░░░░░░░ | 22 | 26 | 3 |
+| **Total** | **394** | **2000** | | | | |
 
 ## Source hosts (live questions)
 
-- en.wikipedia.org: 287
+- en.wikipedia.org: 413
 - he.wikipedia.org: 4
 
 ## Not live
 
 - Failed source verification: 0
-- Validation errors: 1
-- Warnings: 17
+- Validation errors: 0
+- Warnings: 34

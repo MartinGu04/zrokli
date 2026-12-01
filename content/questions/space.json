@@ -950,5 +950,47 @@
     "explanation": "כ-6.022×10²³. אם תיקחו מול של גרגירי פופקורן, הם יכסו את ארה״ב בשכבה בעובי של קילומטרים. ובכל זאת, מול של מים הוא רק 18 מ״ל.",
     "id": "space-045",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Voyager 1 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Voyager_1",
+        "evidence": [
+          "traveling at about 17 km/s"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "באיזו מהירות מתרחקת החללית וויאג'ר 1 מהשמש, בקילומטרים לשנייה?",
+    "unit": "ק\"מ לשנייה",
+    "answer": 17,
+    "explanation": "כ-17 ק״מ בשנייה. היא שוגרה ב-1977 והיא העצם האנושי הרחוק ביותר. על הסיפון: תקליט זהב עם ברכות בעשרות שפות, למקרה שמישהו ימצא.",
+    "id": "space-046",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Galactic year — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Galactic_year",
+        "evidence": [
+          "average speed of 230 km/s (828000 km/h)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "באיזו מהירות נע מערכת השמש סביב מרכז שביל החלב, בקמ\"ש?",
+    "unit": "קמ\"ש",
+    "answer": 828000,
+    "explanation": "כ-828 אלף קמ״ש! ועדיין לוקח כ-230 מיליון שנה להשלים סיבוב אחד. בפעם האחרונה שהיינו כאן, הדינוזאורים רק התחילו.",
+    "id": "space-047",
+    "origin": "editorial"
   }
 ]

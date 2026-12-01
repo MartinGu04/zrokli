@@ -817,5 +817,89 @@
     "explanation": "עד 88.5 קמ״ש – החיה היבשתית המהירה ביבשת אמריקה. והיא מסוגלת להחזיק מהירות גבוהה הרבה יותר זמן מהברדלס.",
     "id": "animals-039",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sperm whale — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sperm_whale",
+        "evidence": [
+          "mature males average 16 metres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה האורך הממוצע של לווייתן זרע זכר בוגר, במטרים?",
+    "unit": "מטרים",
+    "answer": 16,
+    "explanation": "כ-16 מטר בממוצע, כשהראש מהווה עד שליש מהגוף. במוח שלו – הגדול בממלכת החי – כנראה עוברות מחשבות על דיונונים.",
+    "id": "animals-040",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Dragonfly — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dragonfly",
+        "evidence": [
+          "have nearly 24000 ommatidia each"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה עיניים זעירות (אומטידיות) יש בכל עין מורכבת של שפירית בוגרת?",
+    "unit": "אומטידיות",
+    "answer": 24000,
+    "explanation": "כמעט 24 אלף בכל עין! לכן כמעט בלתי אפשרי לתפוס שפירית ביד. היא רואה אתכם באים מכל כיוון.",
+    "id": "animals-041",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hippopotamus — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hippopotamus",
+        "evidence": [
+          "adults average 1.5 t (1.7 short tons) for bulls"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה טונות שוקל בממוצע זכר בוגר של היפופוטם?",
+    "unit": "טונות",
+    "answer": 1.5,
+    "explanation": "כ-1.5 טון בממוצע. והוא נחשב לאחד היונקים המסוכנים באפריקה – למרות שהוא אוכל בעיקר עשב. לא כדאי לשפוט לפי התפריט.",
+    "id": "animals-042",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Polar bear — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Polar_bear",
+        "evidence": [
+          "with adult males weighing 300–800 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קילוגרם יכול לשקול דוב קוטב זכר בוגר (הגבול העליון)?",
+    "unit": "ק\"ג",
+    "answer": 800,
+    "explanation": "עד 800 ק״ג – הטורף היבשתי הגדול בעולם. והפרווה שלו בכלל לא לבנה: היא שקופה, והעור מתחתיה שחור.",
+    "id": "animals-043",
+    "origin": "editorial"
   }
 ]
