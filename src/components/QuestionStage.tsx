@@ -9,7 +9,7 @@ export type Phase = "loading" | "asking" | "submitting" | "revealed";
 
 function Dots({ n }: { n: number }) {
   return (
-    <span className="inline-flex gap-1" aria-label={`רמת קושי ${n} מתוך 3`} title={["", "קל", "בינוני", "קשה"][n]}>
+    <span className="inline-flex gap-1" role="img" aria-label={`רמת קושי ${n} מתוך 3`} title={["", "קל", "בינוני", "קשה"][n]}>
       {[1, 2, 3].map((i) => (
         <span key={i} className={`h-1.5 w-4 rounded-full ${i <= n ? "bg-ink-2" : "bg-line"}`} />
       ))}

@@ -54,8 +54,8 @@ function useWidth<T extends HTMLElement>() {
   useLayoutEffect(() => {
     const el = ref.current;
     if (!el) return;
-    setW(el.clientWidth);
-    const ro = new ResizeObserver(([e]) => setW(e.contentRect.width));
+    setW(Math.max(120, el.clientWidth));
+    const ro = new ResizeObserver(([e]) => setW(Math.max(120, e.contentRect.width)));
     ro.observe(el);
     return () => ro.disconnect();
   }, []);
@@ -174,7 +174,7 @@ export function LogBar({
     <div ref={wrapRef} dir="ltr" className="relative w-full select-none" role="img" aria-label={ariaLabel}>
       <svg width={W} height={H + TOP} viewBox={`0 ${-TOP} ${W} ${H + TOP}`} className="block overflow-visible">
         {/* track */}
-        <rect x={PAD - 6} y={TRACK_Y} width={W - 2 * PAD + 12} height={TRACK_H} rx={TRACK_H / 2} fill="var(--card-2)" />
+        <rect x={PAD - 6} y={TRACK_Y} width={Math.max(0, W - 2 * PAD + 12)} height={TRACK_H} rx={TRACK_H / 2} fill="var(--card-2)" />
         {zones.map((z, i) => {
           const x1 = x(z.from);
           const x2 = x(z.to);

@@ -5,6 +5,7 @@ import { recordAnswer, type Achievement } from "@/lib/achievements";
 import { pickReaction } from "@/lib/copy";
 import { survives, TIER_EMOJI, type Tier } from "@/lib/scoring";
 import { questionShareText, streakShareText } from "@/lib/shareText";
+import { FREE_MODE_INFO } from "@/lib/modes";
 import type { FreeModeId } from "@/lib/storage";
 import type { PublicQuestion, Reveal } from "@/lib/types";
 import { celebrate } from "./celebrate";
@@ -16,13 +17,8 @@ import { ShareButtons } from "./ShareButtons";
 import { play } from "./sound";
 import { getStore, setStore, useHydrated, useStore } from "./store";
 import { toast } from "./Toasts";
+import { useEnterToAdvance } from "./useEnter";
 
-export const FREE_MODE_INFO: Record<FreeModeId, { name: string; tolerance: number; pool: string; blurb: string }> = {
-  free: { name: "זרוק חופשי", tolerance: 10, pool: "all", blurb: "כל עוד אתה בטווח של פי 10 – ממשיכים." },
-  hardcore: { name: "ללא רחמים", tolerance: 2, pool: "all", blurb: "טווח של פי 2 בלבד. בלי הנחות." },
-  absurd: { name: "זרוק הזוי", tolerance: 10, pool: "absurd", blurb: "רק השאלות ההזויות." },
-  israel: { name: "זרוק ישראלי", tolerance: 10, pool: "israel", blurb: "רק שאלות על ישראל." },
-};
 
 export function announceUnlocks(unlocked: Achievement[], sound: boolean) {
   unlocked.forEach((a, i) =>
@@ -191,6 +187,8 @@ export function FreePlay({ mode, first }: { mode: FreeModeId; first?: PublicQues
   const best = Math.max(store.stats.bestStreak[mode], alive ? streak : 0);
   const url = question ? `${origin()}/q/${question.id}` : origin();
   const emoji = reveal ? TIER_EMOJI[alive ? reveal.assessment.tier : "out"] : undefined;
+
+  useEnterToAdvance(phase === "revealed" && landed, () => void next(), nextRef);
 
   if (fatal)
     return (

@@ -19,6 +19,7 @@ import { origin } from "./share";
 import { ShareButtons } from "./ShareButtons";
 import { play } from "./sound";
 import { getStore, setStore, useHydrated } from "./store";
+import { useEnterToAdvance } from "./useEnter";
 
 export interface Opponent {
   token: string;
@@ -147,6 +148,8 @@ export function RunPlay({ kind, set, opponent }: { kind: "daily" | "challenge"; 
     setLanded(false);
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
+
+  useEnterToAdvance(phase === "revealed" && landed, () => void next(), nextRef);
 
   if (fatal)
     return (

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { FREE_MODE_INFO, FreePlay } from "@/components/FreePlay";
+import { FreePlay } from "@/components/FreePlay";
+import { FREE_MODE_INFO } from "@/lib/modes";
 
 const MODES = ["hardcore", "absurd", "israel"] as const;
 type M = (typeof MODES)[number];
