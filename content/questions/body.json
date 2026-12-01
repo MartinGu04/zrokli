@@ -1305,5 +1305,39 @@
     "explanation": "כ-54 ס״מ (שתי רגליים בשיטה האמריקאית) – קצת יותר מחמישית מגובהו של סולטן קוסן. השניים אפילו הצטלמו יחד.",
     "id": "body-056",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏251 ÷ 54 ≈ 4.6"
+    ],
+    "assumptions": [
+      "גבהים לפי הערכים"
+    ],
+    "sources": [
+      {
+        "title": "Sultan Kösen — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sultan_K%C3%B6sen",
+        "evidence": [
+          "height 251 cm"
+        ]
+      },
+      {
+        "title": "Jyoti Amge — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jyoti_Amge",
+        "evidence": [
+          "jyoti measures 54 cm (2 ft) tall"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "פי כמה גבוה סולטן קוסן מג'יוטי אמגה?",
+    "unit": "פי",
+    "answer": 4.6,
+    "explanation": "פי 4.6. כשהם הצטלמו יחד, הראש שלה הגיע בערך לברך שלו. האנושות היא טווח רחב.",
+    "id": "body-057",
+    "origin": "editorial"
   }
 ]

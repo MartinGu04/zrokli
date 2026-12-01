@@ -2184,5 +2184,74 @@
     "explanation": "3,000 מטר, אחרי שברק פגע במטוס ב-1971. היא שרדה, הלכה 11 ימים ביער – ובגרה להיות ביולוגית שחוקרת בדיוק את היער הזה.",
     "id": "absurd-074",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏10,160 ÷ 828 ≈ 12.3"
+    ],
+    "assumptions": [
+      "גובה הבניין עד הגג הארכיטקטוני"
+    ],
+    "sources": [
+      {
+        "title": "Vesna Vulović — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vesna_Vulovi%C4%87",
+        "evidence": [
+          "survived the highest fall without a parachute : 10160 metres"
+        ]
+      },
+      {
+        "title": "Burj Khalifa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+        "evidence": [
+          "{{convert|828|m|ft|0|abbr=on}}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "פי כמה גבוה הגובה שממנו נפלה וסנה וולוביץ' – ושרדה – מבורג' ח'ליפה?",
+    "unit": "פי",
+    "answer": 12.3,
+    "explanation": "פי 12 בערך. היא נפלה מגובה של יותר מ-12 בורג' ח'ליפות, בלי מצנח, ושרדה. אם יש מזל, זה נראה ככה.",
+    "id": "absurd-075",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏562.7 ס״מ ÷ 1 ס״מ לחודש ≈ 563 חודשים",
+      "‏563 ÷ 12 ≈ 47 שנה"
+    ],
+    "assumptions": [
+      "קצב גדילה ממוצע וקבוע של 1 ס״מ לחודש, בלי שבירה"
+    ],
+    "sources": [
+      {
+        "title": "Xie Qiuping — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Xie_Qiuping",
+        "evidence": [
+          "her hair was measured to be 5.627 met"
+        ]
+      },
+      {
+        "title": "Hair — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hair",
+        "evidence": [
+          "hair grows about 1 cm per month on average"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שנים צריך לגדל שיער כדי שיגיע לאורך של 5.6 מטר, כמו שיא העולם?",
+    "unit": "שנים",
+    "answer": 47,
+    "explanation": "כ-47 שנה בלי מספריים, בקצב גדילה ממוצע. ובכל זאת, זה יותר מהיר מקבלת אישור בנייה בתל אביב.",
+    "id": "absurd-076",
+    "origin": "editorial"
   }
 ]

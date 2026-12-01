@@ -1638,6 +1638,56 @@
    "notes": []
   }
  },
+ "absurd-075": {
+  "ok": true,
+  "hash": "2f10a5198a0dc84e",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Vesna_Vulovi%C4%87",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "absurd-076": {
+  "ok": true,
+  "hash": "43906df8ff1446fa",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Xie_Qiuping",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Hair",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "animals-001": {
   "ok": true,
   "hash": "852d8b2c921996ba",
@@ -4212,6 +4262,31 @@
    "notes": []
   }
  },
+ "body-057": {
+  "ok": true,
+  "hash": "68cf8893f742767b",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sultan_K%C3%B6sen",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Jyoti_Amge",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "everyday-001": {
   "ok": true,
   "hash": "748f6c2591e47681",
@@ -5102,6 +5177,26 @@
    "value": "ok",
    "unit": "n/a",
    "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "everyday-045": {
+  "ok": true,
+  "hash": "065a702f301868a6",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Wayne_Gretzky",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
    "year": "n/a",
    "evidence": "ok",
    "notes": []
@@ -6437,6 +6532,31 @@
    "notes": [
     "value verified manually: Source: \"the billionth can of spam was sold in 1959\" = 1,000,000,000 cans by 1959."
    ]
+  }
+ },
+ "food-066": {
+  "ok": true,
+  "hash": "2953c566d6aa5470",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Oreo",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/World_population",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
   }
  },
  "israel-001": {
@@ -8036,6 +8156,381 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Harry_Potter",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-078": {
+  "ok": true,
+  "hash": "58a1fe3b9792c6f7",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Krembo",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-079": {
+  "ok": true,
+  "hash": "45521d983d3edbd5",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%97%D7%95%D7%9E%D7%95%D7%A1",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-080": {
+  "ok": true,
+  "hash": "a27c89f9b8b0b098",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%97%D7%95%D7%9E%D7%95%D7%A1",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-081": {
+  "ok": true,
+  "hash": "a75a7cafbf9d9b86",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%91%D7%99%D7%A1%D7%9C%D7%99",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-082": {
+  "ok": true,
+  "hash": "3be923741b9c610c",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%94%D7%9B%D7%A0%D7%A8%D7%AA",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-083": {
+  "ok": true,
+  "hash": "f5d78bf58fb8e5bb",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%91%D7%99%D7%A9_90",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-084": {
+  "ok": true,
+  "hash": "9ae336f75dcbec31",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%94%D7%A8_%D7%94%D7%91%D7%99%D7%AA",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-085": {
+  "ok": true,
+  "hash": "911c75234fe20a29",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%A4%D7%90%D7%A8%D7%A7_%D7%94%D7%99%D7%A8%D7%A7%D7%95%D7%9F",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-086": {
+  "ok": true,
+  "hash": "cd9807219c5fe536",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%97%D7%95%D7%A3_%D7%AA%D7%9C_%D7%90%D7%91%D7%99%D7%91",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-087": {
+  "ok": true,
+  "hash": "12ed96ca7a09632c",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%A0%D7%AA%D7%99%D7%91%D7%99_%D7%90%D7%99%D7%99%D7%9C%D7%95%D7%9F",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-088": {
+  "ok": true,
+  "hash": "14807685f66082d5",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%A0%D7%AA%D7%99%D7%91%D7%99_%D7%90%D7%99%D7%99%D7%9C%D7%95%D7%9F",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-089": {
+  "ok": true,
+  "hash": "a50b6b082df67193",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Azrieli_Center",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-090": {
+  "ok": true,
+  "hash": "fc484affbbc3f35a",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Azrieli_Center",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mount_Hermon",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-091": {
+  "ok": true,
+  "hash": "b4a31510c3044756",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Ramat_Gan_Safari",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-092": {
+  "ok": true,
+  "hash": "0bde3af16a682dd9",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Ramat_Gan_Safari",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-093": {
+  "ok": true,
+  "hash": "4e64cafdde1ecca9",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%94%D7%A8_%D7%94%D7%91%D7%99%D7%AA",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Association_football_pitch",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-094": {
+  "ok": true,
+  "hash": "fd07dcc3150dae4c",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Krembo",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-095": {
+  "ok": true,
+  "hash": "6acc03620c15e9b2",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Shinjuku_Station",
     "status": 200,
     "missing": []
    },
@@ -11353,6 +11848,31 @@
    "notes": []
   }
  },
+ "tech-057": {
+  "ok": true,
+  "hash": "5c25a380d3268431",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/El_Capitan_(supercomputer)",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/World_population",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "world-001": {
   "ok": true,
   "hash": "97513aa0ffb23782",
@@ -12974,6 +13494,51 @@
    "unit": "n/a",
    "calc": "n/a",
    "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-081": {
+  "ok": true,
+  "hash": "8662ca0497d098c1",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hartsfield%E2%80%93Jackson_Atlanta_International_Airport",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ben_Gurion_Airport",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-082": {
+  "ok": true,
+  "hash": "88508ceb7fb04766",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Louvre",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
    "evidence": "ok",
    "notes": []
   }

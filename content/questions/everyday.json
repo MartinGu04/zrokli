@@ -995,5 +995,32 @@
     "explanation": "894 שערים ו-1,963 בישולים – כלומר, גם בלי אף שער היה מחזיק בשיא הנקודות. קוראים לו 'The Great One' לא סתם.",
     "id": "everyday-044",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏894 שערים ÷ 1,487 משחקים ≈ 0.6"
+    ],
+    "assumptions": [
+      "משחקי עונה סדירה בלבד"
+    ],
+    "sources": [
+      {
+        "title": "Wayne Gretzky — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wayne_Gretzky",
+        "evidence": [
+          "894 goals, 1963 assists, for 2857 total points in 1487 regular-season"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שערים בממוצע למשחק כבש וויין גרצקי בעונות הסדירות?",
+    "unit": "שערים",
+    "answer": 0.6,
+    "explanation": "כ-0.6 שערים למשחק לאורך 1,487 משחקים. כמעט שער כל משחק וחצי – במשך עשרים שנה. מכונה.",
+    "id": "everyday-045",
+    "origin": "editorial"
   }
 ]

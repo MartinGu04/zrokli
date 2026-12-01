@@ -1768,5 +1768,69 @@
     "explanation": "כ-5.9 מיליון מבקרים – המונומנט בתשלום המתויר בעולם. בכל יום כ-16 אלף איש מטפסים או עולים במעלית.",
     "id": "world-080",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "אטלנטה: כ-106.3 מיליון נוסעים",
+      "נתב״ג (2025): כ-19.16 מיליון",
+      "‏106.3 ÷ 19.16 ≈ 5.5"
+    ],
+    "assumptions": [
+      "נתוני השנה האחרונה בכל ערך"
+    ],
+    "sources": [
+      {
+        "title": "Hartsfield–Jackson Atlanta International Airport — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hartsfield%E2%80%93Jackson_Atlanta_International_Airport",
+        "evidence": [
+          "\"stat1_data\":{\"wt\":\"106302208"
+        ]
+      },
+      {
+        "title": "Ben Gurion Airport — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ben_Gurion_Airport",
+        "evidence": [
+          "\"stat1_data\":{\"wt\":\"19160160"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "פי כמה עמוס שדה התעופה של אטלנטה מנתב\"ג?",
+    "unit": "פי",
+    "answer": 5.5,
+    "explanation": "פי 5.5 בערך. ובכל זאת, תור הבידוק בנתב״ג מרגיש ארוך יותר. כנראה בגלל האווירה.",
+    "id": "world-081",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏9,000,000 ÷ 365 ≈ 24,700"
+    ],
+    "assumptions": [
+      "פיזור אחיד על פני השנה (בפועל המוזיאון סגור יום בשבוע)"
+    ],
+    "sources": [
+      {
+        "title": "Louvre — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Louvre",
+        "evidence": [
+          "\"visitors\":{\"wt\":\"9.0 million (2025)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "estimate",
+    "year": 2025,
+    "question": "כמה מבקרים בממוצע נכנסים ללובר בכל יום?",
+    "unit": "מבקרים",
+    "answer": 24700,
+    "explanation": "כ-24,700 ביום, בממוצע. ורובם, ככל הנראה, מצטופפים מול אותו ציור קטן של 77 ס״מ.",
+    "id": "world-082",
+    "origin": "editorial"
   }
 ]

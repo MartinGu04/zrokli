@@ -1494,5 +1494,39 @@
     "id": "food-065",
     "origin": "editorial",
     "manualCheck": "Source: \"the billionth can of spam was sold in 1959\" = 1,000,000,000 cans by 1959."
+  },
+  {
+    "calculation": [
+      "‏450 מיליארד ÷ 8.3 מיליארד ≈ 54"
+    ],
+    "assumptions": [
+      "כל המכירות המצטברות מחולקות שווה"
+    ],
+    "sources": [
+      {
+        "title": "Oreo — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oreo",
+        "evidence": [
+          "over 450 billion oreos had been sold worldwide"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה עוגיות אוראו נמכרו לאורך השנים על כל אדם בעולם?",
+    "unit": "עוגיות",
+    "answer": 54,
+    "explanation": "כ-54 עוגיות לאדם. אם לא אכלתם את שלכם – מישהו כנראה פירק אותן בשבילכם.",
+    "id": "food-066",
+    "origin": "editorial"
   }
 ]

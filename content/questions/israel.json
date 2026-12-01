@@ -1869,5 +1869,440 @@
     "explanation": "כ-60 ספרים לכל ישראלי. אם כולם היו מגיעים לכאן – הייתם צריכים ספרייה שלמה רק לקוסמים.",
     "id": "israel-077",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Krembo — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krembo",
+        "evidence": [
+          "with over 50 million krembos sold each year — an average of 9 per person"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה קרמבו נמכרים בישראל בכל עונה (שנה)?",
+    "unit": "קרמבו",
+    "answer": 50000000,
+    "explanation": "יותר מ-50 מיליון – בממוצע 9 לכל אדם. וכל אחד מהם מעורר את אותה שאלה פילוסופית: מאיפה מתחילים לאכול?",
+    "id": "israel-078",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "חומוס — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%97%D7%95%D7%9E%D7%95%D7%A1",
+        "evidence": [
+          "שהגיש 10452 קילוגרם של חומוס על צלחת קרמיקה"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2010,
+    "question": "כמה קילוגרמים חומוס הוגשו בצלחת שקבעה את שיא גינס ב-2010?",
+    "unit": "ק\"ג",
+    "answer": 10452,
+    "explanation": "10,452 ק״ג חומוס על צלחת בקוטר 7 מטרים – שיא שנקבע בלבנון אחרי 'מלחמת החומוס' עם אבו גוש. למחרת הגישו על אותה צלחת גם פלאפל במשקל 5 טון.",
+    "id": "israel-079",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "חומוס — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%97%D7%95%D7%9E%D7%95%D7%A1",
+        "evidence": [
+          "מנת פלאפל במשקל 5173 קילוגרם"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2010,
+    "question": "כמה קילוגרמים שקלה מנת הפלאפל הענקית שהוגשה למחרת על צלחת שיא החומוס?",
+    "unit": "ק\"ג",
+    "answer": 5173,
+    "explanation": "5,173 ק״ג פלאפל! כלומר: שניים ביום אחד. השאלה האמיתית היא כמה פיתות צריך בשביל זה.",
+    "id": "israel-080",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "ביסלי — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%91%D7%99%D7%A1%D7%9C%D7%99",
+        "evidence": [
+          "נקנסה אסם ב-1.296 מיליון ש\"ח"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2015,
+    "question": "בכמה שקלים נקנסה אסם בגלל אריזת ביסלי מוקטנת של 55 גרם?",
+    "unit": "ש\"ח",
+    "answer": 1296000,
+    "explanation": "כ-1.3 מיליון ש״ח, על ידי הרשות להגנת הצרכן. 'מתיחת' אריזות היא ספורט ישראלי עתיק – והפעם הוא עלה ביוקר.",
+    "id": "israel-081",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "הכנרת — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%94%D7%9B%D7%A0%D7%A8%D7%AA",
+        "evidence": [
+          "גובה 213.73 מטר מתחת ל פני הים (1 בדצמבר 2026"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2026,
+    "question": "כמה מטרים מתחת לפני הים עמד מפלס הכנרת ב-1 בדצמבר 2026?",
+    "unit": "מטרים",
+    "answer": 213.73,
+    "explanation": "213.73 מטר מתחת לפני הים. כל סנטימטר עלייה מדווח בחדשות כאילו מדובר בבורסה. במדד הזה, ישראלים הם מומחים.",
+    "id": "israel-082",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "כביש 90 — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%91%D7%99%D7%A9_90",
+        "evidence": [
+          "הכביש הארוך במדינה – 478.7 קילומטר"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה אורכו של כביש 90, הכביש הארוך בישראל, בקילומטרים?",
+    "unit": "ק\"מ",
+    "answer": 478.7,
+    "explanation": "478.7 ק״מ – ממטולה ועד אילת, דרך הבקעה, ים המלח והערבה. נסיעה אחת ורואים כמעט את כל המדינה. כולל כמה גמלים.",
+    "id": "israel-083",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "הר הבית — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%94%D7%A8_%D7%94%D7%91%D7%99%D7%AA",
+        "evidence": [
+          "שטחו כ־144 דונם"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה שטחו של מתחם הר הבית, בדונמים?",
+    "unit": "דונם",
+    "answer": 144,
+    "explanation": "כ-144 דונם בלבד – בערך 20 מגרשי כדורגל. השטח הקטן הזה הוא כנראה הנדל״ן המסובך ביותר בעולם.",
+    "id": "israel-084",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "פארק הירקון — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%A4%D7%90%D7%A8%D7%A7_%D7%94%D7%99%D7%A8%D7%A7%D7%95%D7%9F",
+        "evidence": [
+          "שטח הפארק כ-3750 דונם"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה שטחו של פארק הירקון בתל אביב, בדונמים?",
+    "unit": "דונם",
+    "answer": 3750,
+    "explanation": "כ-3,750 דונם – גדול יותר מהעיר העתיקה בירושלים פי ארבעה. ובשבת בבוקר, נראה שכל גוש דן נמצא בו באותו זמן.",
+    "id": "israel-085",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "חוף תל אביב — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%97%D7%95%D7%A3_%D7%AA%D7%9C_%D7%90%D7%91%D7%99%D7%91",
+        "evidence": [
+          "מתמשכת לאורך כ-14 קילומטרים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "לאורך כמה קילומטרים משתרעים חופי תל אביב-יפו?",
+    "unit": "ק\"מ",
+    "answer": 14,
+    "explanation": "כ-14 ק״מ של חוף. ובאוגוסט, כ-14 ק״מ של חיפוש אחר צל, חניה ושמשייה פנויה.",
+    "id": "israel-086",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "נתיבי איילון — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%A0%D7%AA%D7%99%D7%91%D7%99_%D7%90%D7%99%D7%99%D7%9C%D7%95%D7%9F",
+        "evidence": [
+          "עוברים 750000 כלי רכב ביום"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה כלי רכב עוברים ביום בקטע המרכזי של נתיבי איילון?",
+    "unit": "כלי רכב",
+    "answer": 750000,
+    "explanation": "כ-750 אלף ביום. אם כולם היו עומדים בפקק אחד – והם עומדים – הוא היה מגיע מתל אביב לאילת ובחזרה. בערך.",
+    "id": "israel-087",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏750,000 ÷ 1,440 דקות ≈ 521"
+    ],
+    "assumptions": [
+      "פיזור אחיד על פני היממה (בפועל יש שעות שיא)"
+    ],
+    "sources": [
+      {
+        "title": "נתיבי איילון — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%A0%D7%AA%D7%99%D7%91%D7%99_%D7%90%D7%99%D7%99%D7%9C%D7%95%D7%9F",
+        "evidence": [
+          "עוברים 750000 כלי רכב ביום"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה כלי רכב עוברים בממוצע בכל דקה בקטע המרכזי של נתיבי איילון?",
+    "unit": "כלי רכב",
+    "answer": 521,
+    "explanation": "כ-521 בכל דקה, כ-9 בכל שנייה – בממוצע על פני יממה. בשעת העומס, כמובן, זה נראה כמו 0.",
+    "id": "israel-088",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Azrieli Center — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Azrieli_Center",
+        "evidence": [
+          "height roof circular: 187 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה גובהו של המגדל העגול במרכז עזריאלי בתל אביב, במטרים?",
+    "unit": "מטרים",
+    "answer": 187,
+    "explanation": "187 מטר ו-49 קומות. המגדל המשולש (169 מ') והמרובע (154 מ') מסדרים יחד שיעור בגאומטריה לכל מי שנוסע באיילון.",
+    "id": "israel-089",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏2,814 ÷ 187 ≈ 15"
+    ],
+    "assumptions": [
+      "ערימה מגובה פני הים"
+    ],
+    "sources": [
+      {
+        "title": "Azrieli Center — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Azrieli_Center",
+        "evidence": [
+          "height roof circular: 187 m"
+        ]
+      },
+      {
+        "title": "Mount Hermon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Hermon",
+        "evidence": [
+          "elevation 2814 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה מגדלי עזריאלי עגולים צריך לערום כדי להגיע לגובה החרמון?",
+    "unit": "מגדלים",
+    "answer": 15,
+    "explanation": "15 מגדלים. ומלמעלה, סוף סוף, יהיה אפשר לראות את סוף הפקק באיילון.",
+    "id": "israel-090",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Ramat Gan Safari — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ramat_Gan_Safari",
+        "evidence": [
+          "\"num_animals\":{\"wt\":\"~1550\"}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה בעלי חיים חיים בספארי ברמת גן, בערך?",
+    "unit": "בעלי חיים",
+    "answer": 1550,
+    "explanation": "כ-1,550 בעלי חיים מכ-200 מינים. בין השאר – להקת הפילים המפורסמת, שיש לה כנראה יותר עוקבים מכמה פוליטיקאים.",
+    "id": "israel-091",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Ramat Gan Safari — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ramat_Gan_Safari",
+        "evidence": [
+          "\"num_species\":{\"wt\":\"~200\"}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מינים של בעלי חיים יש בספארי ברמת גן?",
+    "unit": "מינים",
+    "answer": 200,
+    "explanation": "כ-200 מינים, על פני כ-1,000 דונם. אפשר לעבור באוטו בין הזברות והג'ירפות ולהרגיש לרגע בסוואנה. עד שמגיעים חזרה לכביש 4.",
+    "id": "israel-092",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏144 דונם = 0.144 קמ״ר",
+      "‏0.144 ÷ 0.00714 קמ״ר למגרש ≈ 20"
+    ],
+    "assumptions": [
+      "מגרש בגודל 105 על 68 מטר"
+    ],
+    "sources": [
+      {
+        "title": "הר הבית — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%94%D7%A8_%D7%94%D7%91%D7%99%D7%AA",
+        "evidence": [
+          "שטחו כ־144 דונם"
+        ]
+      },
+      {
+        "title": "Association football pitch — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Association_football_pitch",
+        "evidence": [
+          "(105 by 68 metres)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה מגרשי כדורגל נכנסים בשטח מתחם הר הבית?",
+    "unit": "מגרשים",
+    "answer": 20,
+    "explanation": "כ-20 מגרשים. ועל כל סנטימטר רבוע בהם יש יותר היסטוריה, פוליטיקה ותפילות מאשר ברוב היבשות.",
+    "id": "israel-093",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏9 קרמבו בשנה לאדם × 80 שנה = 720"
+    ],
+    "assumptions": [
+      "צריכה ממוצעת קבועה לאורך החיים"
+    ],
+    "sources": [
+      {
+        "title": "Krembo — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krembo",
+        "evidence": [
+          "an average of 9 per person"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה קרמבו אוכל ישראלי ממוצע במשך 80 שנה?",
+    "unit": "קרמבו",
+    "answer": 720,
+    "explanation": "כ-720 קרמבו בחיים. בהנחה שאתם מהסוג שאוכל קודם את הקצף – אלה כ-720 החלטות קשות.",
+    "id": "israel-094",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏10 מיליון ÷ 3.59 מיליון ביום ≈ 2.8"
+    ],
+    "assumptions": [
+      "קצב ממוצע של 2018 ואוכלוסייה של 10 מיליון"
+    ],
+    "sources": [
+      {
+        "title": "Shinjuku Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shinjuku_Station",
+        "evidence": [
+          "an average of 3.59 million people per day in 2018"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2018,
+    "question": "כמה ימים ייקח לכל תושבי ישראל לעבור בתחנת שינג'וקו בטוקיו, בקצב התנועה היומי שלה?",
+    "unit": "ימים",
+    "answer": 2.8,
+    "explanation": "פחות משלושה ימים! כל המדינה, בתחנת רכבת אחת. והיפנים בכל זאת יגיעו בזמן לעבודה.",
+    "id": "israel-095",
+    "origin": "editorial"
   }
 ]

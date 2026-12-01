@@ -1281,5 +1281,40 @@
     "explanation": "כ-157 מיליון – מהקונסולות הנמכרות בהיסטוריה. כמעט כמו הפלייסטיישן 2, שעד היום מחזיק בכתר בקושי.",
     "id": "tech-056",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏1.809 × 10¹⁸ פעולות ÷ 8.3 מיליארד אנשים ≈ 218 מיליון שניות",
+      "‏218 מיליון ÷ 31.56 מיליון ≈ 6.9 שנים"
+    ],
+    "assumptions": [
+      "חישוב אחד בשנייה לאדם, ללא הפסקה"
+    ],
+    "sources": [
+      {
+        "title": "El Capitan (supercomputer) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/El_Capitan_(supercomputer)",
+        "evidence": [
+          "exaflops]] (rmax)"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "estimate",
+    "question": "כמה שנים ייקח לכל בני האדם בעולם, בחישוב אחד לשנייה כל אחד, לעשות מה שמחשב-העל El Capitan עושה בשנייה אחת?",
+    "unit": "שנים",
+    "answer": 6.9,
+    "explanation": "כ-7 שנים של כל האנושות, בלי שינה ובלי טעויות. והמחשב? כבר סיים, ומחכה לשאלה הבאה.",
+    "id": "tech-057",
+    "origin": "editorial"
   }
 ]
