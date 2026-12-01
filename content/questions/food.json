@@ -1185,5 +1185,68 @@
     "explanation": "כ-133 כוסות לאדם בשנה – בערך כוס כל שלושה ימים. אז אם אתם שותים שלוש ביום, מישהו בעולם מוותר בשבילכם.",
     "id": "food-052",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Coca-Cola — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+        "evidence": [
+          "no potassium, and 140 calories"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה קלוריות יש בפחית קוקה-קולה רגילה (355 מ\"ל)?",
+    "unit": "קלוריות",
+    "answer": 140,
+    "explanation": "140 קלוריות – כמעט כולן מסוכר. כדי לשרוף אותן צריך בערך חצי שעה של הליכה מהירה. או שלוש פחיות דיאט.",
+    "id": "food-053",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Big Mac — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Big_Mac",
+        "evidence": [
+          "per 1 sandwich 7.6 oz (220 g)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה גרם שוקל ביג מק אחד?",
+    "unit": "גרם",
+    "answer": 220,
+    "explanation": "כ-220 גרם – פחות ממה שנראה בפרסומת. סוד מקצועי: את ההמבורגרים בצילומים מכינים סטייליסטים של אוכל, לא טבחים.",
+    "id": "food-054",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Saffron — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Saffron",
+        "evidence": [
+          "forty hours of labour are need"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שעות עבודה נדרשות כדי לקטוף את הפרחים לקילוגרם אחד של זעפרן?",
+    "unit": "שעות",
+    "answer": 40,
+    "explanation": "כ-40 שעות של קטיפה ביד – שבוע עבודה שלם, בשביל קילו תבלין. מעכשיו, כל חוט זעפרן באורז מקבל כבוד.",
+    "id": "food-055",
+    "origin": "editorial"
   }
 ]

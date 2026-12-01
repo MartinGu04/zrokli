@@ -1395,5 +1395,68 @@
     "explanation": "כ-735 מיליון ק״מ – בערך חמש פעמים המרחק לשמש. כל זה, בלי לצאת מהמעגל.",
     "id": "space-060",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Gold — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gold",
+        "evidence": [
+          "a single gram of gold can be beaten into a sheet of 1 square meter"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "לשטח של כמה מטרים רבועים אפשר לרדד גרם אחד של זהב?",
+    "unit": "מ\"ר",
+    "answer": 1,
+    "explanation": "מטר רבוע שלם מגרם אחד! הזהב כל כך גמיש שאפשר להפוך אותו לדף שקוף כמעט. טבעת נישואין אחת יכולה לכסות שולחן אוכל גדול.",
+    "id": "space-061",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sputnik 1 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sputnik_1",
+        "evidence": [
+          "\"orbits_completed\":{\"wt\":\"1440"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה הקפות סביב כדור הארץ השלים ספוטניק 1, הלוויין המלאכותי הראשון?",
+    "unit": "הקפות",
+    "answer": 1440,
+    "explanation": "1,440 הקפות, במשך שלושה חודשים, עד שנשרף באטמוספרה. כל מה שהוא עשה זה לצפצף – וזה הספיק כדי להתחיל את מרוץ החלל.",
+    "id": "space-062",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Space Shuttle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Space_Shuttle",
+        "evidence": [
+          "[[list of space shuttle missions|135]]"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שיגורים ביצעו מעבורות החלל האמריקאיות לאורך השנים?",
+    "unit": "שיגורים",
+    "answer": 135,
+    "explanation": "135 שיגורים בין 1981 ל-2011. המעבורת הייתה החללית הראשונה שאפשר היה להשתמש בה שוב ושוב – כמו מונית, רק יקרה הרבה יותר.",
+    "id": "space-063",
+    "origin": "editorial"
   }
 ]

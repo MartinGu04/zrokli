@@ -1843,5 +1843,113 @@
     "explanation": "כ-13 ימים, בלי עצירות. מהר יותר מטיסה עם שתי קונקשנים, אם יש כביש.",
     "id": "absurd-062",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "גרם זהב ← מ״ר אחד של דף זהב",
+      "‏201,296 טון = 201.3 מיליארד גרם = 201.3 מיליארד מ״ר",
+      "‏201.3 מיליארד מ״ר ≈ 201,000 קמ״ר"
+    ],
+    "assumptions": [
+      "כל הזהב שמעל פני האדמה, מרודד לעובי המינימלי"
+    ],
+    "sources": [
+      {
+        "title": "Gold — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gold",
+        "evidence": [
+          "a single gram of gold can be beaten into a sheet of 1 square meter"
+        ]
+      },
+      {
+        "title": "Gold — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gold",
+        "evidence": [
+          "a total of around 201296 tonnes of gold exist above ground"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 2020,
+    "question": "כמה קמ\"ר אפשר לכסות בכל הזהב שקיים בעולם, אם מרדדים אותו לדפים דקים במיוחד?",
+    "unit": "קמ\"ר",
+    "answer": 201000,
+    "explanation": "כ-201 אלף קמ״ר – בערך פי 9 משטח ישראל, מצופה זהב. ההצעה הועברה לוועדת התכנון.",
+    "id": "absurd-063",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "נפח הכנרת: כ-4 קמ״ק = 4 מיליארד מ״ק",
+      "‏4,000,000,000 ÷ 2,400 מ״ק בשנייה ≈ 1.67 מיליון שניות",
+      "‏1.67 מיליון ÷ 86,400 ≈ 19 ימים"
+    ],
+    "assumptions": [
+      "זרימה ממוצעת וקבועה, כנרת ריקה בהתחלה"
+    ],
+    "sources": [
+      {
+        "title": "Niagara Falls — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Niagara_Falls",
+        "evidence": [
+          "average flow rate 85000 cu ft/s (2400 m 3 /s)"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "water volume 4 km 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה ימים ייקח למפלי הניאגרה למלא את הכנרת?",
+    "unit": "ימים",
+    "answer": 19,
+    "explanation": "כ-19 ימים בלבד. אם רק אפשר היה לחבר צינור – כל ויכוחי המפלס היו נגמרים בשלושה שבועות.",
+    "id": "absurd-064",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏2,400 מ״ק × 60 שניות = 144,000 מ״ק בדקה",
+      "‏144,000 ÷ 2,500 ≈ 58"
+    ],
+    "assumptions": [
+      "זרימה ממוצעת"
+    ],
+    "sources": [
+      {
+        "title": "Niagara Falls — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Niagara_Falls",
+        "evidence": [
+          "average flow rate 85000 cu ft/s (2400 m 3 /s)"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה בריכות אולימפיות נשפכות במפלי הניאגרה בכל דקה?",
+    "unit": "בריכות",
+    "answer": 58,
+    "explanation": "כ-58 בריכות אולימפיות בכל דקה. מציל אחד לא יספיק, וגם לא עשרה.",
+    "id": "absurd-065",
+    "origin": "editorial"
   }
 ]

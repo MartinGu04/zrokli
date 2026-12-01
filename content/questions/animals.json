@@ -1372,5 +1372,152 @@
     "explanation": "כ-9.3 שניות לקילומטר. רוב האנשים לא מספיקים לקשור שרוך בזמן הזה.",
     "id": "animals-062",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Capybara — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Capybara",
+        "evidence": [
+          "typically weigh 35 to 66 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה קילוגרם יכולה לשקול קפיבָּרָה, המכרסם הגדול בעולם (הגבול העליון)?",
+    "unit": "ק\"ג",
+    "answer": 66,
+    "explanation": "עד 66 ק״ג – כמו אדם בוגר. והיא מסתדרת עם כולם: ברשת יש אינסוף תמונות של ציפורים, קופים ותנינים שיושבים עליה בשלווה.",
+    "id": "animals-063",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orca — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orca",
+        "evidence": [
+          "weigh in excess of 6 t"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה טונות (לפחות) שוקל זכר בוגר של לווייתן קטלן (אורקה)?",
+    "unit": "טונות",
+    "answer": 6,
+    "explanation": "יותר מ-6 טון ואורך של 6–8 מטרים. למרות השם, האורקה הוא בכלל דולפין. דולפין גדול מאוד, שלא כדאי להרגיז.",
+    "id": "animals-064",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Crocodile — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Crocodile",
+        "evidence": [
+          "their 80 teeth up to 50 times"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שיניים יש לתנין?",
+    "unit": "שיניים",
+    "answer": 80,
+    "explanation": "80 שיניים, וכל אחת מוחלפת עד 50 פעם במהלך החיים. רופא השיניים של התנינים היה עשיר – אם היה שורד.",
+    "id": "animals-065",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mantis shrimp — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mantis_shrimp",
+        "evidence": [
+          "with an acceleration of 10400 g"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "בתאוצה של כמה g מכה שרימפס הגמל שלמה את טרפו?",
+    "unit": "g",
+    "answer": 10400,
+    "explanation": "כ-10,400 g – תאוצה של קליע אקדח, ביצור בגודל אצבע. טייס קרב מאבד הכרה בסביבות 9 g. השרימפס ממשיך לארוחת ערב.",
+    "id": "animals-066",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Shark — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shark",
+        "evidence": [
+          "the rate of tooth replacement varies from once every 8 to 10 days"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה ימים (לכל המהירים) לוקח לכריש להחליף שן?",
+    "unit": "ימים",
+    "answer": 8,
+    "explanation": "כל 8–10 ימים אצל חלק מהמינים! לכרישים יש 'מסוע שיניים' – השיניים פשוט זזות קדימה כשהקדמיות נושרות.",
+    "id": "animals-067",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Giraffe — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Giraffe",
+        "evidence": [
+          "the average weight is 1192"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה המשקל הממוצע של ג'ירפה, בקילוגרמים?",
+    "unit": "ק\"ג",
+    "answer": 1192,
+    "explanation": "כ-1,192 ק״ג בממוצע. והיא ישנה רק שעות ספורות ביממה, לרוב בעמידה. עם צוואר כזה, לא פשוט למצוא כרית.",
+    "id": "animals-068",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Emperor penguin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emperor_penguin",
+        "evidence": [
+          "weighing from 22 to 45 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שוקל פינגווין קיסרי קטן במיוחד, בקילוגרמים (הגבול התחתון)?",
+    "unit": "ק\"ג",
+    "answer": 22,
+    "explanation": "בין 22 ל-45 ק״ג. במהלך החורף הזכרים מאבדים כמעט חצי ממשקלם בזמן שהם מחממים את הביצה. דיאטת חירום אנטארקטית.",
+    "id": "animals-069",
+    "origin": "editorial"
   }
 ]

@@ -1697,5 +1697,106 @@
     "explanation": "קצת פחות מ-10 דקות. אם תצעקו 'פקק!' בקצה הצפוני, הנהגים בדרום ישמעו אחרי 10 דקות. אבל הם כבר יודעים.",
     "id": "israel-071",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Holon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Holon",
+        "evidence": [
+          "density 10135/km 2"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2024,
+    "question": "כמה תושבים בקמ\"ר יש בחולון?",
+    "unit": "תושבים לקמ\"ר",
+    "answer": 10135,
+    "explanation": "כ-10 אלף לקמ״ר – צפוף, אבל עדיין פי שלושה פחות מבני ברק. ובחולון, כאמור, יש גם מוזיאון הילדים ופארק פרס.",
+    "id": "israel-072",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "בני ברק: כ-32,450 תושבים לקמ״ר",
+      "חולון: כ-10,135 תושבים לקמ״ר",
+      "‏32,450 ÷ 10,135 ≈ 3.2"
+    ],
+    "assumptions": [
+      "נתוני צפיפות של 2024"
+    ],
+    "sources": [
+      {
+        "title": "Bnei Brak — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bnei_Brak",
+        "evidence": [
+          "density 32450/km 2"
+        ]
+      },
+      {
+        "title": "Holon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Holon",
+        "evidence": [
+          "density 10135/km 2"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2024,
+    "question": "פי כמה צפופה בני ברק מחולון?",
+    "unit": "פי",
+    "answer": 3.2,
+    "explanation": "פי 3.2 בערך. חולון צפופה – בני ברק פשוט ברמה אחרת לגמרי.",
+    "id": "israel-073",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "average depth 25.6 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה העומק הממוצע של הכנרת, במטרים?",
+    "unit": "מטרים",
+    "answer": 25.6,
+    "explanation": "כ-25.6 מטר בממוצע (וכ-43 מטר בנקודה העמוקה). רדודה יותר ממה שנדמה – אבל עדיין לא מומלץ לחצות ברגל.",
+    "id": "israel-074",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Dead Sea — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dead_Sea",
+        "evidence": [
+          "average depth 188.4 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "מה העומק הממוצע של ים המלח, במטרים?",
+    "unit": "מטרים",
+    "answer": 188.4,
+    "explanation": "כ-188 מטר בממוצע. כלומר, ים המלח עמוק פי שבעה בערך מהכנרת. ועדיין לא תטבעו בו – אבל גם לא תצללו.",
+    "id": "israel-075",
+    "origin": "editorial"
   }
 ]

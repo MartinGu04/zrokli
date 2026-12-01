@@ -1062,5 +1062,47 @@
     "explanation": "יותר מצפייה אחת לכל אדם על כדור הארץ. ובבתים עם פעוטות, כנראה כמה מאות.",
     "id": "tech-047",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Spotify — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Spotify",
+        "evidence": [
+          "comprising 306 million paying subscribers"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מנויים משלמים יש לספוטיפיי?",
+    "unit": "מנויים",
+    "answer": 306000000,
+    "explanation": "כ-306 מיליון מנויים משלמים מתוך כ-788 מיליון משתמשים. השאר מקשיבים לפרסומות בין שיר לשיר. אוי.",
+    "id": "tech-048",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Wikipedia — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wikipedia",
+        "evidence": [
+          "attract more than 2 billion unique device visits"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מכשירים ייחודיים נכנסים לוויקיפדיה בחודש?",
+    "unit": "מכשירים",
+    "answer": 2000000000,
+    "explanation": "יותר מ-2 מיליארד מכשירים בחודש. ובכל רגע, מישהו בעולם קורא ערך שהתחיל ממשהו אחר לגמרי.",
+    "id": "tech-049",
+    "origin": "editorial"
   }
 ]

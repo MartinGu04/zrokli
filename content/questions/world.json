@@ -1387,5 +1387,238 @@
     "explanation": "כמעט 20 שבילי ישראל. ואחרי שסיימתם את כולם, עדיין לא ראיתם את כל החומה.",
     "id": "world-063",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Niagara Falls — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Niagara_Falls",
+        "evidence": [
+          "average flow rate 85000 cu ft/s (2400 m 3 /s)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מטרים מעוקבים של מים זורמים במפלי הניאגרה בכל שנייה, בממוצע?",
+    "unit": "מ\"ק",
+    "answer": 2400,
+    "explanation": "כ-2,400 מ״ק בשנייה – בריכה אולימפית בכל שנייה בערך. ובלילות ובחורף מפנים חלק מהמים לתחנות כוח, כך שהמפל 'מתוכנן' לתיירים.",
+    "id": "world-064",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Great Pyramid of Giza — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+        "evidence": [
+          "weighing 6 million tonnes in total"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה טונות שוקלות כל האבנים של הפירמידה הגדולה בגיזה ביחד?",
+    "unit": "טונות",
+    "answer": 6000000,
+    "explanation": "כ-6 מיליון טונות של אבן, שנחצבו, הועברו והונחו לפני כ-4,500 שנה – בלי משאית אחת ובלי מנוף.",
+    "id": "world-065",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Titanic — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Titanic",
+        "evidence": [
+          "displacement 52310 tonnes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה טונות הייתה ההדחקה (המשקל) של הטיטאניק?",
+    "unit": "טונות",
+    "answer": 52310,
+    "explanation": "כ-52,310 טונות. בהשוואה לאוניות תענוגות של היום – כמעט קטנה. אבל אז, הייתה הספינה הגדולה בעולם.",
+    "id": "world-066",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Vincent van Gogh — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
+        "evidence": [
+          "he created about 2100 artworks"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה יצירות אמנות יצר ואן גוך במהלך עשור היצירה שלו?",
+    "unit": "יצירות",
+    "answer": 2100,
+    "explanation": "כ-2,100 יצירות בעשר שנים – בממוצע יותר מיצירה לכל יומיים. ומכר בחייו כמעט כלום. מוטיבציה פנימית במיטבה.",
+    "id": "world-067",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Elizabeth II — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elizabeth_II",
+        "evidence": [
+          "as the monarch of 15 realms at her death"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2022,
+    "question": "על כמה ממלכות שלטה המלכה אליזבת השנייה ביום מותה?",
+    "unit": "ממלכות",
+    "answer": 15,
+    "explanation": "15 ממלכות, כולל קנדה, אוסטרליה וניו זילנד. אז כשהבריטים אומרים 'המלכה שלנו' – זה מצב קצת יותר מסובך.",
+    "id": "world-068",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mount Everest — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+        "evidence": [
+          "over 200 bodies remain on the mountain"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2024,
+    "question": "כמה גופות של מטפסים נותרו על הר האוורסט, לפי ההערכה (מאי 2024)?",
+    "unit": "גופות",
+    "answer": 200,
+    "explanation": "יותר מ-200, כי קשה ומסוכן מדי להוריד אותן. חלקן אף משמשות 'ציוני דרך' למטפסים. הר האוורסט לא מצחיק תמיד.",
+    "id": "world-069",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hyperion (tree) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hyperion_(tree)",
+        "evidence": [
+          "volume of trunk 530 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה נפח הגזע של היפריון, העץ הגבוה בעולם, במטרים מעוקבים?",
+    "unit": "מ\"ק",
+    "answer": 530,
+    "explanation": "כ-530 מ״ק של עץ בגזע אחד. מיקומו המדויק נשמר בסוד כדי להגן עליו, והוא ממשיך לגדול בשקט.",
+    "id": "world-070",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Angel Falls — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Angel_Falls",
+        "evidence": [
+          "{{convert|807|m|ft|abbr=on}}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה אורך הנפילה החופשית הארוכה ביותר במפל אנחל, במטרים?",
+    "unit": "מטרים",
+    "answer": 807,
+    "explanation": "807 מטר בנפילה אחת רציפה – יותר מגובהו של בורג' ח'ליפה כמעט. המים פשוט מתאדים לערפל לפני שהם נוחתים.",
+    "id": "world-071",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Statue of Liberty — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+        "evidence": [
+          "height of copper statue (to torch): 151 feet 1 inch (46 meters)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה גובה הפסל עצמו של פסל החירות (בלי הכן), במטרים?",
+    "unit": "מטרים",
+    "answer": 46,
+    "explanation": "46 מטר מהרגליים ועד הלפיד – וכמעט עוד כמותם של כן. בתוך הראש יש מרפסת תצפית, למי שלא מפחד ממדרגות.",
+    "id": "world-072",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Greenland — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Greenland",
+        "evidence": [
+          "(410449 ice-free)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה שטח היבשה שאינו מכוסה קרח בגרינלנד, בקמ\"ר?",
+    "unit": "קמ\"ר",
+    "answer": 410449,
+    "explanation": "כ-410 אלף קמ״ר בלבד מתוך כ-2.17 מיליון – רק כחמישית מהאי 'הירוק' באמת לא מכוסה בקרח. שיווק של המאה העשירית.",
+    "id": "world-073",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Iceland — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Iceland",
+        "evidence": [
+          "home to about 35% of the country's roughly 395000 residents"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "איזה אחוז מתושבי איסלנד גרים ברייקיאוויק עצמה?",
+    "unit": "אחוזים",
+    "answer": 35,
+    "explanation": "כ-35% – כמעט כל איסלנדי שלישי גר בבירה. השאר? מוקפים בגייזרים, סוסים קטנים וחושך בחורף.",
+    "id": "world-074",
+    "origin": "editorial"
   }
 ]
