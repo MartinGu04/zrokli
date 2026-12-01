@@ -502,5 +502,384 @@
     "explanation": "193 מדינות חברות, ועוד שתי משקיפות (הוותיקן ופלסטין). קשה לדמיין שכולן מסכימות על משהו, אבל זה כבר סיפור אחר.",
     "id": "world-024",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Amazon rainforest — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amazon_rainforest",
+        "evidence": [
+          "{{convert|5500000|km2|abbr=on}}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה שטחו של יער האמזונס, בקמ\"ר?",
+    "unit": "קמ\"ר",
+    "answer": 5500000,
+    "explanation": "כ-5.5 מיליון קמ״ר – יותר מחצי משטח אירופה. היער הגדול בעולם מחזיק כ-10% ממיני בעלי החיים הידועים.",
+    "id": "world-025",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Africa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Africa",
+        "evidence": [
+          "54 recognised states"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה מדינות מוכרות יש באפריקה?",
+    "unit": "מדינות",
+    "answer": 54,
+    "explanation": "54 מדינות מוכרות, ועוד שתיים שמוכרות חלקית. אפריקה ענקית יותר ממה שנראה במפות: ארה״ב, סין והודו יחד נכנסות בה.",
+    "id": "world-026",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "India — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/India",
+        "evidence": [
+          "1.48 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2026,
+    "question": "כמה תושבים יש בהודו, המדינה המאוכלסת בעולם?",
+    "unit": "תושבים",
+    "answer": 1480000000,
+    "explanation": "כ-1.48 מיליארד – פי 148 מישראל. הודו עקפה את סין ב-2023 והפכה למדינה המאוכלסת בעולם.",
+    "id": "world-027",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Antarctic ice sheet — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Antarctic_ice_sheet",
+        "evidence": [
+          "containing 26.5 million cubic kilometres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה קמ\"ק קרח יש בכיפת הקרח של אנטארקטיקה?",
+    "unit": "קמ\"ק",
+    "answer": 26500000,
+    "explanation": "26.5 מיליון קמ״ק של קרח. אם כולו יימס, מפלס הים יעלה בעשרות מטרים. תל אביב תהפוך לוונציה. בלי הגונדולות.",
+    "id": "world-028",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Greenland — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Greenland",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"2166086"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה שטחו של גרינלנד, האי הגדול בעולם, בקמ\"ר?",
+    "unit": "קמ\"ר",
+    "answer": 2166086,
+    "explanation": "כ-2.17 מיליון קמ״ר – כמעט 100 פעמים ישראל. במפות נראה ענק עוד יותר, בגלל עיוות של היטל מרקטור.",
+    "id": "world-029",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Great Pyramid of Giza — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+        "evidence": [
+          "original: {{convert|146.6|m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה היה גובהה המקורי של הפירמידה הגדולה בגיזה, במטרים?",
+    "unit": "מטרים",
+    "answer": 146.6,
+    "explanation": "146.6 מטר – הבניין הגבוה בעולם במשך כ-3,800 שנה! היום היא נמוכה יותר כי אבני הציפוי העליונות נלקחו לבנייה אחרת.",
+    "id": "world-030",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Leaning Tower of Pisa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa",
+        "evidence": [
+          "by 1990, the tilt had reached 5.5 degrees"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "לכמה מעלות הגיעה ההטיה של מגדל פיזה ב-1990, לפני עבודות הייצוב?",
+    "unit": "מעלות",
+    "answer": 5.5,
+    "explanation": "5.5 מעלות! עבודות ייצוב ב-1993–2001 החזירו אותו לכ-4 מעלות. הוא עדיין נוטה – פשוט פחות דרמטי.",
+    "id": "world-031",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sinking of the Titanic — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic",
+        "evidence": [
+          "resulting in the deaths of around 1500 people"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה אנשים נספו בטביעת הטיטאניק, בערך?",
+    "unit": "אנשים",
+    "answer": 1500,
+    "explanation": "כ-1,500 איש, מתוך כ-2,200 שהיו על הספינה – בעיקר כי לא היו מספיק סירות הצלה לכולם. אחד האסונות הימיים הקטלניים בזמן שלום.",
+    "id": "world-032",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Machu Picchu — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Machu_Picchu",
+        "evidence": [
+          "elevation 2430 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "באיזה גובה מעל פני הים נמצאת מאצ'ו פיצ'ו, במטרים?",
+    "unit": "מטרים",
+    "answer": 2430,
+    "explanation": "2,430 מטר – כמעט כמו החלק הישראלי של החרמון. הספרדים מעולם לא מצאו אותה, ולכן היא נשמרה כל כך טוב.",
+    "id": "world-033",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Big Ben — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Big_Ben",
+        "evidence": [
+          "(13.7 tonnes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה טונות שוקל הפעמון 'ביג בן' בלונדון?",
+    "unit": "טונות",
+    "answer": 13.7,
+    "explanation": "13.7 טון. 'ביג בן' הוא בכלל שם הפעמון, לא המגדל (שנקרא 'מגדל אליזבת'). עכשיו אתם יודעים, ותוכלו לתקן אנשים במסיבות.",
+    "id": "world-034",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Golden Gate Bridge — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
+        "evidence": [
+          "8981 feet (2737 m)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה אורכו של גשר שער הזהב בסן פרנסיסקו, במטרים?",
+    "unit": "מטרים",
+    "answer": 2737,
+    "explanation": "2,737 מטר מקצה לקצה. הצבע הכתום-אדום המפורסם נבחר בין השאר כדי שיראו אותו בערפל של סן פרנסיסקו.",
+    "id": "world-035",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Taj Mahal — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Taj_Mahal",
+        "evidence": [
+          "employed more than 20000 workers and artisans"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה פועלים ואומנים הועסקו בבניית הטאג' מהאל?",
+    "unit": "פועלים",
+    "answer": 20000,
+    "explanation": "יותר מ-20 אלף איש. הבנייה נמשכה שנים, וכל זה – כקבר לאישה אחת. הגדרה חדשה למחווה רומנטית.",
+    "id": "world-036",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mount Kilimanjaro — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro",
+        "evidence": [
+          "elevation 5895 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה גובהו של הר קילימנג'רו, ההר הגבוה באפריקה, במטרים?",
+    "unit": "מטרים",
+    "answer": 5895,
+    "explanation": "5,895 מטר – ההר החופשי (שאינו חלק מרכס) הגבוה בעולם. ויש בפסגה שלג, למרות שהוא קרוב לקו המשווה.",
+    "id": "world-037",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Iceland — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Iceland",
+        "evidence": [
+          "roughly 395000 residents"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה תושבים יש באיסלנד?",
+    "unit": "תושבים",
+    "answer": 395000,
+    "explanation": "כ-395 אלף – פחות מבירושלים לבדה. לכן יש שם אפליקציה שבודקת שאתם לא קרובי משפחה לפני שאתם יוצאים לדייט.",
+    "id": "world-038",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Monaco — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Monaco",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"2.084"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה שטחה של מונקו, בקמ\"ר?",
+    "unit": "קמ\"ר",
+    "answer": 2.08,
+    "explanation": "כ-2.08 קמ״ר – ובכל זאת יש בה מרוץ פורמולה 1, קזינו ונסיך. לשם השוואה, פארק הירקון גדול ממנה.",
+    "id": "world-039",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Indonesia — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indonesia",
+        "evidence": [
+          "comprising more than 17000 islands"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מכמה איים מורכבת אינדונזיה?",
+    "unit": "איים",
+    "answer": 17000,
+    "explanation": "יותר מ-17 אלף איים, כולל סומטרה, ג'אווה ובאלי. בחלק גדול מהם לא גר אף אחד – אם אתם מחפשים שקט.",
+    "id": "world-040",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Philippines — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Philippines",
+        "evidence": [
+          "it consists of about 7641 islands"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מכמה איים מורכבות הפיליפינים?",
+    "unit": "איים",
+    "answer": 7641,
+    "explanation": "כ-7,641 איים, בשטח כולל של כ-300 אלף קמ״ר. במשך שנים ספרו 7,107 – ואז מצאו עוד כמה מאות. כמו גרביים במכונת כביסה.",
+    "id": "world-041",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Venice — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Venice",
+        "evidence": [
+          "linked by 438 bridges"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה גשרים מחברים בין האיים של ונציה?",
+    "unit": "גשרים",
+    "answer": 438,
+    "explanation": "438 גשרים! הכי מפורסם הוא גשר ריאלטו. ובוונציה גם מזמינים מונית – רק שהיא סירה.",
+    "id": "world-042",
+    "origin": "editorial"
   }
 ]

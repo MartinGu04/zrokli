@@ -765,6 +765,186 @@
    }
   ]
  },
+ "animals-022": {
+  "ok": true,
+  "hash": "9c364cf5f8a59ccb",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Giant_panda",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-023": {
+  "ok": true,
+  "hash": "b716f2efd972d9da",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sloth",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-024": {
+  "ok": true,
+  "hash": "0f053871c1fefd91",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Dog",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-025": {
+  "ok": true,
+  "hash": "ff5d9937c8734ace",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Owl",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-026": {
+  "ok": true,
+  "hash": "87d33d2bd8bb16a2",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Elephant",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-027": {
+  "ok": true,
+  "hash": "6eec82d97a7648e5",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bird",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-028": {
+  "ok": true,
+  "hash": "dabf8c35efedf8ff",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mammal",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-029": {
+  "ok": true,
+  "hash": "ce1c8540acd8f537",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Spider",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-030": {
+  "ok": true,
+  "hash": "7618d2a084143122",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Octopus",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-031": {
+  "ok": true,
+  "hash": "da8a9598a5d1ff5f",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Electric_eel",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-032": {
+  "ok": true,
+  "hash": "834339279011a2d7",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mantis_shrimp",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-033": {
+  "ok": true,
+  "hash": "323c9894d9a3e9aa",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Desert_locust",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-034": {
+  "ok": true,
+  "hash": "fa40133caf249080",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sheep_farming_in_New_Zealand",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-035": {
+  "ok": true,
+  "hash": "b7c5ab7586ec31e3",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Shark",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "animals-036": {
+  "ok": true,
+  "hash": "dd9aa78cd1b1ba43",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Emperor_penguin",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "body-001": {
   "ok": true,
   "hash": "6a1badbb80b67c24",
@@ -1718,6 +1898,179 @@
    }
   ]
  },
+ "israel-020": {
+  "ok": true,
+  "hash": "70908994a4729c8e",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Highway_6_(Israel)",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-021": {
+  "ok": true,
+  "hash": "ac087a837d7408f5",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Israel_Railways",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-022": {
+  "ok": true,
+  "hash": "0b7a2652a385c681",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Red_Line_(Tel_Aviv_Light_Rail)",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-023": {
+  "ok": true,
+  "hash": "45677f3605f1f300",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Walls_of_Jerusalem",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-024": {
+  "ok": true,
+  "hash": "4184d8847e5e730b",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Negev",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-025": {
+  "ok": true,
+  "hash": "ef0055f7d7e1fc35",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mount_Meron",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-026": {
+  "ok": true,
+  "hash": "bcb73697a59144f4",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Israel_at_the_Olympics",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-027": {
+  "ok": true,
+  "hash": "4bbd396be0634787",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Haifa",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-028": {
+  "ok": true,
+  "hash": "98ea31abbf02f632",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bnei_Brak",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-029": {
+  "ok": true,
+  "hash": "1314d2a548ed8439",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bnei_Brak",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-030": {
+  "ok": true,
+  "hash": "80d8a7fad39f6b78",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hebrew_language",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-031": {
+  "ok": true,
+  "hash": "aab17ffee33ac2aa",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Waze",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-032": {
+  "ok": true,
+  "hash": "a0a5768cf3d31d5c",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%99%D7%9D_%D7%94%D7%9E%D7%9C%D7%97",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-033": {
+  "ok": true,
+  "hash": "681a22f1b3ccc124",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "money-001": {
   "ok": true,
   "hash": "5afcf374b7735a4f",
@@ -2198,6 +2551,150 @@
    }
   ]
  },
+ "space-026": {
+  "ok": true,
+  "hash": "4ee7651129b8e2ee",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mars",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-027": {
+  "ok": true,
+  "hash": "3d86775c98ff1ce2",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Saturn",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-028": {
+  "ok": true,
+  "hash": "b3d240ce4a396a88",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Rings_of_Saturn",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-029": {
+  "ok": true,
+  "hash": "14b40cb9d721e178",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sun",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-030": {
+  "ok": true,
+  "hash": "67b52aa0c8c00d5f",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Space_debris",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-031": {
+  "ok": true,
+  "hash": "9b2d471fa73e76df",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Messier_87",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-032": {
+  "ok": true,
+  "hash": "72f9e284dc5acebb",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Andromeda_Galaxy",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-033": {
+  "ok": true,
+  "hash": "a9fc7a43d934c599",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Halley's_Comet",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-034": {
+  "ok": true,
+  "hash": "2e29d96320f47fb5",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Vostok_1",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-035": {
+  "ok": true,
+  "hash": "4ed8d4b1b81ac12b",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Apollo_11",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-036": {
+  "ok": true,
+  "hash": "30ad365d1a4f4aa3",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/K%C3%A1rm%C3%A1n_line",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-037": {
+  "ok": true,
+  "hash": "bca52a5c913750d4",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Space_debris",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "tech-001": {
   "ok": true,
   "hash": "df9190ce3a627321",
@@ -2661,6 +3158,222 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-025": {
+  "ok": true,
+  "hash": "9ecf8b2d5ae94c70",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Amazon_rainforest",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-026": {
+  "ok": true,
+  "hash": "cae3a2685515ad1e",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Africa",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-027": {
+  "ok": true,
+  "hash": "26dd4120ffe22ea0",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/India",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-028": {
+  "ok": true,
+  "hash": "09a61aa224869139",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Antarctic_ice_sheet",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-029": {
+  "ok": true,
+  "hash": "be163bd9927e5435",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Greenland",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-030": {
+  "ok": true,
+  "hash": "c8c6ec38799e217c",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-031": {
+  "ok": true,
+  "hash": "a54db2e209429168",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-032": {
+  "ok": true,
+  "hash": "436c1959ed2cb30f",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-033": {
+  "ok": true,
+  "hash": "561b243b5c3d98db",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Machu_Picchu",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-034": {
+  "ok": true,
+  "hash": "c30801cdb9831031",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Big_Ben",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-035": {
+  "ok": true,
+  "hash": "8785ae2bb9f63880",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-036": {
+  "ok": true,
+  "hash": "c734c8a7a900aa58",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Taj_Mahal",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-037": {
+  "ok": true,
+  "hash": "a06cfa7c06791454",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-038": {
+  "ok": true,
+  "hash": "e22c0ce13a35b96b",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Iceland",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-039": {
+  "ok": true,
+  "hash": "f670f4457e6bec0a",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Monaco",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-040": {
+  "ok": true,
+  "hash": "ae9e6f30d3322e93",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Indonesia",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-041": {
+  "ok": true,
+  "hash": "490061b818ff4764",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Philippines",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-042": {
+  "ok": true,
+  "hash": "dbe2028d50d34507",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Venice",
     "status": 200,
     "missing": []
    }

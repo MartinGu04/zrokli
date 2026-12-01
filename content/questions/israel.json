@@ -426,5 +426,315 @@
     "explanation": "בערך 133 כנרות. וגם ככה מצליחים לריב על כל מיליליטר בה.",
     "id": "israel-019",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Highway 6 (Israel) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Highway_6_(Israel)",
+        "evidence": [
+          "length 204 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה אורכו של כביש 6 (כביש חוצה ישראל), בקילומטרים?",
+    "unit": "ק\"מ",
+    "answer": 204,
+    "explanation": "כ-204 ק״מ. הדרך המהירה ביותר לחצות את המדינה – בתנאי שאתם לא חוצים אותה בדיוק בשש בערב ביום חמישי.",
+    "id": "israel-020",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Israel Railways — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Israel_Railways",
+        "evidence": [
+          "in 2025, israel railways carried 71.8 million passengers"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2025,
+    "question": "כמה נוסעים הסיעה רכבת ישראל ב-2025?",
+    "unit": "נוסעים",
+    "answer": 71800000,
+    "explanation": "כ-71.8 מיליון נסיעות – בממוצע יותר משבע נסיעות לכל תושב. רובן, כמובן, כללו הודעה על 'עיכוב קל' ברמקול.",
+    "id": "israel-021",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Red Line (Tel Aviv Light Rail) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Red_Line_(Tel_Aviv_Light_Rail)",
+        "evidence": [
+          "{{convert",
+          "24",
+          "km",
+          "mi",
+          "abbr=on}}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה אורך הקו האדום של הרכבת הקלה בגוש דן, בקילומטרים?",
+    "unit": "ק\"מ",
+    "answer": 24,
+    "explanation": "כ-24 ק״מ, מפתח תקווה לבת ים – חלקו מתחת לאדמה. אחרי שנים של עבודות, האנשים בגוש דן כבר שכחו איך נראה רחוב בלי גדר פח.",
+    "id": "israel-022",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Walls of Jerusalem — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Walls_of_Jerusalem",
+        "evidence": [
+          "the length of the walls is 4018 meters"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה אורך החומות של העיר העתיקה בירושלים, במטרים?",
+    "unit": "מטרים",
+    "answer": 4018,
+    "explanation": "4,018 מטר, עם גובה ממוצע של 12 מטר. את החומות הנוכחיות בנה הסולטן העות'מאני סולימאן המפואר במאה ה-16.",
+    "id": "israel-023",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Negev — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Negev",
+        "evidence": [
+          "or at least 55% of the country's land area"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה אחוזים (לפחות) משטח ישראל מכסה הנגב?",
+    "unit": "אחוזים",
+    "answer": 55,
+    "explanation": "לפחות 55% – יותר ממחצית המדינה, כ-13,000 קמ״ר. ורק כ-10% מהאוכלוסייה גרים בו. מקום יש, מים פחות.",
+    "id": "israel-024",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mount Meron — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Meron",
+        "evidence": [
+          "elevation 1204 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה גובהו של הר מירון, במטרים?",
+    "unit": "מטרים",
+    "answer": 1204,
+    "explanation": "כ-1,204 מטר – ההר הגבוה ביותר בתחומי הקו הירוק. ובימים בהירים רואים ממנו גם את הכנרת וגם את הים התיכון.",
+    "id": "israel-025",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Israel at the Olympics — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Israel_at_the_Olympics",
+        "evidence": [
+          "gold 4 silver 6 bronze 10 total 20"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה מדליות זהב אולימפיות זכתה ישראל במשחקי הקיץ?",
+    "unit": "מדליות זהב",
+    "answer": 4,
+    "explanation": "ארבע: גל פרידמן (2004), ארטיום דולגופיאט ולינוי אשרם (2020) ותום ראובני (2024). סה״כ 20 מדליות בכל ההיסטוריה.",
+    "id": "israel-026",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Haifa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haifa",
+        "evidence": [
+          "with a population of 297082 in 2024"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2024,
+    "question": "כמה תושבים יש בחיפה?",
+    "unit": "תושבים",
+    "answer": 297000,
+    "explanation": "כ-297 אלף תושבים ב-2024 – העיר השלישית בגודלה. והיחידה בארץ שיש בה רכבל, כרמלית, נמל, אוניברסיטה וגנים בהאיים באותה עיר.",
+    "id": "israel-027",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bnei Brak — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bnei_Brak",
+        "evidence": [
+          "density 32450/km 2"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2024,
+    "question": "כמה תושבים יש בקמ\"ר אחד בבני ברק?",
+    "unit": "תושבים לקמ\"ר",
+    "answer": 32450,
+    "explanation": "כ-32,450 תושבים לקמ״ר – מהערים הצפופות בעולם. בשטח של 7 קמ״ר גרים כמעט 230 אלף איש. לשם השוואה, בניו יורק כ-11 אלף לקמ״ר.",
+    "id": "israel-028",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bnei Brak — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bnei_Brak",
+        "evidence": [
+          "total 229996"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2024,
+    "question": "כמה תושבים יש בבני ברק?",
+    "unit": "תושבים",
+    "answer": 230000,
+    "explanation": "כמעט 230 אלף תושבים, על שטח של כ-7 קמ״ר בלבד. בכל בניין יש בערך כמו בכפר קטן.",
+    "id": "israel-029",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hebrew language — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hebrew_language",
+        "evidence": [
+          "million speakers of [[modern hebrew]], of which 5 million are native speakers"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה אנשים בעולם מדברים עברית מודרנית?",
+    "unit": "דוברים",
+    "answer": 9000000,
+    "explanation": "כ-9 מיליון, מתוכם כ-5 מיליון דוברי עברית כשפת אם. שפה שלפני 150 שנה כמעט לא דיברו בה בבית – הסיפור של אליעזר בן־יהודה עבד.",
+    "id": "israel-030",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Waze — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Waze",
+        "evidence": [
+          "in june 2013, waze mobile was acquired by google for us$1.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2013,
+    "question": "בכמה דולר רכשה גוגל את וייז ב-2013?",
+    "unit": "דולר",
+    "answer": 1300000000,
+    "explanation": "כ-1.3 מיליארד דולר. אפליקציה ישראלית שהתחילה כפרויקט קהילתי למיפוי פקקים – כי כאן, לא חסרים פקקים למפות.",
+    "id": "israel-031",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "ים המלח — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%9D_%D7%94%D7%9E%D7%9C%D7%97",
+        "evidence": [
+          "שטח הים הצטמצם בשליש והגיע ל-605 קילומטרים רבועים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה היה שטחו של ים המלח (בקמ\"ר) אחרי שהצטמצם בשליש מאז שנות ה-60?",
+    "unit": "קמ\"ר",
+    "answer": 605,
+    "explanation": "כ-605 קמ״ר. המפלס ירד בעשרות מטרים, והאגן הדרומי כבר מזמן הפך לבריכות אידוי של מפעלי ים המלח.",
+    "id": "israel-032",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "max. depth 43 m"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "it is the lowest freshwater lake on earth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה העומק המרבי של הכנרת, במטרים?",
+    "unit": "מטרים",
+    "answer": 43,
+    "explanation": "כ-43 מטר (משתנה עם המפלס), ועומק ממוצע של כ-25 מטר. הכנרת היא אגם המים המתוקים הנמוך בעולם.",
+    "id": "israel-033",
+    "origin": "editorial"
   }
 ]

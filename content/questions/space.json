@@ -530,5 +530,257 @@
     "explanation": "כ-1,321. וכל זה בעיקר מימן והליום – צדק כמעט נהיה כוכב בעצמו. כמעט.",
     "id": "space-025",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mars — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mars",
+        "evidence": [
+          "{{convert|686.980|d"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה ימי כדור ארץ נמשכת שנה אחת על מאדים?",
+    "unit": "ימים",
+    "answer": 687,
+    "explanation": "כ-687 ימים – כמעט שנתיים שלנו. כלומר, ילד בן 10 על כדור הארץ היה חוגג על מאדים רק יום הולדת חמישי. חסכון רציני בעוגות.",
+    "id": "space-026",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Saturn — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Saturn",
+        "evidence": [
+          "{{val|0.6871|0.0002|u=g/cm3}}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה הצפיפות של שבתאי, בגרם לסמ\"ק?",
+    "unit": "גרם לסמ\"ק",
+    "answer": 0.687,
+    "explanation": "כ-0.69 גרם לסמ״ק – פחות מצפיפות המים. כלומר, אם הייתה אמבטיה גדולה מספיק, שבתאי היה צף בה. רק תחשבו על הניקיון אחר כך.",
+    "id": "space-027",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Rings of Saturn — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rings_of_Saturn",
+        "evidence": [
+          "an estimated local thickness of as little as 10 meters"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "מה העובי המקומי (המינימלי, לפי ההערכה) של הטבעות של שבתאי, במטרים?",
+    "unit": "מטרים",
+    "answer": 10,
+    "explanation": "כ-10 מטרים בלבד בחלקים מסוימים, לעומת רוחב של עשרות אלפי קילומטרים. ביחס, הטבעות דקות יותר מדף נייר בגודל של מגרש כדורגל.",
+    "id": "space-028",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sun — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sun",
+        "evidence": [
+          "making up about 99.86% of the total mass of the solar system"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה אחוזים מהמסה של מערכת השמש נמצאים בשמש עצמה?",
+    "unit": "אחוזים",
+    "answer": 99.86,
+    "explanation": "99.86%! כל כוכבי הלכת, הירחים, האסטרואידים והשביטים – הכל ביחד – הם פחות מ-0.15%. אנחנו בעצם העשן של המדורה.",
+    "id": "space-029",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Space debris — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Space_debris",
+        "evidence": [
+          "around 34000 of pieces larger than 10 cm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה פיסות פסולת חלל גדולות מ-10 ס\"מ מקיפות את כדור הארץ, לפי ההערכה?",
+    "unit": "פיסות",
+    "answer": 34000,
+    "explanation": "כ-34,000 פיסות גדולות מ-10 ס״מ, ועוד כ-900 אלף בגודל 1–10 ס״מ. במהירויות של מסלול, גם בורג קטן הוא קליע.",
+    "id": "space-030",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Messier 87 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Messier_87",
+        "evidence": [
+          "a central mass of five billion solar masses"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "מה המסה של המסה המרכזית בגלקסיה M87 (החור השחור), בכמה מסות שמש?",
+    "unit": "מסות שמש",
+    "answer": 5000000000,
+    "explanation": "כ-5 מיליארד מסות שמש, לפי המדידות המוקדמות (מדידות מאוחרות יותר הגיעו אף ל-6.5 מיליארד). זה החור השחור הראשון שצולם אי פעם, ב-2019.",
+    "id": "space-031",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Andromeda Galaxy — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Andromeda_Galaxy",
+        "evidence": [
+          "(2.5 million light-years) from earth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שנות אור רחוקה מאיתנו גלקסיית אנדרומדה?",
+    "unit": "שנות אור",
+    "answer": 2500000,
+    "explanation": "כ-2.5 מיליון שנות אור. האור שאתם רואים ממנה בלילה חשוך יצא לדרך כשאבות האדם עוד הסתובבו באפריקה. היא האובייקט הרחוק ביותר שרואים בעין.",
+    "id": "space-032",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Halley's Comet — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Halley's_Comet",
+        "evidence": [
+          "appearing roughly every 74–79 years"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כל כמה שנים בערך נראה השביט האלי מכדור הארץ?",
+    "unit": "שנים",
+    "answer": 76,
+    "explanation": "כל 74–79 שנה. רוב בני האדם רואים אותו לכל היותר פעם אחת בחיים. ביקורו הבא צפוי ב-2061 – תרשמו ביומן.",
+    "id": "space-033",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Vostok 1 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vostok_1",
+        "evidence": [
+          "gagarin's mission lasted 106 minutes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה דקות נמשכה הטיסה המקיפה של יורי גגארין, האדם הראשון בחלל?",
+    "unit": "דקות",
+    "answer": 106,
+    "explanation": "106 דקות, לא 108 כפי שדווח במשך 50 שנה. בפחות משעתיים הוא הקיף את כל כדור הארץ – וחזר לבשר שהוא עגול באמת.",
+    "id": "space-034",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Apollo 11 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Apollo_11",
+        "evidence": [
+          "sample mass 47.51 lb (21.55 kg)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קילוגרמים של סלעים ואדמה החזירה משימת אפולו 11 מהירח?",
+    "unit": "ק\"ג",
+    "answer": 21.55,
+    "explanation": "21.55 ק״ג של ירח. היום חתיכות זעירות ממנו שוות הון – ואסור לאזרחים פרטיים להחזיק אותן בכלל.",
+    "id": "space-035",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Kármán line — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/K%C3%A1rm%C3%A1n_line",
+        "evidence": [
+          "perigees at 100 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "בכמה קילומטרים בערך מתחיל 'החלל', לפי קו קרמן המקובל?",
+    "unit": "ק\"מ",
+    "answer": 100,
+    "explanation": "100 ק״מ – פחות מהמרחק מתל אביב לחיפה, רק כלפי מעלה. אם הייתה מעלית, הייתם מגיעים לחלל בפחות משעה.",
+    "id": "space-036",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Space debris — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Space_debris",
+        "evidence": [
+          "about 900000 pieces of debris 1–10 cm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה פיסות פסולת חלל בגודל 1–10 ס\"מ מקיפות את כדור הארץ, לפי ההערכה?",
+    "unit": "פיסות",
+    "answer": 900000,
+    "explanation": "כ-900 אלף פיסות בגודל 1–10 ס״מ – גדולות מספיק לפגוע בלוויין, קטנות מכדי לעקוב אחרי כולן. החלל סביבנו הוא קצת מגרש גרוטאות.",
+    "id": "space-037",
+    "origin": "editorial"
   }
 ]

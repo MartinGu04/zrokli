@@ -439,5 +439,320 @@
     "explanation": "עד 154 ק״ג וגובה של 2.74 מטר. היען לא עף, אבל רץ מהר יותר מסוס מרוץ. סדרי עדיפויות.",
     "id": "animals-021",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Giant panda — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Giant_panda",
+        "evidence": [
+          "eats 9 to 14 kg (20 to 31 lb) of bamboo shoots per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קילוגרם במבוק אוכל פנדה ענק ממוצע ביום (הגבול העליון)?",
+    "unit": "ק\"ג",
+    "answer": 14,
+    "explanation": "בין 9 ל-14 ק״ג ביום. הבמבוק כל כך דל באנרגיה, שהפנדה מבלה את רוב היום באכילה. כל היום רק לאכול ולישון? נשמע כמו חופשה.",
+    "id": "animals-022",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sloth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sloth",
+        "evidence": [
+          "maximum speed reported for climbing sloths is of 1.6–2.16 km/h"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה המהירות המקסימלית שנמדדה לעצלן בטיפוס, בקמ\"ש?",
+    "unit": "קמ\"ש",
+    "answer": 2.16,
+    "explanation": "עד 2.16 קמ״ש – וזה כשהוא ממש ממהר. מהר יותר מתור בקופת חולים, לפחות.",
+    "id": "animals-023",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Dog — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dog",
+        "evidence": [
+          "ranging from about 125 million to nearly 300 million"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קולטני ריח יש לכלב (הגבול העליון של הטווח)?",
+    "unit": "קולטנים",
+    "answer": 300000000,
+    "explanation": "עד כמעט 300 מיליון קולטני ריח – פי 40 בערך מבני אדם. הכלב שלכם יודע בדיוק מה אכלתם אתמול. ומה לא נתתם לו.",
+    "id": "animals-024",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Owl — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Owl",
+        "evidence": [
+          "owls can rotate their heads and necks as much as 270°"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "בכמה מעלות יכול ינשוף לסובב את הראש?",
+    "unit": "מעלות",
+    "answer": 270,
+    "explanation": "עד 270 מעלות! יש לו 14 חוליות צוואר – כפול מאיתנו. אם תנסו לעשות את זה בבית, תצטרכו פיזיותרפיסט.",
+    "id": "animals-025",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Elephant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elephant",
+        "evidence": [
+          "the brain of an elephant weighs 4.5–5.5 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שוקל מוח של פיל, בקילוגרמים (בערך באמצע הטווח)?",
+    "unit": "ק\"ג",
+    "answer": 5,
+    "explanation": "בין 4.5 ל-5.5 ק״ג – המוח הגדול ביותר מבין בעלי החיים היבשתיים. ופילים באמת זוכרים: הם מזהים בני משפחה גם אחרי שנים רבות.",
+    "id": "animals-026",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bird — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bird",
+        "evidence": [
+          "there are over 11000 living species of birds"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה מיני ציפורים חיים יש בעולם?",
+    "unit": "מינים",
+    "answer": 11000,
+    "explanation": "יותר מ-11,000 מינים. מיונק הדבש הזעיר ועד היען שגובהו 2.8 מטר. רובם, כמובן, מתעוררים בדיוק בחמש בבוקר מתחת לחלון שלכם.",
+    "id": "animals-027",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mammal — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mammal",
+        "evidence": [
+          "around 6640 extant species of mammals have been described"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מיני יונקים מתוארים (שאינם נכחדים) מכירים המדענים?",
+    "unit": "מינים",
+    "answer": 6640,
+    "explanation": "כ-6,640 מינים. רובם בכלל מכרסמים ועטלפים. אנחנו מין אחד מתוכם, שמתנהג כאילו הוא הבעלים של המקום.",
+    "id": "animals-028",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Spider — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Spider",
+        "evidence": [
+          "c. 53700 species"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מיני עכבישים מתוארים ידועים למדע?",
+    "unit": "מינים",
+    "answer": 53700,
+    "explanation": "כ-53,700 מינים ב-139 משפחות. ואחד מהם, בדיוק עכשיו, בפינה של התקרה שלכם. אל תסתכלו.",
+    "id": "animals-029",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Octopus — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Octopus",
+        "evidence": [
+          "containing over 500 million neurons , around the same as a dog"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה נוירונים יש לתמנון?",
+    "unit": "נוירונים",
+    "answer": 500000000,
+    "explanation": "יותר מ-500 מיליון – בערך כמו לכלב. ורובם בכלל לא במוח אלא בזרועות, כך שכל זרוע 'חושבת' קצת בעצמה.",
+    "id": "animals-030",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Electric eel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Electric_eel",
+        "evidence": [
+          "delivering shocks at up to 860 volts"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה וולט יכול לייצר צלופח חשמלי במכה אחת?",
+    "unit": "וולט",
+    "answer": 860,
+    "explanation": "עד 860 וולט – כמעט פי 4 משקע חשמל ביתי. והוא בכלל לא צלופח, אלא דג סכין. אבל 'דג סכין חשמלי' נשמע פחות מפחיד.",
+    "id": "animals-031",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mantis shrimp — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mantis_shrimp",
+        "evidence": [
+          "speeds of 23 m/s (83 km/h"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "באיזו מהירות מכה שרימפס הגמל שלמה את טרפו, במטרים לשנייה?",
+    "unit": "מטר לשנייה",
+    "answer": 23,
+    "explanation": "23 מטר בשנייה (83 קמ״ש) מתוך עמידה, בתאוצה של יותר מ-10,000 g. המכה כל כך מהירה שהיא יוצרת במים בועות שקורסות – כלומר הטרף חוטף מכה שנייה בחינם.",
+    "id": "animals-032",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Desert locust — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Desert_locust",
+        "evidence": [
+          "a typical swarm can be made up of 150 million locusts per square kilometre"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה ארבה יכולים להיות בקילומטר רבוע אחד של נחיל טיפוסי?",
+    "unit": "ארבה",
+    "answer": 150000000,
+    "explanation": "כ-150 מיליון ארבה בכל קמ״ר. נחיל כזה יכול לחסל שדות שלמים בתוך זמן קצר. מכת ארבה זה לא רק סיפור מההגדה.",
+    "id": "animals-033",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sheep farming in New Zealand — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sheep_farming_in_New_Zealand",
+        "evidence": [
+          "there are 39 million sheep in the country (a count of about 10 per human)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה כבשים יש בניו זילנד על כל תושב?",
+    "unit": "כבשים",
+    "answer": 10,
+    "explanation": "כ-10 כבשים לכל אדם – 39 מיליון כבשים. בניו זילנד אם סופרים כבשים כדי להירדם, אפשר לא להירדם אף פעם.",
+    "id": "animals-034",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Shark — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shark",
+        "evidence": [
+          "some sharks lose 30000 or more teeth in their lifetime"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שיניים יכולים כרישים מסוימים לאבד במהלך חייהם?",
+    "unit": "שיניים",
+    "answer": 30000,
+    "explanation": "30,000 ויותר! השיניים שלהם מתחלפות כמו מסוע – חלקן כל 8–10 ימים. פיית השיניים של הכרישים כבר פשטה רגל מזמן.",
+    "id": "animals-035",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Emperor penguin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emperor_penguin",
+        "evidence": [
+          "weighing from 22 to 45 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קילוגרם שוקל פינגווין קיסרי כבד במיוחד?",
+    "unit": "ק\"ג",
+    "answer": 45,
+    "explanation": "בין 22 ל-45 ק״ג, וגובה של עד מטר. הזכרים צמים חודשים שלמים בחורף האנטארקטי כדי לחמם את הביצה. אבות השנה.",
+    "id": "animals-036",
+    "origin": "editorial"
   }
 ]
