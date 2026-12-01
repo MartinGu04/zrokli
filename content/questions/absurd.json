@@ -1951,5 +1951,111 @@
     "explanation": "כ-58 בריכות אולימפיות בכל דקה. מציל אחד לא יספיק, וגם לא עשרה.",
     "id": "absurd-065",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "פיל: 6,000 ק״ג = 6,000,000 גרם",
+      "‏6,000,000 ÷ 220 ≈ 27,000"
+    ],
+    "assumptions": [
+      "ביג מק של 220 גרם, פיל ממוצע"
+    ],
+    "sources": [
+      {
+        "title": "Big Mac — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Big_Mac",
+        "evidence": [
+          "per 1 sandwich 7.6 oz (220 g)"
+        ]
+      },
+      {
+        "title": "African bush elephant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/African_bush_elephant",
+        "evidence": [
+          "weigh 6.0 t (6.6 short tons) on average"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה ביג מקים שוקלים ביחד כמו פיל אפריקני זכר?",
+    "unit": "ביג מקים",
+    "answer": 27000,
+    "explanation": "כ-27 אלף ביג מקים. מקדונלד'ס מגישה כמות כזאת בפחות משנייה בכל העולם – אז טכנית, הם מייצרים פיל לשנייה.",
+    "id": "absurd-066",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "לווייתן: 199,000,000 גרם",
+      "‏199,000,000 ÷ 220 ≈ 905,000"
+    ],
+    "assumptions": [
+      "הלווייתן הכבד ביותר שהוערך"
+    ],
+    "sources": [
+      {
+        "title": "Big Mac — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Big_Mac",
+        "evidence": [
+          "per 1 sandwich 7.6 oz (220 g)"
+        ]
+      },
+      {
+        "title": "Blue whale — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blue_whale",
+        "evidence": [
+          "with estimates of up to 199 t"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "estimate",
+    "question": "כמה ביג מקים שוקלים ביחד כמו לווייתן כחול גדול במיוחד?",
+    "unit": "ביג מקים",
+    "answer": 905000,
+    "explanation": "כ-905 אלף ביג מקים. כולל רוטב סודי, זה כבר אוקיינוס בפני עצמו.",
+    "id": "absurd-067",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "גובה מסלול: כ-420 ק״מ = 420,000 מטר",
+      "‏420,000 ÷ 828 ≈ 507"
+    ],
+    "assumptions": [
+      "גובה מסלול ממוצע של כ-420 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "International Space Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+        "evidence": [
+          "perigee altitude 413 km",
+          "apogee altitude 422 km"
+        ]
+      },
+      {
+        "title": "Burj Khalifa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+        "evidence": [
+          "{{convert|828|m|ft|0|abbr=on}}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה בורג' ח'ליפות צריך לערום כדי להגיע לגובה המסלול של תחנת החלל?",
+    "unit": "בניינים",
+    "answer": 507,
+    "explanation": "כ-507 בורג' ח'ליפות. או, בקיצור, טיל אחד. זה יוצא זול יותר.",
+    "id": "absurd-068",
+    "origin": "editorial"
   }
 ]

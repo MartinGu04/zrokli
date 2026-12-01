@@ -1443,6 +1443,81 @@
    "notes": []
   }
  },
+ "absurd-066": {
+  "ok": true,
+  "hash": "19451646fcee20e7",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Big_Mac",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/African_bush_elephant",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "absurd-067": {
+  "ok": true,
+  "hash": "a6da4ec2ded97fdb",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Big_Mac",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Blue_whale",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "absurd-068": {
+  "ok": true,
+  "hash": "09d660445d5d2dbe",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "animals-001": {
   "ok": true,
   "hash": "852d8b2c921996ba",
@@ -2835,6 +2910,51 @@
    "notes": []
   }
  },
+ "animals-070": {
+  "ok": true,
+  "hash": "3559571fa3351a87",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Arctic_tern",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Earth",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "animals-071": {
+  "ok": true,
+  "hash": "048a20847c1d5975",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Arctic_tern",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "body-001": {
   "ok": true,
   "hash": "39f4cbf59e55f0ee",
@@ -3847,6 +3967,91 @@
    "notes": []
   }
  },
+ "body-051": {
+  "ok": true,
+  "hash": "4193be95528b5a66",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Blinking",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "body-052": {
+  "ok": true,
+  "hash": "313e884a98c1aa92",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Cardiac_output",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "body-053": {
+  "ok": true,
+  "hash": "5bd1b2424bfed1c9",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Cardiac_output",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "body-054": {
+  "ok": true,
+  "hash": "1080e1f6e6b2a910",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Red_blood_cell",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "everyday-001": {
   "ok": true,
   "hash": "748f6c2591e47681",
@@ -4599,6 +4804,56 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Plastic_bag",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "everyday-039": {
+  "ok": true,
+  "hash": "e11c107a06a440f4",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Lego",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/World_population",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "everyday-040": {
+  "ok": true,
+  "hash": "cdd5def5b252e36d",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tamagotchi",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
     "status": 200,
     "missing": []
    }
@@ -5727,6 +5982,56 @@
    "value": "ok",
    "unit": "ok",
    "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "food-056": {
+  "ok": true,
+  "hash": "62ac21248199eaa8",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Big_Mac",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "food-057": {
+  "ok": true,
+  "hash": "7e8d2da753d93bda",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Garlic",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/World_population",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
    "year": "n/a",
    "evidence": "ok",
    "notes": []
@@ -7297,6 +7602,56 @@
    "notes": []
   }
  },
+ "israel-076": {
+  "ok": true,
+  "hash": "7204bdbda0d31d8a",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Dead_Sea",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-077": {
+  "ok": true,
+  "hash": "7bc9b39cd353dd7d",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Harry_Potter",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "money-001": {
   "ok": true,
   "hash": "c19d64a3e1b4c177",
@@ -8066,6 +8421,26 @@
    },
    {
     "url": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "money-039": {
+  "ok": true,
+  "hash": "56c273a522a9e684",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Visa_Inc.",
     "status": 200,
     "missing": []
    }
@@ -9386,6 +9761,31 @@
    "notes": []
   }
  },
+ "space-064": {
+  "ok": true,
+  "hash": "0e0e1906b52c6a42",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Astronomical_unit",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Arctic_tern",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "tech-001": {
   "ok": true,
   "hash": "823150a47344561c",
@@ -10376,6 +10776,56 @@
    "value": "ok",
    "unit": "n/a",
    "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "tech-050": {
+  "ok": true,
+  "hash": "672c92b6d93b2ec5",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/IBM_350",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Compact_disc",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "tech-051": {
+  "ok": true,
+  "hash": "65c9f5d63af5481d",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/YouTube",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/World_population",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
    "year": "n/a",
    "evidence": "ok",
    "notes": []
@@ -11876,6 +12326,51 @@
    "value": "ok",
    "unit": "ok",
    "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-075": {
+  "ok": true,
+  "hash": "bf4739eb7dc9a18c",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-076": {
+  "ok": true,
+  "hash": "19d6bbabfd4386f2",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Russia",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Greenland",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
    "year": "n/a",
    "evidence": "ok",
    "notes": []

@@ -1458,5 +1458,40 @@
     "explanation": "135 שיגורים בין 1981 ל-2011. המעבורת הייתה החללית הראשונה שאפשר היה להשתמש בה שוב ושוב – כמו מונית, רק יקרה הרבה יותר.",
     "id": "space-063",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "מרחק לשמש: כ-149.6 מיליון ק״מ",
+      "‏149,600,000 ÷ 70,900 ק״מ בשנה ≈ 2,110 שנה"
+    ],
+    "assumptions": [
+      "אותו קצב שנתי לאורך כל הדרך (ושחפיות בנות אלמוות)"
+    ],
+    "sources": [
+      {
+        "title": "Astronomical unit — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Astronomical_unit",
+        "evidence": [
+          "149597870.700 kilometres (exactly)"
+        ]
+      },
+      {
+        "title": "Arctic tern — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Arctic_tern",
+        "evidence": [
+          "covered 70900 km (38300 nmi) on average in a year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "question": "כמה שנים ייקח לשחפית קוטב לעוף את המרחק מכדור הארץ לשמש?",
+    "unit": "שנים",
+    "answer": 2110,
+    "explanation": "כ-2,110 שנה בקצב הנדידה השנתי שלה. אז אם שחפית יצאה לדרך בזמן הבית השני – היא בדיוק מגיעה.",
+    "id": "space-064",
+    "origin": "editorial"
   }
 ]

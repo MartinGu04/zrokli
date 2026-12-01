@@ -842,5 +842,74 @@
     "explanation": "כ-158 אלף שקיות בכל שנייה (לפי ההערכה של 5 טריליון בשנה). כל שנייה – הר קטן של ניילון. שקית בד, מישהו?",
     "id": "everyday-038",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏36 מיליארד ÷ 8.3 מיליארד ≈ 4.3"
+    ],
+    "assumptions": [
+      "ייצור שנתי ממוצע מחולק שווה"
+    ],
+    "sources": [
+      {
+        "title": "Lego — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lego",
+        "evidence": [
+          "annual production of the bricks averages approximately 36 billion"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה חלקי לגו מייצרת החברה בשנה על כל אדם בעולם?",
+    "unit": "חלקים",
+    "answer": 4.3,
+    "explanation": "כ-4.3 חלקים לכל אדם בשנה. ועם זאת, איכשהו, כל הלגו בעולם נמצא מתחת לספה שלכם.",
+    "id": "everyday-039",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏98 מיליון ÷ 10 מיליון ≈ 9.8"
+    ],
+    "assumptions": [
+      "כל המכירות העולמיות מחולקות בין תושבי ישראל"
+    ],
+    "sources": [
+      {
+        "title": "Tamagotchi — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tamagotchi",
+        "evidence": [
+          "over 98 million units have been sold worldwide"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2024,
+    "question": "כמה טמגוצ'י נמכרו בעולם על כל תושב ישראל?",
+    "unit": "טמגוצ'י",
+    "answer": 9.8,
+    "explanation": "כמעט 10 לכל ישראלי – ורובם, כנראה, לא שרדו את שבוע המבחנים.",
+    "id": "everyday-040",
+    "origin": "editorial"
   }
 ]

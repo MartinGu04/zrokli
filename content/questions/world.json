@@ -1620,5 +1620,66 @@
     "explanation": "כ-35% – כמעט כל איסלנדי שלישי גר בבירה. השאר? מוקפים בגייזרים, סוסים קטנים וחושך בחורף.",
     "id": "world-074",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏6,000,000 טון ÷ 2,300,000 אבנים ≈ 2.6"
+    ],
+    "assumptions": [
+      "משקל כולל מחולק במספר האבנים (בפועל יש אבנים כבדות בהרבה)"
+    ],
+    "sources": [
+      {
+        "title": "Great Pyramid of Giza — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+        "evidence": [
+          "an estimated 2.3 million large blocks, weighing 6 million tonnes in total"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה טונות שוקלת בממוצע כל אבן בפירמידה הגדולה בגיזה?",
+    "unit": "טונות",
+    "answer": 2.6,
+    "explanation": "כ-2.6 טון לאבן – כמו מכונית גדולה. ויש כ-2.3 מיליון כאלה. תחשבו על זה בפעם הבאה שהמעלית מתקלקלת.",
+    "id": "world-075",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏17,098,246 ÷ 2,166,086 ≈ 7.9"
+    ],
+    "assumptions": [
+      "שטחים לפי הנתונים בערכים"
+    ],
+    "sources": [
+      {
+        "title": "Russia — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Russia",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"17098246"
+        ]
+      },
+      {
+        "title": "Greenland — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Greenland",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"2166086"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "פי כמה גדולה רוסיה מגרינלנד?",
+    "unit": "פי",
+    "answer": 7.9,
+    "explanation": "פי 7.9 בערך. במפה רגילה הן נראות כמעט באותו גודל – תודה להיטל מרקטור שמותח הכול ליד הקטבים.",
+    "id": "world-076",
+    "origin": "editorial"
   }
 ]

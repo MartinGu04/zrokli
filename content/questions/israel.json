@@ -1798,5 +1798,76 @@
     "explanation": "כ-188 מטר בממוצע. כלומר, ים המלח עמוק פי שבעה בערך מהכנרת. ועדיין לא תטבעו בו – אבל גם לא תצללו.",
     "id": "israel-075",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "ים המלח: כ-114 קמ״ק",
+      "הכנרת: כ-4 קמ״ק",
+      "‏114 ÷ 4 = 28.5"
+    ],
+    "assumptions": [
+      "נפחים לפי הנתונים בערכים (משתנים עם המפלס)"
+    ],
+    "sources": [
+      {
+        "title": "Dead Sea — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dead_Sea",
+        "evidence": [
+          "{{convert|114|km"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "water volume 4 km 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה כנרות נכנסות בנפח המים של ים המלח?",
+    "unit": "כנרות",
+    "answer": 28.5,
+    "explanation": "כ-28 וחצי כנרות. ים המלח קטן בשטח, אבל עמוק ועתיר מים. ובכל זאת, אף אחד לא יכול לשתות ממנו.",
+    "id": "israel-076",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏600 מיליון ÷ 10 מיליון = 60"
+    ],
+    "assumptions": [
+      "כל העותקים בעולם מחולקים בין 10 מיליון ישראלים"
+    ],
+    "sources": [
+      {
+        "title": "Harry Potter — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harry_Potter",
+        "evidence": [
+          "the books have sold more than 600 million copies"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "estimate",
+    "year": 2024,
+    "question": "כמה עותקים של הארי פוטר נמכרו בעולם על כל תושב ישראל?",
+    "unit": "עותקים",
+    "answer": 60,
+    "explanation": "כ-60 ספרים לכל ישראלי. אם כולם היו מגיעים לכאן – הייתם צריכים ספרייה שלמה רק לקוסמים.",
+    "id": "israel-077",
+    "origin": "editorial"
   }
 ]

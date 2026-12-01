@@ -1519,5 +1519,67 @@
     "explanation": "בין 22 ל-45 ק״ג. במהלך החורף הזכרים מאבדים כמעט חצי ממשקלם בזמן שהם מחממים את הביצה. דיאטת חירום אנטארקטית.",
     "id": "animals-069",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "מרחק לאורך החיים: כ-2.4 מיליון ק״מ",
+      "‏2,400,000 ÷ 40,075 ≈ 60"
+    ],
+    "assumptions": [
+      "היקף כדור הארץ בקו המשווה"
+    ],
+    "sources": [
+      {
+        "title": "Arctic tern — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Arctic_tern",
+        "evidence": [
+          "travel some 2.4 million km (1.5 million mi) during its lifetime"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "circumference 40075 .017 km equatorial"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה פעמים מקיפה שחפית קוטב את כדור הארץ (במרחק) במהלך חייה?",
+    "unit": "פעמים",
+    "answer": 60,
+    "explanation": "כ-60 הקפות של כדור הארץ, בכוח כנפיים בלבד. ואתם מתלוננים על נסיעה לאילת.",
+    "id": "animals-070",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏70,900 ק״מ בשנה ÷ 365 ≈ 194"
+    ],
+    "assumptions": [
+      "ממוצע על פני השנה (בפועל יש ימים של מנוחה וימים של מעוף ארוך)"
+    ],
+    "sources": [
+      {
+        "title": "Arctic tern — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Arctic_tern",
+        "evidence": [
+          "covered 70900 km (38300 nmi) on average in a year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה קילומטרים עפה שחפית קוטב ביום, בממוצע על פני שנה?",
+    "unit": "ק\"מ",
+    "answer": 194,
+    "explanation": "כ-194 ק״מ ביום, כל יום, כל השנה. כמו לנסוע מתל אביב לבאר שבע וחזרה – רק בלי מכונית ובלי עצירה לפלאפל.",
+    "id": "animals-071",
+    "origin": "editorial"
   }
 ]

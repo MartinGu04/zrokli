@@ -1145,5 +1145,123 @@
     "explanation": "כ-8.3 שנים בלי מספריים. רפונזל, כנראה, הייתה בת 30 לפחות.",
     "id": "body-050",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏17 מצמוצים בדקה × 60 × 16 שעות ערות ≈ 16,300 ביום",
+      "‏16,000 × 365 ≈ 5.8 מיליון"
+    ],
+    "assumptions": [
+      "16 שעות ערות ביום בקצב מנוחה"
+    ],
+    "sources": [
+      {
+        "title": "Blinking — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blinking",
+        "evidence": [
+          "around 17 blinks per minute"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה פעמים ממצמץ אדם במשך שנה שלמה?",
+    "unit": "מצמוצים",
+    "answer": 5800000,
+    "explanation": "כ-5.8 מיליון מצמוצים בשנה. כל אחד קצרצר – אבל ביחד אתם מבלים כמה ימים בשנה עם עיניים עצומות, ער לגמרי.",
+    "id": "body-051",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏5 ליטר בדקה × 1,440 = 7,200 ליטר ביום",
+      "‏7,200 × 365 ≈ 2.6 מיליון ליטר"
+    ],
+    "assumptions": [
+      "תפוקת לב במנוחה לאורך כל השנה"
+    ],
+    "sources": [
+      {
+        "title": "Cardiac output — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cardiac_output",
+        "evidence": [
+          "the cardiac output at rest averages about 5 l/min"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה ליטרים של דם שואב הלב במשך שנה שלמה?",
+    "unit": "ליטר",
+    "answer": 2600000,
+    "explanation": "כ-2.6 מיליון ליטר – בערך בריכה אולימפית אחת של דם בכל שנה. משאבה בגודל אגרוף.",
+    "id": "body-052",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏2.63 מיליון ליטר בשנה × 80 ≈ 210 מיליון ליטר",
+      "‏210 מיליון ÷ 2.5 מיליון ליטר לבריכה ≈ 84"
+    ],
+    "assumptions": [
+      "תפוקת מנוחה קבועה לאורך החיים"
+    ],
+    "sources": [
+      {
+        "title": "Cardiac output — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cardiac_output",
+        "evidence": [
+          "the cardiac output at rest averages about 5 l/min"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "question": "כמה בריכות אולימפיות של דם שואב הלב במשך 80 שנות חיים?",
+    "unit": "בריכות",
+    "answer": 84,
+    "explanation": "כ-84 בריכות אולימפיות. אם הייתם צריכים לסחוב את זה בדליים, הייתם מתעייפים הרבה לפני הלב.",
+    "id": "body-053",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏2.4 מיליון בשנייה × 86,400 שניות ≈ 207 מיליארד"
+    ],
+    "assumptions": [
+      "קצב ייצור קבוע לאורך היממה"
+    ],
+    "sources": [
+      {
+        "title": "Red blood cell — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Red_blood_cell",
+        "evidence": [
+          "approximately 2.4 million new erythrocytes are produced per second"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה תאי דם אדומים חדשים מייצר הגוף ביממה אחת?",
+    "unit": "תאים",
+    "answer": 207000000000,
+    "explanation": "כ-207 מיליארד ביום – יותר מפי 25 ממספר בני האדם על כדור הארץ. כל יום, בלי חופשה.",
+    "id": "body-054",
+    "origin": "editorial"
   }
 ]

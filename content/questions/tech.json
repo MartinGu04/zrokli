@@ -1104,5 +1104,76 @@
     "explanation": "יותר מ-2 מיליארד מכשירים בחודש. ובכל רגע, מישהו בעולם קורא ערך שהתחיל ממשהו אחר לגמרי.",
     "id": "tech-049",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "תקליטור: כ-650 מגה-בייט",
+      "‏650 ÷ 3.75 ≈ 173"
+    ],
+    "assumptions": [
+      "קיבולת סטנדרטית של תקליטור נתונים"
+    ],
+    "sources": [
+      {
+        "title": "IBM 350 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/IBM_350",
+        "evidence": [
+          "the 350 stores 5 million 6-bit characters (3.75 mb)"
+        ]
+      },
+      {
+        "title": "Compact disc — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Compact_disc",
+        "evidence": [
+          "approximately 650 mib"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה פעמים נכנס הכונן הקשיח הראשון בעולם (IBM 350) בתקליטור רגיל?",
+    "unit": "פעמים",
+    "answer": 173,
+    "explanation": "כ-173 פעמים. כונן במשקל של טון, מול דיסק פלסטיק בכף היד. ההתקדמות של 40 שנה במספר אחד.",
+    "id": "tech-050",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "כמיליארד שעות צפייה ביום = 60 מיליארד דקות",
+      "‏60 מיליארד ÷ 8.3 מיליארד ≈ 7 דקות"
+    ],
+    "assumptions": [
+      "כל הצפייה מחולקת בין כל תושבי העולם"
+    ],
+    "sources": [
+      {
+        "title": "YouTube — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/YouTube",
+        "evidence": [
+          "watched more than one billion hours of video every day"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "estimate",
+    "year": 2019,
+    "question": "כמה דקות של יוטיוב צופה אדם ממוצע בעולם ביום, אם מחלקים את כל הצפייה שווה?",
+    "unit": "דקות",
+    "answer": 7,
+    "explanation": "כ-7 דקות לאדם ביום. כלומר, מישהו צופה בחלק שלכם – או שאתם צופים בחלק של עשרה אנשים אחרים.",
+    "id": "tech-051",
+    "origin": "editorial"
   }
 ]

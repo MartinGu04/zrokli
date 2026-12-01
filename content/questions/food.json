@@ -1248,5 +1248,76 @@
     "explanation": "כ-40 שעות של קטיפה ביד – שבוע עבודה שלם, בשביל קילו תבלין. מעכשיו, כל חוט זעפרן באורז מקבל כבוד.",
     "id": "food-055",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "ביג מק: 580 קלוריות; פחית: 140",
+      "‏580 ÷ 140 ≈ 4.1"
+    ],
+    "assumptions": [
+      "פחית רגילה של 355 מ״ל"
+    ],
+    "sources": [
+      {
+        "title": "Big Mac — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Big_Mac",
+        "evidence": [
+          "energy 580 kcal"
+        ]
+      },
+      {
+        "title": "Coca-Cola — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+        "evidence": [
+          "no potassium, and 140 calories"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה פחיות קולה מכילות יחד את הקלוריות של ביג מק אחד?",
+    "unit": "פחיות",
+    "answer": 4.1,
+    "explanation": "כ-4 פחיות. אז ביג מק עם קולה גדולה זה בערך כמו לשתות חמש פחיות. בתיאבון.",
+    "id": "food-056",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏30 מיליון טונות = 30 מיליארד ק״ג",
+      "‏30 מיליארד ÷ 8.3 מיליארד ≈ 3.6"
+    ],
+    "assumptions": [
+      "הייצור העולמי של 2024 מחולק שווה"
+    ],
+    "sources": [
+      {
+        "title": "Garlic — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Garlic",
+        "evidence": [
+          "world production of garlic was 30 million tonnes"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2024,
+    "question": "כמה קילוגרם שום מיוצר בשנה על כל אדם בעולם?",
+    "unit": "ק\"ג",
+    "answer": 3.6,
+    "explanation": "כ-3.6 ק״ג שום לאדם בשנה – בערך 70 ראשי שום. הערפדים בהחלט בצרות.",
+    "id": "food-057",
+    "origin": "editorial"
   }
 ]

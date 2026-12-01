@@ -895,5 +895,34 @@
     "explanation": "כ-4.09 מיליון אייפונים. מספיק כדי שלכל תושב של עיר בינונית יהיו שניים. סוללה אחת מלאה – לא מובטחת.",
     "id": "money-038",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "קצב: כ-257.5 מיליארד בשנה ≈ 8,160 בשנייה",
+      "‏1,000,000,000 ÷ 8,160 ≈ 122,500 שניות",
+      "‏122,500 ÷ 3,600 ≈ 34 שעות"
+    ],
+    "assumptions": [
+      "קצב אחיד לאורך השנה"
+    ],
+    "sources": [
+      {
+        "title": "Visa Inc. — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Visa_Inc.",
+        "evidence": [
+          "processed 257.5 billion transactions"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שעות לוקח לרשת ויזה לעבד מיליארד עסקאות?",
+    "unit": "שעות",
+    "answer": 34,
+    "explanation": "כ-34 שעות בלבד. מיליארד החלקות כרטיס – בפחות מיום וחצי. הארנק שלכם תורם את חלקו.",
+    "id": "money-039",
+    "origin": "editorial"
   }
 ]
