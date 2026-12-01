@@ -2109,6 +2109,18 @@
    }
   ]
  },
+ "food-030": {
+  "ok": true,
+  "hash": "647c8d9105300b7e",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Potato",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
  "israel-001": {
   "ok": true,
   "hash": "9ea5945b9766ffbc",
@@ -2510,6 +2522,66 @@
    },
    {
     "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-034": {
+  "ok": true,
+  "hash": "c5b04926def4798b",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Old_City_(Jerusalem)",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-035": {
+  "ok": true,
+  "hash": "a08153c47f28f459",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Western_Wall",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-036": {
+  "ok": true,
+  "hash": "a32a89460fd5598b",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mount_Tabor",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-037": {
+  "ok": true,
+  "hash": "8c7fce9297298683",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Yarkon_River",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "israel-038": {
+  "ok": true,
+  "hash": "70232add511935a7",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Beersheba",
     "status": 200,
     "missing": []
    }
@@ -3254,6 +3326,102 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Space_debris",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-038": {
+  "ok": true,
+  "hash": "8df32a8f832c8903",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mars",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-039": {
+  "ok": true,
+  "hash": "b06daafb2f63a529",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mercury_(planet)",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-040": {
+  "ok": true,
+  "hash": "5d5afbdbb4a7a183",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Earth",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-041": {
+  "ok": true,
+  "hash": "ec84ea43bac35a78",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Earth's_inner_core",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-042": {
+  "ok": true,
+  "hash": "19e7f44e3398043d",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Gold",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-043": {
+  "ok": true,
+  "hash": "36ffeab5cf239f44",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Iron",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-044": {
+  "ok": true,
+  "hash": "75e726cd857beb51",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tungsten",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "space-045": {
+  "ok": true,
+  "hash": "3842724ed418a5b7",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Avogadro_constant",
     "status": 200,
     "missing": []
    }
@@ -4130,6 +4298,78 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-044": {
+  "ok": true,
+  "hash": "85033559acf4980d",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Colossus_of_Rhodes",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-045": {
+  "ok": true,
+  "hash": "0df7aa9475ddc1d8",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Black_Death",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-046": {
+  "ok": true,
+  "hash": "58a6cb917e313a1c",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Spanish_flu",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-047": {
+  "ok": true,
+  "hash": "84790444c90d3367",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Louis_XIV",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-048": {
+  "ok": true,
+  "hash": "bfb024f03a593d59",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Elizabeth_II",
+    "status": 200,
+    "missing": []
+   }
+  ]
+ },
+ "world-049": {
+  "ok": true,
+  "hash": "de258dfe25f19030",
+  "checkedAt": "2026-12-01",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Russia",
     "status": 200,
     "missing": []
    }

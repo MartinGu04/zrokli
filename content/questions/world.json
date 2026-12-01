@@ -902,5 +902,131 @@
     "explanation": "כ-860 ציורי שמן, רובם בשנתיים האחרונות לחייו, מתוך כ-2,100 יצירות. בחייו הוא כמעט לא הצליח למכור. היום כל אחד מהם שווה הון.",
     "id": "world-043",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Colossus of Rhodes — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Colossus_of_Rhodes",
+        "evidence": [
+          "or 33 metres (108 feet) high"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה היה גובהו של הקולוסוס של רודוס, אחד משבעת פלאי תבל, במטרים?",
+    "unit": "מטרים",
+    "answer": 33,
+    "explanation": "כ-33 מטר – בערך שני שליש מפסל החירות בלי הכן. הוא עמד רק 54 שנים לפני שרעידת אדמה הפילה אותו. פלא קצר מועד.",
+    "id": "world-044",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Black Death — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Black_Death",
+        "evidence": [
+          "leading to the death of up to 50 million people"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה אנשים (לכל היותר, לפי ההערכה) מתו במגפת 'המוות השחור'?",
+    "unit": "אנשים",
+    "answer": 50000000,
+    "explanation": "עד 50 מיליון – 30% עד 60% מאוכלוסיית אירופה. אחת המגפות הקטלניות בהיסטוריה האנושית.",
+    "id": "world-045",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Spanish flu — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Spanish_flu",
+        "evidence": [
+          "an estimated 500 million people, had been infected"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה אנשים נדבקו בשפעת הספרדית של 1918, לפי ההערכה?",
+    "unit": "אנשים",
+    "answer": 500000000,
+    "explanation": "כ-500 מיליון – שליש מאוכלוסיית העולם אז. מספר המתים הוערך בעשרות מיליונים.",
+    "id": "world-046",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Louis XIV — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Louis_XIV",
+        "evidence": [
+          "reigning for 72 years and 110 days"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שנים מלך לואי ה-14, בעל השלטון הארוך ביותר בהיסטוריה?",
+    "unit": "שנים",
+    "answer": 72,
+    "explanation": "72 שנה ו-110 ימים! הוא הוכתר בגיל 4. כשמת, את הכתר ירש הנין שלו – כי כל מי שביניהם כבר הספיק למות.",
+    "id": "world-047",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Elizabeth II — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elizabeth_II",
+        "evidence": [
+          "her reign of 70 years and 214 days"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שנים מלכה המלכה אליזבת השנייה?",
+    "unit": "שנים",
+    "answer": 70,
+    "explanation": "70 שנה ו-214 ימים – הארוכה ביותר בהיסטוריה הבריטית. במהלכן כיהנו תחתיה 15 ראשי ממשלה בריטים.",
+    "id": "world-048",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Russia — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Russia",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"17098246"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה שטחה של רוסיה, המדינה הגדולה בעולם, בקמ\"ר?",
+    "unit": "קמ\"ר",
+    "answer": 17098246,
+    "explanation": "כ-17.1 מיליון קמ״ר – כמעט כמו כל שטח הפנים של כוכב הלכת הננסי פלוטו. ו-775 פעמים ישראל.",
+    "id": "world-049",
+    "origin": "editorial"
   }
 ]

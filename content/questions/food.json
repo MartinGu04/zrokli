@@ -619,5 +619,26 @@
     "explanation": "9.41 מיליארד ביצים בחודש אחד! כמעט 30 ביצים לכל אמריקאי. וזה רק ינואר.",
     "id": "food-029",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Potato — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Potato",
+        "evidence": [
+          "a tetraploid with 48 chromosomes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה כרומוזומים יש בתפוח האדמה המתורבת הנפוץ?",
+    "unit": "כרומוזומים",
+    "answer": 48,
+    "explanation": "48 – שניים יותר מלבני אדם (46)! לא, זה לא אומר שתפוח אדמה חכם יותר מכם. כנראה.",
+    "id": "food-030",
+    "origin": "editorial"
   }
 ]

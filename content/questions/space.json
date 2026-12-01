@@ -782,5 +782,173 @@
     "explanation": "כ-900 אלף פיסות בגודל 1–10 ס״מ – גדולות מספיק לפגוע בלוויין, קטנות מכדי לעקוב אחרי כולן. החלל סביבנו הוא קצת מגרש גרוטאות.",
     "id": "space-037",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mars — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mars",
+        "evidence": [
+          "{{val|3389.5|0.2|u=km}}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה הרדיוס הממוצע של מאדים, בקילומטרים?",
+    "unit": "ק\"מ",
+    "answer": 3390,
+    "explanation": "כ-3,390 ק״מ – בערך חצי מכדור הארץ. ובכל זאת, השטח היבשתי שלו דומה לכל היבשות שלנו ביחד, כי אין לו אוקיינוסים.",
+    "id": "space-038",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mercury (planet) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mercury_(planet)",
+        "evidence": [
+          "one solar day (sunrise to sunrise) on mercury lasts for around 176 e"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה ימי כדור ארץ נמשך 'יום סולארי' אחד על כוכב חמה (מזריחה לזריחה)?",
+    "unit": "ימים",
+    "answer": 176,
+    "explanation": "כ-176 ימים – יום שנמשך כמו שתי שנים של כוכב חמה עצמו. אם יש לכם משמרת לילה שם, תביאו הרבה קפה.",
+    "id": "space-039",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "which covers 70.8% of earth's crust"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה אחוזים משטח כדור הארץ מכוסים באוקיינוס?",
+    "unit": "אחוזים",
+    "answer": 70.8,
+    "explanation": "כ-70.8%. לכן קוראים לו 'הכוכב הכחול', ולכן כנראה גם היה צריך לקרוא לו 'מים' ולא 'ארץ'.",
+    "id": "space-040",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Earth's inner core — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth's_inner_core",
+        "evidence": [
+          "approximately 5700 k (5430 °c"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "מה הטמפרטורה המשוערת על פני הגלעין הפנימי של כדור הארץ, במעלות צלזיוס?",
+    "unit": "מעלות צלזיוס",
+    "answer": 5430,
+    "explanation": "כ-5,430 מעלות – בערך כמו פני השמש! ממש מתחת לרגליים שלכם, במרחק של כ-5,000 ק״מ, יש שמש קטנה מברזל.",
+    "id": "space-041",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Gold — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gold",
+        "evidence": [
+          "gold has a density of 19.3 g/cm 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה הצפיפות של זהב, בגרם לסמ\"ק?",
+    "unit": "גרם לסמ\"ק",
+    "answer": 19.3,
+    "explanation": "19.3 – פי 19 ממים. מטיל זהב סטנדרטי שוקל כ-12.4 ק״ג, וזה בגודל של לבנה קטנה. לכן בסרטי שוד הם תמיד מתנשפים.",
+    "id": "space-042",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Iron — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Iron",
+        "evidence": [
+          "melting point 1811 k (1538 °c"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "באיזו טמפרטורה נמס ברזל, במעלות צלזיוס?",
+    "unit": "מעלות צלזיוס",
+    "answer": 1538,
+    "explanation": "1,538 מעלות. לכן היה צריך אלפי שנות התפתחות כדי לעבור מתקופת הברונזה לתקופת הברזל: פשוט לא היה תנור מספיק חם.",
+    "id": "space-043",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tungsten — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tungsten",
+        "evidence": [
+          "melting point 3695 k (3422 °c"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "באיזו טמפרטורה נמס טונגסטן – המתכת עם נקודת ההיתוך הגבוהה ביותר, במעלות צלזיוס?",
+    "unit": "מעלות צלזיוס",
+    "answer": 3422,
+    "explanation": "3,422 מעלות! לכן השתמשו בו לחוטי להט בנורות. הוא מחזיק מעמד גם כשהחוט זוהר בלבן.",
+    "id": "space-044",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Avogadro constant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Avogadro_constant",
+        "evidence": [
+          "exact value 6.022140"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה מולקולות יש במול אחד של חומר (מספר אבוגדרו)?",
+    "unit": "מולקולות",
+    "answer": 6.022e+23,
+    "explanation": "כ-6.022×10²³. אם תיקחו מול של גרגירי פופקורן, הם יכסו את ארה״ב בשכבה בעובי של קילומטרים. ובכל זאת, מול של מים הוא רק 18 מ״ל.",
+    "id": "space-045",
+    "origin": "editorial"
   }
 ]

@@ -736,5 +736,111 @@
     "explanation": "כ-43 מטר (משתנה עם המפלס), ועומק ממוצע של כ-25 מטר. הכנרת היא אגם המים המתוקים הנמוך בעולם.",
     "id": "israel-033",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Old City (Jerusalem) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Old_City_(Jerusalem)",
+        "evidence": [
+          "is a 0.9-square-kilometre"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה שטחה של העיר העתיקה בירושלים, בקמ\"ר?",
+    "unit": "קמ\"ר",
+    "answer": 0.9,
+    "explanation": "0.9 קמ״ר בלבד – פחות מקילומטר רבוע! ובשטח הזה: ארבעה רובעים, מקומות קדושים לשלוש דתות, ותור ארוך לפלאפל.",
+    "id": "israel-034",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Western Wall — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Western_Wall",
+        "evidence": [
+          "length 488 metres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה האורך הכולל של הכותל המערבי (כולל החלקים הנסתרים), במטרים?",
+    "unit": "מטרים",
+    "answer": 488,
+    "explanation": "488 מטר, אבל רק כ-60 מטר חשופים ברחבת הכותל. השאר ממשיך מתחת לבתים, ואפשר לראות חלק ממנו במנהרות הכותל.",
+    "id": "israel-035",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mount Tabor — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Tabor",
+        "evidence": [
+          "elevation 575 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה גובהו של הר תבור, במטרים?",
+    "unit": "מטרים",
+    "answer": 575,
+    "explanation": "575 מטר – לא גבוה במיוחד, אבל הוא בולט לבדו מעל עמק יזרעאל, ולכן נראה מרשים מכל כיוון.",
+    "id": "israel-036",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Yarkon River — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yarkon_River",
+        "evidence": [
+          "length 27.5 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה אורכו של נחל הירקון, בקילומטרים?",
+    "unit": "ק\"מ",
+    "answer": 27.5,
+    "explanation": "27.5 ק״מ, מראש העין ועד הים בתל אביב. ולאורכו נמצא פארק הירקון, הריאה הירוקה של גוש דן.",
+    "id": "israel-037",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Beersheba — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Beersheba",
+        "evidence": [
+          "total 223587"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2024,
+    "question": "כמה תושבים יש בבאר שבע?",
+    "unit": "תושבים",
+    "answer": 223600,
+    "explanation": "כ-223,600 תושבים ב-2024 – 'בירת הנגב'. גם העיר עם צפיפות נמוכה יחסית, כ-1,900 לקמ״ר. פי 17 פחות מבני ברק.",
+    "id": "israel-038",
+    "origin": "editorial"
   }
 ]
