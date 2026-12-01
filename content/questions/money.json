@@ -825,5 +825,75 @@
     "explanation": "כ-2.1 ביטקוינים לכל ישראלי – אם כל הביטקוינים שיונפקו אי פעם היו מחולקים בארץ. מצד שני, מיליונים מהם כבר אבדו בארנקים נשכחים.",
     "id": "money-036",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏150 מיליארד ÷ 450 מיליון ≈ 333"
+    ],
+    "assumptions": [
+      "עלות התחנה עד 2010 ומחיר המכירה כולל עמלות"
+    ],
+    "sources": [
+      {
+        "title": "International Space Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+        "evidence": [
+          "as of 2010, the total cost was us$150 billion"
+        ]
+      },
+      {
+        "title": "Salvator Mundi (Leonardo) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Salvator_Mundi_(Leonardo)",
+        "evidence": [
+          "it sold for $400 million plus $50312500 in fees"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2017,
+    "question": "כמה ציורי 'סלבטור מונדי' אפשר היה לקנות בעלות של תחנת החלל הבינלאומית?",
+    "unit": "ציורים",
+    "answer": 333,
+    "explanation": "כ-333 ציורים. או תחנת חלל אחת. השאלה מה נראה יפה יותר מעל הספה.",
+    "id": "money-037",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏2,040,000,000 ÷ 499 ≈ 4.09 מיליון"
+    ],
+    "assumptions": [
+      "מחיר ההשקה של 499 דולר, בלי מסים"
+    ],
+    "sources": [
+      {
+        "title": "Powerball — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Powerball",
+        "evidence": [
+          "highest = $2.04 billion"
+        ]
+      },
+      {
+        "title": "IPhone (1st generation) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
+        "evidence": [
+          "at the price of $499 for the 4 gb model"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2022,
+    "question": "כמה אייפונים ראשונים (במחיר ההשקה) אפשר לקנות בזכייה הגדולה בהיסטוריה בפאוורבול?",
+    "unit": "אייפונים",
+    "answer": 4090000,
+    "explanation": "כ-4.09 מיליון אייפונים. מספיק כדי שלכל תושב של עיר בינונית יהיו שניים. סוללה אחת מלאה – לא מובטחת.",
+    "id": "money-038",
+    "origin": "editorial"
   }
 ]

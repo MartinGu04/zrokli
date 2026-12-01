@@ -1682,5 +1682,166 @@
     "explanation": "כ-6.67×10²¹ – יותר מ-6 סקסטיליון. אם תפתרו לוח אחד כל שנייה, תצטרכו פי 15,000 מגיל היקום. אז העיתון לא ייגמר לכם.",
     "id": "absurd-057",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Lego — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lego",
+        "evidence": [
+          "six bricks of 2 × 4 studs can be combined in 915103765 ways"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "בכמה דרכים שונות אפשר לחבר שש לבני לגו רגילות של 2×4?",
+    "unit": "דרכים",
+    "answer": 915103765,
+    "explanation": "יותר מ-915 מיליון! שש לבנים קטנות, ואם תנסו צירוף חדש כל שנייה – תסיימו בעוד כ-29 שנה. הילדים שלכם כנראה כבר התחילו.",
+    "id": "absurd-058",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "ג'ירפה גבוהה: 5.7 מטר",
+      "‏330 ÷ 5.7 ≈ 58"
+    ],
+    "assumptions": [
+      "ג'ירפות בגובה המרבי, בלי מרווחים"
+    ],
+    "sources": [
+      {
+        "title": "Giraffe — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Giraffe",
+        "evidence": [
+          "fully grown giraffes stand 4.3–5.7 m"
+        ]
+      },
+      {
+        "title": "Eiffel Tower — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+        "evidence": [
+          "the tower is 330 metres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה ג'ירפות צריך לערום אחת על השנייה כדי להגיע לראש מגדל אייפל?",
+    "unit": "ג'ירפות",
+    "answer": 58,
+    "explanation": "58 ג'ירפות. בפועל, הג'ירפה התחתונה כנראה תגיש תלונה.",
+    "id": "absurd-059",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏8,849 ÷ 5.7 ≈ 1,552"
+    ],
+    "assumptions": [
+      "ג'ירפות בגובה 5.7 מטר, מגובה פני הים"
+    ],
+    "sources": [
+      {
+        "title": "Giraffe — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Giraffe",
+        "evidence": [
+          "fully grown giraffes stand 4.3–5.7 m"
+        ]
+      },
+      {
+        "title": "Mount Everest — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+        "evidence": [
+          "elevation 8848.86 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה ג'ירפות צריך לערום כדי להגיע לפסגת האוורסט?",
+    "unit": "ג'ירפות",
+    "answer": 1552,
+    "explanation": "כ-1,552 ג'ירפות. כנראה הדרך היחידה להגיע לפסגה בלי שרפה – אבל בעלי החיים מתנגדים.",
+    "id": "absurd-060",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "לווייתן כחול: 199,000 ק״ג",
+      "יען גדול: 154 ק״ג",
+      "‏199,000 ÷ 154 ≈ 1,292"
+    ],
+    "assumptions": [
+      "הלווייתן הכבד ביותר מול היענים הכבדים ביותר"
+    ],
+    "sources": [
+      {
+        "title": "Blue whale — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blue_whale",
+        "evidence": [
+          "with estimates of up to 199 t"
+        ]
+      },
+      {
+        "title": "Common ostrich — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Common_ostrich",
+        "evidence": [
+          "up to 154 kg (340 lb) in weight"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה יענים שוקלים ביחד כמו לווייתן כחול אחד?",
+    "unit": "יענים",
+    "answer": 1292,
+    "explanation": "כ-1,292 יענים. נשמע כמו תחילתה של בדיחה, אבל זה רק חשבון.",
+    "id": "absurd-061",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏384,399 ÷ 1,228 קמ״ש ≈ 313 שעות",
+      "‏313 ÷ 24 ≈ 13 ימים"
+    ],
+    "assumptions": [
+      "מהירות שיא קבועה וכביש דמיוני לירח"
+    ],
+    "sources": [
+      {
+        "title": "ThrustSSC — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/ThrustSSC",
+        "evidence": [
+          "achieved a speed of 1228 km/h"
+        ]
+      },
+      {
+        "title": "Lunar distance — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lunar_distance",
+        "evidence": [
+          "384399 km (238854 mi), is the moon's average distance to earth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה ימים ייקח לנסוע לירח במהירות השיא של המכונית המהירה בהיסטוריה (ThrustSSC)?",
+    "unit": "ימים",
+    "answer": 13,
+    "explanation": "כ-13 ימים, בלי עצירות. מהר יותר מטיסה עם שתי קונקשנים, אם יש כביש.",
+    "id": "absurd-062",
+    "origin": "editorial"
   }
 ]

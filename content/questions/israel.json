@@ -1483,5 +1483,219 @@
     "explanation": "כ-84,800 דונם (כ-85 קמ״ר). רובו מדבר והרים, וחלק קטן ממנו – החוף הקצר שבו כל ישראל מנסה לשבת באוגוסט.",
     "id": "israel-064",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Jaffa orange — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jaffa_orange",
+        "evidence": [
+          "from 200000 oranges in 1845 to 38 million oranges by 1870"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1870,
+    "question": "כמה תפוזים ייצאו מיפו ב-1870?",
+    "unit": "תפוזים",
+    "answer": 38000000,
+    "explanation": "38 מיליון תפוזים ב-1870, לעומת 200 אלף בלבד ב-1845. 'תפוז יפו' הפך למותג עולמי הרבה לפני שהיה כאן הייטק.",
+    "id": "israel-065",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1845: 200,000 תפוזים",
+      "1870: 38,000,000 תפוזים",
+      "‏38,000,000 ÷ 200,000 = 190"
+    ],
+    "assumptions": [
+      "השוואה בין נתוני הייצוא של שתי השנים"
+    ],
+    "sources": [
+      {
+        "title": "Jaffa orange — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jaffa_orange",
+        "evidence": [
+          "from 200000 oranges in 1845 to 38 million oranges by 1870"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 1870,
+    "question": "פי כמה גדל ייצוא התפוזים מיפו בין 1845 ל-1870?",
+    "unit": "פי",
+    "answer": 190,
+    "explanation": "פי 190 ב-25 שנה! סטארט-אפ הדרים של המאה ה-19. אקזיט? ההיסטוריה לא מספרת.",
+    "id": "israel-066",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Kibbutz — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kibbutz",
+        "evidence": [
+          "their factories and farms account for 9% of israel's industrial output"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "איזה אחוז מהתפוקה התעשייתית של ישראל מגיע מהקיבוצים?",
+    "unit": "אחוזים",
+    "answer": 9,
+    "explanation": "כ-9% מהתעשייה (ו-40% מהחקלאות!) – למרות שבקיבוצים גרים פחות מ-2% מהאוכלוסייה. השוויון אולי השתנה, היעילות לא.",
+    "id": "israel-067",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10,000 צעדים ≈ 8 ק״מ",
+      "אורך השביל: כ-1,080 ק״מ",
+      "‏1,080 ÷ 8 = 135 ימים"
+    ],
+    "assumptions": [
+      "צעידה קבועה של 10,000 צעדים ביום, בלי ימי מנוחה"
+    ],
+    "sources": [
+      {
+        "title": "Israel National Trail — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Israel_National_Trail",
+        "evidence": [
+          "length 1080 kilometres"
+        ]
+      },
+      {
+        "title": "Pedometer — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pedometer",
+        "evidence": [
+          "a total of 10000 steps per day, equivalent to 8 kilometres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה ימים ייקח ללכת את כל שביל ישראל, בקצב של 10,000 צעדים ביום?",
+    "unit": "ימים",
+    "answer": 135,
+    "explanation": "כ-135 ימים – יותר מארבעה חודשים. רוב ההולכים עושים את השביל בכחודשיים, כלומר הם צועדים כמו מכונה. או לוקחים טרמפים.",
+    "id": "israel-068",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10,000 צעדים = 8 ק״מ, כלומר כ-0.8 מטר לצעד",
+      "‏1,080,000 מטר ÷ 0.8 = 1,350,000"
+    ],
+    "assumptions": [
+      "אורך צעד ממוצע של 0.8 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Israel National Trail — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Israel_National_Trail",
+        "evidence": [
+          "length 1080 kilometres"
+        ]
+      },
+      {
+        "title": "Pedometer — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pedometer",
+        "evidence": [
+          "equivalent to 8 kilometres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה צעדים יש בשביל ישראל מקצה לקצה?",
+    "unit": "צעדים",
+    "answer": 1350000,
+    "explanation": "כ-1.35 מיליון צעדים. אפליקציית הכושר שלכם תצטרך מסך גדול יותר.",
+    "id": "israel-069",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "מגדל פצאל: 44 מטר",
+      "‏2,814 ÷ 44 ≈ 64"
+    ],
+    "assumptions": [
+      "ערימה מגובה פני הים"
+    ],
+    "sources": [
+      {
+        "title": "Tower of David — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tower_of_David",
+        "evidence": [
+          "tallest of the towers, 44 metres"
+        ]
+      },
+      {
+        "title": "Mount Hermon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Hermon",
+        "evidence": [
+          "elevation 2814 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה מגדלי פצאל (המגדל הגבוה במצודת דוד) צריך לערום כדי להגיע לגובה החרמון?",
+    "unit": "מגדלים",
+    "answer": 64,
+    "explanation": "כ-64 מגדלים. הורדוס בנה גבוה – אבל הטבע עדיין מנצח בנוקאאוט.",
+    "id": "israel-070",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏204,000 מטר ÷ 343 מטר בשנייה ≈ 595 שניות",
+      "‏595 ÷ 60 ≈ 9.9 דקות"
+    ],
+    "assumptions": [
+      "קו ישר, טמפרטורה של 20 מעלות"
+    ],
+    "sources": [
+      {
+        "title": "Highway 6 (Israel) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Highway_6_(Israel)",
+        "evidence": [
+          "length 204 km"
+        ]
+      },
+      {
+        "title": "Speed of sound — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Speed_of_sound",
+        "evidence": [
+          "the speed of sound in air is about 343 m/s"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה דקות לוקח לקול לעבור את כל אורכו של כביש 6?",
+    "unit": "דקות",
+    "answer": 9.9,
+    "explanation": "קצת פחות מ-10 דקות. אם תצעקו 'פקק!' בקצה הצפוני, הנהגים בדרום ישמעו אחרי 10 דקות. אבל הם כבר יודעים.",
+    "id": "israel-071",
+    "origin": "editorial"
   }
 ]

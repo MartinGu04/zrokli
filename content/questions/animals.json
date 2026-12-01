@@ -1259,5 +1259,118 @@
     "explanation": "פי 2.7 בערך. בולט רץ בממוצע כ-37.6 קמ״ש לאורך 100 מטר. ברדלס ב-100 קמ״ש היה מסיים, שותה מים, ומחכה לו בקו הסיום.",
     "id": "animals-058",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Arctic tern — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Arctic_tern",
+        "evidence": [
+          "travel some 2.4 million km (1.5 million mi) during its lifetime"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קילומטרים עפה שחפית קוטב לאורך כל חייה?",
+    "unit": "ק\"מ",
+    "answer": 2400000,
+    "explanation": "כ-2.4 מיליון ק״מ – יותר משלוש נסיעות הלוך-חזור לירח, על כנפיים במשקל של כמה עשרות גרמים. ואתם מתלוננים על טיסת קונקשן.",
+    "id": "animals-059",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏14 ק״ג ביום × 365 ≈ 5,110 ק״ג",
+      "‏5,110 ק״ג ≈ 5.1 טון"
+    ],
+    "assumptions": [
+      "הגבול העליון של 14 ק״ג ביום, כל יום בשנה"
+    ],
+    "sources": [
+      {
+        "title": "Giant panda — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Giant_panda",
+        "evidence": [
+          "eats 9 to 14 kg (20 to 31 lb) of bamboo shoots per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה טונות במבוק אוכל פנדה ענק בשנה?",
+    "unit": "טונות",
+    "answer": 5.1,
+    "explanation": "כ-5.1 טון במבוק בשנה – פי 50 בערך ממשקל גופו. דיאטה? אצל הפנדה זו עבודה במשרה מלאה.",
+    "id": "animals-060",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "לווייתן כחול: עד 199 טון",
+      "פיל אפריקני זכר: כ-6 טון",
+      "‏199 ÷ 6 ≈ 33"
+    ],
+    "assumptions": [
+      "הלווייתן הכבד ביותר מול פיל ממוצע"
+    ],
+    "sources": [
+      {
+        "title": "Blue whale — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blue_whale",
+        "evidence": [
+          "with estimates of up to 199 t"
+        ]
+      },
+      {
+        "title": "African bush elephant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/African_bush_elephant",
+        "evidence": [
+          "weigh 6.0 t (6.6 short tons) on average"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "פי כמה כבד לווייתן כחול גדול מפיל אפריקני בוגר?",
+    "unit": "פי",
+    "answer": 33,
+    "explanation": "פי 33 בערך. ובכל זאת הלווייתן ניזון בעיקר מקריל – סרטנים בגודל אצבע. דיאטה של טונות של חטיפים קטנים.",
+    "id": "animals-061",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏389 קמ״ש = 389 ק״מ בשעה",
+      "‏3,600 שניות ÷ 389 ≈ 9.3"
+    ],
+    "assumptions": [
+      "מהירות שיא קבועה לאורך כל הצלילה"
+    ],
+    "sources": [
+      {
+        "title": "Peregrine falcon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peregrine_falcon",
+        "evidence": [
+          "stooping at a top speed of 389 km/h"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שניות לוקח לבז נודד בצלילה לעבור קילומטר אחד?",
+    "unit": "שניות",
+    "answer": 9.3,
+    "explanation": "כ-9.3 שניות לקילומטר. רוב האנשים לא מספיקים לקשור שרוך בזמן הזה.",
+    "id": "animals-062",
+    "origin": "editorial"
   }
 ]

@@ -1076,5 +1076,114 @@
     "explanation": "יותר ממחצית – 52%. אז 'תפוח ביום' זה בעיקר סיפור סיני.",
     "id": "food-049",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏800 מיליון טונות = 800 מיליארד ק״ג",
+      "‏800 מיליארד ÷ 8.3 מיליארד ≈ 96"
+    ],
+    "assumptions": [
+      "כל האורז מחולק שווה (בפועל חלק הולך לבעלי חיים ולתעשייה)"
+    ],
+    "sources": [
+      {
+        "title": "Rice — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rice",
+        "evidence": [
+          "in 2023, 800 million tons were produced"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2023,
+    "question": "כמה קילוגרם אורז מיוצרים בעולם בשנה על כל בן אדם?",
+    "unit": "ק\"ג",
+    "answer": 96,
+    "explanation": "כ-96 ק״ג לאדם בשנה – יותר מ-250 גרם ביום. מי שאוכל רק פסטה – מישהו אחר אוכל את המנה שלו.",
+    "id": "food-050",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏179 מיליון טונות = 179 מיליארד ק״ג",
+      "‏179 מיליארד ÷ 8.3 מיליארד ≈ 21.6"
+    ],
+    "assumptions": [
+      "הייצור מחולק שווה בין כל תושבי העולם"
+    ],
+    "sources": [
+      {
+        "title": "Banana — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Banana",
+        "evidence": [
+          "world production of bananas and plantains combined was 179 million tonnes"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "estimate",
+    "year": 2022,
+    "question": "כמה קילוגרם בננות (כולל פלנטיין) מיוצרים בשנה על כל אדם בעולם?",
+    "unit": "ק\"ג",
+    "answer": 21.6,
+    "explanation": "כ-21.6 ק״ג לאדם – בערך 150 בננות לכל אחד. קופים בכל העולם כבר מגישים עתירה.",
+    "id": "food-051",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏11 מיליון טונות = 11 מיליארד ק״ג",
+      "כ-10 גרם פולים לכוס: 1.1 טריליון כוסות",
+      "‏1.1 טריליון ÷ 8.3 מיליארד ≈ 133"
+    ],
+    "assumptions": [
+      "10 גרם קפה לכוס, ייצור מחולק שווה"
+    ],
+    "sources": [
+      {
+        "title": "Coffee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coffee",
+        "evidence": [
+          "world production of green coffee beans was 11 million tonnes"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 2023,
+    "question": "כמה כוסות קפה בשנה אפשר להכין מכל הקפה שמיוצר בעולם, לכל אדם?",
+    "unit": "כוסות",
+    "answer": 133,
+    "explanation": "כ-133 כוסות לאדם בשנה – בערך כוס כל שלושה ימים. אז אם אתם שותים שלוש ביום, מישהו בעולם מוותר בשבילכם.",
+    "id": "food-052",
+    "origin": "editorial"
   }
 ]

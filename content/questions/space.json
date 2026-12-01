@@ -1248,5 +1248,152 @@
     "id": "space-056",
     "origin": "editorial",
     "manualCheck": "Source infobox: solar day 24 h 39 min 36 s = 24.66 hours."
+  },
+  {
+    "calculation": [
+      "‏384,399 ק״מ ÷ 17 ק״מ בשנייה ≈ 22,600 שניות",
+      "‏22,600 ÷ 3,600 ≈ 6.3 שעות"
+    ],
+    "assumptions": [
+      "המהירות הנוכחית של וויאג'ר (כ-17 ק״מ בשנייה)"
+    ],
+    "sources": [
+      {
+        "title": "Voyager 1 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Voyager_1",
+        "evidence": [
+          "traveling at about 17 km/s"
+        ]
+      },
+      {
+        "title": "Lunar distance — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lunar_distance",
+        "evidence": [
+          "384399 km (238854 mi), is the moon's average distance to earth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שעות לוקח לחללית וויאג'ר 1 לעבור את המרחק מכדור הארץ לירח?",
+    "unit": "שעות",
+    "answer": 6.3,
+    "explanation": "כ-6.3 שעות! אפולו 11 עשה את זה בשלושה ימים. וויאג'ר פשוט לא עוצרת לתדלק.",
+    "id": "space-057",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "מרחק: 4.25 × 9.46 טריליון ק״מ ≈ 40.2 טריליון ק״מ",
+      "‏40.2 טריליון ÷ 17 ≈ 2.36 טריליון שניות",
+      "‏2.36 טריליון ÷ 31.56 מיליון ≈ 75,000 שנה"
+    ],
+    "assumptions": [
+      "מהירות קבועה של 17 ק״מ בשנייה, בכיוון הנכון"
+    ],
+    "sources": [
+      {
+        "title": "Voyager 1 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Voyager_1",
+        "evidence": [
+          "traveling at about 17 km/s"
+        ]
+      },
+      {
+        "title": "Proxima Centauri — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Proxima_Centauri",
+        "evidence": [
+          "located 4.25 light-years"
+        ]
+      },
+      {
+        "title": "Light-year — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Light-year",
+        "evidence": [
+          "approximately 9.46 trillion kilometres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "question": "כמה שנים ייקח לוויאג'ר 1 להגיע לכוכב הקרוב, פרוקסימה קנטאורי, במהירותה הנוכחית?",
+    "unit": "שנים",
+    "answer": 75000,
+    "explanation": "כ-75 אלף שנה. גם החללית המהירה ביותר שבנינו צריכה זמן ארוך מכל ההיסטוריה האנושית הכתובה. סבלנות, בבקשה.",
+    "id": "space-058",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏1,110 ימים × 15.5 הקפות ביום ≈ 17,200"
+    ],
+    "assumptions": [
+      "קצב הקפות של תחנת החלל לאורך כל השהייה"
+    ],
+    "sources": [
+      {
+        "title": "Oleg Kononenko — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oleg_Kononenko",
+        "evidence": [
+          "time in space 1110 days"
+        ]
+      },
+      {
+        "title": "International Space Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+        "evidence": [
+          "orbits per day 15.5"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה פעמים הקיף אולג קוננקו את כדור הארץ, לפי זמן השהייה שלו בחלל?",
+    "unit": "הקפות",
+    "answer": 17200,
+    "explanation": "כ-17,200 הקפות. בכל אחת מהן הוא ראה זריחה ושקיעה. כ-34 אלף זריחות – יותר מכל אדם אחר בהיסטוריה.",
+    "id": "space-059",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏27,600 קמ״ש × 24 ≈ 662,400 ק״מ ביום",
+      "‏662,400 × 1,110 ≈ 735 מיליון ק״מ"
+    ],
+    "assumptions": [
+      "מהירות תחנת החלל לאורך כל ימי השהייה"
+    ],
+    "sources": [
+      {
+        "title": "International Space Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+        "evidence": [
+          "7.67 km/s; 27600 km/h"
+        ]
+      },
+      {
+        "title": "Oleg Kononenko — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oleg_Kononenko",
+        "evidence": [
+          "time in space 1110 days"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "question": "כמה קילומטרים 'נסע' אולג קוננקו במסלול סביב כדור הארץ במשך כל ימיו בחלל?",
+    "unit": "ק\"מ",
+    "answer": 735000000,
+    "explanation": "כ-735 מיליון ק״מ – בערך חמש פעמים המרחק לשמש. כל זה, בלי לצאת מהמעגל.",
+    "id": "space-060",
+    "origin": "editorial"
   }
 ]

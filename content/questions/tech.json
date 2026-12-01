@@ -901,5 +901,166 @@
     "explanation": "4 מיליארד הורדות! בערך הורדה לכל שני בני אדם בעולם. והחזירים עדיין לא למדו לבנות מבנים יציבים יותר.",
     "id": "tech-042",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏40,075 ÷ 603 ≈ 66.5 שעות"
+    ],
+    "assumptions": [
+      "מסילה דמיונית סביב קו המשווה"
+    ],
+    "sources": [
+      {
+        "title": "SCMaglev — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/SCMaglev",
+        "evidence": [
+          "with a record speed of 603 km/h"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "circumference 40075 .017 km equatorial"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שעות ייקח לרכבת המגלב היפנית להקיף את כדור הארץ במהירות השיא?",
+    "unit": "שעות",
+    "answer": 66.5,
+    "explanation": "כ-66.5 שעות – פחות משלושה ימים. עם רכבת ישראל זה לוקח בערך… אל תשאלו.",
+    "id": "tech-043",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏3 ימים = 259,200 שניות",
+      "‏1,000,000,000 ÷ 259,200 ≈ 3,860"
+    ],
+    "assumptions": [
+      "הכנסות אחידות לאורך שלושת הימים"
+    ],
+    "sources": [
+      {
+        "title": "Grand Theft Auto V — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V",
+        "evidence": [
+          "us$1 billion in its first three days"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה דולר הכניס GTA V בממוצע בכל שנייה בשלושת הימים הראשונים?",
+    "unit": "דולר",
+    "answer": 3860,
+    "explanation": "כ-3,860 דולר בשנייה, במשך שלושה ימים רצופים. בזמן שקראתם את התשובה, הוא כבר הכניס שכר חודשי.",
+    "id": "tech-044",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏184 מיליארד ÷ 86 מיליארד ≈ 2.1"
+    ],
+    "assumptions": [
+      "השוואה מספרית בלבד (נוירון מורכב בהרבה מטרנזיסטור)"
+    ],
+    "sources": [
+      {
+        "title": "Transistor count — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Transistor_count",
+        "evidence": [
+          "184 billion transistors"
+        ]
+      },
+      {
+        "title": "Human brain — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_brain",
+        "evidence": [
+          "more than 86 billion neurons"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2025,
+    "question": "כמה טרנזיסטורים יש בשבב Apple M3 Ultra על כל נוירון במוח האנושי?",
+    "unit": "טרנזיסטורים",
+    "answer": 2.1,
+    "explanation": "כ-2 טרנזיסטורים לכל נוירון. במספרים השבב מנצח. בכתיבת שירים – עדיין לא.",
+    "id": "tech-045",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏500 שעות בדקה = 30,000 דקות בדקה",
+      "‏30,000 ÷ 60 = 500"
+    ],
+    "assumptions": [
+      "קצב העלאה של 500 שעות בדקה"
+    ],
+    "sources": [
+      {
+        "title": "YouTube — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/YouTube",
+        "evidence": [
+          "more than 500 hours of video per minute"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2019,
+    "question": "כמה דקות של וידאו עולות ליוטיוב בכל שנייה?",
+    "unit": "דקות",
+    "answer": 500,
+    "explanation": "500 דקות בכל שנייה – יותר משמונה שעות וידאו בכל תקתוק של השעון. ונשאר רק לבחור מה לראות.",
+    "id": "tech-046",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏10 מיליארד צפיות ÷ 8 מיליארד בני אדם = 1.25"
+    ],
+    "assumptions": [
+      "אוכלוסייה של כ-8 מיליארד ב-2022"
+    ],
+    "sources": [
+      {
+        "title": "List of most-viewed YouTube videos — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_most-viewed_YouTube_videos",
+        "evidence": [
+          "became the first video to hit 10000000000 views"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "exceeded 8 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "estimate",
+    "year": 2022,
+    "question": "כמה צפיות בממוצע היו לסרטון 'Baby Shark' על כל אדם בעולם כשחצה את רף 10 המיליארד?",
+    "unit": "צפיות",
+    "answer": 1.25,
+    "explanation": "יותר מצפייה אחת לכל אדם על כדור הארץ. ובבתים עם פעוטות, כנראה כמה מאות.",
+    "id": "tech-047",
+    "origin": "editorial"
   }
 ]

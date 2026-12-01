@@ -1026,5 +1026,124 @@
     "explanation": "26 עצמות, 33 מפרקים ויותר ממאה שרירים, גידים ורצועות. כל זה – כדי שתוכלו לדרוך על לגו באמצע הלילה.",
     "id": "body-046",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Red blood cell — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Red_blood_cell",
+        "evidence": [
+          "approximately 2.4 million new erythrocytes are produced per second"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה תאי דם אדומים חדשים מייצר גוף של אדם בוגר בכל שנייה?",
+    "unit": "תאים",
+    "answer": 2400000,
+    "explanation": "כ-2.4 מיליון בכל שנייה! עד שסיימתם לקרוא את המשפט הזה, מח העצם שלכם ייצר עוד כעשרה מיליון. ועובד בלי הפסקת צהריים.",
+    "id": "body-047",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "תפוקת לב במנוחה: כ-5 ליטר בדקה; נפח הדם: כ-5 ליטר",
+      "‏5 ÷ 5 = 1 מחזור בדקה",
+      "‏1 × 1,440 דקות = 1,440"
+    ],
+    "assumptions": [
+      "מנוחה מלאה; במאמץ הקצב גבוה בהרבה"
+    ],
+    "sources": [
+      {
+        "title": "Cardiac output — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cardiac_output",
+        "evidence": [
+          "the cardiac output at rest averages about 5 l/min"
+        ]
+      },
+      {
+        "title": "Blood — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blood",
+        "evidence": [
+          "blood volume of roughly 5 litres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה פעמים ביממה שואב הלב כמות דם השווה לכל הדם שבגוף?",
+    "unit": "פעמים",
+    "answer": 1440,
+    "explanation": "כ-1,440 פעמים ביממה – כלומר כל הדם בגוף עושה סיבוב שלם בערך פעם בדקה. רכבת קלה שעובדת בזמנים.",
+    "id": "body-048",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏86 מיליארד ÷ 8.3 מיליארד ≈ 10.4"
+    ],
+    "assumptions": [
+      "אוכלוסייה עולמית של 8.3 מיליארד"
+    ],
+    "sources": [
+      {
+        "title": "Human brain — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_brain",
+        "evidence": [
+          "more than 86 billion neurons"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה נוירונים יש במוח שלכם על כל אדם שחי היום על כדור הארץ?",
+    "unit": "נוירונים",
+    "answer": 10.4,
+    "explanation": "כ-10 נוירונים לכל אדם בעולם. אז בתוך הראש שלכם יש בערך פי עשרה 'אנשים' ממה שיש על כדור הארץ. חלקם עדיין לא החליטו מה לאכול לארוחת ערב.",
+    "id": "body-049",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "קצב גדילה: כ-1 ס״מ לחודש",
+      "‏100 ס״מ ÷ 1 = 100 חודשים ≈ 8.3 שנים"
+    ],
+    "assumptions": [
+      "קצב גדילה ממוצע וקבוע, בלי שבירה או קיצוץ"
+    ],
+    "sources": [
+      {
+        "title": "Hair — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hair",
+        "evidence": [
+          "hair grows about 1 cm per month on average"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה שנים ייקח לשיער לגדול לאורך של מטר אחד?",
+    "unit": "שנים",
+    "answer": 8.3,
+    "explanation": "כ-8.3 שנים בלי מספריים. רפונזל, כנראה, הייתה בת 30 לפחות.",
+    "id": "body-050",
+    "origin": "editorial"
   }
 ]

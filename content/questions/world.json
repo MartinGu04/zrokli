@@ -1353,5 +1353,39 @@
     "explanation": "כ-4,280 מטר בממוצע – יותר מגובה הר מירון פי שלוש וחצי. ובחלק הארי של העומק הזה עדיין לא הגיע אף אדם.",
     "id": "world-062",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏21,196 ÷ 1,080 ≈ 19.6"
+    ],
+    "assumptions": [
+      "אורך החומה כולל כל הענפים"
+    ],
+    "sources": [
+      {
+        "title": "Great Wall of China — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+        "evidence": [
+          "size 21196.18 km"
+        ]
+      },
+      {
+        "title": "Israel National Trail — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Israel_National_Trail",
+        "evidence": [
+          "length 1080 kilometres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה פעמים נכנס שביל ישראל לאורך החומה הסינית?",
+    "unit": "פעמים",
+    "answer": 19.6,
+    "explanation": "כמעט 20 שבילי ישראל. ואחרי שסיימתם את כולם, עדיין לא ראיתם את כל החומה.",
+    "id": "world-063",
+    "origin": "editorial"
   }
 ]
