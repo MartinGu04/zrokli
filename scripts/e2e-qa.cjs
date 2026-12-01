@@ -239,7 +239,7 @@ async function waitReveal(p) {
     await p.goto(BASE + '/q/body-004', { waitUntil: 'networkidle' });
     ok('shared question opens directly', /נוירונים/.test(await p.textContent('h1')));
     await p.screenshot({ path: out('se-shared-q') });
-    const html = await (await p.request.get(BASE + '/q/body-004')).text();
+    const html = await p.evaluate(async (u) => (await fetch(u)).text(), BASE + '/q/body-004');
     ok('shared question HTML has no answer', !html.includes('86000000000') && !html.includes('86 מיליארד'));
     ok('og:image present', /og:image/.test(html));
     await p.goto(BASE + '/party', { waitUntil: 'networkidle' });

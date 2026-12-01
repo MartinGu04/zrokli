@@ -2,6 +2,8 @@
 
 **אין לך מושג? זרוק מספר.**
 
+▶ **Play: https://zrokli.vercel.app**
+
 A Hebrew-first, mobile-first numerical estimation game. A question appears, you throw a number,
 and an animated logarithmic bar shows exactly how far off you were — ×2 too high, ÷37 too low, or בול!
 
@@ -104,6 +106,22 @@ that check passes.
 
 Community submissions: `/submit` builds a pre-filled GitHub issue (label `question-submission`) with
 importable JSON. Moderators import it as a draft, add evidence, and verify it like any other question.
+
+## Question bank status
+
+See [`content/COVERAGE.md`](content/COVERAGE.md). At v1.0.0: **507 live questions** (417 documented facts,
+90 calculated estimates) across all 10 categories, every one source-verified by the pipeline. The long-term target
+is 2,000; new batches go through the same `batch → validate → verify` flow.
+
+## Testing
+
+```bash
+npm test                       # 61 unit tests
+npm run build && npm start &   # then:
+npm run test:e2e               # Playwright: gameplay, every scoring boundary, daily restore, challenges,
+                               # tamper rejection, spoiler-free sharing, mobile overflow, axe WCAG 2 AA
+BASE_URL=https://zrokli.vercel.app npm run test:e2e   # same suite against production
+```
 
 ## Brand assets
 
