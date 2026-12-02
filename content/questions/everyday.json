@@ -2807,5 +2807,42 @@
     "explanation": "כ-52 דקות! זריקה אחת, כמעט שעה של אור. אז אולי כדאי לחבר את המגרשים בליגה לרשת החשמל.",
     "id": "everyday-100",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "500,000,000 × 5.5 ס״מ = 2,750,000,000 ס״מ = 27,500 ק״מ"
+    ],
+    "assumptions": [
+      "כ-500 מיליון קוביות שנמכרו",
+      "קובייה בגובה 5.5 ס״מ"
+    ],
+    "sources": [
+      {
+        "title": "Rubik's Cube — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rubik's_Cube",
+        "evidence": [
+          "around 500 million cubes had been sold worldwide"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "5.5 × 5.5 × 5.5 cm – dimensions of a standard 3x3x3 rubik's cube"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם מערימים את כל הקוביות ההונגריות שנמכרו אי פעם, לאיזה גובה, בקילומטרים, תגיע הערימה?",
+    "unit": "ק\"מ",
+    "answer": 27500,
+    "explanation": "כ-27,500 ק״מ – פי 66 מגובה תחנת החלל! מגדל של צבעים שאף אחד, כמובן, לא פתר.",
+    "id": "everyday-101",
+    "origin": "editorial"
   }
 ]

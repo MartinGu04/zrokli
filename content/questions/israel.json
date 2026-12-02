@@ -5008,5 +5008,79 @@
     "explanation": "כ-66 כנרות! ים המלח יושב בבור של כמעט חצי קילומטר. ממלאים אותו עד הסוף – ויש לנו ים חדש. מלוח, אבל קצת פחות.",
     "id": "israel-164",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10,000,000 × 0.76 מ״מ = 7,600,000 מ״מ = 7.6 ק״מ"
+    ],
+    "assumptions": [
+      "תעודה בעובי 760 מיקרון (כרטיס זיהוי סטנדרטי)",
+      "10 מיליון תושבים, כל אחד עם תעודה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "760 μm – thickness of an identification card"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם מערימים את תעודות הזהות של כל תושבי ישראל, כמה קילומטרים גובה תהיה הערימה?",
+    "unit": "ק\"מ",
+    "answer": 7.6,
+    "explanation": "כ-7.6 ק״מ – כמעט בגובה האוורסט! ובראש הערימה, כמובן, מישהו מחכה כבר שלוש שעות בתור במשרד הפנים.",
+    "id": "israel-165",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "21,000 מטר ÷ 0.0001 מטר = 210,000,000"
+    ],
+    "assumptions": [
+      "קוטר שערה ממוצעת: 100 מיקרון",
+      "אורך הכנרת: 21 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "100 μm – average diameter of a strand of human hair"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "max. length 21 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שערות אדם צריך להניח זו לצד זו כדי לחצות את הכנרת לאורכה?",
+    "unit": "שערות",
+    "answer": 210000000,
+    "explanation": "כ-210 מיליון שערות – כל השיער מהראש של בערך 2,100 אנשים. בלי ספרים, בלי מספריים.",
+    "id": "israel-166",
+    "origin": "editorial"
   }
 ]
