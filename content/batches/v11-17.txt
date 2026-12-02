@@ -1,0 +1,111 @@
+# v1.1 batch 17 — counts: words, colours, people who ever lived
+
+@ everyday 2 estimate
+s everyday
+? כמה שעות ייקח לקרוא בקול את כל ״מלחמה ושלום״ של טולסטוי, בקצב דיבור נוח?
+u שעות
+a 84
+e כ-84 שעות – שלושה וחצי ימים בלי לישון. בערך כמו לראות שלוש עונות של סדרה. רק בלי פרסומות, ועם הרבה יותר נסיכים רוסים.
+c (100 + 125) ÷ 2 = 112.5 מילים בדקה
+c 564,000 ÷ 112.5 ≈ 5,013 דקות
+c 5,013 ÷ 60 ≈ 84
+h ״מלחמה ושלום״: 564 אלף מילים
+h קצב דיבור נוח: 112.5 מילים בדקה (אמצע הטווח 100–125)
+w Orders_of_magnitude_(numbers) | 564000 words in war and peace by leo tolstoy
+w Words_per_minute | closer to 100–125 wpm for a comfortable pace
+
+@ world 3 estimate
+s surprising
+? על כל אדם שחי היום, כמה בני אדם חיו אי פעם על כדור הארץ?
+u אנשים
+a 14.5
+e כ-14.5. כלומר רוב בני האדם בהיסטוריה כבר לא כאן – אבל אנחנו, החיים, הם בערך 7% מכל מי שנולד אי פעם. לא מעט בכלל.
+c 120,000,000,000 ÷ 8,300,000,000 ≈ 14.5
+h כ-120 מיליארד לידות של בני אדם מודרניים מאז ומעולם
+h כ-8.3 מיליארד חיים היום
+w Orders_of_magnitude_(numbers) | number of humans that have ever lived
+w World_population | approximately 8.3 billion
+
+@ world 3 fact
+s surprising
+? כמה צורות שונות יכולות להיות לפועל רגיל אחד בשפת הצ׳רוקי?
+u צורות
+a 21262
+e 21,262 צורות לפועל אחד! ואתם חשבתם שבניינים בעברית זה מסובך.
+w Orders_of_magnitude_(numbers) | each regular verb in cherokee can have 21262 inflected forms
+
+@ body 2 fact
+s surprising
+? כמה צבעים שונים יכולה העין האנושית להבחין, לפי ההערכה?
+u צבעים
+a 1000000
+e כמיליון צבעים! ובכל זאת, חצי מהוויכוחים בבית הם על ״זה כחול או ירוק?״.
+m Source: "the trichromatic color vision of the human eye can only distinguish between about an estimated 1000000 different colors".
+w Orders_of_magnitude_(numbers) | the human eye can only distinguish between about an estimated 1000000 different colors
+
+@ money 2 fact 2024
+s other
+? כמה מיליארדרים היו בעולם באפריל 2024?
+u מיליארדרים
+a 2781
+e 2,781 – בערך אחד לכל שלושה מיליון בני אדם. כלומר בישראל, סטטיסטית, היו צריכים להיות שלושה. מי מכיר?
+w Orders_of_magnitude_(numbers) | there are 2781 billionaires worldwide as of april 2024
+
+@ world 2 fact
+s other
+? כמה יצירות של יוהאן סבסטיאן באך שרדו ומוכרות היום?
+u יצירות
+a 1128
+e 1,128 יצירות! אם תשמעו אחת ביום, תסיימו בעוד שלוש שנים. ובאך, אגב, גם הספיק להביא 20 ילדים.
+w Orders_of_magnitude_(numbers) | 1128: number of known extant works by johann sebastian bach
+
+@ space 2 fact
+s other
+? כמה כוכבי לכת יש בגלקסיה שלנו, לפי ההערכה?
+u כוכבי לכת
+a 100000000000
+e כ-100 מיליארד – בערך אחד לכל כוכב. אז הסיכוי שאנחנו לבד? תחליטו אתם.
+m Source: "there are 100 billion planets located in the milky way".
+w Orders_of_magnitude_(numbers) | there are 100 billion planets located in the milky way
+
+@ body 2 fact
+s surprising
+? לכמה תאי עצב אחרים מחובר, בממוצע, כל תא עצב במוח שלכם?
+u תאים
+a 10000
+e לכ-10,000! כל תא הוא כמו מישהו עם 10,000 חברים בקבוצת וואטסאפ. ויש לכם כ-86 מיליארד כאלה.
+w Orders_of_magnitude_(numbers) | each neuron in the human brain is estimated to connect to 10000 others
+
+@ world 2 fact
+s other
+? כמה חיילים היו בלגיון רומי בתקופת הקיסרות?
+u חיילים
+a 5200
+e כ-5,200 חיילים – בערך כמו עיירה קטנה שהולכת ברגל, עם מגינים ומסמרים בסנדלים.
+w Orders_of_magnitude_(numbers) | 4200 (republic) or 5200 (empire) was the standard size of a roman legion
+
+@ tech 2 fact 2019
+s other
+? כמה משחקי וידאו נוצרו בעולם עד 2019, לפי ההערכה?
+u משחקים
+a 1180000
+e כ-1.18 מיליון משחקים. אם תשחקו שעה בכל אחד, תצטרכו יותר מ-130 שנה. ואמא עדיין תקרא לכם לארוחת ערב.
+m Source: "approximately 1181019 video games have been created as of 2019".
+w Orders_of_magnitude_(numbers) | video games have been created as of 2019
+
+@ tech 1 fact
+s other
+? כמה ערוצים יש ביוטיוב, לפי ההערכה?
+u ערוצים
+a 113900000
+e כ-114 מיליון ערוצים. ורובם, סטטיסטית, העלו סרטון אחד של חתול ונעלמו.
+w Orders_of_magnitude_(numbers) | the number of youtube channels is estimated to be 113.9 million
+
+@ body 2 fact
+s surprising
+? כמה חיידקים חיים על פני העור של כל אחד מאיתנו?
+u חיידקים
+a 1000000000000
+e כטריליון! יותר מכל הכוכבים בשביל החלב. אז אתם אף פעם לא באמת לבד במקלחת.
+m Source: "the surface of the human body houses roughly 10^12 bacteria" (rendered "10 12") = one trillion.
+w Orders_of_magnitude_(numbers) | the surface of the human body houses roughly 10 12 bacteria

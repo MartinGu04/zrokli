@@ -1,0 +1,52 @@
+# v1.1 batch 72 — brains by body weight, walls, tiny subways, long railways
+
+@ body 3 estimate
+s surprising
+? ביחס למשקל הגוף, פי כמה המוח שלכם גדול מהמוח של פיל?
+u פי
+a 16
+e פי 16 בערך! המוח של פיל כבד פי ארבעה משלכם – אבל הוא רק כעשירית אחוז מהגוף שלו. אצלכם המוח הוא כמעט 2% מהגוף. מכאן גם החשבון של חשמל.
+c אדם: 1.3 ÷ 70 ≈ 1.86%
+c פיל: 5 ÷ 4,350 ≈ 0.115%
+c 1.86 ÷ 0.115 ≈ 16
+h מוח אדם: 1.3 ק״ג, גוף 70 ק״ג
+h מוח פיל: 5 ק״ג, גוף 4,350 ק״ג (ממוצעים)
+w Human_brain | weighs on average about 1.2–1.4 kg
+w Elephant | the brain of an elephant weighs 4.5–5.5 kg
+w Orders_of_magnitude_(mass) | 2700–6000 kg adult elephant | 70 kg adult human
+
+@ israel 2 estimate
+s absurd
+? כמה חומות של העיר העתיקה בירושלים צריך לחבר כדי להשתוות לאורך החומה הסינית?
+u חומות
+a 5300
+e כ-5,300 חומות ירושלים! סולימאן המפואר בנה 4 ק״מ בכמה שנים. הסינים – 21 אלף ק״מ, באלפי שנים. שני הצדדים, כנראה, התלוננו על הקבלן.
+c 21,196,000 ÷ 4,018 ≈ 5,275
+h החומה הסינית עם כל ענפיה: 21,196 ק״מ
+h חומות העיר העתיקה: 4,018 מטר
+w Great_Wall_of_China | size 21196.18 km
+w Walls_of_Jerusalem | the length of the walls is 4018 meters
+
+@ israel 2 estimate
+s absurd
+? פי כמה ארוכה הרכבת התחתית של לונדון מהכרמלית בחיפה, אחת הרכבות התחתיות הקצרות בעולם?
+u פי
+a 227
+e פי 227! לכרמלית יש קו אחד באורך 1.8 ק״מ ושש תחנות – בעלייה. אבל לפחות אף פעם לא הולכים בה לאיבוד.
+c 408 ÷ 1.8 ≈ 227
+h הרכבת התחתית של לונדון (מסילות פעילות): 408 ק״מ
+h הכרמלית: 1.8 ק״מ
+w Orders_of_magnitude_(length) | 408 km – length of the london underground (active track)
+w Carmelit | line length 1.8 km (1.1 mi)
+
+@ israel 2 estimate
+s absurd
+? פי כמה ארוכה מסילת הרכבת הטרנס-סיבירית מכל רשת המסילות של רכבת ישראל?
+u פי
+a 6
+e פי 6! מסילה אחת ברוסיה, ארוכה משש רשתות רכבת ישראל שלמות. ונסיעה בה לוקחת שבוע – גם בלי ״עיכוב קל״.
+c 9,259 ÷ 1,541 ≈ 6
+h הטרנס-סיבירית: 9,259 ק״מ
+h רשת רכבת ישראל: 1,541 ק״מ
+w Orders_of_magnitude_(length) | 9.259 mm – length of the trans-siberian railway
+w Israel_Railways | length 1541 km

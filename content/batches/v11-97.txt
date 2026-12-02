@@ -1,0 +1,12 @@
+# v1.1 batch 97 — the Sun vs your screen
+
+@ space 2 estimate
+s surprising
+? פי כמה השמש בצהריים בוהקת יותר ממסך מחשב רגיל בעוצמה המלאה שלו?
+u פי
+a 6400000
+e פי 6.4 מיליון! לכן אסור להסתכל ישירות על השמש, ואילו במסך אתם בוהים שמונה שעות ביום. (גם זה לא מומלץ, אבל מסיבות אחרות.)
+c 1,600,000,000 ÷ 250 = 6,400,000
+h בהירות דיסקת השמש בצהריים: 1.6 מיליארד קנדלה למ״ר
+h מסך LCD טיפוסי בשיא: 250 קנדלה למ״ר
+w Orders_of_magnitude_(illuminance) | 1.6 gcd/m 2 solar disk at noon | 250 cd/m 2 peak luminance of a typical lcd monitor

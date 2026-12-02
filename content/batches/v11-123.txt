@@ -1,0 +1,43 @@
+# v1.1 batch 123 — household secrets
+
+@ everyday 2 estimate
+s absurd
+? כמה מברשות שיניים נזרקות לפח בארצות הברית בכל שנייה?
+u מברשות
+a 32
+e כ-32 בכל שנייה – יותר ממיליארד בשנה, רק בארה״ב! והן עשויות פלסטיק שלא מתפרק.
+c 1,000,000,000 ÷ 31,536,000 ≈ 31.7 → 32
+h יותר ממיליארד מברשות בשנה; בשנה יש 31,536,000 שניות
+w Toothbrush | over 1 billion toothbrushes are discarded into landfills annually in the united states alone
+
+@ everyday 2 fact
+s surprising
+? בתוך מכונת כביסה רגילה עם פתח מלפנים מוסתר גוש בטון. כמה קילו הוא שוקל?
+u ק"ג
+a 25
+e כ-25 ק״ג של בטון! הוא שם כדי לייצב את המכונה ולהחליש את הרעידות בסחיטה. בלעדיו, המכונה הייתה ״הולכת״ במטבח.
+w Washing_machine | many residential front-loading washing machines typically have a 25 kg (55 lb) concrete block to dampen vibration
+
+@ everyday 2 fact
+s everyday
+? נורת להט ישנה: כמה אחוזים, לכל היותר, מהחשמל שהיא צורכת יוצאים כאור שאפשר לראות?
+u אחוז
+a 5
+e רק 2–5%! כל השאר הופך בעיקר לחום. לכן נורת להט חמה כל כך, ולכן עברו לנורות לד.
+w Light_bulb | just 2–5% of the energy consumed is emitted as visible, usable light
+
+@ world 3 fact
+s absurd
+? בן כמה שנים המזרן העתיק ביותר שנמצא?
+u שנים
+a 77000
+e כ-77,000 שנה! הוא נמצא בדרום אפריקה, והיה עשוי משכבות של זרדים ועלים – כולל עלים שמרחיקים חרקים. לא נשמע נוח, אבל חכם.
+w Mattress | the oldest known mattress dates to around 77000 years ago from south africa
+
+@ body 2 fact
+s everyday
+? כשאנשים מצחצחים שיניים בבית, כמה אחוזים לכל היותר מקו החניכיים הם מנקים באמת?
+u אחוז
+a 40
+e לכל היותר 40%! לכן מחלות חניכיים נפוצות כל כך, גם אצל מי שמצחצח כל יום. כדאי לא למהר.
+w Toothbrush | lay people clean at most 40% of their tooth margins at the gum line

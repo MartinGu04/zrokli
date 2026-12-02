@@ -1,0 +1,118 @@
+# v1.1 batch 14 — lengths: jumps, worms, guts, tapestries
+
+@ israel 2 estimate
+s absurd
+? כמה קפיצות לרוחק בשיא העולם צריך כדי לעבור את הכנרת לאורכה?
+u קפיצות
+a 2350
+e כ-2,350 קפיצות של 8.95 מטר. וכל אחת מהן מסתיימת – כמובן – במים.
+c 21 ק״מ = 21,000 מטר
+c 21,000 ÷ 8.95 ≈ 2,346
+h קפיצה בשיא העולם: 8.95 מטר (מייק פאוול)
+h אורך הכנרת: כ-21 ק״מ
+w Orders_of_magnitude_(length) | 8.95 m – longest long jump by a human ( mike powell )
+w Sea_of_Galilee | max. length 21 km
+
+@ body 3 estimate
+s absurd
+? אם פורשים לאורך את מערכות העיכול של כל תושבי ישראל, כמה פעמים הן יקיפו את כדור הארץ?
+u פעמים
+a 1.9
+e כמעט פעמיים! 75 אלף קילומטר של מעיים, רק מישראל. תחשבו על זה בפעם הבאה שמישהו אומר ״יש לי תחושת בטן״.
+c 10,000,000 × 7.5 מטר = 75,000,000 מטר = 75,000 ק״מ
+c 75,000 ÷ 40,075 ≈ 1.87
+h מערכת עיכול באורך של כ-7.5 מטר לאדם
+h 10 מיליון תושבים
+w Orders_of_magnitude_(length) | 7.5 m – approximate length of the human gastrointestinal tract
+w Earth | circumference 40075 .017 km equatorial
+hw ישראל | מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים
+
+@ animals 2 fact
+s surprising
+? כמה מטר אורכה של תולעת האדמה הענקית שחיה באוסטרליה?
+u מטרים
+a 3
+e 3 מטר! תולעת אדמה ארוכה יותר מתנין קטן, שחיה מתחת לאדמה בדרום-מזרח אוסטרליה. אומרים שאפשר לשמוע אותה ״מגרגרת״ כשהיא זוחלת.
+w Orders_of_magnitude_(length) | 3 m – length of a giant gippsland earthworm
+
+@ world 3 fact
+s surprising
+? בכמה מטרים זזים בכל שנה קווי חוג הסרטן וחוג הגדי לכיוון קו המשווה?
+u מטרים
+a 15
+e כ-15 מטר בשנה! כדור הארץ מתנדנד לאט על הציר שלו, אז גם הקווים ״הקבועים״ במפה זזים. השלטים שמסמנים אותם בשטח כבר לא במקום.
+w Orders_of_magnitude_(length) | approximate distance the tropical circles of latitude are moving towards the equator
+
+@ world 2 fact
+s other
+? כמה מטר אורכו של שטיח באייה – רקמה מימי הביניים שמספרת את סיפור הכיבוש של אנגליה?
+u מטרים
+a 70
+e כ-70 מטר של רקמה ביד! כמו קומיקס ענק בן כמעט אלף שנה. ויש בו אפילו שביט שעובר בשמיים.
+w Orders_of_magnitude_(length) | 70 metres – length of the bayeux tapestry
+
+@ animals 2 fact
+s surprising
+? כמה מטר מוטת הכנפיים הגדולה ביותר שנמדדה אצל ציפור חיה?
+u מטרים
+a 3.63
+e 3.63 מטר – אלבטרוס נודד. רחב יותר מחדר שינה ממוצע. והוא יכול לדאות שעות בלי להניף כנף.
+w Orders_of_magnitude_(length) | 3.63 m – the record wingspan for living birds (a wandering albatross individual)
+
+@ world 2 fact
+s surprising
+? כמה מטר אורכו של כלי הרכב היבשתי הגדול בעולם – מחפר ענק במכרה בגרמניה?
+u מטרים
+a 225
+e 225 מטר – יותר משני מגרשי כדורגל. המחפר ״באגר 293״ זוחל לאט מאוד, וכנראה אף פעם לא מחפש חניה.
+w Orders_of_magnitude_(length) | 225 metres — length of the bagger 293
+
+@ world 1 fact
+s other
+? כמה מטר גובהו של הפסל הגבוה בעולם, בהודו?
+u מטרים
+a 182
+e 182 מטר – כמעט פי 2 מפסל החירות, כולל הכן. ״פסל האחדות״ גבוה כמעט כמו מגדל עזריאלי העגול.
+w Orders_of_magnitude_(length) | 182 metres – height of the statue of unity , the world's tallest statue
+
+@ animals 3 estimate
+s absurd
+? כמה שניות לוקח לקול של לווייתן לעבור מתחת למים את כל אורך הכנרת?
+u שניות
+a 14
+e כ-14 שניות בלבד. במים הקול טס פי ארבעה מבאוויר. אז אם היה לווייתן בכנרת, כל טבריה הייתה שומעת עליו לפני ארוחת הבוקר.
+c 21,000 מטר ÷ 1,500 מטר בשנייה = 14
+h קול עובר במים כ-1.5 ק״מ בשנייה
+h אורך הכנרת: כ-21 ק״מ
+w Orders_of_magnitude_(length) | 1.5 km – distance sound travels in water in one second
+w Sea_of_Galilee | max. length 21 km
+
+@ body 2 estimate
+s surprising
+? כמה סנטימטר היו חסרים לאדם הגבוה בהיסטוריה כדי שראשו יגיע לגובה של סל כדורסל?
+u ס"מ
+a 33
+e רק 33 ס״מ! רוברט וודלו התנשא ל-2.72 מטר. עם קפיצה קטנה, הוא היה מטביע בלי מאמץ.
+c 3.05 − 2.72 = 0.33 מטר = 33
+h גובה הסל: 3.05 מטר
+h רוברט וודלו: 2.72 מטר
+w Orders_of_magnitude_(length) | 2.72 m – (8 feet 11 inches) – tallest-known human ( robert wadlow ) | 3.05 m – (10 feet) height of the basket in basketball
+
+@ everyday 2 estimate
+s everyday
+? בכמה סנטימטר גבוה שיא העולם בקפיצה לגובה מדלת רגילה בבית?
+u ס"מ
+a 45
+e ב-45 ס״מ! חוויאר סוטומאיור קפץ 2.45 מטר. כלומר הוא יכול לעבור מעל הדלת שלכם – בלי לפתוח אותה.
+c 2.45 − 2.0 = 0.45 מטר = 45
+h גובה דלת רגילה: 2 מטר
+h שיא העולם בקפיצה לגובה: 2.45 מטר
+w Orders_of_magnitude_(length) | 2.45 m – highest high jump by a human ( javier sotomayor ) | 2 m – typical height of an average door
+
+@ everyday 2 fact 2026
+s surprising
+? כמה מטר גובהה של רכבת ההרים הגבוהה בעולם, נכון לסוף 2026?
+u מטרים
+a 162
+e 162 מטר – גבוה יותר מהפירמידה הגדולה בגיזה (138.8 מטר). וחלק מהאנשים עולים עליה מרצון.
+w Orders_of_magnitude_(length) | height of the falcon's flight , the tallest roller coaster as of october 2026

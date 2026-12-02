@@ -1,0 +1,21 @@
+# v1.1 batch 150 — socks and bottles
+
+@ everyday 2 estimate
+s absurd
+? בסין יש עיר שמכונה ״עיר הגרביים״: היא מייצרת שליש מכל הגרביים בעולם. כמה זוגות גרביים יוצאים ממנה בכל שנייה?
+u זוגות
+a 254
+e כ-254 זוגות בשנייה – 8 מיליארד זוגות בשנה! וזה עדיין לא מסביר לאן נעלמת תמיד הגרב השנייה מהמכונה.
+c 8,000,000,000 ÷ 31,536,000 ≈ 254
+h 8 מיליארד זוגות בשנה; בשנה יש 31,536,000 שניות
+w Sock | the town currently produces 8 billion pairs of socks each year, a third of the world's sock production
+
+@ world 3 estimate 1955
+s absurd
+? בקבוק עם מכתב, שנזרק לים במשלחת גרמנית לאנטארקטיקה ב-1903, נמצא בניו זילנד ב-1955. כמה שנים הוא היה בדרך?
+u שנים
+a 52
+e 52 שנה, ו-5,500 ק״מ מהמקום שבו נזרק! נקווה שזה לא היה מכתב דחוף.
+c 1,955 − 1,903 = 52
+h נזרק ב-1903; נמצא ב-1955
+w Message_in_a_bottle | in 1955, a bottle from a 1903 german antarctic expedition was found in new zealand , about 5500 kilometres

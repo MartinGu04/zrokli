@@ -1,0 +1,46 @@
+# v1.1 batch 65 — reading all of Wikipedia, one video per channel, every Lego combo
+
+@ tech 2 estimate 2026
+s absurd
+? אם קוראים ערך אחד בוויקיפדיה בכל שעה, בלי הפסקה, כמה שנים ייקח לקרוא את כל הערכים בכל השפות?
+u שנים
+a 7760
+e כ-7,760 שנה! כשתסיימו, כנראה שיהיו כבר כמה מיליוני ערכים חדשים – וחצי מהישנים ישתנו. אז אין טעם להתחיל.
+c 68,000,000 שעות ÷ 8,766 ≈ 7,760
+h כ-68 מיליון ערכים (דצמבר 2026)
+h ערך אחד בשעה, 24/7
+w Orders_of_magnitude_(numbers) | wikipedia contains a total of around 68 million articles in 364
+
+@ tech 3 estimate
+s absurd
+? אם צופים בסרטון אחד מכל ערוץ ביוטיוב, באורך של סרטון פופולרי ממוצע, כמה שנים זה ייקח?
+u שנים
+a 720
+e כ-720 שנה של צפייה רצופה – ורק סרטון אחד מכל ערוץ! אם התחלתם בימי הביניים, הייתם מסיימים בערך עכשיו.
+c 113,900,000 × 200 שניות ≈ 22,780,000,000 שניות
+c 22,780,000,000 ÷ 31,557,600 ≈ 722
+h כ-113.9 מיליון ערוצים
+h סרטון פופולרי ממוצע: 3 דקות ו-20 שניות (2017)
+w Orders_of_magnitude_(numbers) | the number of youtube channels is estimated to be 113.9 million
+w Orders_of_magnitude_(time) | the average length of the most popular youtube videos as of january 2017
+
+@ tech 1 estimate
+s everyday
+? אם תופסים פוקימון חדש בכל יום, כמה שנים לוקח להשלים את כל הפוקדקס?
+u שנים
+a 2.8
+e כ-2.8 שנים, בלי לפספס יום. ועד שתסיימו – כנראה כבר יצא דור חדש עם עוד מאה.
+c 1,025 ÷ 365 ≈ 2.8
+h 1,025 פוקימונים בפוקדקס הלאומי
+w List_of_Pokémon | the 1025 pokémon are organized by their number in the national pokédex
+
+@ everyday 3 estimate
+s absurd
+? אם בונים צירוף חדש של שש לבני לגו (2×4) בכל דקה, כמה שנים ייקח לנסות את כל הצירופים?
+u שנים
+a 1740
+e כ-1,740 שנה! שש לבנים פשוטות – ואפשרויות לכמעט שני אלף שנה של בנייה בלי הפסקה. ואז מגיע האח הקטן ומפרק הכול.
+c 915,103,765 ÷ 525,960 דקות בשנה ≈ 1,740
+h 915,103,765 צירופים של שש לבנים 2×4
+h צירוף אחד בדקה, בלי הפסקות
+w Lego | six bricks of 2 × 4 studs can be combined in 915103765 ways

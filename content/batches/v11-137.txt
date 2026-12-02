@@ -1,0 +1,65 @@
+# v1.1 batch 137 — history's most absurd episodes
+
+@ world 3 estimate 1932
+s absurd
+? ב-1932 צבא אוסטרליה יצא ל״מלחמה״ נגד ציפורי אמו, עם 10,000 כדורים. 986 אמו נהרגו. כמה כדורים, בערך, נורו על כל אמו?
+u כדורים
+a 10
+e כעשרה כדורים לכל אמו – אם השתמשו בכולם! ״המלחמה״ נמשכה יותר מחודש, ולפי הסיכום הרשמי ההשפעה על אוכלוסיית האמו הייתה מינימלית. האמו ניצחו.
+c 10,000 ÷ 986 ≈ 10.1 → 10
+h 10,000 כדורים; 986 אמו
+w Emu_War | armed with two lewis guns and 10000 rounds of ammunition
+w Emu_War | 986 emus confirmed killed
+
+@ world 2 fact 1970
+s absurd
+? ב-1970 פוצצו באורגון לווייתן מת עם דינמיט, כדי להיפטר ממנו. למרחק של כמה מטרים עפו חתיכות ממנו?
+u מטר
+a 240
+e עד 240 מטר! חלק מהחתיכות עפו בחזרה לעבר הצופים והמכוניות שלהם, והריח נשאר באזור עוד הרבה זמן. לא התוכנית הכי מוצלחת של מחלקת הכבישים.
+w Exploding_whale | the explosion threw whale flesh up to 800 feet (240 metres) away
+
+@ world 3 fact 1962
+s absurd
+? ב-1962 פרצה בטנזניה ״מגפת צחוק״ שהתחילה בבית ספר. כמה בתי ספר נסגרו בגללה?
+u בתי ספר
+a 14
+e 14 בתי ספר! כאלף אנשים ״נדבקו״, והתופעה נמשכה כשנה וחצי. מתברר שצחוק באמת מדבק.
+w Tanganyika_laughter_epidemic | in all, 14 schools were shut down and 1000 people were affected
+
+@ animals 2 fact 1945
+s absurd
+? ״מייק התרנגול חסר הראש״ המשיך לחיות אחרי שכרתו לו את הראש ב-1945. כמה חודשים?
+u חודשים
+a 18
+e 18 חודשים! רוב גזע המוח שלו נשאר שלם, וקריש דם מנע ממנו לדמם. הוא אפילו הופיע בירידים ובמופעי ראווה.
+w Mike_the_Headless_Chicken | was a male wyandotte chicken that lived for 18 months after he was beheaded
+
+@ animals 2 fact 2010
+s absurd
+? פול התמנון ״ניחש״ תוצאות של משחקי כדורגל בינלאומיים. בכמה ניחושים, מתוך 14, הוא צדק?
+u ניחושים
+a 12
+e 12 מתוך 14 – כ-86% הצלחה! הוא אפילו ניחש נכון שספרד תזכה במונדיאל 2010. רוב הפרשנים בטלוויזיה היו מתים לאחוזים כאלה.
+w Paul_the_Octopus | paul amassed an overall record of 12 correct predictions out of 14
+
+@ money 2 estimate
+s absurd
+? בשנות ה-70 מכר אמריקאי אבנים רגילות בקופסה בתור ״חיית מחמד״, וכמעט 1.5 מיליון נקנו. הרווח היה 95 סנט לאבן. כמה דולר הרוויח?
+u דולר
+a 1425000
+e כ-1.4 מיליון דולר, על אבנים! הוא נעשה מיליונר. בשנה שאחרי הוא ניסה למכור אבן עם דגל אמריקה מצויר עליה – וזה כבר לא עבד.
+c 1,500,000 × 0.95 = 1,425,000
+h כמעט 1.5 מיליון אבנים; רווח של 95 סנט לכל אחת
+w Pet_Rock | dahl sold nearly 1.5 million pet rocks for just under $4 each during the initial release, turning 95 cents profit on each unit
+
+@ tech 2 estimate 2005
+s absurd
+? ב-2005 סטודנט בריטי מכר פיקסלים בדף הבית שלו, דולר לפיקסל, אבל רק בריבועים של 10 על 10. כמה דולר עלה הריבוע הזול ביותר?
+u דולר
+a 100
+e 100 דולר. בדף היו מיליון פיקסלים – רשת של 1,000 על 1,000 – ומכאן השם ״דף הבית של מיליון הדולר״. הוא עשה מזה כסף לשכר הלימוד.
+c 10 × 10 = 100 פיקסלים
+c 100 × 1 = 100
+h דולר לפיקסל; מינימום ריבוע של 10 × 10
+w The_Million_Dollar_Homepage | the image-based links on it were sold for $ 1 per pixel in 10 × 10 blocks

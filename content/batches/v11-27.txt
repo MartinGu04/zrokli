@@ -1,0 +1,106 @@
+# v1.1 batch 27 — power, genomes in Torah scrolls, tankers on end
+
+@ world 2 estimate
+s absurd
+? אם המכלית הגדולה בהיסטוריה הייתה נעמדת על הקצה, בכמה מטרים היא הייתה גבוהה ממגדל אייפל?
+u מטרים
+a 128
+e ב-128 מטר! ספינה אחת, באורך 458 מטר, גבוהה יותר מהאמפייר סטייט בילדינג. ואי אפשר היה לעבור איתה בתעלת סואץ.
+c 458 − 330 = 128
+h אורך המכלית נוק נוויס: 458 מטר
+h מגדל אייפל: 330 מטר
+w Orders_of_magnitude_(length) | 458 metres – length of the knock nevis
+w Eiffel_Tower | the tower is 330 metres
+
+@ body 3 estimate
+s absurd
+? אם כותבים את כל הגנום שלכם באותיות, כמה ספרי תורה הוא ימלא?
+u ספרי תורה
+a 10000
+e כ-10,000 ספרי תורה! 3.1 מיליארד ״אותיות״ (זוגות בסיסים) בכל תא בגוף. סופר סת״ם היה צריך כמה אלפי שנים.
+c 3,100,000,000 ÷ 304,805 ≈ 10,170
+h כ-3.1 מיליארד זוגות בסיסים בגנום
+h כל זוג בסיסים = ״אות״ אחת
+h בספר תורה יש 304,805 אותיות
+w Human_genome | it contains approximately 3.1 billion base pairs
+w Torah | the 304805 stylized letters
+
+@ body 1 estimate
+s everyday
+? כמה ריסים יש לכם בעפעפיים העליונים של שתי העיניים ביחד?
+u ריסים
+a 300
+e בערך 300 – כ-150 בכל עפעף עליון. ובכל פעם שאחד נושר, מישהו מבקש ממכם משאלה.
+c 150 × 2 = 300
+h כ-150 ריסים בכל עפעף עליון
+w Eyelash | typically have 150 lash hairs on the upper lids
+
+@ body 2 estimate
+s everyday
+? אם נושרות לכם 100 שערות ביום, תוך כמה שנים נושר מספר שערות כמו כל מה שיש לכם על הראש?
+u שנים
+a 2.7
+e כ-2.7 שנים! השיער שלכם מתחדש כל הזמן, בשקט. הבעיה מתחילה רק כשהחדשות מפסיקות לצמוח.
+c 100,000 ÷ 100 = 1,000 ימים
+c 1,000 ÷ 365 ≈ 2.7
+h כ-100 אלף שערות על הראש
+h עד 100 שערות ביום נחשב נשירה רגילה
+w Hair | a black-haired person has 100000
+w Hair_loss | when more than 100 hairs fall out per day
+
+@ animals 1 estimate
+s surprising
+? בכמה מטרים הלווייתן הכחול הארוך ביותר שנמדד ארוך ממגרש כדורסל?
+u מטרים
+a 5
+e ב-5 מטר! לווייתן אחד לא היה נכנס במגרש, גם אם יעשה קצת דיאטה. והוא גם לא יודע לכדרר.
+c 33 − 28 = 5
+h הלווייתן הכחול הארוך ביותר שנמדד: 33 מטר
+h מגרש כדורסל (פיב״א): 28 מטר
+w Orders_of_magnitude_(length) | a blue whale has been measured as 33 m (108 ft) long | 28 metres – length of a standard fiba basketball court
+
+@ body 2 estimate
+s surprising
+? כמה נורות LED אפשר להדליק בהספק שהמוח שלכם צורך?
+u נורות
+a 4.3
+e כ-4 נורות! המוח צורך 20–40 ואט – כמו מנורת לילה – ובכל זאת מחשב, זוכר, ומתווכח איתכם על מה להזמין לאכול.
+c (20 + 40) ÷ 2 = 30 ואט
+c 30 ÷ 7 ≈ 4.3
+h המוח: 30 ואט (אמצע הטווח)
+h נורת LED ביתית: 7 ואט
+w Orders_of_magnitude_(power) | approximate power consumption of the human brain | the power consumption of a typical light-emitting diode (led) light bulb
+
+@ tech 3 estimate
+s absurd
+? כמה בני אדם במנוחה מפיקים ביחד חום כמו מנוע פורמולה 1 בשיא ההספק?
+u אנשים
+a 10300
+e כ-10,300 איש – אולם כנסים מלא, רק בשביל מנוע אחד. כנראה בגלל זה בקהל באירועי פורמולה 1 כל כך חם.
+c 1,030,000 ÷ 100 = 10,300
+h מנוע פורמולה 1 (BMW, 1,400 כ״ס): כ-1.03 מגה-ואט
+h קצב חילוף חומרים בסיסי של אדם: כ-100 ואט
+w Orders_of_magnitude_(power) | approximate maximum power output of bmw m12/13/1 formula one engine in qualifying trim (1400 hp ) | approximate basal metabolic rate of an adult human body
+
+@ space 2 estimate
+s surprising
+? מעבורת חלל בהמראה הפיקה הספק כמו כמה סכרי הובר בשיא?
+u סכרים
+a 5.6
+e כמו 5.6 סכרי הובר! לכמה דקות, מעבורת אחת ייצרה יותר אנרגיה מתחנות כוח שמספקות חשמל לערים שלמות.
+c 11,700,000,000 ÷ 2,074,000,000 ≈ 5.6
+h מעבורת חלל בהמראה: כ-11.7 ג׳יגה-ואט
+h סכר הובר בשיא: 2.074 ג׳יגה-ואט
+w Orders_of_magnitude_(power) | power produced by the space shuttle in liftoff configuration | peak power generation of hoover dam
+
+@ tech 3 estimate 2017
+s absurd
+? רשת הביטקוין ב-2017 צרכה חשמל כמו כמה קומקומים חשמליים שרותחים בלי הפסקה?
+u קומקומים
+a 1700000
+e כ-1.7 מיליון קומקומים, 24 שעות ביום! מספיק לתה לכל העולם. במקום זה – כרו מטבעות דיגיטליים.
+c (1,000 + 3,000) ÷ 2 = 2,000 ואט לקומקום
+c 3,400,000,000 ÷ 2,000 = 1,700,000
+h רשת הביטקוין ב-2017: כ-3.4 ג׳יגה-ואט
+h קומקום ביתי: 2,000 ואט (אמצע הטווח)
+w Orders_of_magnitude_(power) | estimated power consumption of the bitcoin network in 2017 | heat output of a domestic electric kettle

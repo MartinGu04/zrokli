@@ -1,0 +1,45 @@
+{
+  "name": "zrokli",
+  "version": "1.1.0",
+  "private": true,
+  "description": "זרוקלי — משחק הערכות מספריות בעברית. אין לך מושג? זרוק מספר.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "npm run questions:build && next build",
+    "start": "next start",
+    "lint": "tsc --noEmit",
+    "test": "vitest run",
+    "questions:validate": "NODE_NO_WARNINGS=1 node --experimental-strip-types scripts/questions.ts validate",
+    "questions:build": "NODE_NO_WARNINGS=1 node --experimental-strip-types scripts/questions.ts build",
+    "questions:report": "NODE_NO_WARNINGS=1 node --experimental-strip-types scripts/questions.ts report",
+    "questions:import": "NODE_NO_WARNINGS=1 node --experimental-strip-types scripts/questions.ts import",
+    "assets": "node scripts/generate-assets.mjs",
+    "questions:verify": "NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1 node --experimental-strip-types scripts/questions.ts verify",
+    "questions:peek": "NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1 node --experimental-strip-types scripts/peek.ts",
+    "questions:batch": "NODE_NO_WARNINGS=1 node --experimental-strip-types scripts/batch.ts",
+    "test:e2e": "node scripts/e2e-qa.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@fontsource-variable/rubik": "^5.3.0",
+    "canvas-confetti": "^1.9.4",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/canvas-confetti": "^1.9.0",
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "axe-core": "^4.14.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  },
+  "type": "module"
+}

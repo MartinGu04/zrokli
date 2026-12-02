@@ -1,0 +1,44 @@
+# v1.1 batch 143 — strange units and long cattle drives
+
+@ world 2 fact 1958
+s absurd
+? ב-1958 סטודנטים מדדו את הגשר שבין בוסטון לקיימברידג׳ בעזרת חבר שלהם, ששכב שוב ושוב על הקרקע. כמה ״אורכי סטודנט״ יצא הגשר?
+u אורכי סטודנט
+a 364.4
+e 364.4 ״סמוטים״, ועוד ״± אוזן אחת״! הסטודנט, אוליבר סמוט, היה בגובה 1.70 מטר. עד היום המספרים צבועים על המדרכה של הגשר.
+w Smoot | the bridge's length was measured to be 364.4 smoots
+
+@ world 3 fact
+s absurd
+? ״רגע״ היה פעם יחידת זמן רשמית. כמה שניות, בממוצע, נמשך רגע אחד בימי הביניים?
+u שניות
+a 90
+e 90 שניות! אז ״רגע אחד, אני כבר בא״ היה כמעט דקה וחצי. וזה, מסתבר, די מדויק גם היום.
+w Moment_(time) | on average, a medieval moment corresponded to 90 seconds
+
+@ world 3 fact
+s absurd
+? ה״שפי״ היא יחידת מרחק הומוריסטית: המרחק הקרוב ביותר שבו כבשים עדיין נראות ציוריות. כמה קילומטרים היא?
+u ק"מ
+a 1.4
+e כ-1.4 ק״מ! קרוב יותר – ורואים שהכבשים מלוכלכות ולועסות. את היחידה המציאו דאגלס אדמס (״מדריך הטרמפיסט לגלקסיה״) וג׳ון לויד.
+w List_of_humorous_units_of_measurement | a measure of distance equal to about 7 ⁄ 8 of a mile (1.4 km ) , defined as the closest distance at which sheep remain picturesque
+
+@ world 3 estimate
+s absurd
+? במערב הפרוע הובילו עדרי בקר לאורך שביל צ׳ישולם, 1,600 ק״מ. בקצב שבו הפרות לא מאבדות משקל, כמה ימים לקח המסע?
+u ימים
+a 64
+e כ-64 ימים, יותר מחודשיים! אפשר היה ללכת 40 ק״מ ביום, אבל אז הפרות היו מגיעות רזות מדי – ואף אחד לא היה קונה אותן.
+c 1,600 ÷ 25 = 64
+h שביל צ׳ישולם: 1,600 ק״מ; קצב ״בריא״: כ-25 ק״מ ביום
+w Cowboy | the chisholm trail, for example, was 1000 miles (1600 km) miles long
+w Cowboy | a herd could maintain a healthy weight moving about 15 miles (25 km) per day
+
+@ world 2 fact
+s surprising
+? אביר בימי הביניים קיבל אדמה, ובתמורה היה צריך לשרת בצבא. בדרך כלל, כמה ימים בשנה?
+u ימים
+a 40
+e 40 ימים בשנה בדרך כלל. את שאר הזמן הוא העביר באחוזה שלו – בתנאי שלא פרצה מלחמה ארוכה יותר.
+w Knight | the knight generally held his lands by military tenure which was measured through military service that usually lasted 40 days a year

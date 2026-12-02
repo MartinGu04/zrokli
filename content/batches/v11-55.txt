@@ -1,0 +1,56 @@
+# v1.1 batch 55 — kitchen physics and snack arithmetic
+
+@ israel 1 estimate
+s everyday
+? כמה גרם במבה מכילים את כל הקלוריות שאדם מבוגר צריך ביום?
+u גרם
+a 350
+e כ-350 גרם – בערך ארבע שקיות בינוניות. תזונאים לא ממליצים, ילדים בני חמש בהחלט כן.
+c 160 קלוריות ÷ 28 גרם ≈ 5.7 קלוריות לגרם
+c 2,000 ÷ 5.7 ≈ 350
+h צריכה יומית מומלצת: 2,000 קלוריות
+h במבה: 160 קלוריות ל-28 גרם
+w Bamba_(snack) | the energy content is 160 calories per 28 grams
+w Orders_of_magnitude_(energy) | recommended food energy intake per day for a moderately active woman (2000 food calories)
+
+@ everyday 2 estimate
+s everyday
+? כמה דקות לוקח, תיאורטית, לקומקום של 2,000 ואט להרתיח ליטר מים שמתחיל ב-20 מעלות?
+u דקות
+a 2.8
+e כ-2.8 דקות, אם שום חום לא בורח. בפועל קצת יותר – אבל עדיין פחות מהזמן שלוקח להחליט איזה תה לשתות.
+c 4,184 ג׳אול × 80 מעלות ≈ 335,000 ג׳אול
+c 335,000 ÷ 2,000 ואט ≈ 167 שניות
+c 167 ÷ 60 ≈ 2.8
+h קומקום של 2,000 ואט (אמצע הטווח 1,000–3,000)
+h חימום ליטר מים במעלה: כ-4,184 ג׳אול; מ-20 ל-100 מעלות
+w Orders_of_magnitude_(power) | heat output of a domestic electric kettle
+w Orders_of_magnitude_(energy) | 4.184 j ≡ 1 thermochemical calorie (small calorie)
+
+@ everyday 2 estimate
+s everyday
+? כמה קילוואט-שעה צורך מקרר ביתי רגיל ביום, בממוצע?
+u קוט״ש
+a 3.4
+e כ-3.4 קוט״ש ביום – בערך כמו להשאיר קומקום רותח קצת יותר משעה וחצי. כל יום. רק בשביל שהחלב יישאר קר.
+c 4,500,000,000 ג׳אול ÷ 3,600,000 = 1,250 קוט״ש בשנה
+c 1,250 ÷ 365 ≈ 3.4
+h מקרר סטנדרטי: כ-4.5 מיליארד ג׳אול בשנה
+h קילוואט-שעה = 3.6 מיליון ג׳אול
+w Orders_of_magnitude_(energy) | average annual energy usage of a standard refrigerator | 1 kwh (kilowatt-hour)
+
+@ food 2 estimate
+s everyday
+? כמה גרגירי סוכר יש בכפית אחת?
+u גרגירים
+a 25600
+e כ-25 אלף גרגירים! אז כשמישהו ביקש ״רק קצת סוכר״ לקפה – הוא בעצם ביקש עשרות אלפים.
+c גרגיר סוכר כקובייה של 0.5 מ״מ: 0.125 מ״מ³
+c 5,000 מ״מ³ × 0.64 = 3,200 מ״מ³ של סוכר
+c 3,200 ÷ 0.125 = 25,600
+h כפית: 5 מ״ל = 5,000 מ״מ³
+h גרגיר סוכר: קובייה בצלע 0.5 מ״מ
+h הגרגירים ממלאים כ-64% מהנפח
+w Orders_of_magnitude_(length) | 500 μm – average length of a grain of sugar
+w Orders_of_magnitude_(volume) | 3.55–5 × 10 -6 one teaspoon
+w Random_close_packing | approximately 64% of the volume of a container is occupied by the spheres

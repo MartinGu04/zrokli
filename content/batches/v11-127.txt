@@ -1,0 +1,38 @@
+# v1.1 batch 127 — cars that mostly sit still
+
+@ everyday 2 estimate
+s everyday
+? מכונית ממוצעת עומדת במקום רוב הזמן. כמה שעות ביממה, בממוצע, היא לא זזה?
+u שעות
+a 22.8
+e כ-22.8 שעות ביממה! מכוניות עומדות כ-95% מהזמן. אז בעצם קניתם רהיט יקר שיודע לנסוע.
+c 24 × 0.95 = 22.8
+h מכונית עומדת כ-95% מהזמן
+w Parking | cars are typically stationary around 95 percent of the time
+
+@ world 2 fact 1896
+s absurd
+? ב-1896 הורשע באנגליה האדם הראשון בנהיגה במהירות מופרזת. באיזו מהירות, בקמ״ש, הוא נסע?
+u קמ"ש
+a 13
+e 13 קמ״ש – בערך כמו ריצה קלה! לפי החוק של אז, בתוך עיירות היה מותר לנסוע רק 3 קמ״ש. העונש: קנס של שילינג אחד.
+w Speed_limit | who was fined 1 shilling plus costs for speeding at 8 mph (13 km/h)
+
+@ world 2 estimate
+s absurd
+? הכביש הלאומי הארוך בעולם מקיף כמעט את כל אוסטרליה. כמה פעמים כביש 90 כולו נכנס בו?
+u פעמים
+a 30
+e כ-30 פעמים! כביש 1 באוסטרליה ארוך מ-14,500 ק״מ, ומקיף כמעט את כל היבשת. כביש 90, הארוך בישראל, ״רק״ 478.7 ק״מ.
+c 14,500 ÷ 478.7 ≈ 30.3 → 30
+h כביש 1 באוסטרליה: יותר מ-14,500 ק״מ; כביש 90: 478.7 ק״מ
+w Highway | australia's highway 1 is the longest national highway in the world at over 14500 kilometres
+hw כביש_90 | הכביש הארוך במדינה – 478.7 קילומטר
+
+@ world 3 fact 1914
+s surprising
+? ב-1914 גייס המושל הצבאי של פריז מוניות כדי להסיע חיילים לחזית. כמה מוניות בערך הוא אסף?
+u מוניות
+a 600
+e כשש מאות מוניות! הן נאספו במרכז פריז, והסיעו חיילים לחזית בתחילת מלחמת העולם הראשונה. כנראה הנסיעה המשותפת הכי מפורסמת בהיסטוריה.
+w Taxicab | gathered about six hundred taxicabs at les invalides in central paris to carry soldiers to the front

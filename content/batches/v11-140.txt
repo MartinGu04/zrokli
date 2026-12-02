@@ -1,0 +1,35 @@
+# v1.1 batch 140 — strange animal habits
+
+@ animals 2 estimate
+s absurd
+? וומבט מטיל צואה בצורת קוביות. כמה קוביות כאלה, בערך, הוא מייצר בלילה אחד?
+u קוביות
+a 90
+e כ-90 קוביות בלילה – בין 80 ל-100, כל אחת בגודל של כ-2 ס״מ! הוא מסדר אותן כדי לסמן טריטוריה, וקוביות פשוט לא מתגלגלות.
+c (80 + 100) ÷ 2 = 90
+h וומבט בוגר: 80–100 קוביות בלילה
+w Wombat | the adult wombat produces between 80 and 100, 2 cm (0.8 in) pieces of feces in a single night
+
+@ animals 3 fact
+s surprising
+? חולד עירום הוא מכרסם קטן ומקומט. עד כמה שנים הוא יכול לחיות?
+u שנים
+a 37
+e יותר מ-37 שנה – יותר מכל מכרסם אחר! המקום השני, הדורבן האפריקאי, ״רק״ 28. ומוזר עוד יותר: הסיכוי שלו למות לא עולה עם הגיל.
+w Naked_mole-rat | naked mole-rats can live longer than any other rodent, with lifespans in excess of 37 years
+
+@ animals 3 fact
+s absurd
+? חוקרים סימנו קפיברות בטבע ומצאו אותן שוב אחרי שנתיים. איזה אחוז מהן היו במרחק של פחות מ-100 מטר מהמקום שבו סומנו?
+u אחוז
+a 40
+e 40%! שנתיים – ולא זזו מהשכונה. ו-80% נמצאו במרחק של פחות מקילומטר. הקפיברה היא, מסתבר, האלופה העולמית של ״למה לצאת מהבית״.
+w Capybara | 40% were recaptured within 100m of the marking site
+
+@ animals 2 fact
+s absurd
+? חיפושית ההפצצה מגינה על עצמה בריסוס של נוזל רותח. לאיזו טמפרטורה, במעלות צלזיוס, הוא מגיע?
+u מעלות
+a 100
+e כמעט 100 מעלות – כמו מים רותחים! תגובה כימית בגוף שלה מחממת את התערובת, וחלק ממנה הופך לאדים ונורה החוצה בפיצוץ קטן.
+w Bombardier_beetle | the released energy raises the temperature of the mixture to near 100 °c

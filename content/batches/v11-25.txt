@@ -1,0 +1,56 @@
+# v1.1 batch 25 — money by weight, blinks on the highway, tongues and noses
+
+@ money 2 estimate
+s absurd
+? כמה טונות הייתה שוקלת הזכייה הגדולה בהיסטוריה של הפאוורבול, אם היו משלמים אותה בשטרות של 100 דולר?
+u טונות
+a 20.4
+e כ-20 טון של שטרות – בערך כמו שלושה-ארבעה פילים. אז חוץ מכרטיס הגרלה, כדאי להצטייד גם במשאית.
+c 2,040,000,000 ÷ 100 = 20,400,000 שטרות
+c 20,400,000 גרם = 20,400 ק״ג ≈ 20.4 טון
+h הזכייה: 2.04 מיליארד דולר
+h כל שטר שוקל כגרם אחד
+w Powerball | highest = $2.04 billion
+w Orders_of_magnitude_(mass) | us dollar bill (1 gram)
+
+@ money 3 estimate 1962
+s absurd
+? לפי ערך הביטוח שלה ב-1962, כמה דולר היה שווה כל מטר רבוע של המונה ליזה?
+u דולר
+a 245000000
+e כ-245 מיליון דולר למטר רבוע! הנדל״ן הכי יקר בעולם הוא כנראה בד קטן ישן מאחורי זכוכית בלובר.
+c 0.77 × 0.53 ≈ 0.408 מ״ר
+c 100,000,000 ÷ 0.408 ≈ 245,000,000
+h ביטוח של 100 מיליון דולר (1962)
+h גודל הציור: 77 על 53 ס״מ
+w Mona_Lisa | highest known painting insurance valuation in history at us$100 million in 1962 | dimensions 77 cm × 53 cm
+
+@ everyday 3 estimate
+s everyday
+? בנסיעה של שעה ב-100 קמ״ש, כמה קילומטרים אתם נוסעים עם עיניים עצומות – רק בגלל מצמוצים?
+u ק"מ
+a 3.5
+e כ-3.5 ק״מ בעיניים עצומות! ועדיין, איכשהו, אתם מגיעים. המוח פשוט ״מדביק״ את התמונה ולא שם לב.
+c 17 מצמוצים × 60 דקות = 1,020 מצמוצים בשעה
+c 1,020 × 0.125 שניות ≈ 128 שניות
+c 128 ÷ 3,600 × 100 ק״מ ≈ 3.5
+h 17 מצמוצים בדקה, כל אחד 125 אלפיות שנייה
+h נסיעה של שעה במהירות קבועה של 100 קמ״ש
+w Blinking | around 17 blinks per minute | the duration of a blink is on average 100–150 milliseconds
+
+@ body 1 fact
+s surprising
+? כמה בלוטות טעם יש על הלשון שלכם, לכל היותר?
+u בלוטות
+a 8000
+e עד כ-8,000 (ולפעמים רק 2,000). וכל אחת מהן מתחלפת בערך כל 10 ימים – אז אם נכוויתם מקפה, יש תקווה.
+w Taste_bud | on average, the human tongue has 2000–8000 taste buds
+
+@ body 2 fact 2014
+s surprising
+? כמה ריחות שונים יכול אדם להבחין, לפי מחקר מ-2014?
+u ריחות
+a 1000000000000
+e יותר מטריליון ריחות! פי מיליון בערך מכמות הצבעים שהעין מבחינה. אז כשמישהו אומר ״זה מריח מוזר״ – יש לו המון אפשרויות.
+m Source: "the average individual is capable of distinguishing over one trillion unique odors" (2014 study).
+w Olfaction | the average individual is capable of distinguishing over one trillion unique odors

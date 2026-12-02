@@ -1,0 +1,46 @@
+# v1.1 batch 109 — cubes, rolls, bricks and pencils
+
+@ everyday 3 fact
+s absurd
+? אם הייתה לכם קובייה הונגרית אחת לכל סידור אפשרי שלה, כמה פעמים הן היו מכסות את כל פני כדור הארץ?
+u פעמים
+a 275
+e 275 פעמים! לקובייה יש יותר מ-43 קווינטיליון סידורים. ובכל זאת, אפשר לפתור כל אחד מהם בעשרים מהלכים לכל היותר.
+w Rubik's_Cube | one could cover the earth's surface 275 times
+
+@ everyday 1 estimate
+s everyday
+? אמריקאי ממוצע גומר גליל נייר טואלט כל כמה ימים?
+u ימים
+a 15
+e כל 15 ימים בערך, כלומר כ-24 גלילים בשנה לאדם. בכל ארצות הברית נמכרים יותר משבעה מיליארד גלילים בשנה.
+c 365 ÷ 23.6 ≈ 15.5 → 15
+h צריכה ממוצעת בארה״ב: 23.6 גלילים לאדם בשנה
+w Toilet_paper | an average of 23.6 rolls per capita per year is used
+
+@ world 3 fact
+s surprising
+? בשושלת מינג בסין תועדה הזמנה שנתית של נייר טואלט לחצר הקיסר. כמה גיליונות היו בה?
+u גיליונות
+a 720000
+e 720,000 גיליונות, וכל אחד בגודל של כ-60 על 90 סנטימטר – בערך כמו מגבת. ולמשפחת הקיסר עצמה הכינו בנפרד 15,000 גיליונות מיוחדים, רכים ומבושמים.
+w Toilet_paper | it was recorded in 1393 that an annual supply of 720000 sheets of toilet paper
+
+@ world 2 fact 1997
+s absurd
+? ב-1997 גל ענק פגע באוניית משא מול חופי אנגליה. כמה חלקי לגו נשטפו לים?
+u חלקים
+a 5000000
+e יותר מחמישה מיליון חלקים! ובמשך העשורים שאחרי, חלקים ממשיכים להיפלט לחופים, ומושכים את תשומת הלב של כלי התקשורת ושל הרשתות.
+w Lego | in 1997, more than five million lego pieces were swept into the sea when a wave hit a cargo ship off the coast of cornwall
+
+@ everyday 2 estimate
+s everyday
+? כמה עפרונות מייצרים בעולם בכל שנייה?
+u עפרונות
+a 444
+e כ-444 עפרונות בשנייה – יותר מ-14 מיליארד בשנה. גם בעידן המסכים, העיפרון עוד מחזיק מעמד.
+c שנה = 365 × 24 × 3,600 = 31,536,000 שניות
+c 14,000,000,000 ÷ 31,536,000 ≈ 444
+h כ-14 מיליארד עפרונות מיוצרים בשנה
+w Pencil | over 14 billion pencils are manufactured worldwide annually

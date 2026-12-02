@@ -1,0 +1,83 @@
+# v1.1 batch 40 — your plumbing in numbers, lottery odds vs flights
+
+@ body 1 estimate
+s surprising
+? פי כמה מהגובה שלכם ארוכה מערכת העיכול שלכם?
+u פי
+a 4.3
+e פי 4.3 בערך! כ-7.5 מטר של צינור, מקופל בתוך הבטן. בגלל זה ארוחת שישי לוקחת כל כך הרבה זמן ״לעבור״.
+c 7.5 ÷ 1.75 ≈ 4.3
+h מערכת עיכול: כ-7.5 מטר
+h גובה: 1.75 מטר
+w Orders_of_magnitude_(length) | 7.5 m – approximate length of the human gastrointestinal tract | 1.75 m – (5 feet 8 inches) – height of average us male human
+
+@ body 2 estimate
+s surprising
+? איזה אחוז מהנפח של הגוף שלכם הוא דם?
+u אחוזים
+a 7
+e רק כ-7%! חמישה ליטר דם מתוך גוף של כ-71 ליטר. ובכל זאת, הם מגיעים לכל תא – כל דקה מחדש.
+c 5 ÷ 71 ≈ 0.07 = 7%
+h כ-5 ליטר דם
+h נפח גוף ממוצע: כ-71 ליטר
+w Orders_of_magnitude_(volume) | approximate volume of the blood in one adult human | average volume of an adult human
+
+@ body 2 estimate
+s absurd
+? תוך כמה ימים הפה שלכם מייצר רוק בכמות של כל הדם שבגוף?
+u ימים
+a 3.3
+e תוך כ-3.3 ימים בלבד! עד יום רביעי בבוקר, ייצרתם ״גוף שלם״ של רוק. אל תספרו את זה בארוחת ערב.
+c 5 ÷ 1.5 ≈ 3.3
+h ייצור רוק: כ-1.5 ליטר ביום
+h כ-5 ליטר דם בגוף
+w Saliva | production is estimated at 1500 ml per day
+w Orders_of_magnitude_(volume) | approximate volume of the blood in one adult human
+
+@ body 2 estimate
+s surprising
+? כמה פעמים ביום הכליות שלכם מסננות כמות נוזל כמו כל הדם שבגוף?
+u פעמים
+a 36
+e כ-36 פעמים ביום! 180 ליטר עוברים סינון, ורובם חוזרים לגוף. הכליות הן מכון טיהור קטן שעובד בלי חופש.
+c 180 ÷ 5 = 36
+h הכליות מסננות כ-180 ליטר ביום
+h כ-5 ליטר דם בגוף
+w Kidney | approximately 180 liters of filtrate a day
+w Orders_of_magnitude_(volume) | approximate volume of the blood in one adult human
+
+@ money 2 estimate
+s everyday
+? פי כמה קשה יותר לזכות בפרס הגדול בפאוורבול האמריקאי מאשר בלוטו הישראלי?
+u פי
+a 18
+e פי 18 בערך! 1 ל-292 מיליון שם, מול 1 ל-16 מיליון כאן. אז מבחינה סטטיסטית, כדאי להמר בבית. (או לא להמר בכלל.)
+c 292,201,338 ÷ 16,273,488 ≈ 18
+h פאוורבול: סיכוי של 1 ל-292,201,338
+h לוטו ישראלי: סיכוי של 1 ל-16,273,488
+w Powerball | odds = 292201338 to 1
+hw לוטו | בקירוב 1 ל-16 מיליון (16273488 ליתר דיוק)
+
+@ everyday 3 estimate
+s surprising
+? פי כמה גדול הסיכוי למות בטיסה אחת מהסיכוי לזכות בלוטו עם טבלה אחת?
+u פי
+a 1.9
+e פי 1.9! ובכל זאת, אנשים מפחדים לטוס ומתלהבים מהלוטו. שני הסיכויים, בכל מקרה, זעירים מאוד.
+c 1 ÷ 0.000000117 ≈ 8,550,000
+c 16,273,488 ÷ 8,550,000 ≈ 1.9
+h סיכוי למוות לכל טיסה: 1.17×10⁻⁷
+h לוטו ישראלי: סיכוי של 1 ל-16,273,488
+w Orders_of_magnitude_(probability) | death per aircraft journey
+hw לוטו | בקירוב 1 ל-16 מיליון (16273488 ליתר דיוק)
+
+@ tech 1 estimate
+s everyday
+? כמה דיסקטים צריך כדי להעתיק דיסק CD אחד?
+u דיסקטים
+a 500
+e כ-500 דיסקטים! וכל אחד נכנס לכונן עם הרעש המוכר. רק להחליף 500 דיסקטים – זה כבר אימון כושר.
+c 5,890,000,000 ÷ 11,796,480 ≈ 499
+h דיסק CD גדול: 5.89 מיליארד ביט
+h דיסקט 3.5 אינץ׳: 11,796,480 ביט
+w Orders_of_magnitude_(data) | capacity of a large regular compact disc | capacity of a 3.5 in floppy disk

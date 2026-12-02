@@ -1,0 +1,68 @@
+# v1.1 batch 47 — big books, many butterflies, a million shekels of cottage
+
+@ israel 1 estimate 2011
+s absurd
+? אם קונים גביע קוטג׳ אחד בכל יום, במחיר של מחאת 2011, כמה שנים ייקח לבזבז מיליון שקל?
+u שנים
+a 342
+e כ-342 שנה של קוטג׳ יומי! אז אם מישהו אומר ש״מיליון זה לא מה שהיה פעם״ – תזכירו לו כמה גבינה זה.
+c 1,000,000 ÷ 8 = 125,000 ימים
+c 125,000 ÷ 365.25 ≈ 342
+h קוטג׳ ב-8 ש״ח לגביע, בלי מבצעים ובלי עליות מחיר
+hw מחאת_הקוטג' | העלאת מחירי הקוטג' על ידי חברת תנובה ל-8 ש"ח
+
+@ animals 2 fact
+s other
+? כמה מיני פרפרים שונים מוכרים למדע?
+u מינים
+a 17500
+e כ-17,500 מינים! ובכל אחד מהם – זחל רעב שהופך, בסוף, ליצור עם כנפיים צבעוניות. תהליך שעדיין מרגש גם ביולוגים.
+w Orders_of_magnitude_(numbers) | there are approximately 17500 distinct butterfly species known
+
+@ world 2 fact
+s other
+? כמה מילים יש בתרגום האנגלי הקלאסי של כל כתבי הקודש הנוצריים (קינג ג׳יימס)?
+u מילים
+a 930000
+e כ-930 אלף מילים – בערך פי 1.6 מ״מלחמה ושלום״. תרגום מ-1611 שעדיין מצוטט בכל סרט אמריקאי שני.
+w Orders_of_magnitude_(numbers) | 930000 words in the king james version of the bible
+
+@ animals 2 fact
+s other
+? כמה מיני צמחים מוכרים למדע, לפי ההערכה?
+u מינים
+a 390000
+e כ-390 אלף מינים, וכחמישית מהם בסכנת הכחדה. כל קקטוס שמת לכם על אדן החלון – בבקשה, תשקו.
+w Orders_of_magnitude_(numbers) | there are approximately 390000 distinct plant species known
+
+@ world 3 fact
+s other
+? כמה מילים יש ב״דבטה״ – הסיפור הארוך ביותר שפורסם ברציפות בעולם?
+u מילים
+a 11206310
+e כ-11.2 מיליון מילים – פי 20 בערך מ״מלחמה ושלום״! הוא פורסם בהמשכים במגזין בפקיסטן במשך יותר משלושה עשורים. ספוילר: לא נקרא בטיסה אחת.
+w Orders_of_magnitude_(numbers) | 11206310 words in devta by mohiuddin nawab
+
+@ world 2 fact
+s other
+? כמה הגדרות למילים יש במילון האוקספורד החדש לאנגלית?
+u הגדרות
+a 360000
+e כ-360 אלף הגדרות! ובכל זאת, אין אף מילה אנגלית אחת שמתרגמת כמו שצריך ״תכלס״ או ״סבבה״.
+w Orders_of_magnitude_(numbers) | the new oxford dictionary of english contains about 360000 definitions for english words
+
+@ tech 3 fact
+s other
+? כמה ליבות מעבד היו במחשב-העל הסיני טיאנהה-2 בתצורה הסופית שלו?
+u ליבות
+a 4981760
+e כמעט 5 מיליון ליבות! למחשב נייד רגיל יש כמה בודדות. ועדיין, גם לטיאנהה היה לוקח זמן להבין מה רציתם לחפש בגוגל.
+w Orders_of_magnitude_(numbers) | there are 4981760 processor cores in the final configuration of the tianhe-2 supercomputer
+
+@ tech 2 fact 2011
+s other
+? כמה אתרי אינטרנט שונים היו בעולם בנובמבר 2011, לפי ההערכה?
+u אתרים
+a 526000000
+e כ-526 מיליון אתרים – רובם, כנראה, עם עמוד ״בבנייה״ שמעולם לא הושלם.
+w Orders_of_magnitude_(numbers) | the netcraft web survey estimates that there are 525998433 (526 million) distinct websites

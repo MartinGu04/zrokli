@@ -1,0 +1,34 @@
+# v1.1 batch 138 — long names, loyal dogs, krembo philosophy
+
+@ world 3 fact
+s absurd
+? לגבעה קטנה בניו זילנד יש את שם המקום הארוך ביותר במדינה דוברת אנגלית. כמה אותיות יש בשם שלה?
+u אותיות
+a 85
+e 85 אותיות! השם, בשפה המאורית, מתחיל ב״טאומטה...״ – וכך גם כולם קוראים לה בקיצור. נסו לבקש הוראות הגעה.
+w Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu | with a name that is 85 characters long
+
+@ animals 2 fact
+s surprising
+? הכלב היפני האצ׳יקו חיכה בתחנת הרכבת לבעליו שמת. כמה שנים הוא המשיך לחכות?
+u שנים
+a 9
+e יותר מתשע שנים, כל יום מחדש! היום עומד לו פסל ליד התחנה בטוקיו, והוא סמל לנאמנות.
+w Hachikō | faithfully waiting for the return of his deceased owner for more than nine years
+
+@ body 2 fact
+s absurd
+? כמה סנטימטרים היה גובהו של האדם הנמוך ביותר שנמדד אי פעם?
+u ס"מ
+a 54.6
+e 54.6 ס״מ בלבד – פחות משני סרגלים של 30 ס״מ! הוא היה חקלאי ובעל מלאכה מנפאל, וחי עד גיל 75.
+w Chandra_Bahadur_Dangi | world's shortest adult human height 54.6 cm
+
+@ israel 1 fact
+s absurd
+? לפי סקר של שטראוס, כמה אחוזים מהישראלים מעדיפים לאכול את הקרמבו בנפרד: קודם הקצפת עם השוקולד, ובנפרד את הביסקוויט?
+u אחוז
+a 69
+e 69%! השאר מתחלקים בין מי שנוגס הכול ביחד, מי שמקלף קודם את השוקולד, ומי ש״משטח״ את הקרמבו במכה קלה. וויכוח לאומי שלא ייגמר אף פעם.
+hw קרמבו | סקר שערכה חברת שטראוס גילה כי בישראל 69% מהאוכלוסייה מעדיפים לאכול את הקרמבו בדרך הראשונה
+hw קרמבו | אכילת העוגייה בנפרד מאכילת הקצפת עם השוקולד

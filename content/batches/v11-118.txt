@@ -1,0 +1,28 @@
+# v1.1 batch 118 — phones, consoles, passwords
+
+@ tech 2 estimate 2019
+s everyday
+? כמה סמארטפונים נשלחו לחנויות בעולם בכל שנייה, בממוצע, בשנת 2019?
+u סמארטפונים
+a 49
+e כ-49 בכל שנייה – 1.54 מיליארד טלפונים בשנה אחת. עד שתסיימו לקרוא את ההסבר הזה, יצאו כמה מאות.
+c שנה = 365 × 24 × 3,600 = 31,536,000 שניות
+c 1,540,000,000 ÷ 31,536,000 ≈ 48.8 → 49
+h 1.54 מיליארד סמארטפונים נשלחו ב-2019
+w Smartphone | in 2019 alone, 1.54 billion smartphone units were shipped worldwide
+
+@ tech 2 fact
+s other
+? כמה יחידות נמכרו מהקונסולה הנמכרת ביותר בהיסטוריה, פלייסטיישן 2?
+u יחידות
+a 155000000
+e יותר מ-155 מיליון! עד היום אף קונסולה ביתית לא עקפה אותה.
+w Video_game | the playstation 2 is the best-selling video game console , with over 155 million units sold
+
+@ tech 2 fact 2026
+s everyday
+? לפי סקר בריטי שפורסם ב-2026, כמה אחוזים מהמבוגרים שגולשים ברשת משתמשים שוב ושוב באותה סיסמה?
+u אחוז
+a 26
+e 26% – בערך אחד מכל ארבעה. ומתוכם, 13% כבר חוו פריצה לחשבון רשת חברתית או לדואר. אולי הגיע הזמן למנהל סיסמאות.
+w Password | 26% of online adults reuse passwords

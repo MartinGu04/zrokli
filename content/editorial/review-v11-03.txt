@@ -1,0 +1,7 @@
+# template duplicates found by semantic similarity
+absurd-003|retire|absurd||
+absurd-020|retire|absurd||
+israel-054|retire|absurd||
+absurd-061|retire|absurd||
+body-049|retire|other||
+everyday-040|retire|everyday||

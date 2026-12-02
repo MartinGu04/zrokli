@@ -1,0 +1,40 @@
+# v1.1 batch 136 — printed wikis, endless jams, giant pumpkins, burping cows
+
+@ tech 3 estimate 2015
+s absurd
+? מישהו הדפיס את ויקיפדיה האנגלית כפי שהייתה ב-2015: צריך 7,473 כרכים. אם קוראים כרך אחד ביום, כמה שנים זה ייקח?
+u שנים
+a 20.5
+e כ-20 וחצי שנים, כרך ביום, בלי חופש! כל כרך – 700 עמודים. ובינתיים ויקיפדיה כמובן ממשיכה לגדול, אז לא תסיימו אף פעם.
+c 7,473 ÷ 365 ≈ 20.5
+h 7,473 כרכים; כרך אחד ביום
+w Print_Wikipedia | represented a portion of the 7473 total volumes needed to print the encyclopedia's text
+
+@ world 2 fact 2010
+s absurd
+? כמה ימים נמשך הפקק הארוך ביותר בהיסטוריה, בכביש מהיר בסין ב-2010?
+u ימים
+a 12
+e 12 ימים! הפקק השתרע על יותר מ-100 ק״מ, והיו נהגים שהתקדמו קילומטר אחד ביום. חלק דיווחו שנתקעו בו חמישה ימים.
+w China_National_Highway_110_traffic_jam | the traffic jam slowed thousands of vehicles for more than 100 kilometers (60 mi) and lasted for 12 days
+
+@ food 2 estimate 2023
+s absurd
+? הדלעת הכבדה בעולם נשקלה ב-2023. כמה אנשים של 70 ק״ג ביחד שוקלים כמוה?
+u אנשים
+a 18
+e כ-18 אנשים! הדלעת שקלה 1,246.9 ק״ג – בערך כמו מכונית קטנה. מספיק מרק לכל השכונה, לכמה חורפים.
+c 1,246.9 ÷ 70 ≈ 17.8 → 18
+h הדלעת: 1,246.9 ק״ג; אדם: 70 ק״ג
+w Pumpkin | in october 2023, the record for heaviest pumpkin was set at 1246.9 kg
+
+@ animals 3 estimate
+s absurd
+? פרה פולטת מתאן בעיקר בגיהוקים. כמה גרם מתאן, בממוצע, היא ״מגהקת״ ביום?
+u גרם
+a 274
+e כ-274 גרם ביום – 100 ק״ג בשנה לכל פרה! ומתאן הוא גז חממה חזק, אז הגיהוקים האלה הם עניין רציני מאוד לאקלים.
+c 100 ק״ג = 100,000 גרם
+c 100,000 ÷ 365 ≈ 274
+h כל פרה מגהקת כ-100 ק״ג מתאן בשנה
+w Cow | with each cow belching out 100kg a year

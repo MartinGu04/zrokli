@@ -1,0 +1,48 @@
+# v1.1 batch 50 — buildings bigger than countries, theme parks bigger than cities
+
+@ world 3 estimate
+s absurd
+? כמה קילומטרים של מדרכה, ברוחב 2 מטר ובעובי 20 ס״מ, אפשר לצקת מכל הבטון של סכר הובר?
+u ק"מ
+a 8300
+e כ-8,300 ק״מ של מדרכה – יותר מ-17 פעמים מטולה–אילת! סכר אחד היה יכול לרצף טיילת מכאן ועד סין.
+c 2 מטר × 0.2 מטר = 0.4 מ״ר לכל מטר אורך
+c 3,330,000 ÷ 0.4 = 8,325,000 מטר ≈ 8,300 ק״מ
+h בטון בסכר הובר: 3.33 מיליון מ״ק
+h מדרכה ברוחב 2 מטר ובעובי 20 ס״מ
+w Orders_of_magnitude_(volume) | volume of concrete in hoover dam
+hw כביש_90 | הכביש הארוך במדינה – 478.7 קילומטר
+
+@ world 3 estimate
+s absurd
+? שטח הרצפות בבניין הגדול בעולם, בעיר צ׳נגדו שבסין, שווה לכמה אחוז מכל מדינת מונקו?
+u אחוזים
+a 88
+e כ-88%! בניין אחד, עם חנויות, מלונות ואפילו פארק מים עם חוף מלאכותי, כמעט בגודל של מדינה שלמה. רק בלי הפורמולה 1.
+c 1.76 ÷ 2 = 0.88 = 88%
+h שטח הרצפות הכולל בבניין: 1.76 קמ״ר
+h מונקו: כ-2 קמ״ר
+w Orders_of_magnitude_(area) | 1.76 km 2 new century global center , chengdu, china (largest building by total floor area) | 2 km 2 monaco
+
+@ israel 2 estimate
+s absurd
+? פי כמה אתר דיסני וורלד בפלורידה גדול מכל העיר תל אביב-יפו?
+u פי
+a 2.1
+e פי 2.1! אפשר להכניס שתי תל אביב בתוך פארק שעשועים אחד. והתורים, כנראה, ארוכים בדיוק אותו דבר.
+c 110 ÷ 52 ≈ 2.1
+h דיסני וורלד: 110 קמ״ר
+h תל אביב-יפו: 52 קמ״ר
+w Orders_of_magnitude_(area) | 110 km 2 walt disney world
+w Tel_Aviv | land area of 52000 dunams (52 km 2 ; 20 sq mi)
+
+@ world 2 estimate
+s absurd
+? פי כמה גדול שטח הבניין הגדול בעולם לפי שטח קרקע – מפעל רכב ברוסיה – מכל מדינת הוותיקן?
+u פי
+a 1.8
+e פי 1.8! תחת גג אחד של מפעל מכוניות נכנסות כמעט שתי מדינות ותיקן. בלי האפיפיור, אבל עם הרבה יותר חניה.
+c 887,800 ÷ 490,000 ≈ 1.8
+h המבנה הראשי של אבטוואז בטוליאטי: 887,800 מ״ר
+h הוותיקן: 490,000 מ״ר
+w Orders_of_magnitude_(area) | 887800 m 2 avtovaz main assembly building, tolyatti, russia (largest building by footprint) | 490000 m 2 vatican city

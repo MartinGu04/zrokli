@@ -1,0 +1,47 @@
+# v1.1 batch 130 — ice continents and tiny armies
+
+@ world 3 estimate
+s absurd
+? שכבת הקרח שמכסה את אנטארקטיקה עבה מאוד. כמה מגדלי עזריאלי עגולים, אחד על השני, צריך כדי להגיע לעובי הממוצע שלה?
+u מגדלים
+a 10
+e כעשרה מגדלי עזריאלי! העובי הממוצע הוא 1.9 ק״מ. ובקרח הזה כלואים כ-70% מכל המים המתוקים בעולם.
+c 1.9 ק״מ = 1,900 מטר
+c 1,900 ÷ 187 ≈ 10.2 → 10
+h עובי ממוצע: 1.9 ק״מ; מגדל עזריאלי העגול: 187 מטר
+w Antarctica | with an average thickness of 1.9 km (1.2 mi)
+w Azrieli_Center | height roof circular: 187 m
+
+@ world 2 fact
+s surprising
+? אם כל הקרח של אנטארקטיקה יימס, בכמה מטרים יעלה גובה פני הים בעולם?
+u מטר
+a 60
+e כמעט 60 מטר! זה בערך גובה של בניין בן 20 קומות. באנטארקטיקה כלואים כ-70% מכל המים המתוקים בעולם.
+w Antarctica | would raise global sea levels by almost 60 metres
+
+@ world 2 fact
+s absurd
+? כמה חיילים וקצינים יש בפלוגת השומרים של נסיך מונקו – חלק מרכזי מכל הכוח הצבאי של המדינה?
+u חיילים
+a 116
+e בדיוק 116! הפלוגה הוקמה ב-1817, והיא שומרת על הנסיך, על הארמון – וגם מפטרלת בחופים.
+w Monaco | the company numbers exactly 116 officers and men
+
+@ world 2 fact
+s surprising
+? כמה עובדים נכנסים כל יום למונקו מצרפת ומאיטליה כדי לעבוד בה?
+u עובדים
+a 48000
+e יותר מ-48,000 בכל יום! במונקו עצמה האבטלה היא 2% בלבד. המדינה הקטנטנה פשוט צריכה עוד ידיים.
+w Monaco | with over 48000 workers who commute from france and italy each day
+
+@ world 3 estimate
+s surprising
+? כשהגיעו המתיישבים הראשונים לאיסלנד, כרבע ממנה היה מכוסה ביער. פי כמה זה יותר מהיום?
+u פי
+a 25
+e פי 25! בתקופת ההתיישבות כ-25% מהאי היו מכוסים ביער, והיום רק כ-1%. מי שמחפש צל באיסלנד – שיביא מטרייה.
+c 25 ÷ 1 = 25
+h אז: כ-25% יער; היום: כ-1%
+w Iceland | about 25% of iceland was covered with forest, compared to 1% in the present day

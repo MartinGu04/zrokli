@@ -1,0 +1,139 @@
+# v1.1 batch 15 — volumes, falls, buses in pools
+
+@ body 1 estimate
+s absurd
+? כמה בקבוקי יין אפשר למלא מכל הדם שיש בגוף שלכם?
+u בקבוקים
+a 6.7
+e כ-6.7 בקבוקים. וזה גם בערך מה שהלב שלכם שואב בכל דקה במנוחה – בלי לעשות מזה עניין.
+c 5 ליטר ÷ 0.75 ליטר ≈ 6.7
+h כ-5 ליטר דם באדם בוגר
+h בקבוק יין סטנדרטי: 750 מ״ל
+w Orders_of_magnitude_(volume) | approximate volume of the blood in one adult human | the most common volume for wine and liquor bottles
+
+@ world 1 estimate
+s absurd
+? כמה אוטובוסים לונדוניים בני שתי קומות נכנסים בבריכה אולימפית?
+u אוטובוסים
+a 24
+e כ-24 אוטובוסים. ואם הם נכנסים לבריכה, כנראה שהנהג באמת התבלבל במסלול.
+c 2,500 ÷ 105 ≈ 24
+h נפח של אוטובוס קומתיים: 105 מ״ק
+w Orders_of_magnitude_(volume) | volume of a rear-engine leyland titan london double-decker bus
+w Olympic-size_swimming_pool | volume 2500000 l (2500 m 3
+
+@ body 2 estimate
+s absurd
+? כמה כפיות צריך כדי למלא חלל בגודל של המוח שלכם?
+u כפיות
+a 280
+e כ-280 כפיות. כל המחשבות, הזיכרונות והשירים שנתקעים בראש – בפחות מ-300 כפיות.
+c 1.4 ליטר = 1,400 מ״ל
+c 1,400 ÷ 5 = 280
+h חלל המוח: כ-1.4 ליטר
+h כפית: 5 מ״ל
+w Orders_of_magnitude_(volume) | human brain cavity | 3.55–5 × 10 -6 one teaspoon
+
+@ food 2 estimate
+s everyday
+? כמה גרגירי פרג נכנסים בכפית אחת?
+u גרגירים
+a 6400
+e כ-6,400 גרגירים. אז בעוגת פרג של סבתא יש כנראה יותר גרגירים מתושבים בכמה מושבים ביחד.
+c 5 מ״ל × 0.64 = 3.2 מ״ל של פרג = 3,200 מ״מ³
+c 3,200 ÷ 0.5 = 6,400
+h כפית: 5 מ״ל
+h גרגיר פרג בקוטר מילימטר: כ-0.5 מ״מ³
+h גרגירים ממלאים כ-64% מהנפח
+w Orders_of_magnitude_(volume) | volume of a poppy seed of 1-millimetre diameter | 3.55–5 × 10 -6 one teaspoon
+w Random_close_packing | approximately 64% of the volume of a container is occupied by the spheres
+
+@ israel 2 estimate
+s absurd
+? כמה דקות ייקח למטוס קונקורד לטוס ממטולה לאילת?
+u דקות
+a 13
+e כ-13 דקות! פחות זמן ממה שלוקח למצוא חניה בנתב״ג. ובדרך תשמעו בום על-קולי מכל המדינה.
+c 2,170.8 קמ״ש ÷ 60 ≈ 36.2 ק״מ בדקה
+c 478.7 ÷ 36.2 ≈ 13.2
+h מהירות שיוט של קונקורד: 2,170.8 קמ״ש
+h המרחק ממטולה לאילת לאורך כביש 90: 478.7 ק״מ
+w Orders_of_magnitude_(speed) | speed of the concorde airliner
+hw כביש_90 | הכביש הארוך במדינה – 478.7 קילומטר
+
+@ israel 2 estimate
+s absurd
+? כמה טונות שוקלים ביחד כל חתולי הרחוב בישראל?
+u טונות
+a 4500
+e כ-4,500 טון חתולים – יותר מחצי מגדל אייפל, שמסתובב לנו בין הפחים ומחכה לשאריות.
+c 1,000,000 × 4.5 ק״ג = 4,500,000 ק״ג = 4,500 טון
+h מעל מיליון חתולי רחוב
+h חתול ממוצע: 4.5 ק״ג (רחוב הוא לא בית, אבל ננדיב)
+hw חתולי_רחוב | מספרם של חתולי הרחוב בישראל מוערך בלמעלה ממיליון
+w Orders_of_magnitude_(mass) | 4–5 kg housecat
+
+@ body 2 estimate
+s everyday
+? כמה ליטר דם הלב שלכם שואב במהלך משחק כדורגל של 90 דקות, כשאתם יושבים מול הטלוויזיה?
+u ליטר
+a 450
+e כ-450 ליטר – שלוש אמבטיות של דם, רק בשביל לצפות. ואם יש פנדל בדקה ה-90, הרבה יותר.
+c 5 ליטר בדקה × 90 = 450
+h תפוקת לב במנוחה: כ-5 ליטר בדקה
+w Cardiac_output | the cardiac output at rest averages about 5 l/min
+
+@ world 3 estimate
+s absurd
+? כמה שניות ייקח לכדור ליפול מראש בורג׳ ח׳ליפה, אם לא היה אוויר בכלל?
+u שניות
+a 13
+e כ-13 שניות. עם אוויר זה לוקח יותר – אבל עדיין מספיק לכמה צעקות ״נזהר למטה!״.
+c 2 × 828 ÷ 9.81 ≈ 169
+c ‏√169 = 13
+h נפילה חופשית בלי התנגדות אוויר: הזמן = שורש (2 × הגובה ÷ 9.81)
+h גובה בורג׳ ח׳ליפה: 828 מטר
+w Orders_of_magnitude_(length) | 828 metres – height of burj khalifa
+
+@ world 2 fact 2012
+s surprising
+? באיזו מהירות, בקמ״ש, נפל פליקס באומגרטנר בקפיצה שלו מהסטרטוספרה?
+u קמ"ש
+a 1343
+e כ-1,343 קמ״ש – מהר יותר מהקול! אדם בחליפה, בלי מטוס, שבר את מחסום הקול. ואז פתח מצנח.
+m Source table row: 373 m/s = 1342.8 km/h, "highest speed recorded during a free fall set by felix baumgartner".
+w Orders_of_magnitude_(speed) | highest speed recorded during a free fall set by felix baumgartner
+
+@ israel 1 estimate
+s everyday
+? כמה צעדים צריך כדי ללכת לאורך כל חופי תל אביב-יפו?
+u צעדים
+a 17500
+e כ-17,500 צעדים – כמעט שני ימים של ״יעד הצעדים היומי״, רק לאורך החוף. כולל עצירות לארטיק, כמובן.
+c 8 ק״מ ÷ 10,000 צעדים = 0.8 מטר לצעד
+c 14,000 ÷ 0.8 = 17,500
+h כ-14 ק״מ של חוף
+h צעד ממוצע: 0.8 מטר (10,000 צעדים = 8 ק״מ)
+hw חוף_תל_אביב | מתמשכת לאורך כ-14 קילומטרים
+w Pedometer | a total of 10000 steps per day, equivalent to 8 kilometres
+
+@ world 2 estimate
+s other
+? כמה חביות נפט נכנסו במכלית הגדולה שנבנתה אי פעם?
+u חביות
+a 4100000
+e כ-4.1 מיליון חביות. המכלית עצמה הייתה ארוכה יותר מגובה האמפייר סטייט בילדינג – 458 מטר. חנייה במקביל? לא בדיוק.
+c 650,000 מ״ק ÷ 0.159 מ״ק ≈ 4,090,000
+h נפח נפט במכלית נוק נוויס: 650,000 מ״ק
+h חבית נפט: כ-159 ליטר
+w Orders_of_magnitude_(volume) | volume of crude oil that can be carried aboard the knock nevis supertanker | one oil barrel , 42 us gallons
+w Orders_of_magnitude_(length) | 458 metres – length of the knock nevis | 390 metres – height of the empire state building
+
+@ everyday 2 fact
+s surprising
+? באיזו מהירות, בקמ״ש, טס כדור הגולף המהיר ביותר שנמדד בספורט?
+u קמ"ש
+a 328
+e 328 קמ״ש – כדור הספורט המהיר ביותר שתועד, מהר יותר מרכבת מהירה. ועדיין, איכשהו, הוא תמיד נוחת בחול.
+m Source table row: 91 m/s = 328 km/h, "fastest recorded ball (a golf ball) in sports".
+w Orders_of_magnitude_(speed) | fastest recorded ball (a golf ball ) in sports

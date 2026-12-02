@@ -1,0 +1,5 @@
+# more template clones: counting/spending/driving-to-a-star variants
+absurd-029|retire|absurd||
+absurd-054|retire|absurd||
+money-031|retire|absurd||
+absurd-026|retire|absurd||

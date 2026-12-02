@@ -1,0 +1,36 @@
+# v1.1 batch 28 — g-forces in your laundry, fleas, mosquito tones
+
+@ everyday 2 estimate
+s absurd
+? בזמן סחיטה במכונת כביסה, כמה קילו ״שוקל״ בפועל זוג ג׳ינס שמשקלו קילו אחד?
+u ק"ג
+a 504
+e כ-504 ק״ג! הבגדים חווים תאוצה של 504g – יותר מטייס קרב, יותר מפרעוש בקפיצה. ואחר כך אתם מתפלאים שהגרביים נעלמות.
+c תאוצה של 504g = פי 504 מכוח הכובד
+c 1 ק״ג × 504 = 504
+h תוף בקוטר 46 ס״מ שמסתובב 1,400 סיבובים בדקה בסחיטה: כ-504g
+w Orders_of_magnitude_(acceleration) | 504 g clothes on washing machine, during dry spinning (46 cm drum at 1400 rpm)
+
+@ animals 2 fact
+s surprising
+? בתאוצה של כמה g מזנק פרעוש כשהוא קופץ?
+u g
+a 320
+e כ-320g! טייס קרב מתעלף בסביבות 9–12g. הפרעוש? קופץ ככה כל היום, על הכלב שלכם, בלי לחשוב פעמיים.
+w Orders_of_magnitude_(acceleration) | 320 g a jumping human flea
+
+@ everyday 2 fact
+s surprising
+? באיזו תאוצה, ביחידות g, נע כדור כדורגל ברגע הבעיטה?
+u g
+a 300
+e כ-300g! לשבריר שנייה, הכדור מאיץ חזק יותר מכל אדם שיכול לשרוד. אז אל תעמדו בחומה בלי סיבה טובה.
+w Orders_of_magnitude_(acceleration) | 300 g soccer ball struck by foot
+
+@ body 2 fact
+s surprising
+? עד בערך איזה גיל אפשר לשמוע את ״צליל היתוש״ – צפצוף בתדר של 17.4 קילו-הרץ?
+u גיל
+a 25
+e עד גיל 25 בערך! אחרי זה רוב האנשים פשוט לא שומעים אותו. בני נוער משתמשים בזה לצלצולים שהמורה לא שומעת.
+w Orders_of_magnitude_(frequency) | a frequency known as the mosquito , which is generally only audible to those under the age of 2

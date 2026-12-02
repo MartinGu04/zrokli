@@ -1,0 +1,48 @@
+# v1.1 batch 121 — inside the body
+
+@ body 3 fact
+s absurd
+? הקיבה הגדולה ביותר שנצפתה החזיקה כמות עצומה. כמה ליטרים?
+u ליטר
+a 15
+e עד 15 ליטר, במקרים קיצוניים – עשרה בקבוקים של ליטר וחצי! קיבה רגילה של מבוגר מחזיקה 2–4 ליטר לכל היותר.
+w Stomach | volumes of up to 15 litres have been observed in extreme circumstances
+
+@ body 2 estimate
+s surprising
+? פי כמה גדלה הקיבה, מתינוק שרק נולד ועד אדם בוגר?
+u פי
+a 100
+e בערך פי 100! לתינוק שנולד יש קיבה של כ-30 מ״ל – בערך שתי כפות – ולמבוגר 2–4 ליטר. לכן תינוקות אוכלים מעט וכל הזמן.
+c קיבה בוגרת: (2 + 4) ÷ 2 = 3 ליטר = 3,000 מ״ל
+c 3,000 ÷ 30 = 100
+h תינוק: כ-30 מ״ל; מבוגר: 2–4 ליטר
+w Stomach | in a newborn human baby the stomach will only be able to hold about 30 millilitres
+w Stomach | the maximum stomach volume in adults is between 2 and 4 litres
+
+@ body 3 fact
+s surprising
+? כמה קצות עצבים יש בממוצע בחתיכת עור בגודל של 6.5 סמ״ר (אינץ׳ רבוע)?
+u קצות עצבים
+a 1000
+e יותר מאלף! ובאותו שטח קטן יש גם כ-650 בלוטות זיעה ו-60,000 תאי פיגמנט. העור שלכם עמוס יותר ממה שנדמה.
+w Human_skin | one average square inch (6.5 cm 2 ) of skin holds 650 sweat glands, 20 blood vessels, 60000 melanocytes, and more than 1000 nerve endings
+
+@ body 3 estimate
+s surprising
+? כמה פעמים ביממה מתחלף כל הנוזל שעוטף את המוח שלכם?
+u פעמים
+a 4.4
+e בערך ארבע פעמים ביום! הנוזל נוצר ונספג כל הזמן, ומתחלף כולו פעם ב-5–6 שעות. כמו מערכת סינון של בריכה, רק בתוך הראש.
+c (5 + 6) ÷ 2 = 5.5 שעות
+c 24 ÷ 5.5 ≈ 4.4
+h נוזל המוח מתחלף פעם ב-5–6 שעות
+w Human_brain | it is constantly being regenerated and absorbed, and is replaced about once every 5–6 hours
+
+@ body 2 fact
+s surprising
+? כמה ימים אחרי ההפריה מתחיל הלב של העובר לפעום?
+u ימים
+a 22
+e כ-22 יום בלבד – כלומר בערך בשבוע החמישי להריון, לפי הספירה המקובלת אצל רופאים. ומאז הוא לא מפסיק לעבוד.
+w Human_heart | the embryonic heart begins beating at around 22 days after conception

@@ -1,0 +1,1598 @@
+[
+  {
+    "sources": [
+      {
+        "title": "Salvator Mundi (Leonardo) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Salvator_Mundi_(Leonardo)",
+        "evidence": [
+          "it sold for $400 million plus $50312500 in fees"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2017,
+    "question": "בכמה דולר נמכר הציור ״סלבטור מונדי״ של לאונרדו דה וינצ׳י?",
+    "unit": "דולר",
+    "answer": 450000000,
+    "explanation": "כ-450 מיליון דולר, ב-2017 – הציור היקר ביותר שנמכר אי פעם. לפי הדיווחים הוא תלוי היום על יאכטה של נסיך סעודי. כנראה שהקיר בסלון היה קטן מדי.",
+    "id": "money-001",
+    "origin": "editorial",
+    "manualCheck": "Source: sold for $400 million plus $50,312,500 in fees = $450.3 million total.",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "List of highest-grossing films — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_films",
+        "evidence": [
+          "with a worldwide box-office gross of over $2.9 billion, avengers: endgame"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה דולר הכניס בקופות העולמיות הסרט 'הנוקמים: סוף המשחק'?",
+    "unit": "דולר",
+    "answer": 2900000000,
+    "explanation": "יותר מ-2.9 מיליארד דולר. 'אווטאר' עקף אותו מאוחר יותר הודות להקרנות חוזרות. במשפחת מארוול עדיין לא מדברים על זה.",
+    "id": "money-002",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bitcoin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bitcoin",
+        "evidence": [
+          "bought two papa john's pizzas for ₿10000"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2010,
+    "question": "כמה ביטקוינים שילם מתכנת על שתי פיצות ב-2010?",
+    "unit": "ביטקוינים",
+    "answer": 10000,
+    "explanation": "10,000 ביטקוינים! בשערים של השנים האחרונות אלה הפיצות היקרות בהיסטוריה – מאות מיליוני דולרים. מקווים שלפחות היו עם תוספות.",
+    "id": "money-003",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "International Space Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+        "evidence": [
+          "as of 2010, the total cost was us$150 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2010,
+    "question": "כמה דולר עלתה תחנת החלל הבינלאומית?",
+    "unit": "דולר",
+    "answer": 150000000000,
+    "explanation": "כ-150 מיליארד דולר (נכון ל-2010) – הדבר היקר ביותר שבני אדם בנו אי פעם. וזה עוד בלי דמי משלוח.",
+    "id": "money-004",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Burj Khalifa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+        "evidence": [
+          "us$1.5 billion"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה דולר עלתה בניית בורג' ח'ליפה, הבניין הגבוה בעולם?",
+    "unit": "דולר",
+    "answer": 1500000000,
+    "explanation": "כ-1.5 מיליארד דולר. 828 מטרים של גובה – בערך 1.8 מיליון דולר לכל מטר. ועדיין, יש שם מישהו שמתלונן שהמעלית איטית.",
+    "id": "money-005",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Gold — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gold",
+        "evidence": [
+          "a total of around 201296 tonnes of gold exist above ground"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2020,
+    "question": "כמה טונות זהב הוציאו בני האדם מהאדמה בכל ההיסטוריה?",
+    "unit": "טונות",
+    "answer": 201000,
+    "explanation": "כ-201 אלף טון (נכון ל-2020). מותכים לקובייה אחת, הם היו יוצאים קובייה עם צלע של כ-22 מטר בלבד. כל הזהב בעולם – בגודל של בניין משרדים קטן.",
+    "id": "money-006",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "List of most expensive cars sold at auction — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_most_expensive_cars_sold_at_auction",
+        "evidence": [
+          "sold in 2022 for €135 million"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2022,
+    "question": "בכמה יורו נמכרה ב-2022 מרצדס משנת 1955, המכונית היקרה שנמכרה אי פעם?",
+    "unit": "יורו",
+    "answer": 135000000,
+    "explanation": "135 מיליון יורו – בערך כמו 4,000 מכוניות משפחתיות חדשות. ועדיין אין בה מקום לכיסא בטיחות.",
+    "id": "money-007",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hyperinflation in Hungary — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hyperinflation_in_Hungary",
+        "evidence": [
+          "it took only about 15 hours for prices to double"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 1946,
+    "question": "כל כמה שעות הוכפלו המחירים בהונגריה בשיא האינפלציה של 1946?",
+    "unit": "שעות",
+    "answer": 15,
+    "explanation": "כל 15 שעות בערך! מה שעלה פנגו אחד בבוקר עלה שניים בלילה. האינפלציה הגרועה ביותר שתועדה אי פעם.",
+    "id": "money-008",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Monopoly (game) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Monopoly_(game)",
+        "evidence": [
+          "included a total of $15140"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה כסף מונופול יש בקופסה של מונופול אמריקאי קלאסי?",
+    "unit": "דולר",
+    "answer": 15140,
+    "explanation": "15,140 דולר מונופול. ובכל זאת, מישהו תמיד פושט רגל אחרי שנחת על מלון בפארק פלייס.",
+    "id": "money-009",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Powerball — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Powerball",
+        "evidence": [
+          "odds = 292201338 to 1"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "הסיכוי לזכות בפרס הגדול בלוטו האמריקאי ״פאוורבול״ הוא 1 ל...?",
+    "unit": "צירופים",
+    "answer": 292201338,
+    "explanation": "1 ל-292 מיליון. הסיכוי שיפגע בכם ברק במהלך החיים גבוה בהרבה. ובכל זאת, מישהו זוכה.",
+    "id": "money-010",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Israeli new shekel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Israeli_new_shekel",
+        "evidence": [
+          "replaced the hyperinflated old shekel at a ratio of 1000:1"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1986,
+    "question": "כמה שקלים ישנים היה שווה שקל חדש אחד ב-1986?",
+    "unit": "שקלים ישנים",
+    "answer": 1000,
+    "explanation": "אלף! והשקל הישן עצמו החליף את הלירה ביחס של 1 ל-10. כלומר שקל חדש = 10,000 לירות. תשאלו את סבתא.",
+    "id": "money-011",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "2022 FIFA World Cup — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup",
+        "evidence": [
+          "this edition's total prize pool was $440 million"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2022,
+    "question": "מה היה סך כל כספי הפרסים במונדיאל 2022 בקטאר?",
+    "unit": "דולר",
+    "answer": 440000000,
+    "explanation": "440 מיליון דולר – 40 מיליון יותר מהמונדיאל הקודם. כל נבחרת קיבלה לפחות 9 מיליון. כולל אלה שעפו בשלב הבתים.",
+    "id": "money-012",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "List of circulating currencies — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_circulating_currencies",
+        "evidence": [
+          "there are 180 currencies recognized as legal tender"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "money",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה מטבעות מוכרים כהילך חוקי במדינות החברות באו\"ם?",
+    "unit": "מטבעות",
+    "answer": 180,
+    "explanation": "180 מטבעות. השקל החדש הוא אחד מהם, והוא אפילו מהחזקים שבהם בעשור האחרון. מי היה מאמין, בהתחשב בהיסטוריה.",
+    "id": "money-013",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Nobel Prize — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nobel_Prize",
+        "evidence": [
+          "monetary award]] of 12 million"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "money",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2026,
+    "question": "כמה כתרים שוודיים מקבל זוכה פרס נובל (נכון ל-2026)?",
+    "unit": "כתרים שוודיים",
+    "answer": 12000000,
+    "explanation": "12 מיליון כתרים – בערך מיליון דולר, ומתחלקים בין הזוכים באותו תחום. לפעמים יוצא שליש פרס נובל. עדיין לא רע לקורות החיים.",
+    "id": "money-014",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Gross world product — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gross_world_product",
+        "evidence": [
+          "approximately $180.0 trillion in 2025"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2025,
+    "question": "מה היה גודל הכלכלה העולמית ב-2025, לפי הבנק העולמי (בדולרים בינלאומיים של 2021)?",
+    "unit": "דולר",
+    "answer": 180000000000000,
+    "explanation": "כ-180 טריליון דולר (בשווי כוח קנייה). אם מחלקים לכל תושבי העולם, יוצא בערך 22 אלף דולר לאדם בשנה. המציאות, כמובן, לא מתחלקת שווה.",
+    "id": "money-015",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mona Lisa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mona_Lisa",
+        "evidence": [
+          "highest known painting insurance valuation in history at us$100 million in 1962"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1962,
+    "question": "על כמה דולר בוטחה המונה ליזה ב-1962?",
+    "unit": "דולר",
+    "answer": 100000000,
+    "explanation": "100 מיליון דולר – שיא גינס לביטוח ציור, וזה עוד בערכים של 1962. הלובר, אגב, לא מוכר.",
+    "id": "money-016",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Cullinan Diamond — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cullinan_Diamond",
+        "evidence": [
+          "weight 3106 carats (621.2 g)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קראט שקל יהלום קולינן, היהלום הגולמי הגדול ביותר שנמצא?",
+    "unit": "קראט",
+    "answer": 3106,
+    "explanation": "3,106 קראט – כ-621 גרם, יותר מחצי קילו יהלום! ממנו חתכו 105 אבנים, ושתיים מהן משובצות בתכשיטי הכתר הבריטי.",
+    "id": "money-017",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Neymar — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Neymar",
+        "evidence": [
+          "in a world-record €222 million transfer"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2017,
+    "question": "בכמה יורו עבר ניימאר לפריז סן-ז׳רמן ב-2017?",
+    "unit": "יורו",
+    "answer": 222000000,
+    "explanation": "222 מיליון יורו – שיא העברות שעוד לא נשבר. יותר מהתקציב השנתי של כל קבוצות ליגת העל ביחד, כנראה.",
+    "id": "money-018",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "IPhone (1st generation) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
+        "evidence": [
+          "at the price of $499 for the 4 gb model"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2007,
+    "question": "כמה דולר עלה האייפון הראשון, בדגם הבסיסי, ב-2007?",
+    "unit": "דולר",
+    "answer": 499,
+    "explanation": "499 דולר, ועוד התחייבות לשנתיים. אז שאלו ״מי צריך טלפון בלי מקשים?״. עכשיו אתם קוראים את זה עליו.",
+    "id": "money-019",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hyperinflation in Zimbabwe — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hyperinflation_in_Zimbabwe",
+        "evidence": [
+          "zimbabwe's inflation of almost 250000% in 2007"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2007,
+    "question": "כמה אחוז הייתה האינפלציה בזימבבואה ב-2007?",
+    "unit": "אחוזים",
+    "answer": 250000,
+    "explanation": "כמעט 250 אלף אחוז! ומשם זה רק החמיר, עד שהודפס שטר של 100 טריליון דולר זימבבואי. היום הוא שווה יותר כמזכרת.",
+    "id": "money-020",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tulip mania — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tulip_mania",
+        "evidence": [
+          "sold for ƒ10000 (in guilders"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה גילדנים עלתה פקעת הצבעוני היקרה ביותר בשיא ״שיגעון הצבעונים״ בהולנד?",
+    "unit": "גילדנים",
+    "answer": 10000,
+    "explanation": "10,000 גילדנים – כ-135 אלף יורו של היום, על פקעת אחת. הבועה הפיננסית הראשונה שתועדה. מזכיר לכם משהו?",
+    "id": "money-021",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Super Bowl advertising — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Super_Bowl_advertising",
+        "evidence": [
+          "from $37500"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1967,
+    "question": "כמה דולר עלתה פרסומת בסופרבול הראשון, ב-1967?",
+    "unit": "דולר",
+    "answer": 37500,
+    "explanation": "37,500 דולר בלבד. היום כמה שניות בסופרבול עולות מיליוני דולרים.",
+    "id": "money-022",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Penny (United States coin) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Penny_(United_States_coin)",
+        "evidence": [
+          "penny costs 2.06 cents to make in 2018"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2018,
+    "question": "כמה סנטים עולה לארה״ב לייצר מטבע של סנט אחד (2018)?",
+    "unit": "סנטים",
+    "answer": 2.06,
+    "explanation": "2.06 סנטים – פי שניים מהערך שלו! כל סנט שיוצא מהמטבעה הוא הפסד.",
+    "id": "money-023",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Apple Inc. — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Apple_Inc.",
+        "evidence": [
+          "the first publicly traded us company to be valued at over $1 trillion in 2018"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2018,
+    "question": "באיזה שווי שוק (בדולרים) הפכה אפל לחברה האמריקאית הציבורית הראשונה שחצתה את הרף ב-2018?",
+    "unit": "דולר",
+    "answer": 1000000000000,
+    "explanation": "טריליון דולר – אפל הייתה הראשונה שחצתה אותו, ב-2018. מאז היא כבר הוכפלה כמה פעמים. מתברר שאנשים באמת אוהבים לקנות מטענים חדשים.",
+    "id": "money-024",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Titanic (1997 film) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+        "evidence": [
+          "\"budget\":{\"wt\":\"$200"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "money",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 1997,
+    "question": "מה היה תקציב ההפקה של הסרט 'טיטאניק' מ-1997?",
+    "unit": "דולר",
+    "answer": 200000000,
+    "explanation": "200 מיליון דולר – אז הסרט היקר ביותר שהופק. הוא הכניס יותר ממיליארד וחצי. וכן, היה מקום לשניים על הדלת.",
+    "id": "money-025",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "1933 double eagle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1933_double_eagle",
+        "evidence": [
+          "for us$ 7.59 million"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "money",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2002,
+    "question": "בכמה דולר נמכר מטבע הזהב 'Double Eagle' מ-1933 ב-2002?",
+    "unit": "דולר",
+    "answer": 7590000,
+    "explanation": "7.59 מיליון דולר על מטבע של 20 דולר. כמעט כל המטבעות מהשנה הזו הותכו ולא יצאו למחזור, ולכן הוא נדיר בצורה קיצונית.",
+    "id": "money-026",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Powerball — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Powerball",
+        "evidence": [
+          "highest = $2.04 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2022,
+    "question": "מה הזכייה הגדולה בהיסטוריה של הפאוורבול האמריקאי?",
+    "unit": "דולר",
+    "answer": 2040000000,
+    "explanation": "2.04 מיליארד דולר, בהגרלה אחת ב-2022, עם סיכוי של 1 ל-292 מיליון. כנראה האדם הכי מופתע בקליפורניה באותו בוקר.",
+    "id": "money-027",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bitcoin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bitcoin",
+        "evidence": [
+          "\"subunit_ratio_3\":{\"wt\":\"{{frac|{{val|100000000}}}}\"},\"subunit_name_3\":{\"wt\":\"{{lang|ja-latn|satoshi"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "לכמה סאטושי (היחידה הקטנה ביותר) מתחלק ביטקוין אחד?",
+    "unit": "סאטושי",
+    "answer": 100000000,
+    "explanation": "100 מיליון סאטושי בכל ביטקוין. כלומר, גם אם ביטקוין שווה הון, אפשר לקנות שבריר זעיר ממנו. הקפה שלכם – עדיין יקר.",
+    "id": "money-028",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Walmart — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Walmart",
+        "evidence": [
+          "the largest private employer in the world, with 2.1 million employees"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה עובדים יש לוולמארט, המעסיק הפרטי הגדול בעולם?",
+    "unit": "עובדים",
+    "answer": 2100000,
+    "explanation": "כ-2.1 מיליון – יותר מכל תושבי ירושלים ותל אביב ביחד. סידור המשמרות שם הוא כנראה גיהינום.",
+    "id": "money-029",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "כ-201,296 טון = 201.3 מיליארד גרם",
+      "‏201.3 מיליארד ÷ 8.3 מיליארד ≈ 24 גרם"
+    ],
+    "assumptions": [
+      "כל הזהב שמעל פני האדמה, מחולק שווה"
+    ],
+    "sources": [
+      {
+        "title": "Gold — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gold",
+        "evidence": [
+          "a total of around 201296 tonnes of gold exist above ground"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2020,
+    "question": "אם נחלק את כל הזהב בעולם שווה בשווה, כמה גרם יקבל כל אחד?",
+    "unit": "גרם",
+    "answer": 24,
+    "explanation": "כ-24 גרם לאדם – כמה טבעות נישואין, לא יותר. אף אחד לא היה מתעשר, אבל לפחות כולם היו יכולים להתחתן.",
+    "id": "money-030",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏2.04 מיליארד ÷ 1,000 = 2.04 מיליון ימים",
+      "‏2.04 מיליון ÷ 365 ≈ 5,590 שנה"
+    ],
+    "assumptions": [
+      "בלי מסים, בלי ריבית, הוצאה קבועה"
+    ],
+    "sources": [
+      {
+        "title": "Powerball — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Powerball",
+        "evidence": [
+          "highest = $2.04 billion"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2022,
+    "question": "כמה שנים ייקח לבזבז את הזכייה הגדולה בהיסטוריה בפאוורבול, באלף דולר ליום?",
+    "unit": "שנים",
+    "answer": 5590,
+    "explanation": "כ-5,590 שנה. אם הייתם מתחילים כשבנו את הפירמידות, עדיין היו לכם עוד כאלף שנה של אלף דולר ליום.",
+    "id": "money-031",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏200 מיליון ÷ 1,000 = 200,000 ימים",
+      "‏200,000 ÷ 365 ≈ 548 שנה"
+    ],
+    "assumptions": [
+      "הוצאה קבועה, בלי ריבית ובלי אינפלציה"
+    ],
+    "sources": [
+      {
+        "title": "Titanic (1997 film) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
+        "evidence": [
+          "\"budget\":{\"wt\":\"$200"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "money",
+    "difficulty": 1,
+    "kind": "estimate",
+    "year": 1997,
+    "question": "כמה שנים ייקח לבזבז את תקציב הסרט 'טיטאניק' בקצב של 1,000 דולר ליום?",
+    "unit": "שנים",
+    "answer": 548,
+    "explanation": "כ-548 שנה. הסרט עצמו נמשך שלוש שעות ו-15 דקות – אז לפחות קיבלתם תמורה לכסף.",
+    "id": "money-032",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Euro — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Euro",
+        "evidence": [
+          "the euro is used by 358 million people in the eurozone"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "money",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה אנשים משתמשים באירו בגוש האירו?",
+    "unit": "אנשים",
+    "answer": 358000000,
+    "explanation": "כ-358 מיליון אנשים. וכל מי שטס לאירופה מגלה מחדש שהמטבעות של 1 ו-2 סנט הם הדבר הכי לא שימושי בארנק.",
+    "id": "money-033",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Visa Inc. — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Visa_Inc.",
+        "evidence": [
+          "processed 257.5 billion transactions worth us$14.2 trillion"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה עסקאות עיבדה רשת ויזה בשנה (לפי הדוח המופיע בערך)?",
+    "unit": "עסקאות",
+    "answer": 257500000000,
+    "explanation": "כ-257.5 מיליארד עסקאות בשווי של 14.2 טריליון דולר. בערך 8,000 החלקות כרטיס בכל שנייה. כולל הקפה שאמרתם שזה 'רק הפעם'.",
+    "id": "money-034",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏257.5 מיליארד עסקאות בשנה ÷ 31.56 מיליון שניות ≈ 8,160"
+    ],
+    "assumptions": [
+      "קצב אחיד לאורך כל השנה"
+    ],
+    "sources": [
+      {
+        "title": "Visa Inc. — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Visa_Inc.",
+        "evidence": [
+          "processed 257.5 billion transactions"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה עסקאות ויזה קורות בעולם בכל שנייה, בממוצע?",
+    "unit": "עסקאות",
+    "answer": 8200,
+    "explanation": "כ-8,200 בשנייה. ובכל אחת מהן מישהו מחכה ל״אושר״ ומחזיק אצבעות.",
+    "id": "money-035",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏21 מיליון ÷ 10 מיליון ≈ 2.1"
+    ],
+    "assumptions": [
+      "כמות הביטקוינים המרבית שתונפק, מחולקת שווה"
+    ],
+    "sources": [
+      {
+        "title": "Bitcoin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bitcoin",
+        "evidence": [
+          "until ₿21 million have been issued in total"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "money",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה ביטקוינים יש בעולם, לכל היותר, על כל תושב בישראל?",
+    "unit": "ביטקוינים",
+    "answer": 2.1,
+    "explanation": "כ-2.1 ביטקוינים לכל ישראלי – אם כל הביטקוינים שיונפקו אי פעם היו מחולקים בארץ. מצד שני, מיליונים מהם כבר אבדו בארנקים נשכחים.",
+    "id": "money-036",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏150 מיליארד ÷ 450 מיליון ≈ 333"
+    ],
+    "assumptions": [
+      "עלות התחנה עד 2010 ומחיר המכירה כולל עמלות"
+    ],
+    "sources": [
+      {
+        "title": "International Space Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+        "evidence": [
+          "as of 2010, the total cost was us$150 billion"
+        ]
+      },
+      {
+        "title": "Salvator Mundi (Leonardo) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Salvator_Mundi_(Leonardo)",
+        "evidence": [
+          "it sold for $400 million plus $50312500 in fees"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2017,
+    "question": "כמה ציורי ״סלבטור מונדי״ אפשר היה לקנות בכסף של תחנת החלל הבינלאומית?",
+    "unit": "ציורים",
+    "answer": 333,
+    "explanation": "כ-333 ציורים. או תחנת חלל אחת. השאלה רק מה ייראה יותר טוב מעל הספה.",
+    "id": "money-037",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏2,040,000,000 ÷ 499 ≈ 4.09 מיליון"
+    ],
+    "assumptions": [
+      "מחיר ההשקה של 499 דולר, בלי מסים"
+    ],
+    "sources": [
+      {
+        "title": "Powerball — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Powerball",
+        "evidence": [
+          "highest = $2.04 billion"
+        ]
+      },
+      {
+        "title": "IPhone (1st generation) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
+        "evidence": [
+          "at the price of $499 for the 4 gb model"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2022,
+    "question": "כמה אייפונים ראשונים (במחיר ההשקה) אפשר לקנות בזכייה הגדולה בהיסטוריה בפאוורבול?",
+    "unit": "אייפונים",
+    "answer": 4090000,
+    "explanation": "כ-4.09 מיליון אייפונים. מספיק כדי שלכל תושב של עיר בינונית יהיו שניים. סוללה אחת מלאה – לא מובטחת.",
+    "id": "money-038",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "קצב: כ-257.5 מיליארד בשנה ≈ 8,160 בשנייה",
+      "‏1,000,000,000 ÷ 8,160 ≈ 122,500 שניות",
+      "‏122,500 ÷ 3,600 ≈ 34 שעות"
+    ],
+    "assumptions": [
+      "קצב אחיד לאורך השנה"
+    ],
+    "sources": [
+      {
+        "title": "Visa Inc. — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Visa_Inc.",
+        "evidence": [
+          "processed 257.5 billion transactions"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שעות לוקח לרשת ויזה לעבד מיליארד עסקאות?",
+    "unit": "שעות",
+    "answer": 34,
+    "explanation": "כ-34 שעות בלבד. מיליארד החלקות כרטיס – בפחות מיום וחצי. הארנק שלכם תורם את חלקו.",
+    "id": "money-039",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Apple Inc. — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Apple_Inc.",
+        "evidence": [
+          "\"num_employees\":{\"wt\":\"166000\""
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2025,
+    "question": "כמה עובדים מעסיקה חברת אפל?",
+    "unit": "עובדים",
+    "answer": 166000,
+    "explanation": "כ-166 אלף עובדים – פחות ממה שנדמה בהתחשב בשווי שלה. כל עובד 'שווה' לחברה עשרות מיליוני דולרים.",
+    "id": "money-040",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "70 ק״ג = 70,000 גרם = 70,000 שטרות",
+      "70,000 × 100 = 7,000,000"
+    ],
+    "assumptions": [
+      "אדם במשקל 70 ק״ג",
+      "שטר דולר שוקל כגרם אחד, בלי קשר לערכו"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "us dollar bill (1 gram)",
+          "70 kg adult human"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם תקבלו את משקל הגוף שלכם בשטרות של 100 דולר, כמה דולר תקבלו?",
+    "unit": "דולר",
+    "answer": 7000000,
+    "explanation": "כ-7 מיליון דולר, לאדם של 70 ק״ג. עכשיו ברור למה אף אחד לא מציע לשלם לכם לפי משקל.",
+    "id": "money-041",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "there are 2781 billionaires worldwide as of april 2024"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2024,
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מיליארדרים היו בעולם באפריל 2024?",
+    "unit": "מיליארדרים",
+    "answer": 2781,
+    "explanation": "2,781 – בערך אחד לכל שלושה מיליון בני אדם. כלומר בישראל, סטטיסטית, היו צריכים להיות שלושה. מי מכיר?",
+    "id": "money-042",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "275,000,000 × 15,140 ≈ 4,160,000,000,000"
+    ],
+    "assumptions": [
+      "275 מיליון קופסאות שנמכרו",
+      "15,140 דולר מונופול בכל קופסה אמריקאית קלאסית"
+    ],
+    "sources": [
+      {
+        "title": "Monopoly (game) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Monopoly_(game)",
+        "evidence": [
+          "the game had sold 275 million copies worldwide"
+        ]
+      },
+      {
+        "title": "Monopoly (game) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Monopoly_(game)",
+        "evidence": [
+          "included a total of $15140 in the following denominations"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה דולר של כסף מונופול יש בסך הכול בכל קופסאות המונופול שנמכרו אי פעם?",
+    "unit": "דולר",
+    "answer": 4200000000000,
+    "explanation": "כ-4.2 טריליון ״דולר״ – ובכל משחק, איכשהו, הכסף נגמר דווקא לכם. ודווקא כשנוחתים על הרחוב היקר.",
+    "id": "money-043",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "201,296 טון ÷ 19.3 טון למ״ק ≈ 10,430 מ״ק",
+      "10,430 ÷ 2,500 ≈ 4.2"
+    ],
+    "assumptions": [
+      "כל הזהב מעל פני האדמה: כ-201,296 טון",
+      "צפיפות הזהב: 19.3 גרם לסמ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Gold — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gold",
+        "evidence": [
+          "a total of around 201296 tonnes of gold exist above ground",
+          "gold has a density of 19.3 g/cm 3"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה בריכות אולימפיות ימלא כל הזהב שהוציאו בני האדם מהאדמה אי פעם?",
+    "unit": "בריכות",
+    "answer": 4.2,
+    "explanation": "רק כ-4 בריכות! כל הזהב בהיסטוריה, כל הטבעות, המטילים והכתרים – נכנסים בארבע בריכות. בגלל זה הוא כל כך יקר.",
+    "id": "money-044",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "72 פעימות × 1,440 דקות ≈ 103,700 פעימות ביום",
+      "103,700 אגורות ÷ 100 ≈ 1,037"
+    ],
+    "assumptions": [
+      "דופק של 72 פעימות בדקה, כל היום",
+      "שקל = 100 אגורות"
+    ],
+    "sources": [
+      {
+        "title": "Heart — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Heart",
+        "evidence": [
+          "close to 72 beats per minute"
+        ]
+      },
+      {
+        "title": "שקל חדש — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%A7%D7%9C_%D7%97%D7%93%D7%A9",
+        "evidence": [
+          "השקל החדש מחולק ל-100 אגורות"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "אם הייתם מקבלים אגורה על כל פעימת לב, כמה שקלים הייתם מרוויחים ביום?",
+    "unit": "ש\"ח",
+    "answer": 1040,
+    "explanation": "כ-1,040 ש״ח ביום – בלי לקום מהספה! ובחודש עם כמה סרטי אימה, אולי אפילו העלאה במשכורת.",
+    "id": "money-045",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,040,000,000 ÷ 100 = 20,400,000 שטרות",
+      "20,400,000 גרם = 20,400 ק״ג ≈ 20.4 טון"
+    ],
+    "assumptions": [
+      "הזכייה: 2.04 מיליארד דולר",
+      "כל שטר שוקל כגרם אחד"
+    ],
+    "sources": [
+      {
+        "title": "Powerball — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Powerball",
+        "evidence": [
+          "highest = $2.04 billion"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "us dollar bill (1 gram)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה טונות הייתה שוקלת הזכייה הגדולה בהיסטוריה של הפאוורבול, אם היו משלמים אותה בשטרות של 100 דולר?",
+    "unit": "טונות",
+    "answer": 20.4,
+    "explanation": "כ-20 טון של שטרות – בערך כמו שלושה-ארבעה פילים. אז חוץ מכרטיס הגרלה, כדאי להצטייד גם במשאית.",
+    "id": "money-046",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "0.77 × 0.53 ≈ 0.408 מ״ר",
+      "100,000,000 ÷ 0.408 ≈ 245,000,000"
+    ],
+    "assumptions": [
+      "ביטוח של 100 מיליון דולר (1962)",
+      "גודל הציור: 77 על 53 ס״מ"
+    ],
+    "sources": [
+      {
+        "title": "Mona Lisa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mona_Lisa",
+        "evidence": [
+          "highest known painting insurance valuation in history at us$100 million in 1962",
+          "dimensions 77 cm × 53 cm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "לפי ערך הביטוח שלה ב-1962, כמה דולר היה שווה כל מטר רבוע של המונה ליזה?",
+    "unit": "דולר",
+    "answer": 245000000,
+    "explanation": "כ-245 מיליון דולר למטר רבוע! הנדל״ן הכי יקר בעולם הוא כנראה בד קטן ישן מאחורי זכוכית בלובר.",
+    "id": "money-047",
+    "origin": "editorial",
+    "year": 1962
+  },
+  {
+    "calculation": [
+      "450,000,000 ÷ 15,140 ≈ 29,700"
+    ],
+    "assumptions": [
+      "״סלבטור מונדי״ נמכר בכ-450 מיליון דולר, כולל עמלות",
+      "בכל קופסה: 15,140 דולר מונופול"
+    ],
+    "sources": [
+      {
+        "title": "Salvator Mundi (Leonardo) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Salvator_Mundi_(Leonardo)",
+        "evidence": [
+          "it sold for $400 million plus $50312500 in fees"
+        ]
+      },
+      {
+        "title": "Monopoly (game) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Monopoly_(game)",
+        "evidence": [
+          "included a total of $15140 in the following denominations"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קופסאות מונופול צריך כדי ״לקנות״ בכסף מונופול את הציור היקר בעולם?",
+    "unit": "קופסאות",
+    "answer": 30000,
+    "explanation": "כ-30 אלף קופסאות! אם תשכנעו את הנסיך הסעודי לקבל כסף מונופול – זה המבצע של המאה.",
+    "id": "money-048",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4,500 גרם ÷ 7.5 גרם = 600"
+    ],
+    "assumptions": [
+      "חתול: 4.5 ק״ג",
+      "מטבע של יורו: 7.5 גרם"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "coins of one euro (7.5 grams)",
+          "4–5 kg housecat"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטבעות של יורו אחד שוקלים כמו חתול בית?",
+    "unit": "מטבעות",
+    "answer": 600,
+    "explanation": "כ-600 מטבעות – כלומר החתול שלכם ״שווה את משקלו״ בכ-600 יורו. הוא, כמובן, חושב שהוא שווה הרבה יותר.",
+    "id": "money-049",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "292,201,338 ÷ 16,273,488 ≈ 18"
+    ],
+    "assumptions": [
+      "פאוורבול: סיכוי של 1 ל-292,201,338",
+      "לוטו ישראלי: סיכוי של 1 ל-16,273,488"
+    ],
+    "sources": [
+      {
+        "title": "Powerball — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Powerball",
+        "evidence": [
+          "odds = 292201338 to 1"
+        ]
+      },
+      {
+        "title": "לוטו — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9C%D7%95%D7%98%D7%95",
+        "evidence": [
+          "בקירוב 1 ל-16 מיליון (16273488 ליתר דיוק)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה קשה יותר לזכות בפרס הגדול בפאוורבול האמריקאי מאשר בלוטו הישראלי?",
+    "unit": "פי",
+    "answer": 18,
+    "explanation": "פי 18 בערך! 1 ל-292 מיליון שם, מול 1 ל-16 מיליון כאן. אז מבחינה סטטיסטית, כדאי להמר בבית. (או לא להמר בכלל.)",
+    "id": "money-050",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "201,296 טון ÷ 19.3 טון למ״ק ≈ 10,430 מ״ק",
+      "10,430 ÷ 7,140 ≈ 1.46"
+    ],
+    "assumptions": [
+      "כל הזהב מעל פני האדמה: כ-201,296 טון, צפיפות 19.3",
+      "מגרש כדורגל טיפוסי: 7,140 מ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Gold — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gold",
+        "evidence": [
+          "a total of around 201296 tonnes of gold exist above ground",
+          "gold has a density of 19.3 g/cm 3"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "7140 m 2 size of a typical football (soccer) field"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם פורשים את כל הזהב שבני האדם כרו אי פעם על מגרש כדורגל אחד, לאיזה גובה, במטרים, הוא יגיע?",
+    "unit": "מטרים",
+    "answer": 1.46,
+    "explanation": "כמטר וחצי בלבד – בערך עד הכתפיים! כל הזהב בהיסטוריה של האנושות, על מגרש אחד. השוער, לפחות, יהיה מרוצה.",
+    "id": "money-051",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "6.23 ÷ 1.30 ≈ 4.8"
+    ],
+    "assumptions": [
+      "ממוצע לשן: 1.30$ ב-1998; 6.23$ ב-2023"
+    ],
+    "sources": [
+      {
+        "title": "Tooth fairy — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tooth_fairy",
+        "evidence": [
+          "the average payout per tooth in the united states rose from $1.30 in 1998 to $6.23 in 2023"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2023,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פיית השיניים בארה״ב: פי כמה עלה התשלום הממוצע לשן מ-1998 עד 2023?",
+    "unit": "פי",
+    "answer": 4.8,
+    "explanation": "כמעט פי 5: מ-1.30 דולר לשן ב-1998 ל-6.23 דולר ב-2023. שיניים חלביות הן, מסתבר, השקעה לא רעה בכלל.",
+    "id": "money-052",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tooth fairy — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tooth_fairy",
+        "evidence": [
+          "an exception was 2024 to 2025 when the s&p 500 rose 26 percent while the tooth's value fell 14 percent"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2025,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ב-2025 הבורסה האמריקאית עלתה ב-26%. בכמה אחוזים ירד באותה שנה ״ערך השן״ – התשלום הממוצע של פיית השיניים?",
+    "unit": "אחוז",
+    "answer": 14,
+    "explanation": "ב-14% – מ-5.84 ל-5.01 דולר לשן! בדרך כלל ״מדד השן״ זז יחד עם הבורסה, אבל הפעם הוא הלך לכיוון ההפוך.",
+    "id": "money-053",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "30 ÷ 4 = 7.5"
+    ],
+    "assumptions": [
+      "שטר: כארבע שנים; מטבע: כ-30 שנה"
+    ],
+    "sources": [
+      {
+        "title": "Coin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coin",
+        "evidence": [
+          "banknotes last only about four years, compared with 30 years for a coin"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה זמן מחזיק מטבע בשימוש לעומת שטר כסף?",
+    "unit": "פי",
+    "answer": 7.5,
+    "explanation": "פי 7.5 בערך: שטר מחזיק כארבע שנים, ומטבע כ-30 שנה. לכן לפעמים כדאי למדינות להפוך שטר נמוך למטבע.",
+    "id": "money-054",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Credit card — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Credit_card",
+        "evidence": [
+          "in june 2018, there were 7.75 billion credit cards in the world"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2018,
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה כרטיסי אשראי היו בעולם ביוני 2018?",
+    "unit": "כרטיסים",
+    "answer": 7750000000,
+    "explanation": "7.75 מיליארד – כמעט אחד לכל אדם על פני כדור הארץ באותה תקופה. בפועל, כמובן, יש אנשים עם ארנק מלא כרטיסים ואחרים בלי אף אחד.",
+    "id": "money-055",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Pyramid scheme — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_scheme",
+        "evidence": [
+          "the 2.2 billion people in the 12th layer would be required to recruit 13.1 billion more people for the 13th layer"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בשיטת פירמידה שבה כל משתתף מגייס שישה חדשים: באיזו ״שכבה״ כבר אין מספיק בני אדם בעולם כדי להמשיך?",
+    "unit": "שכבה",
+    "answer": 13,
+    "explanation": "בשכבה ה-13! בשכבה ה-12 יש כבר 2.2 מיליארד איש, והם צריכים לגייס עוד 13.1 מיליארד – יותר מכל האנושות. לכן שיטות פירמידה תמיד קורסות.",
+    "id": "money-056",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,500,000 × 0.95 = 1,425,000"
+    ],
+    "assumptions": [
+      "כמעט 1.5 מיליון אבנים; רווח של 95 סנט לכל אחת"
+    ],
+    "sources": [
+      {
+        "title": "Pet Rock — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pet_Rock",
+        "evidence": [
+          "dahl sold nearly 1.5 million pet rocks for just under $4 each during the initial release, turning 95 cents profit on each unit"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בשנות ה-70 מכר אמריקאי אבנים רגילות בקופסה בתור ״חיית מחמד״, וכמעט 1.5 מיליון נקנו. הרווח היה 95 סנט לאבן. כמה דולר הרוויח?",
+    "unit": "דולר",
+    "answer": 1425000,
+    "explanation": "כ-1.4 מיליון דולר, על אבנים! הוא נעשה מיליונר. בשנה שאחרי הוא ניסה למכור אבן עם דגל אמריקה מצויר עליה – וזה כבר לא עבד.",
+    "id": "money-057",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Ig Nobel Prize — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ig_Nobel_Prize",
+        "evidence": [
+          "reward a 10 trillion zimbabwean dollar banknote (us$0.04)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "הזוכים בפרס איג נובל – פרס על מחקרים מצחיקים – מקבלים שטר של 10 טריליון דולר זימבבואי. כמה דולר אמריקאי הוא שווה?",
+    "unit": "דולר",
+    "answer": 0.04,
+    "explanation": "4 סנט בלבד! השטר הודפס בזמן היפר-אינפלציה בזימבבואה, כשהמחירים זינקו בטירוף. טריליונר על הנייר, עני בקופה.",
+    "id": "money-058",
+    "origin": "editorial"
+  }
+]

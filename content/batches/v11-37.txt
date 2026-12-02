@@ -1,0 +1,46 @@
+# v1.1 batch 37 — volts, frogs, magnets, flights
+
+@ everyday 3 estimate
+s absurd
+? כמה מצברים של מכונית צריך לחבר בטור כדי להגיע למתח של ברק?
+u מצברים
+a 8300000
+e כ-8.3 מיליון מצברים, אחד אחרי השני! ברק אחד שווה ערימת מצברים שלא נכנסת באף חניון. אל תנסו את זה בבית.
+c 100,000,000 ÷ 12 ≈ 8,330,000
+h ההפרש במתח בין קצות ברק: כ-100 מיליון וולט
+h מצבר רכב: 12 וולט
+w Orders_of_magnitude_(voltage) | the potential difference between the ends of a typical lightning bolt | 12 v typical car battery
+
+@ animals 3 estimate
+s absurd
+? פי כמה חזק השדה המגנטי שבעזרתו הצליחו לגרום לצפרדע לרחף, לעומת מגנט רגיל על המקרר?
+u פי
+a 1600
+e פי 1,600! בשדה של 16 טסלה, צפרדע ממש מרחפת באוויר – בלי שום טריק. הצפרדע, אגב, יצאה מזה בריאה (ומבולבלת).
+c 16 טסלה ÷ 0.01 טסלה = 1,600
+h השדה שבו רחפה צפרדע: 16 טסלה
+h מגנט מקרר: כ-10 מיליטסלה (הערך הנמוך בטווח)
+w Orders_of_magnitude_(magnetic_field) | levitate a frog by distorting its atomic orbitals | refrigerator magnets
+
+@ space 2 estimate
+s surprising
+? פי כמה מגנט רגיל על המקרר חזק יותר מהשדה המגנטי של כדור הארץ, בקו המשווה?
+u פי
+a 320
+e פי 320 בערך! שדה כדור הארץ חלש מאוד – אבל הוא עוטף את כל הכוכב, מגן עלינו מקרינה מהשמש ומכוון כל מצפן בעולם.
+c 10 מיליטסלה = 10,000 מיקרוטסלה
+c 10,000 ÷ 31 ≈ 323
+h מגנט מקרר: כ-10 מיליטסלה (הערך הנמוך בטווח)
+h שדה כדור הארץ בקו המשווה: 31 מיקרוטסלה
+w Orders_of_magnitude_(magnetic_field) | refrigerator magnets | earth's magnetic field at 0° latitude (on the equator )
+
+@ everyday 2 estimate
+s surprising
+? טיסה אחת מעבר לאוקיינוס האטלנטי חושפת אתכם לקרינה כמו כמה צילומי חזה ברנטגן?
+u צילומים
+a 1.2
+e כמו צילום חזה אחד ועוד קצת! בגובה של מטוס יש יותר קרינה קוסמית. אבל אל דאגה – זו עדיין כמות קטנה מאוד.
+c 0.07 ÷ 0.06 ≈ 1.2
+h טיסה טרנס-אטלנטית: כ-0.07 מיליסיוורט
+h צילום חזה (שני כיוונים): כ-0.06 מיליסיוורט
+w Orders_of_magnitude_(radiation) | acute - transatlantic airplane flight | acute - chest x-ray (ap+lat)

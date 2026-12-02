@@ -1,0 +1,37 @@
+# v1.1 batch 78 — stairs, windows, rivets, and a tree-planting nation
+
+@ world 1 fact
+s other
+? כמה מדרגות יש עד ראש מגדל פיזה הנטוי?
+u מדרגות
+a 296
+e 296 מדרגות (או 294, תלוי את מי שואלים) – וכולן קצת עקומות. אחרי הטיפוס, כל מי שלמעלה מצטלם ״מחזיק״ את המגדל. בכיוון ההפוך.
+w Leaning_Tower_of_Pisa | the tower has 296 or 294 step
+
+@ world 2 fact
+s other
+? כמה חלונות יש בבניין האמפייר סטייט בניו יורק?
+u חלונות
+a 6514
+e 6,514 חלונות! מנקי החלונות שם עובדים כל השנה – וכשהם מגיעים לחלון האחרון, הראשון כבר מלוכלך שוב.
+w Empire_State_Building | the building also contains 6514 windows
+
+@ world 2 fact
+s other
+? כמה מסמרות (ריבטים) החזיקו את גוף הטיטאניק?
+u מסמרות
+a 3000000
+e יותר משלושה מיליון מסמרות! חלקן במכונות הידראוליות וחלקן ביד, אחת-אחת. ובכל זאת, קרחון אחד הספיק.
+w Titanic | the hull was held together with over three million iron and steel rivets
+
+@ israel 1 estimate
+s everyday
+? אם כל תושב בישראל ייטע עץ אחד בכל יום, תוך כמה ימים יגיעו לכל העצים שנטעה קק״ל לאורך ההיסטוריה?
+u ימים
+a 24
+e תוך 24 ימים בלבד! מאה שנה של נטיעות – בפחות מחודש, אם כולם יוצאים עם שתיל. ט״ו בשבט, גרסה מורחבת.
+c 240,000,000 ÷ 10,000,000 = 24
+h יותר מ-240 מיליון עצים שנטעה קק״ל
+h 10 מיליון תושבים, עץ ליום כל אחד
+w Jewish_National_Fund | planting over 240 million trees in israel
+hw ישראל | מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים

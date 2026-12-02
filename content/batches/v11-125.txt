@@ -1,0 +1,21 @@
+# v1.1 batch 125 — big stores, old-school streaming
+
+@ everyday 2 estimate 2021
+s absurd
+? חנות איקאה הגדולה בעולם נפתחה ב-2021 בפיליפינים. כמה מגרשי כדורגל נכנסים בשטח שלה?
+u מגרשים
+a 9.1
+e כ-9 מגרשי כדורגל של רהיטים, חצים על הרצפה וכדורי בשר! 65,000 מ״ר – ובהצלחה למצוא את היציאה.
+c מגרש: 105 × 68 = 7,140 מ״ר
+c 65,000 ÷ 7,140 ≈ 9.1
+h החנות: 65,000 מ״ר; מגרש כדורגל: 105 × 68 מטר
+w IKEA | in november 2021, ikea opened its largest store in the world, measuring 65000 square metres
+w Association_football_pitch | (105 by 68 metres)
+
+@ tech 2 fact 2005
+s surprising
+? לפני עידן הסטרימינג, נטפליקס שלחה סרטים על דיסקים בדואר. כמה דיסקים היא שלחה בכל יום, ב-2005?
+u דיסקים
+a 1000000
+e מיליון דיסקים ביום! אז היו בקטלוג כ-35,000 סרטים. בפברואר 2007 היא שלחה את הדיסק המיליארד.
+w Netflix | in 2005, 35000 different films were available, and netflix shipped 1 million dvds out every day

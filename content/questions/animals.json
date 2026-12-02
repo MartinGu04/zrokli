@@ -1,0 +1,4971 @@
+[
+  {
+    "sources": [
+      {
+        "title": "Blue whale — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blue_whale",
+        "evidence": [
+          "with estimates of up to 199 t"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה טונות שוקל הלווייתן הכחול הכבד ביותר?",
+    "unit": "טונות",
+    "answer": 199,
+    "explanation": "עד כ-199 טון – כמו 130 מכוניות. בעל החיים הכבד ביותר שחי אי פעם, כולל כל הדינוזאורים.",
+    "id": "animals-001",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Cheetah — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cheetah",
+        "evidence": [
+          "capable of running at 93–104 km/h"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה קמ\"ש מגיע ברדלס בריצה מלאה?",
+    "unit": "קמ\"ש",
+    "answer": 100,
+    "explanation": "בין 93 ל-104 קמ״ש – החיה היבשתית המהירה בעולם. הבעיה: הוא מחזיק את זה רק כמה מאות מטרים, ואז צריך מנוחה ארוכה. מכירים את ההרגשה.",
+    "id": "animals-002",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hummingbird — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hummingbird",
+        "evidence": [
+          "can reach as high as 1260 beats per minute"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה פעמים בדקה יכול לפעום הלב של יונק דבש?",
+    "unit": "פעימות לדקה",
+    "answer": 1260,
+    "explanation": "עד 1,260 פעמים בדקה – 21 בשנייה. הלב שלכם מתעייף רק מלקרוא את זה.",
+    "id": "animals-003",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Koala — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Koala",
+        "evidence": [
+          "sleep up to twenty hours a day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שעות ביממה קואלה יכולה לישון?",
+    "unit": "שעות",
+    "answer": 20,
+    "explanation": "עד 20 שעות. עלי האקליפטוס כל כך דלים באנרגיה שהיא פשוט חייבת לחסוך. תירוץ מצוין גם לשבת בצהריים.",
+    "id": "animals-004",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Greenland shark — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Greenland_shark",
+        "evidence": [
+          "aged approximately 272 to 510 years"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "לפחות בן כמה היה הכריש הזקן ביותר שנמדד אי פעם?",
+    "unit": "שנים",
+    "answer": 272,
+    "explanation": "לפחות 272 – ואולי אפילו 510! הוא גדל סנטימטר בשנה ומגיע לבגרות רק סביב גיל 150.",
+    "id": "animals-005",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bowhead whale — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bowhead_whale",
+        "evidence": [
+          "reach an age of more than 200 years"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "לאיזה גיל יכול להגיע לווייתן גרינלנד (באו־הד)?",
+    "unit": "שנים",
+    "answer": 200,
+    "explanation": "יותר מ-200 שנה – הוא היונק ארוך החיים ביותר. נמצאו בגופם של לווייתנים כאלה ראשי צלצל מהמאה ה-19.",
+    "id": "animals-006",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "African bush elephant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/African_bush_elephant",
+        "evidence": [
+          "weigh 6.0 t (6.6 short tons) on average"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה טונות שוקל בממוצע זכר בוגר של פיל אפריקני?",
+    "unit": "טונות",
+    "answer": 6,
+    "explanation": "בערך 6 טון בממוצע, והגדול ביותר שתועד הגיע ל-10.4 טון. ובכל זאת הם הולכים כמעט בשקט, על כריות רכות בכפות הרגליים.",
+    "id": "animals-007",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Elephant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elephant",
+        "evidence": [
+          "they can eat as much as 300 kg (660 lb) of food and drink 40 l"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קילו אוכל פיל יכול לחסל ביום אחד?",
+    "unit": "ק\"ג",
+    "answer": 300,
+    "explanation": "עד 300 ק״ג אוכל ו-40 ליטר מים. היום של פיל הוא בעצם ארוחה אחת ארוכה. חלום.",
+    "id": "animals-008",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Elephant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elephant",
+        "evidence": [
+          "gestation in elephants typically lasts between one and a half and two years"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה חודשים פילה בהיריון?",
+    "unit": "חודשים",
+    "answer": 22,
+    "explanation": "כ-22 חודשים – ההיריון הארוך ביותר בין היונקים. ובסוף נולד תינוק של כ-100 ק״ג. בהצלחה לכולם.",
+    "id": "animals-009",
+    "origin": "editorial",
+    "manualCheck": "Source: gestation lasts 1.5–2 years, i.e. 18–24 months; 22 months is inside that range.",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Giraffe — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Giraffe",
+        "evidence": [
+          "fully grown giraffes stand 4.3–5.7 m"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה הגובה של ג'ירפה בוגרת גבוהה במיוחד, במטרים?",
+    "unit": "מטרים",
+    "answer": 5.7,
+    "explanation": "עד 5.7 מטר – כמו בניין של כמעט שתי קומות. ועם כל זה, יש לה בצוואר אותו מספר חוליות כמו לכם.",
+    "id": "animals-010",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Flea — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Flea",
+        "evidence": [
+          "a flea can jump 60 times its length in height and 110 times its length in distance"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "פי כמה מאורך הגוף שלו פרעוש יכול לקפוץ לגובה?",
+    "unit": "פי",
+    "answer": 60,
+    "explanation": "פי 60! אם הייתם פרעוש, הייתם קופצים מעל בניין של 30 קומות. בלי מעלית.",
+    "id": "animals-011",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Peregrine falcon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peregrine_falcon",
+        "evidence": [
+          "stooping at a top speed of 389 km/h"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה המהירות הגבוהה ביותר שנמדדה לבז נודד בצלילה, בקמ\"ש?",
+    "unit": "קמ\"ש",
+    "answer": 389,
+    "explanation": "389 קמ״ש בצלילה – מהר יותר ממכונית פורמולה 1 בישורת. הבז הוא בעל החיים המהיר ביותר על פני כדור הארץ.",
+    "id": "animals-012",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Arctic tern — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Arctic_tern",
+        "evidence": [
+          "covered 70900 km (38300 nmi) on average in a year"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה קילומטרים עפה בממוצע שחפית קוטב בנדידה של שנה אחת?",
+    "unit": "ק\"מ",
+    "answer": 70900,
+    "explanation": "כ-70,900 ק״מ בשנה – מהקוטב הצפוני לדרומי ובחזרה. לאורך חייה זה בערך כמו שלוש נסיעות הלוך-חזור לירח.",
+    "id": "animals-013",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Cat — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cat",
+        "evidence": [
+          "estimated 600 million domestic cats worldwide"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה חתולי בית יש בעולם, לפי ההערכות?",
+    "unit": "חתולים",
+    "answer": 600000000,
+    "explanation": "בערך 600 מיליון, מתוכם כ-400 מיליון באסיה. ולכל אחד מהם בטוח שהבית שלו.",
+    "id": "animals-014",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Cat — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cat",
+        "evidence": [
+          "usually between 12 and 16 hours, with 13 to 14 being the average"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שעות ביממה ישן חתול בית, בממוצע?",
+    "unit": "שעות",
+    "answer": 13.5,
+    "explanation": "13–14 שעות בממוצע – יותר מחצי מהחיים. את השאר הוא מקדיש להפלת דברים מהשולחן.",
+    "id": "animals-015",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Saltwater crocodile — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Saltwater_crocodile",
+        "evidence": [
+          "with a value of 16414 n (3690 lbf)"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "מה כוח הנשיכה הגבוה ביותר שנמדד אצל תנין מים מלוחים, בניוטון?",
+    "unit": "ניוטון",
+    "answer": 16400,
+    "explanation": "16,414 ניוטון – הנשיכה החזקה ביותר שנמדדה אי פעם בבעל חיים במעבדה. לשם השוואה, נשיכה אנושית חזקה היא בערך 1,000 ניוטון. אל תשוו.",
+    "id": "animals-016",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Beetle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Beetle",
+        "evidence": [
+          "with about 400000 described species"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מינים מתוארים של חיפושיות מכירים המדענים?",
+    "unit": "מינים",
+    "answer": 400000,
+    "explanation": "בערך 400 אלף מינים – כ-40% מכל מיני פרוקי הרגליים המתוארים. אם אלוהים היה מעצב משהו, כנראה שזה היה חיפושיות.",
+    "id": "animals-017",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Lion — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lion",
+        "evidence": [
+          "a sound that can be heard from a distance of 8 km"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שומעים שאגה של אריה, במרחק של עד כמה קילומטרים?",
+    "unit": "ק\"מ",
+    "answer": 8,
+    "explanation": "עד 8 ק״מ. האריות שואגים בעיקר בלילה – כדי להודיע לכל השכונה שהם כאן. בעצם כמו שכן עם מערכת סטריאו.",
+    "id": "animals-018",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Octopus — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Octopus",
+        "evidence": [
+          "they have three hearts"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה לבבות יש לתמנון?",
+    "unit": "לבבות",
+    "answer": 3,
+    "explanation": "שלושה! אחד לגוף ושניים לזימים, והדם שלו כחול. בעצם חייזר שעבר לגור בים.",
+    "id": "animals-019",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Insect — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Insect",
+        "evidence": [
+          "with more than a million described species"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה מינים מתוארים של חרקים ידועים למדע?",
+    "unit": "מינים",
+    "answer": 1000000,
+    "explanation": "יותר ממיליון מינים מתוארים – יותר ממחצית מכל מיני בעלי החיים. ולפי ההערכות, רוב המינים עוד לא התגלו בכלל.",
+    "id": "animals-020",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Common ostrich — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Common_ostrich",
+        "evidence": [
+          "up to 154 kg (340 lb) in weight"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קילוגרם שוקל יען זכר מהתת-מין הגדול ביותר?",
+    "unit": "ק\"ג",
+    "answer": 154,
+    "explanation": "עד 154 ק״ג וגובה של 2.74 מטר. היען לא עף, אבל רץ מהר יותר מסוס מרוץ. סדרי עדיפויות.",
+    "id": "animals-021",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Giant panda — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Giant_panda",
+        "evidence": [
+          "eats 9 to 14 kg (20 to 31 lb) of bamboo shoots per day"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קילוגרם במבוק אוכל פנדה ענק ממוצע ביום (הגבול העליון)?",
+    "unit": "ק\"ג",
+    "answer": 14,
+    "explanation": "בין 9 ל-14 ק״ג ביום. הבמבוק כל כך דל באנרגיה, שהפנדה מבלה את רוב היום באכילה. כל היום רק לאכול ולישון? נשמע כמו חופשה.",
+    "id": "animals-022",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sloth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sloth",
+        "evidence": [
+          "maximum speed reported for climbing sloths is of 1.6–2.16 km/h"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה המהירות המקסימלית של עצלן, בקמ\"ש?",
+    "unit": "קמ\"ש",
+    "answer": 2.16,
+    "explanation": "עד 2.16 קמ״ש – וזה כשהוא ממש ממהר. עדיין מהיר יותר מהתור בקופת חולים.",
+    "id": "animals-023",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Dog — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dog",
+        "evidence": [
+          "ranging from about 125 million to nearly 300 million"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קולטני ריח יש לכלב (הגבול העליון של הטווח)?",
+    "unit": "קולטנים",
+    "answer": 300000000,
+    "explanation": "עד כמעט 300 מיליון קולטני ריח – פי 40 בערך מבני אדם. הכלב שלכם יודע בדיוק מה אכלתם אתמול. ומה לא נתתם לו.",
+    "id": "animals-024",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Owl — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Owl",
+        "evidence": [
+          "owls can rotate their heads and necks as much as 270°"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "בכמה מעלות ינשוף יכול לסובב את הראש?",
+    "unit": "מעלות",
+    "answer": 270,
+    "explanation": "עד 270 מעלות! יש לו 14 חוליות בצוואר, פי שניים מאיתנו. אל תנסו את זה בבית.",
+    "id": "animals-025",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Elephant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elephant",
+        "evidence": [
+          "the brain of an elephant weighs 4.5–5.5 kg"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שוקל מוח של פיל, בקילוגרמים (בערך באמצע הטווח)?",
+    "unit": "ק\"ג",
+    "answer": 5,
+    "explanation": "בין 4.5 ל-5.5 ק״ג – המוח הגדול ביותר מבין בעלי החיים היבשתיים. ופילים באמת זוכרים: הם מזהים בני משפחה גם אחרי שנים רבות.",
+    "id": "animals-026",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bird — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bird",
+        "evidence": [
+          "there are over 11000 living species of birds"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה מיני ציפורים חיים יש בעולם?",
+    "unit": "מינים",
+    "answer": 11000,
+    "explanation": "יותר מ-11,000 מינים. מיונק הדבש הזעיר ועד היען שגובהו 2.8 מטר. רובם, כמובן, מתעוררים בדיוק בחמש בבוקר מתחת לחלון שלכם.",
+    "id": "animals-027",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mammal — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mammal",
+        "evidence": [
+          "around 6640 extant species of mammals have been described"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מיני יונקים מתוארים (שאינם נכחדים) מכירים המדענים?",
+    "unit": "מינים",
+    "answer": 6640,
+    "explanation": "כ-6,640 מינים. רובם בכלל מכרסמים ועטלפים. אנחנו מין אחד מתוכם, שמתנהג כאילו הוא הבעלים של המקום.",
+    "id": "animals-028",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Spider — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Spider",
+        "evidence": [
+          "c. 53700 species"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מיני עכבישים מתוארים ידועים למדע?",
+    "unit": "מינים",
+    "answer": 53700,
+    "explanation": "כ-53,700 מינים ב-139 משפחות. ואחד מהם, בדיוק עכשיו, בפינה של התקרה שלכם. אל תסתכלו.",
+    "id": "animals-029",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Octopus — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Octopus",
+        "evidence": [
+          "containing over 500 million neurons , around the same as a dog"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה נוירונים יש לתמנון?",
+    "unit": "נוירונים",
+    "answer": 500000000,
+    "explanation": "יותר מ-500 מיליון – בערך כמו לכלב. ורובם בכלל בזרועות, כך שכל זרוע 'חושבת' קצת לבד.",
+    "id": "animals-030",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Electric eel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Electric_eel",
+        "evidence": [
+          "delivering shocks at up to 860 volts"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה וולט יכול להפיק צלופח חשמלי?",
+    "unit": "וולט",
+    "answer": 860,
+    "explanation": "עד 860 וולט – כמעט פי 4 משקע בבית. והוא בכלל לא צלופח, אלא דג סכין. פחות מפחיד בשם, לא במכה.",
+    "id": "animals-031",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mantis shrimp — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mantis_shrimp",
+        "evidence": [
+          "speeds of 23 m/s (83 km/h"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "באיזו מהירות מכה שרימפס הגמל שלמה את טרפו, במטרים לשנייה?",
+    "unit": "מטר לשנייה",
+    "answer": 23,
+    "explanation": "23 מטר בשנייה (83 קמ״ש) מתוך עמידה, בתאוצה של יותר מ-10,000 g. המכה כל כך מהירה שהיא יוצרת במים בועות שקורסות – כלומר הטרף חוטף מכה שנייה בחינם.",
+    "id": "animals-032",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Desert locust — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Desert_locust",
+        "evidence": [
+          "a typical swarm can be made up of 150 million locusts per square kilometre"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה ארבה יש בקילומטר רבוע אחד של נחיל?",
+    "unit": "ארבה",
+    "answer": 150000000,
+    "explanation": "כ-150 מיליון. מכת ארבה זה לא רק סיפור מההגדה.",
+    "id": "animals-033",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sheep farming in New Zealand — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sheep_farming_in_New_Zealand",
+        "evidence": [
+          "there are 39 million sheep in the country (a count of about 10 per human)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה כבשים יש בניו זילנד על כל תושב?",
+    "unit": "כבשים",
+    "answer": 10,
+    "explanation": "כ-10 כבשים לכל אדם – 39 מיליון בסך הכול. שם, לספור כבשים כדי להירדם זה פרויקט לכל הלילה.",
+    "id": "animals-034",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Shark — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shark",
+        "evidence": [
+          "some sharks lose 30000 or more teeth in their lifetime"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שיניים כריש יכול לאבד במהלך החיים?",
+    "unit": "שיניים",
+    "answer": 30000,
+    "explanation": "30 אלף ויותר! השיניים שלו מתחלפות כמו על מסוע. פיית השיניים פשטה רגל מזמן.",
+    "id": "animals-035",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Emperor penguin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emperor_penguin",
+        "evidence": [
+          "weighing from 22 to 45 kg"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קילוגרם שוקל פינגווין קיסרי כבד במיוחד?",
+    "unit": "ק\"ג",
+    "answer": 45,
+    "explanation": "בין 22 ל-45 ק״ג, וגובה של עד מטר. הזכרים צמים חודשים שלמים בחורף האנטארקטי כדי לחמם את הביצה. אבות השנה.",
+    "id": "animals-036",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Creme Puff (cat) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Creme_Puff_(cat)",
+        "evidence": [
+          "when she died at the age of 38 years and 3 days"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "לאיזה גיל הגיעה החתולה הזקנה ביותר שתועדה?",
+    "unit": "שנים",
+    "answer": 38,
+    "explanation": "38 שנים ושלושה ימים! לפי הבעלים, היא אכלה בייקון, ביצים וברוקולי.",
+    "id": "animals-037",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Giraffe — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Giraffe",
+        "evidence": [
+          "a giraffe's tongue is about 45 cm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה אורך הלשון של ג'ירפה, בסנטימטרים?",
+    "unit": "ס\"מ",
+    "answer": 45,
+    "explanation": "כ-45 ס״מ, והיא שחורה. ג'ירפות גם מנקות איתה את האוזניים. כן.",
+    "id": "animals-038",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Pronghorn — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pronghorn",
+        "evidence": [
+          "running speeds up to 55 mph (88.5 km/h)"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה מהירות הריצה המרבית של אנטילופת הפרונגהורן, בקמ\"ש?",
+    "unit": "קמ\"ש",
+    "answer": 88.5,
+    "explanation": "עד 88.5 קמ״ש – החיה היבשתית המהירה ביבשת אמריקה. והיא מסוגלת להחזיק מהירות גבוהה הרבה יותר זמן מהברדלס.",
+    "id": "animals-039",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sperm whale — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sperm_whale",
+        "evidence": [
+          "mature males average 16 metres"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה האורך הממוצע של לווייתן זרע זכר בוגר, במטרים?",
+    "unit": "מטרים",
+    "answer": 16,
+    "explanation": "כ-16 מטר בממוצע, כשהראש מהווה עד שליש מהגוף. במוח שלו – הגדול בממלכת החי – כנראה עוברות מחשבות על דיונונים.",
+    "id": "animals-040",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Dragonfly — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dragonfly",
+        "evidence": [
+          "have nearly 24000 ommatidia each"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה עיניים זעירות יש בכל עין של שפירית?",
+    "unit": "אומטידיות",
+    "answer": 24000,
+    "explanation": "כמעט 24 אלף בכל עין! לכן כמעט אי אפשר לתפוס שפירית ביד – היא רואה אתכם מכל כיוון.",
+    "id": "animals-041",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hippopotamus — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hippopotamus",
+        "evidence": [
+          "adults average 1.5 t (1.7 short tons) for bulls"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה טונות שוקל בממוצע זכר בוגר של היפופוטם?",
+    "unit": "טונות",
+    "answer": 1.5,
+    "explanation": "כ-1.5 טון בממוצע. והוא נחשב לאחד היונקים המסוכנים באפריקה – למרות שהוא אוכל בעיקר עשב. לא כדאי לשפוט לפי התפריט.",
+    "id": "animals-042",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Polar bear — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Polar_bear",
+        "evidence": [
+          "with adult males weighing 300–800 kg"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קילוגרם יכול לשקול דוב קוטב זכר בוגר (הגבול העליון)?",
+    "unit": "ק\"ג",
+    "answer": 800,
+    "explanation": "עד 800 ק״ג – הטורף היבשתי הגדול בעולם. והפרווה שלו בכלל לא לבנה: היא שקופה, והעור מתחתיה שחור.",
+    "id": "animals-043",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Housefly — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Housefly",
+        "evidence": [
+          "adult flies normally live for two to four weeks"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שבועות (הגבול העליון) חי זבוב בית בוגר?",
+    "unit": "שבועות",
+    "answer": 4,
+    "explanation": "שבועיים עד ארבעה שבועות. ובזמן הקצר הזה הוא מספיק להטיל מאות ביצים ולבקר בכל צלחת פתוחה בבית. יעילות שמעוררת קנאה.",
+    "id": "animals-044",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Komodo dragon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Komodo_dragon",
+        "evidence": [
+          "weighing up to 150 kg"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קילוגרם יכול לשקול דרקון קומודו?",
+    "unit": "ק\"ג",
+    "answer": 150,
+    "explanation": "עד 150 ק״ג ואורך של 3 מטר – הלטאה הגדולה בעולם. והנשיכה שלה ארסית. לא הייתם רוצים להיתקע איתו במעלית.",
+    "id": "animals-045",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Gorilla — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gorilla",
+        "evidence": [
+          "weights between 68 and 227 kg"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קילוגרם יכול לשקול גורילה (הגבול העליון של הטווח)?",
+    "unit": "ק\"ג",
+    "answer": 227,
+    "explanation": "עד 227 ק״ג. וגם עם כל השרירים – גורילות הן בעיקר צמחוניות שמבלות את היום באכילה ובמנוחה. שאיפות.",
+    "id": "animals-046",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Ant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ant",
+        "evidence": [
+          "of an estimated total of 22000 species"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מיני נמלים קיימים בעולם, לפי ההערכה הכוללת?",
+    "unit": "מינים",
+    "answer": 22000,
+    "explanation": "כ-22 אלף מינים, ומתוכם כ-13,800 כבר תוארו. ועדיין, איכשהו, תמיד אותו מין מוצא את הסוכר בארון שלכם.",
+    "id": "animals-047",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Butterfly — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Butterfly",
+        "evidence": [
+          "a total of about 20000 species"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה מיני פרפרים מוכרים בעולם?",
+    "unit": "מינים",
+    "answer": 20000,
+    "explanation": "כ-20 אלף מינים בשבע משפחות. הפרפר הוא בעצם זחל שעשה קורס הסבה מקצועית מוצלח במיוחד.",
+    "id": "animals-048",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Cockroach — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cockroach",
+        "evidence": [
+          "4600 species and over 460 genera are described"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מינים של תיקנים מתוארים בעולם?",
+    "unit": "מינים",
+    "answer": 4600,
+    "explanation": "כ-4,600 מינים – ורק מעט מאוד מהם מזיקים שחיים לצד בני אדם. השאר חיים ביערות ואין להם עניין במטבח שלכם. בערך.",
+    "id": "animals-049",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mosquito — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mosquito",
+        "evidence": [
+          "consisting of 3600 species"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מינים של יתושים יש בעולם?",
+    "unit": "מינים",
+    "answer": 3600,
+    "explanation": "כ-3,600 מינים, ורק חלק קטן מהם עוקץ בני אדם. ואיכשהו, כולם מוצאים את האוזן שלכם בדיוק כשנרדמתם.",
+    "id": "animals-050",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Crocodile — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Crocodile",
+        "evidence": [
+          "their 80 teeth up to 50 times"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה פעמים תנין מחליף כל שן במהלך החיים?",
+    "unit": "פעמים",
+    "answer": 50,
+    "explanation": "עד 50 פעם לכל אחת מ-80 השיניים! ליד כל שן מחכה כבר המחליפה.",
+    "id": "animals-051",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Jellyfish — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jellyfish",
+        "evidence": [
+          "jellyfish have been in existence for at least 500 million years"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "לפחות כמה מיליוני שנים קיימות מדוזות?",
+    "unit": "מיליוני שנים",
+    "answer": 500,
+    "explanation": "לפחות 500 מיליון שנה. הן שרדו את הדינוזאורים – בלי מוח בכלל.",
+    "id": "animals-052",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Crocodile — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Crocodile",
+        "evidence": [
+          "in their 35- to 75-year lifespan"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שנים (הגבול העליון) חי תנין?",
+    "unit": "שנים",
+    "answer": 75,
+    "explanation": "בין 35 ל-75 שנה. תנינים כמעט לא השתנו כבר עשרות מיליוני שנים. כשמשהו עובד, לא נוגעים.",
+    "id": "animals-053",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "עד 300 ק״ג ביום",
+      "‏300 × 365 ≈ 109,500 ק״ג ≈ 110 טון"
+    ],
+    "assumptions": [
+      "אכילה בקצב המרבי בכל יום בשנה"
+    ],
+    "sources": [
+      {
+        "title": "Elephant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elephant",
+        "evidence": [
+          "they can eat as much as 300 kg (660 lb) of food"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה טונות אוכל יכול פיל לאכול בשנה?",
+    "unit": "טונות",
+    "answer": 110,
+    "explanation": "עד כ-110 טון בשנה – משקל של כ-18 פילים בוגרים! מי שאומר 'אני אוכל כמו פיל' כנראה לא באמת התכוון.",
+    "id": "animals-054",
+    "origin": "editorial",
+    "style": "absurd",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "שינה ממוצעת: 13.5 שעות ביממה",
+      "‏15 × 13.5 ÷ 24 ≈ 8.4 שנים"
+    ],
+    "assumptions": [
+      "חתול שחי 15 שנה וישן 13.5 שעות ביממה לאורך כל חייו"
+    ],
+    "sources": [
+      {
+        "title": "Cat — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cat",
+        "evidence": [
+          "with 13 to 14 being the average"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה שנים מתוך 15 שנות חיים חתול בית ישן?",
+    "unit": "שנים",
+    "answer": 8.4,
+    "explanation": "כ-8.4 שנים. ובשאר הזמן הוא מסתכל עליכם בבוז.",
+    "id": "animals-055",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏1,260 × 60 = 75,600"
+    ],
+    "assumptions": [
+      "דופק מרבי קבוע לאורך שעה"
+    ],
+    "sources": [
+      {
+        "title": "Hummingbird — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hummingbird",
+        "evidence": [
+          "can reach as high as 1260 beats per minute"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה פעמים פועם הלב של יונק דבש בשעה אחת בקצב המרבי?",
+    "unit": "פעימות",
+    "answer": 75600,
+    "explanation": "כ-75,600 פעימות בשעה – יותר ממה שהלב שלכם פועם בשבע-עשרה שעות. מעניין אם הוא אי פעם נרגע.",
+    "id": "animals-056",
+    "origin": "editorial",
+    "style": "absurd",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏100 קמ״ש ≈ 27.8 מטר בשנייה",
+      "‏100 ÷ 27.8 ≈ 3.6 שניות"
+    ],
+    "assumptions": [
+      "מהירות שיא מהרגע הראשון (בלי זמן האצה)"
+    ],
+    "sources": [
+      {
+        "title": "Cheetah — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cheetah",
+        "evidence": [
+          "capable of running at 93–104 km/h"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה שניות לוקח לברדלס לרוץ 100 מטר?",
+    "unit": "שניות",
+    "answer": 3.6,
+    "explanation": "כ-3.6 שניות – פחות מחצי מהשיא של אוסיין בולט. עכשיו ברור למה לא מזמינים ברדלסים לאולימפיאדה.",
+    "id": "animals-057",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "בולט: 100 מטר ב-9.58 שניות ≈ 10.4 מ' לשנייה ≈ 37.6 קמ״ש",
+      "ברדלס: כ-100 קמ״ש",
+      "‏100 ÷ 37.6 ≈ 2.7"
+    ],
+    "assumptions": [
+      "מהירות שיא קבועה של הברדלס"
+    ],
+    "sources": [
+      {
+        "title": "Usain Bolt — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Usain_Bolt",
+        "evidence": [
+          "'''[[100 metres|100 m]]''': 9.58 (2009"
+        ]
+      },
+      {
+        "title": "Cheetah — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cheetah",
+        "evidence": [
+          "capable of running at 93–104 km/h"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "פי כמה מהיר ברדלס במהירות שיא ממהירות הממוצעת של אוסיין בולט בשיא העולם ב-100 מטר?",
+    "unit": "פי",
+    "answer": 2.7,
+    "explanation": "פי 2.7 בערך. בולט רץ בממוצע כ-37.6 קמ״ש לאורך 100 מטר. ברדלס ב-100 קמ״ש היה מסיים, שותה מים, ומחכה לו בקו הסיום.",
+    "id": "animals-058",
+    "origin": "editorial",
+    "style": "absurd",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Arctic tern — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Arctic_tern",
+        "evidence": [
+          "travel some 2.4 million km (1.5 million mi) during its lifetime"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קילומטרים עפה שחפית קוטב במהלך כל החיים שלה?",
+    "unit": "ק\"מ",
+    "answer": 2400000,
+    "explanation": "כ-2.4 מיליון ק״מ – יותר משלוש פעמים הלוך-חזור לירח. ואתם מתלוננים על קונקשן.",
+    "id": "animals-059",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏14 ק״ג ביום × 365 ≈ 5,110 ק״ג",
+      "‏5,110 ק״ג ≈ 5.1 טון"
+    ],
+    "assumptions": [
+      "הגבול העליון של 14 ק״ג ביום, כל יום בשנה"
+    ],
+    "sources": [
+      {
+        "title": "Giant panda — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Giant_panda",
+        "evidence": [
+          "eats 9 to 14 kg (20 to 31 lb) of bamboo shoots per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה טונות במבוק אוכלת פנדה בשנה?",
+    "unit": "טונות",
+    "answer": 5.1,
+    "explanation": "כ-5.1 טון – פי 50 ממשקל הגוף שלה. אצל הפנדה, לאכול זו משרה מלאה.",
+    "id": "animals-060",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "לווייתן כחול: עד 199 טון",
+      "פיל אפריקני זכר: כ-6 טון",
+      "‏199 ÷ 6 ≈ 33"
+    ],
+    "assumptions": [
+      "הלווייתן הכבד ביותר מול פיל ממוצע"
+    ],
+    "sources": [
+      {
+        "title": "Blue whale — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blue_whale",
+        "evidence": [
+          "with estimates of up to 199 t"
+        ]
+      },
+      {
+        "title": "African bush elephant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/African_bush_elephant",
+        "evidence": [
+          "weigh 6.0 t (6.6 short tons) on average"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה פילים שוקלים כמו לווייתן כחול אחד?",
+    "unit": "פי",
+    "answer": 33,
+    "explanation": "כ-33 פילים. והלווייתן ניזון בעיקר מסרטנים קטנטנים בגודל אצבע.",
+    "id": "animals-061",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏389 קמ״ש = 389 ק״מ בשעה",
+      "‏3,600 שניות ÷ 389 ≈ 9.3"
+    ],
+    "assumptions": [
+      "מהירות שיא קבועה לאורך כל הצלילה"
+    ],
+    "sources": [
+      {
+        "title": "Peregrine falcon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peregrine_falcon",
+        "evidence": [
+          "stooping at a top speed of 389 km/h"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שניות לוקח לבז נודד בצלילה לעבור קילומטר אחד?",
+    "unit": "שניות",
+    "answer": 9.3,
+    "explanation": "כ-9.3 שניות לקילומטר. רוב האנשים לא מספיקים לקשור שרוך בזמן הזה.",
+    "id": "animals-062",
+    "origin": "editorial",
+    "style": "absurd",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Capybara — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Capybara",
+        "evidence": [
+          "typically weigh 35 to 66 kg"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה קילוגרם יכולה לשקול קפיבָּרָה, המכרסם הגדול בעולם (הגבול העליון)?",
+    "unit": "ק\"ג",
+    "answer": 66,
+    "explanation": "עד 66 ק״ג – כמו אדם בוגר. והיא מסתדרת עם כולם: ברשת יש אינסוף תמונות של ציפורים, קופים ותנינים שיושבים עליה בשלווה.",
+    "id": "animals-063",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orca — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orca",
+        "evidence": [
+          "weigh in excess of 6 t"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה טונות (לפחות) שוקל זכר בוגר של לווייתן קטלן (אורקה)?",
+    "unit": "טונות",
+    "answer": 6,
+    "explanation": "יותר מ-6 טון ואורך של 6–8 מטרים. למרות השם, האורקה הוא בכלל דולפין. דולפין גדול מאוד, שלא כדאי להרגיז.",
+    "id": "animals-064",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Crocodile — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Crocodile",
+        "evidence": [
+          "their 80 teeth up to 50 times"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שיניים יש לתנין?",
+    "unit": "שיניים",
+    "answer": 80,
+    "explanation": "80 שיניים, וכל אחת מוחלפת עד 50 פעם במהלך החיים. רופא השיניים של התנינים היה עשיר – אם היה שורד.",
+    "id": "animals-065",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mantis shrimp — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mantis_shrimp",
+        "evidence": [
+          "with an acceleration of 10400 g"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "בתאוצה של כמה g מכה שרימפס הגמל שלמה?",
+    "unit": "g",
+    "answer": 10400,
+    "explanation": "כ-10,400 g – כמו קליע. טייס קרב מתעלף ב-9 g. השרימפס ממשיך לארוחת ערב.",
+    "id": "animals-066",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Shark — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shark",
+        "evidence": [
+          "the rate of tooth replacement varies from once every 8 to 10 days"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה ימים (לכל המהירים) לוקח לכריש להחליף שן?",
+    "unit": "ימים",
+    "answer": 8,
+    "explanation": "כל 8–10 ימים אצל חלק מהמינים! לכרישים יש 'מסוע שיניים' – השיניים פשוט זזות קדימה כשהקדמיות נושרות.",
+    "id": "animals-067",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Giraffe — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Giraffe",
+        "evidence": [
+          "the average weight is 1192"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה המשקל הממוצע של ג'ירפה, בקילוגרמים?",
+    "unit": "ק\"ג",
+    "answer": 1192,
+    "explanation": "כ-1,192 ק״ג בממוצע. והיא ישנה רק שעות ספורות ביממה, לרוב בעמידה. עם צוואר כזה, לא פשוט למצוא כרית.",
+    "id": "animals-068",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Emperor penguin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emperor_penguin",
+        "evidence": [
+          "weighing from 22 to 45 kg"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שוקל פינגווין קיסרי קטן במיוחד, בקילוגרמים (הגבול התחתון)?",
+    "unit": "ק\"ג",
+    "answer": 22,
+    "explanation": "בין 22 ל-45 ק״ג. במהלך החורף הזכרים מאבדים כמעט חצי ממשקלם בזמן שהם מחממים את הביצה. דיאטת חירום אנטארקטית.",
+    "id": "animals-069",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "מרחק לאורך החיים: כ-2.4 מיליון ק״מ",
+      "‏2,400,000 ÷ 40,075 ≈ 60"
+    ],
+    "assumptions": [
+      "היקף כדור הארץ בקו המשווה"
+    ],
+    "sources": [
+      {
+        "title": "Arctic tern — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Arctic_tern",
+        "evidence": [
+          "travel some 2.4 million km (1.5 million mi) during its lifetime"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "circumference 40075 .017 km equatorial"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה פעמים מקיפה שחפית קוטב את כדור הארץ (במרחק) במהלך חייה?",
+    "unit": "פעמים",
+    "answer": 60,
+    "explanation": "כ-60 הקפות של כדור הארץ, בכוח כנפיים בלבד. ואתם מתלוננים על נסיעה לאילת.",
+    "id": "animals-070",
+    "origin": "editorial",
+    "style": "absurd",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏70,900 ק״מ בשנה ÷ 365 ≈ 194"
+    ],
+    "assumptions": [
+      "ממוצע על פני השנה (בפועל יש ימים של מנוחה וימים של מעוף ארוך)"
+    ],
+    "sources": [
+      {
+        "title": "Arctic tern — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Arctic_tern",
+        "evidence": [
+          "covered 70900 km (38300 nmi) on average in a year"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה קילומטרים עפה שחפית קוטב ביום, בממוצע על פני שנה?",
+    "unit": "ק\"מ",
+    "answer": 194,
+    "explanation": "כ-194 ק״מ ביום, כל יום, כל השנה. כמו לנסוע מתל אביב לבאר שבע וחזרה – רק בלי מכונית ובלי עצירה לפלאפל.",
+    "id": "animals-071",
+    "origin": "editorial",
+    "style": "absurd",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Alpheidae — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alpheidae",
+        "evidence": [
+          "a peak pressure level of 218 decibels"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה דציבלים מגיעה הנקישה של שרימפס האקדח?",
+    "unit": "דציבלים",
+    "answer": 218,
+    "explanation": "כ-218 דציבלים (מתחת למים) – מהקולות החזקים בים. הוא מהמם דגים בגל הלם מהצבת. זה לא שרימפס, זה רובה.",
+    "id": "animals-072",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bombardier beetle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bombardier_beetle",
+        "evidence": [
+          "raises the temperature of the mixture to near 100 °c"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "לאיזו טמפרטורה מגיע הסילון שחיפושית ההפצצה יורה על אויביה?",
+    "unit": "מעלות צלזיוס",
+    "answer": 100,
+    "explanation": "כמעט 100 מעלות – רתיחה! היא מערבבת כימיקלים בבטן ויורה סילון רותח. נשק כימי בגודל ציפורן.",
+    "id": "animals-073",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Periodical cicadas — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Periodical_cicadas",
+        "evidence": [
+          "develop for the next 13 or 17 years"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שנים, לכל היותר, צרצרי הציקדה מחכים מתחת לאדמה לפני שהם יוצאים?",
+    "unit": "שנים",
+    "answer": 17,
+    "explanation": "עד 17 שנה! ואז הם יוצאים במיליונים, שרים כמה שבועות – ומתים. מסיבה של פעם ב-17 שנה.",
+    "id": "animals-074",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bamboo — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bamboo",
+        "evidence": [
+          "in the range of 30–100 mm (1–4 in) per day"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מילימטרים ביום (הגבול העליון) גדל במבוק בתקופת הצמיחה, באקלים ממוזג?",
+    "unit": "מ\"מ ביום",
+    "answer": 100,
+    "explanation": "עד 100 מ״מ – 10 ס״מ ביום! ומינים טרופיים גדלים אפילו מהר יותר. אפשר כמעט לשבת ולראות אותו גדל.",
+    "id": "animals-075",
+    "origin": "editorial",
+    "style": "surprising",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Rafflesia arnoldii — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rafflesia_arnoldii",
+        "evidence": [
+          "weighs up to 11 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קילו יכול לשקול פרח אחד – הגדול בעולם?",
+    "unit": "ק\"ג",
+    "answer": 11,
+    "explanation": "עד 11 ק״ג, בקוטר מטר! והוא מסריח כמו בשר רקוב כדי למשוך זבובים. לא מומלץ לט״ו באב.",
+    "id": "animals-076",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Pando (tree) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pando_(tree)",
+        "evidence": [
+          "pando has an estimated 47000 stems"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "מכמה 'עצים' מורכב היער בארה\"ב שהוא בעצם עץ אחד ענק?",
+    "unit": "גזעים",
+    "answer": 47000,
+    "explanation": "כ-47 אלף גזעים – כולם אותו צפצפה, עם אותם שורשים ואותו DNA. יער שלם שהוא בעצם יצור אחד.",
+    "id": "animals-077",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Blue whale — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blue_whale",
+        "evidence": [
+          "the weight of the heart of a stranded north atlantic blue whale was 180 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה קילו שוקל הלב של לווייתן כחול?",
+    "unit": "ק\"ג",
+    "answer": 180,
+    "explanation": "כ-180 ק״ג – הלב הגדול בממלכת החי. כמו שני אנשים בוגרים, ופועם רק כמה פעמים בדקה.",
+    "id": "animals-078",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sailfish — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sailfish",
+        "evidence": [
+          "maximum swimming speeds of 35 m/s (125 km/h; 80 mph)"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה הייתה ההערכה הישנה למהירות השחייה המרבית של דג המפרשית, בקמ\"ש?",
+    "unit": "קמ\"ש",
+    "answer": 125,
+    "explanation": "כ-125 קמ״ש לפי ההערכות הישנות – אבל מחקרים חדשים הורידו מאוד את ההערכה. דוגמה יפה לכך שגם מדע מתקן את עצמו.",
+    "id": "animals-079",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Titan arum — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Titan_arum",
+        "evidence": [
+          "the inflorescence can reach over 3 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "לאיזה גובה, במטרים, יכול להגיע 'פרח הגופה'?",
+    "unit": "מטרים",
+    "answer": 3,
+    "explanation": "יותר מ-3 מטרים! הוא פורח פעם בכמה שנים ומסריח כמו גופה – ואנשים קונים כרטיסים כדי להריח.",
+    "id": "animals-080",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "לב לווייתן: 180 ק״ג",
+      "מוח אדם: כ-1.3 ק״ג",
+      "‏180 ÷ 1.3 ≈ 138"
+    ],
+    "assumptions": [
+      "מוח אדם במשקל ממוצע של 1.3 ק״ג (טווח 1.2–1.4)"
+    ],
+    "sources": [
+      {
+        "title": "Blue whale — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blue_whale",
+        "evidence": [
+          "the weight of the heart of a stranded north atlantic blue whale was 180 kg"
+        ]
+      },
+      {
+        "title": "Human brain — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_brain",
+        "evidence": [
+          "weighs on average about 1.2–1.4 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "פי כמה כבד הלב של לווייתן כחול מהמוח שלכם?",
+    "unit": "פי",
+    "answer": 138,
+    "explanation": "פי 138 בערך. גם אצל הלווייתן, הלב לא בדיוק מקשיב לראש.",
+    "id": "animals-081",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏30 מטר = 3,000 ס״מ",
+      "‏3,000 ÷ 10 ס״מ ביום = 300 ימים"
+    ],
+    "assumptions": [
+      "קצב צמיחה מרבי וקבוע של 100 מ״מ ביום (בפועל הצמיחה מהירה רק בעונה)"
+    ],
+    "sources": [
+      {
+        "title": "Bamboo — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bamboo",
+        "evidence": [
+          "in the range of 30–100 mm (1–4 in) per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה ימים ייקח לבמבוק לגדול לגובה של בניין בן עשר קומות?",
+    "unit": "ימים",
+    "answer": 300,
+    "explanation": "כ-300 ימים – פחות משנה. בנייה ירוקה במובן הכי מילולי.",
+    "id": "animals-082",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "0.00275 מ׳ בשנייה × 3,600 ≈ 9.9 מטר בשעה",
+      "478,700 מ׳ ÷ 0.00275 ≈ 174 מיליון שניות",
+      "174,000,000 ÷ 31,557,600 ≈ 5.5"
+    ],
+    "assumptions": [
+      "מהירות השיא העולמי של חילזון, 2.75 מ״מ בשנייה, כל הדרך",
+      "אורך כביש 90: 478.7 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "world record speed of the fastest snail"
+        ]
+      },
+      {
+        "title": "כביש 90 — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%91%D7%99%D7%A9_90",
+        "evidence": [
+          "הכביש הארוך במדינה – 478.7 קילומטר"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שנים ייקח לחילזון הכי מהיר בעולם לזחול את כל כביש 90, ממטולה עד אילת, בלי לעצור?",
+    "unit": "שנים",
+    "answer": 5.5,
+    "explanation": "כ-5.5 שנים, בלי לישון ובלי הפסקות לחסה. השיא העולמי של חלזונות הוא בערך 10 מטר בשעה. בכביש 90 יש גם קטעים של 90 קמ״ש, אבל הוא לא ממהר.",
+    "id": "animals-083",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(238 + 380) ÷ 2 = 309 גרם ליונה",
+      "18,475 ÷ 0.309 ≈ 59,800"
+    ],
+    "assumptions": [
+      "אוטובוס עירוני מרצדס סיטארו במשקל 18,475 ק״ג (הנתון הנמוך)",
+      "יונת סלע ממוצעת: 309 גרם"
+    ],
+    "sources": [
+      {
+        "title": "Rock dove — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rock_dove",
+        "evidence": [
+          "ranges from 238–380 g"
+        ]
+      },
+      {
+        "title": "Mercedes-Benz Citaro — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_Citaro",
+        "evidence": [
+          "\"weight\":{\"wt\":\"{{convert|18475|-|29000|kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה יונים צריך כדי לשקול כמו אוטובוס עירוני?",
+    "unit": "יונים",
+    "answer": 60000,
+    "explanation": "כ-60 אלף יונים, כל אחת כ-300 גרם, מול אוטובוס של כ-18.5 טון. ויש להן יתרון: הן לא תקועות בנתיבי איילון.",
+    "id": "animals-084",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(81 + 99) ÷ 2 = 90 ס״מ לאלפקה",
+      "58 ÷ 0.9 ≈ 64"
+    ],
+    "assumptions": [
+      "גובה טירת סינדרלה: 58 מטר",
+      "אלפקה ממוצעת: 90 ס״מ עד הכתף"
+    ],
+    "sources": [
+      {
+        "title": "Cinderella Castle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cinderella_Castle",
+        "evidence": [
+          "height 189 ft (58 m)"
+        ]
+      },
+      {
+        "title": "Alpaca — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alpaca",
+        "evidence": [
+          "between 81 and 99 centimetres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה אלפקות צריך להעמיד אחת על השנייה כדי להגיע לראש טירת סינדרלה בדיסני?",
+    "unit": "אלפקות",
+    "answer": 64,
+    "explanation": "כ-64 אלפקות. בעשרים האחרונות כבר אפשר לראות את הזיקוקים. ואת הפרצוף של הפקח.",
+    "id": "animals-085",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10,452 ÷ 300 ≈ 35"
+    ],
+    "assumptions": [
+      "צלחת השיא: 10,452 ק״ג חומוס",
+      "פיל אוכל עד 300 ק״ג ביום"
+    ],
+    "sources": [
+      {
+        "title": "Elephant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elephant",
+        "evidence": [
+          "they can eat as much as 300 kg (660 lb) of food"
+        ]
+      },
+      {
+        "title": "חומוס — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%97%D7%95%D7%9E%D7%95%D7%A1",
+        "evidence": [
+          "שהגיש 10452 קילוגרם של חומוס על צלחת קרמיקה"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ימים ייקח לפיל רעב לחסל את צלחת החומוס הגדולה בעולם?",
+    "unit": "ימים",
+    "answer": 35,
+    "explanation": "כ-35 ימים של חומוס בלבד. בלי פיתה, בלי פול, בלי לנגב. פיל מסכן.",
+    "id": "animals-086",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4.5 ק״ג = 4,500,000 מ״ג",
+      "4,500,000 ÷ 21.4 ≈ 210,000"
+    ],
+    "assumptions": [
+      "חתול בית ממוצע: 4.5 ק״ג (אמצע הטווח 4–5)",
+      "זבוב בית: 21.4 מיליגרם"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "adult housefly ( musca domestica , 21.4 milligrams)",
+          "4–5 kg housecat"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה זבובים שוקלים ביחד כמו חתול אחד?",
+    "unit": "זבובים",
+    "answer": 210000,
+    "explanation": "כ-210 אלף זבובים. כלומר החתול שלכם שוקל כמו נחיל שלם. ועדיין, זבוב אחד מספיק כדי להוציא אותו מדעתו.",
+    "id": "animals-087",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(2,700 + 6,000) ÷ 2 = 4,350 ק״ג",
+      "4,350,000 גרם ÷ 30 ≈ 145,000"
+    ],
+    "assumptions": [
+      "פיל בוגר: 4,350 ק״ג (אמצע הטווח)",
+      "עכבר בוגר: 30 גרם (אמצע הטווח 20–40)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "adult mouse ( mus musculus , 20–40 grams)",
+          "2700–6000 kg adult elephant"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה עכברים שוקלים ביחד כמו פיל אחד?",
+    "unit": "עכברים",
+    "answer": 145000,
+    "explanation": "כ-145 אלף עכברים. ולפי האגדה, הפיל מפחד מכל אחד מהם.",
+    "id": "animals-088",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,121 ÷ 180 ≈ 6.2"
+    ],
+    "assumptions": [
+      "גזע העץ גנרל שרמן: 1,121 טון",
+      "הלווייתן הכחול הגדול ביותר: 180 טון"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "trunk of the giant sequoia tree named general sherman , largest living tree by trunk volume (1121 tonnes)",
+          "largest animal ever, a blue whale (180 tonnes)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "הגזע של העץ הגדול בעולם שוקל כמו כמה לווייתנים כחולים?",
+    "unit": "לווייתנים",
+    "answer": 6.2,
+    "explanation": "כ-6 לווייתנים כחולים! הגזע של ״הגנרל שרמן״ בקליפורניה שוקל 1,121 טון. והוא עוד גדל.",
+    "id": "animals-089",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "180 ÷ 4.5 = 40"
+    ],
+    "assumptions": [
+      "אריה זכר: 180 ק״ג",
+      "חתול בית: 4.5 ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "mature lion , female (130 kg) and male (180 kg)",
+          "4–5 kg housecat"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה חתולי בית שוקלים ביחד כמו אריה אחד?",
+    "unit": "חתולים",
+    "answer": 40,
+    "explanation": "כ-40 חתולים. ולמרות זאת, חתול אחד יגרש את האריה מהספה בתוך שתי דקות.",
+    "id": "animals-090",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "478.7 ק״מ = 478,700 מטר = 478,700,000 מ״מ",
+      "478,700,000 ÷ 5 ≈ 95,700,000"
+    ],
+    "assumptions": [
+      "נמלה אדומה ממוצעת: 5 מ״מ",
+      "אורך כביש 90: 478.7 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "5 mm – length of an average red ant"
+        ]
+      },
+      {
+        "title": "כביש 90 — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%91%D7%99%D7%A9_90",
+        "evidence": [
+          "הכביש הארוך במדינה – 478.7 קילומטר"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה נמלים צריך לסדר בשורה כדי למתוח קו ממטולה עד אילת לאורך כביש 90?",
+    "unit": "נמלים",
+    "answer": 96000000,
+    "explanation": "כ-96 מיליון נמלים. בעולם יש בערך 20 קוודריליון, כך שלא תהיה בעיה למצוא מתנדבות.",
+    "id": "animals-091",
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — Route 90 (line-up template)"
+  },
+  {
+    "calculation": [
+      "53 ק״מ = 53,000 מטר",
+      "53,000 ÷ 0.08 = 662,500 שניות",
+      "662,500 ÷ 86,400 ≈ 7.7"
+    ],
+    "assumptions": [
+      "מהירות מרבית של עצלן: 0.08 מטר בשנייה, כל הזמן",
+      "קו החוף של הכנרת: כ-53 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "the top speed of a sloth"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "shore length 1 53 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ימים ייקח לעצלן להקיף את כל הכנרת, במהירות המרבית שלו ובלי לעצור?",
+    "unit": "ימים",
+    "answer": 7.7,
+    "explanation": "כמעט 8 ימים, וזה כשהוא ממש ממהר. עצלן אמיתי יעצור באמצע לנמנם, ויגיע לטבריה בשנה הבאה.",
+    "id": "animals-092",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(2.5 + 4) ÷ 2 = 3.25 ק״ג לתינוק",
+      "180 ÷ 3.25 ≈ 55"
+    ],
+    "assumptions": [
+      "לב של לווייתן כחול: 180 ק״ג",
+      "תינוק ממוצע ביום הלידה: 3.25 ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Blue whale — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blue_whale",
+        "evidence": [
+          "the weight of the heart of a stranded north atlantic blue whale was 180 kg"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "2.5–4 kg newborn human baby"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "הלב של לווייתן כחול שוקל כמו כמה תינוקות שרק נולדו?",
+    "unit": "תינוקות",
+    "answer": 55,
+    "explanation": "כ-55 תינוקות! לב אחד שוקל 180 ק״ג. ותינוק לווייתן, אגב, שוקל כבר בלידה כמה טונות.",
+    "id": "animals-093",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,500,000 ליטר ÷ 40 ליטר ביום = 62,500 ימים",
+      "62,500 ÷ 365 ≈ 171"
+    ],
+    "assumptions": [
+      "פיל שותה כ-40 ליטר ביום"
+    ],
+    "sources": [
+      {
+        "title": "Elephant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elephant",
+        "evidence": [
+          "they can eat as much as 300 kg (660 lb) of food and drink 40 l"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שנים ייקח לפיל לשתות בריכה אולימפית שלמה?",
+    "unit": "שנים",
+    "answer": 171,
+    "explanation": "כ-171 שנה – יותר מכל חיי הפיל, פי שניים ויותר. אז הוא יצטרך עזרה מהנכדים. ומהנינים.",
+    "id": "animals-094",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "320 קמ״ש ÷ 3.6 ≈ 88.9 מטר בשנייה",
+      "187 ÷ 88.9 ≈ 2.1"
+    ],
+    "assumptions": [
+      "מהירות צלילה של בז נודד: 320 קמ״ש",
+      "גובה המגדל העגול: 187 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "a diving peregrine falcon —fastest bird"
+        ]
+      },
+      {
+        "title": "Azrieli Center — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Azrieli_Center",
+        "evidence": [
+          "height roof circular: 187 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שניות לוקח לבז נודד בצלילה לעבור את כל הגובה של מגדל עזריאלי העגול?",
+    "unit": "שניות",
+    "answer": 2.1,
+    "explanation": "כ-2 שניות! הבז הנודד צולל במהירות של כ-320 קמ״ש – העוף המהיר בעולם. המעלית בעזריאלי, לשם השוואה, עדיין סוגרת דלתות.",
+    "id": "animals-095",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "3 m – length of a giant gippsland earthworm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר אורכה של תולעת האדמה הענקית שחיה באוסטרליה?",
+    "unit": "מטרים",
+    "answer": 3,
+    "explanation": "3 מטר! תולעת אדמה ארוכה יותר מתנין קטן, שחיה מתחת לאדמה בדרום-מזרח אוסטרליה. אומרים שאפשר לשמוע אותה ״מגרגרת״ כשהיא זוחלת.",
+    "id": "animals-096",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "3.63 m – the record wingspan for living birds (a wandering albatross individual)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר מוטת הכנפיים הגדולה ביותר שנמדדה אצל ציפור חיה?",
+    "unit": "מטרים",
+    "answer": 3.63,
+    "explanation": "3.63 מטר – אלבטרוס נודד. רחב יותר מחדר שינה ממוצע. והוא יכול לדאות שעות בלי להניף כנף.",
+    "id": "animals-097",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "21,000 מטר ÷ 1,500 מטר בשנייה = 14"
+    ],
+    "assumptions": [
+      "קול עובר במים כ-1.5 ק״מ בשנייה",
+      "אורך הכנרת: כ-21 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "1.5 km – distance sound travels in water in one second"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "max. length 21 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שניות לוקח לקול של לווייתן לעבור מתחת למים את כל אורך הכנרת?",
+    "unit": "שניות",
+    "answer": 14,
+    "explanation": "כ-14 שניות בלבד. במים הקול טס פי ארבעה מבאוויר. אז אם היה לווייתן בכנרת, כל טבריה הייתה שומעת עליו לפני ארוחת הבוקר.",
+    "id": "animals-098",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(4.5 + 5.5) ÷ 2 = 5 ק״ג",
+      "(1.2 + 1.4) ÷ 2 = 1.3 ק״ג",
+      "5 ÷ 1.3 ≈ 3.8"
+    ],
+    "assumptions": [
+      "מוח של פיל: 5 ק״ג (אמצע הטווח 4.5–5.5)",
+      "מוח אנושי: 1.3 ק״ג (אמצע הטווח 1.2–1.4)"
+    ],
+    "sources": [
+      {
+        "title": "Elephant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elephant",
+        "evidence": [
+          "the brain of an elephant weighs 4.5–5.5 kg"
+        ]
+      },
+      {
+        "title": "Human brain — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_brain",
+        "evidence": [
+          "weighs on average about 1.2–1.4 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה כבד המוח של פיל מהמוח שלכם?",
+    "unit": "פי",
+    "answer": 3.8,
+    "explanation": "פי 3.8 בערך – 5 ק״ג מול כ-1.3 ק״ג. ובכל זאת, אתם אלה שקוראים את השאלה. (טוב, הפיל זוכר יותר טוב.)",
+    "id": "animals-099",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "300 ק״ג ÷ 0.22 ק״ג ≈ 1,364"
+    ],
+    "assumptions": [
+      "פיל אוכל עד 300 ק״ג ביום",
+      "ביג מק שוקל 220 גרם"
+    ],
+    "sources": [
+      {
+        "title": "Elephant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elephant",
+        "evidence": [
+          "they can eat as much as 300 kg (660 lb) of food"
+        ]
+      },
+      {
+        "title": "Big Mac — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Big_Mac",
+        "evidence": [
+          "per 1 sandwich 7.6 oz (220 g)"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ביג מקים ביום צריך כדי להאכיל פיל רעב, לפי משקל?",
+    "unit": "ביג מקים",
+    "answer": 1360,
+    "explanation": "כ-1,360 ביג מקים ביום. וזה עוד לפני שהוא ביקש צ׳יפס. (פיל אמיתי, כמובן, מעדיף עשב.)",
+    "id": "animals-100",
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — Big Mac vs elephant (same as absurd-066)"
+  },
+  {
+    "calculation": [
+      "86,000,000,000 ÷ 960,000 ≈ 89,600"
+    ],
+    "assumptions": [
+      "כ-86 מיליארד תאי עצב במוח האנושי",
+      "דבורת דבש: כ-960 אלף תאי עצב"
+    ],
+    "sources": [
+      {
+        "title": "Human brain — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_brain",
+        "evidence": [
+          "more than 86 billion neurons"
+        ]
+      },
+      {
+        "title": "List of animals by number of neurons — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_animals_by_number_of_neurons",
+        "evidence": [
+          "honey bee 960000"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מוחות של דבורים צריך כדי להגיע למספר תאי העצב במוח שלכם?",
+    "unit": "מוחות",
+    "answer": 90000,
+    "explanation": "כ-90 אלף מוחות של דבורים! ועדיין, דבורה אחת יודעת לנווט לפרח ולחזור לכוורת. אתם לא תמיד מוצאים את המפתחות.",
+    "id": "animals-101",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "List of animals by number of neurons — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_animals_by_number_of_neurons",
+        "evidence": [
+          "raven 2.171 × 10 ^ 9",
+          "dog 2.253 × 10 ^ 9"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה תאי עצב יש במוח של עורב?",
+    "unit": "תאי עצב",
+    "answer": 2171000000,
+    "explanation": "כ-2.2 מיליארד – כמעט כמו לכלב (2.25 מיליארד)! עורבים פותרים חידות, זוכרים פרצופים ומחזיקים טינה. אז תהיו נחמדים אליהם.",
+    "manualCheck": "Source table: \"raven 2.171 × 10^9\" and \"dog 2.253 × 10^9\" neurons.",
+    "id": "animals-102",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "600,000,000 × 13.5 שעות = 8,100,000,000 שעות",
+      "8,100,000,000 ÷ 8,760 ≈ 925,000"
+    ],
+    "assumptions": [
+      "כ-600 מיליון חתולי בית",
+      "חתול ישן 13.5 שעות ביום (אמצע הממוצע 13–14)"
+    ],
+    "sources": [
+      {
+        "title": "Cat — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cat",
+        "evidence": [
+          "estimated 600 million domestic cats worldwide",
+          "with 13 to 14 being the average"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שנים של שינה מצטברות בכל יום אצל כל חתולי הבית בעולם?",
+    "unit": "שנים",
+    "answer": 925000,
+    "explanation": "כ-925 אלף שנים של שינה – בכל יום! חתולי העולם ישנים ביום אחד יותר מכל ההיסטוריה של המין האנושי.",
+    "id": "animals-103",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "180 ÷ 73 ≈ 2.5"
+    ],
+    "assumptions": [
+      "לווייתן כחול: 180 טון",
+      "ארגנטינוזאורוס: 73 טון"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "largest dinosaur , argentinosaurus (73 tonnes)",
+          "largest animal ever, a blue whale (180 tonnes)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה הלווייתן הכחול הגדול ביותר כבד מהדינוזאור הכבד ביותר שידוע לנו?",
+    "unit": "פי",
+    "answer": 2.5,
+    "explanation": "פי 2.5! הלווייתן הכחול – 180 טון, הארגנטינוזאורוס – 73 טון. כלומר החיה הכי כבדה שחיה אי פעם שוחה איתנו בים, עכשיו.",
+    "id": "animals-104",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(0.8 + 2.1) ÷ 2 ≈ 1.45 × 10¹² ק״ג",
+      "1,450,000,000,000 ÷ 600,000,000,000 ≈ 2.4"
+    ],
+    "assumptions": [
+      "ביומסה עולמית של דגים: 0.8–2.1 טריליון ק״ג (אמצע הטווח)",
+      "מסה של כל בני האדם: 6×10¹¹ ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "global biomass of fish",
+          "total mass of the world's human population"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה כל הדגים באוקיינוסים כבדים, ביחד, מכל בני האדם בעולם?",
+    "unit": "פי",
+    "answer": 2.4,
+    "explanation": "בערך פי 2.4! ויש עוד הרבה מקום לוויכוח, כי ההערכה לדגים נעה בין 0.8 ל-2.1 מיליארד טון. אבל בכל מקרה – הדגים מנצחים.",
+    "id": "animals-105",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "33 − 28 = 5"
+    ],
+    "assumptions": [
+      "הלווייתן הכחול הארוך ביותר שנמדד: 33 מטר",
+      "מגרש כדורסל (פיב״א): 28 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "a blue whale has been measured as 33 m (108 ft) long",
+          "28 metres – length of a standard fiba basketball court"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בכמה מטרים הלווייתן הכחול הארוך ביותר שנמדד ארוך ממגרש כדורסל?",
+    "unit": "מטרים",
+    "answer": 5,
+    "explanation": "ב-5 מטר! לווייתן אחד לא היה נכנס במגרש, גם אם יעשה קצת דיאטה. והוא גם לא יודע לכדרר.",
+    "id": "animals-106",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (acceleration) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(acceleration)",
+        "evidence": [
+          "320 g a jumping human flea"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בתאוצה של כמה g מזנק פרעוש כשהוא קופץ?",
+    "unit": "g",
+    "answer": 320,
+    "explanation": "כ-320g! טייס קרב מתעלף בסביבות 9–12g. הפרעוש? קופץ ככה כל היום, על הכלב שלכם, בלי לחשוב פעמיים.",
+    "id": "animals-107",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (frequency) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(frequency)",
+        "evidence": [
+          "18 hz average house cat's purr"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "באיזה תדר, בהרץ, מגרגר חתול בית ממוצע?",
+    "unit": "הרץ",
+    "answer": 18,
+    "explanation": "כ-18 הרץ – כמעט הצליל הנמוך ביותר שבני אדם מסוגלים לשמוע. יש אפילו מחקרים שבודקים אם הגרגור הזה עוזר לעצמות להחלים.",
+    "id": "animals-108",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "480,000 גרם ÷ 30 גרם = 16,000"
+    ],
+    "assumptions": [
+      "פסנתר כנף: 480 ק״ג",
+      "עכבר: 30 גרם (אמצע הטווח 20–40)"
+    ],
+    "sources": [
+      {
+        "title": "Grand piano — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Grand_piano",
+        "evidence": [
+          "the steinway concert grand (model d) weighs 480 kg"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "adult mouse ( mus musculus , 20–40 grams)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה עכברים צריך כדי לשקול כמו פסנתר כנף לקונצרטים?",
+    "unit": "עכברים",
+    "answer": 16000,
+    "explanation": "כ-16 אלף עכברים. ואם כולם יעלו על הקלידים, אולי סוף סוף תהיה הופעה שהחתול ירצה לראות.",
+    "id": "animals-109",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "828 ÷ 0.08 = 10,350 שניות",
+      "10,350 ÷ 3,600 ≈ 2.9"
+    ],
+    "assumptions": [
+      "מהירות מרבית של עצלן: 0.08 מטר בשנייה, גם בטיפוס",
+      "גובה הבניין: 828 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "the top speed of a sloth"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "828 metres – height of burj khalifa"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שעות ייקח לעצלן לטפס עד ראש בורג׳ ח׳ליפה, במהירות המרבית שלו?",
+    "unit": "שעות",
+    "answer": 2.9,
+    "explanation": "פחות משלוש שעות! מסתבר שעצלן ממהר מגיע לגג הבניין הגבוה בעולם מהר יותר מנסיעה לאילת. השאלה רק אם הוא ירצה לרדת.",
+    "id": "animals-110",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "24 − 19 = 5 שעות ערות ביום",
+      "5 ÷ 24 × 365 ≈ 76"
+    ],
+    "assumptions": [
+      "עטלף ישן 19 שעות ביום (אמצע הטווח 18–20)"
+    ],
+    "sources": [
+      {
+        "title": "Sleep in non-human animals — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sleep_in_non-human_animals",
+        "evidence": [
+          "bats , sleep 18–20 hours per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ימים בשנה, בסך הכול, עטלף נמצא ער?",
+    "unit": "ימים",
+    "answer": 76,
+    "explanation": "כ-76 ימים בשנה – כל השאר שינה! עטלף ישן 18–20 שעות ביממה. חופשה ארוכה במיוחד, עם הפסקות קצרות לארוחת ערב.",
+    "id": "animals-111",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "20,000,000,000,000,000 ÷ 26,500,000,000 ≈ 755,000"
+    ],
+    "assumptions": [
+      "כ-20 קוודריליון נמלים (הערכה שמרנית)",
+      "יותר מ-26.5 מיליארד תרנגולות"
+    ],
+    "sources": [
+      {
+        "title": "Ant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ant",
+        "evidence": [
+          "a conservative estimate of the ants at about 20 × 10 15 (20 quadrillion)"
+        ]
+      },
+      {
+        "title": "Chicken — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chicken",
+        "evidence": [
+          "the global live population of chicken exceeded 26.5 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה נמלים יש בעולם על כל תרנגולת?",
+    "unit": "נמלים",
+    "answer": 755000,
+    "explanation": "כ-755 אלף נמלים לכל תרנגולת! אז אם התרנגולות יום אחד יחליטו להתנקם – אין להן סיכוי.",
+    "id": "animals-112",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Largest organisms — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Largest_organisms",
+        "evidence": [
+          "the longest non- colonial animal is the lion's mane jellyfish (120 ft, 36.6 m)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר אורכה של מדוזת ״רעמת האריה״ – החיה הארוכה ביותר שאינה מושבה?",
+    "unit": "מטרים",
+    "answer": 36.6,
+    "explanation": "36.6 מטר – ארוכה יותר מהלווייתן הכחול! רוב האורך הוא זרועות דקות וצורבות. אז אם ראיתם אחת כזאת בים – תצאו לשתות קפה בחוף.",
+    "id": "animals-113",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "16 טסלה ÷ 0.01 טסלה = 1,600"
+    ],
+    "assumptions": [
+      "השדה שבו רחפה צפרדע: 16 טסלה",
+      "מגנט מקרר: כ-10 מיליטסלה (הערך הנמוך בטווח)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (magnetic field) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(magnetic_field)",
+        "evidence": [
+          "levitate a frog by distorting its atomic orbitals",
+          "refrigerator magnets"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה חזק השדה המגנטי שבעזרתו הצליחו לגרום לצפרדע לרחף, לעומת מגנט רגיל על המקרר?",
+    "unit": "פי",
+    "answer": 1600,
+    "explanation": "פי 1,600! בשדה של 16 טסלה, צפרדע ממש מרחפת באוויר – בלי שום טריק. הצפרדע, אגב, יצאה מזה בריאה (ומבולבלת).",
+    "id": "animals-114",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5.2 ÷ 2.5 ≈ 2.1"
+    ],
+    "assumptions": [
+      "ג׳ירפה בגובה 5.2 מטר",
+      "גובה דירה (רצפה עד תקרה): 2.5 מטר, בלי עובי רצפה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "5.2 m – height of a giraffe",
+          "2.5 m – distance from the floor to the ceiling in an average residential house"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ג׳ירפה שנכנסת לבניין מגורים – כמה קומות היא תתפוס לגובה?",
+    "unit": "קומות",
+    "answer": 2.1,
+    "explanation": "יותר משתי קומות! הראש בקומה השנייה, הרגליים בקומת הקרקע. ועדיין היא תבקש שיפתחו לה חלון.",
+    "id": "animals-115",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "there are approximately 17500 distinct butterfly species known"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מיני פרפרים שונים מוכרים למדע?",
+    "unit": "מינים",
+    "answer": 17500,
+    "explanation": "כ-17,500 מינים! ובכל אחד מהם – זחל רעב שהופך, בסוף, ליצור עם כנפיים צבעוניות. תהליך שעדיין מרגש גם ביולוגים.",
+    "id": "animals-116",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "there are approximately 390000 distinct plant species known"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מיני צמחים מוכרים למדע, לפי ההערכה?",
+    "unit": "מינים",
+    "answer": 390000,
+    "explanation": "כ-390 אלף מינים, וכחמישית מהם בסכנת הכחדה. כל קקטוס שמת לכם על אדן החלון – בבקשה, תשקו.",
+    "id": "animals-117",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4,500 גרם ÷ 0.2 גרם = 22,500"
+    ],
+    "assumptions": [
+      "חתול: 4.5 ק״ג",
+      "קראט: 200 מיליגרם"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "metric carat (200 milligrams)",
+          "4–5 kg housecat"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קראט ״שוקל״ חתול בית ממוצע?",
+    "unit": "קראט",
+    "answer": 22500,
+    "explanation": "כ-22,500 קראט! פי שבעה מהיהלום הגולמי הגדול בעולם. ובשונה מיהלום – החתול לא מסכים שישבצו אותו בטבעת.",
+    "id": "animals-118",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "0.000014 מטר בשנייה × 5,400 שניות ≈ 0.076 מטר = 7.6"
+    ],
+    "assumptions": [
+      "קצב צמיחה של במבוק: 1.4×10⁻⁵ מטר בשנייה (ממוצע של 24 שעות)",
+      "90 דקות בדיוק"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "growth rate of bamboo , the fastest-growing woody plant, over 24 hours"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בכמה סנטימטרים גדל במבוק במהלך משחק כדורגל אחד של 90 דקות?",
+    "unit": "ס\"מ",
+    "answer": 7.6,
+    "explanation": "כ-7.6 ס״מ! אם תשבו ליד במבוק בזמן משחק, ממש אפשר לראות את ההבדל במחצית. ומהר יותר מהמשחק של כמה קבוצות בליגה.",
+    "id": "animals-119",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(1 + 3) ÷ 2 = 2 ק״ג לצ׳יוואווה",
+      "50 ÷ 2 = 25"
+    ],
+    "assumptions": [
+      "צ׳יוואווה: 2 ק״ג (אמצע הטווח 1–3)",
+      "גרייט דיין: 50 ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "smallest breed of dog ( chihuahua )",
+          "50 kg large dog breed ( great dane )"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה כלבי צ׳יוואווה שוקלים ביחד כמו כלב גרייט דיין אחד?",
+    "unit": "כלבים",
+    "answer": 25,
+    "explanation": "כ-25 צ׳יוואווה! ובשכונה – כולם, כמובן, ינבחו עליו כאילו הם הגדולים.",
+    "id": "animals-120",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "7 mm – length of a paedophryne amauensis , the smallest-known vertebrate"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה מילימטרים אורכה של הצפרדע הקטנה בעולם – החולייתן הקטן ביותר שידוע?",
+    "unit": "מ\"מ",
+    "answer": 7,
+    "explanation": "7 מ״מ בלבד – פחות מאורך של שן אדם! צפרדע שלמה, עם עיניים ורגליים, שנכנסת בנוחות על ציפורן.",
+    "id": "animals-121",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "139 µm - the size of dicopomorpha echmepterygis , the smallest insect",
+          "200 μm – typical length of paramecium caudatum"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה מיקרון אורכו של החרק הקטן ביותר שידוע?",
+    "unit": "מיקרון",
+    "answer": 139,
+    "explanation": "139 מיקרון – קטן יותר מיצור חד-תאי כמו הפרמציום! חרק שלם, עם רגליים ואיברים, קטן מתא בודד. הטבע לא מפסיק להפתיע.",
+    "id": "animals-122",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "upper bound of the length of the largest bacteria, the thiomargarita magnifica"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה סנטימטרים אורכו של החיידק הגדול ביותר שהתגלה?",
+    "unit": "ס\"מ",
+    "answer": 2,
+    "explanation": "עד 2 ס״מ – חיידק שרואים בעין! הוא נראה כמו חוט קטן, ובכל זאת הוא תא אחד. רוב החיידקים קטנים ממנו פי עשרת אלפים.",
+    "id": "animals-123",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5,614 ÷ 478.7 ≈ 11.7"
+    ],
+    "assumptions": [
+      "גדר הדינגו: 5,614 ק״מ",
+      "כביש 90: 478.7 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "5.614 mm – length of the australian dingo fence"
+        ]
+      },
+      {
+        "title": "כביש 90 — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%91%D7%99%D7%A9_90",
+        "evidence": [
+          "הכביש הארוך במדינה – 478.7 קילומטר"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה ארוכה ״גדר הדינגו״ באוסטרליה מכל כביש 90?",
+    "unit": "פי",
+    "answer": 11.7,
+    "explanation": "פי 11.7! גדר אחת, 5,614 ק״מ, שנבנתה כדי להרחיק כלבי בר מהכבשים. אצלנו כל גדר כזאת הייתה נתקעת בוועדה.",
+    "id": "animals-124",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "the typical lifetime of a biological species on earth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה שנים, בממוצע, ״חי״ מין ביולוגי על כדור הארץ, עד שהוא נכחד או הופך למשהו אחר?",
+    "unit": "שנים",
+    "answer": 4000000,
+    "explanation": "כ-4 מיליון שנה. בני האדם המודרניים קיימים בערך 300 אלף שנה – אז מבחינה סטטיסטית, אנחנו עדיין בגן.",
+    "manualCheck": "Source row: \"130 Ts (4 Ma): the typical lifetime of a biological species on Earth\" = 4 million years.",
+    "id": "animals-125",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "140 ÷ 1.5 ≈ 93"
+    ],
+    "assumptions": [
+      "גמל יכול לשתות עד 140 ליטר בפעם אחת"
+    ],
+    "sources": [
+      {
+        "title": "Camel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Camel",
+        "evidence": [
+          "they can drink as much as 30 imperial gallons (140 litres) at a time"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה בקבוקי מים של 1.5 ליטר יכול גמל צמא לשתות בבת אחת?",
+    "unit": "בקבוקים",
+    "answer": 93,
+    "explanation": "כ-93 בקבוקים בבת אחת! והמים לא נשמרים בדבשת (שם יש שומן) – הם נכנסים ישר לדם. מסיבת מים, גרסת המדבר.",
+    "id": "animals-126",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "16,500 ÷ 720 ≈ 23"
+    ],
+    "assumptions": [
+      "נשיכת תנין מים מלוחים באורך 5.2 מטר: 16.5 קילו-ניוטון",
+      "נשיכת אדם (בטוחנות): 720 ניוטון"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (force) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(force)",
+        "evidence": [
+          "the bite force of a 5.2 m (17 ft) saltwater crocodile",
+          "average force of human bite, measured at molars"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה חזקה נשיכה של תנין מים מלוחים באורך 5.2 מטר מנשיכה של אדם?",
+    "unit": "פי",
+    "answer": 23,
+    "explanation": "פי 23! תנין אחד נושך בכוח של 1.7 טון. אתם, בטוחנות, בערך 73 ק״ג. אז אם תנין מבקש ביס מהסנדוויץ׳ – תנו לו את כולו.",
+    "id": "animals-127",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(15 + 50) ÷ 2 = 32.5 ק״ג דבש בחורף",
+      "32.5 ÷ 0.5 = 65"
+    ],
+    "assumptions": [
+      "כוורת אוכלת 15–50 ק״ג דבש בחורף (באקלים ממוזג)",
+      "צנצנת: חצי קילו"
+    ],
+    "sources": [
+      {
+        "title": "Honey bee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Honey_bee",
+        "evidence": [
+          "ranges in temperate climates from 15 to 50 kilograms"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה צנצנות דבש של חצי קילו אוכלת כוורת אחת במשך חורף אחד?",
+    "unit": "צנצנות",
+    "answer": 65,
+    "explanation": "כ-65 צנצנות! הדבורים לא מייצרות דבש בשבילנו – הן מכינות לעצמן מזווה לחורף. אנחנו פשוט לוקחים את העודף.",
+    "id": "animals-128",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,524 ÷ 26 ≈ 59"
+    ],
+    "assumptions": [
+      "הסוס הגדול בהיסטוריה (״ממות״): 1,524 ק״ג",
+      "הסוסה הקטנה בעולם: 26 ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Horse — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Horse",
+        "evidence": [
+          "his peak weight was estimated at 1524 kilograms",
+          "she was 43 centimetres; 4.1 hands (17 in) tall and weighed 26 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה היה כבד הסוס הגדול בהיסטוריה מהסוסה הקטנה בעולם?",
+    "unit": "פי",
+    "answer": 59,
+    "explanation": "פי 59! ״ממות״, סוס עבודה מהמאה ה-19, שקל כ-1.5 טון. הסוסה הקטנה בעולם – 26 ק״ג, בגובה 43 ס״מ. כמו כלב בינוני, רק עם פרסות.",
+    "id": "animals-129",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Octopus — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Octopus",
+        "evidence": [
+          "even the larger species can pass through a gap little more than 2.5 cm (1 in) in diameter"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "דרך חור בקוטר של כמה סנטימטרים יכול להשתחל תמנון ענק, ששוקל עשרות קילוגרמים?",
+    "unit": "ס\"מ",
+    "answer": 2.5,
+    "explanation": "רק 2.5 ס״מ – בערך מטבע של עשרה שקלים! לתמנון אין שלד, ולכן הוא עובר כמעט בכל מקום שהמקור שלו עובר. אקווריומים מכירים את זה היטב.",
+    "id": "animals-130",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Penguin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Penguin",
+        "evidence": [
+          "they can dive to depths of approximately 550 meters (1800 feet)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "לאיזה עומק, במטרים, מסוגלים פינגווינים מסוימים לצלול בחיפוש אחר מזון?",
+    "unit": "מטרים",
+    "answer": 550,
+    "explanation": "כ-550 מטר – כמעט שלושה מגדלי עזריאלי לעומק! בלי מיכל חמצן, בלי מסכה, ובחליפה של נוצות.",
+    "id": "animals-131",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "450 ÷ 50 = 9"
+    ],
+    "assumptions": [
+      "ביצת פינגווין קיסרי: 450 גרם",
+      "ביצת תרנגולת גדולה (בלי קליפה): 50 גרם"
+    ],
+    "sources": [
+      {
+        "title": "Penguin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Penguin",
+        "evidence": [
+          "the 450 g (1 lb) emperor"
+        ]
+      },
+      {
+        "title": "Egg as food — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Egg_as_food",
+        "evidence": [
+          "yields 50 grams of egg without shell"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ביצה אחת של פינגווין קיסרי שוקלת כמו כמה ביצי תרנגולת?",
+    "unit": "ביצים",
+    "answer": 9,
+    "explanation": "כמו 9 ביצים! שקשוקה משפחתית מביצה אחת. ואת הביצה הזאת, אגב, האבא מחזיק על הרגליים כל החורף האנטארקטי.",
+    "id": "animals-132",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Penguin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Penguin",
+        "evidence": [
+          "nordenskjoeld's giant penguin was the tallest, growing nearly 1.80 meters (5.9 feet) tall"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר היה גובהו של הפינגווין הגבוה ביותר שחי אי פעם (כיום נכחד)?",
+    "unit": "מטרים",
+    "answer": 1.8,
+    "explanation": "כמעט 1.8 מטר – גבוה יותר מרוב האנשים! פינגווין ענק שחי לפני עשרות מיליוני שנים באנטארקטיקה. תדמיינו אותו מנסה להיכנס למעלית.",
+    "id": "animals-133",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(400 + 800) ÷ 2 = 600"
+    ],
+    "assumptions": [
+      "הערכה: 400–800 מיליון טון טרף בשנה (אמצע הטווח)"
+    ],
+    "sources": [
+      {
+        "title": "Spider — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Spider",
+        "evidence": [
+          "an estimated 25 million tons of spiders kill 400–800 million tons of prey every year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה מיליוני טונות של טרף אוכלים כל העכבישים בעולם ביחד, בשנה?",
+    "unit": "מיליון טונות",
+    "answer": 600,
+    "explanation": "כ-600 מיליון טון בשנה! 25 מיליון טון של עכבישים, ששומרים על העולם מלהיות מוצף בחרקים. אז בפעם הבאה – אולי תשאירו את העכביש בפינה.",
+    "id": "animals-134",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(450 + 600) ÷ 2 = 525 נפנופים בשנייה",
+      "525 × 0.125 ≈ 66"
+    ],
+    "assumptions": [
+      "יתוש זכר: 450–600 נפנופים בשנייה",
+      "מצמוץ: 125 אלפיות שנייה"
+    ],
+    "sources": [
+      {
+        "title": "Mosquito — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mosquito",
+        "evidence": [
+          "males beat their wings between 450 and 600 times per second"
+        ]
+      },
+      {
+        "title": "Blinking — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blinking",
+        "evidence": [
+          "the duration of a blink is on average 100–150 milliseconds"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים מנפנף יתוש זכר בכנפיים בזמן שאתם ממצמצים פעם אחת?",
+    "unit": "פעמים",
+    "answer": 66,
+    "explanation": "כ-66 פעמים – בזמן מצמוץ אחד! מזה מגיע הזמזום המעצבן באוזן בשתיים בלילה: 500 נפנופים בשנייה.",
+    "id": "animals-135",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tortoise — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tortoise",
+        "evidence": [
+          "jonathan , a seychelles giant tortoise living on the island of st helena , may be as old as 194 years"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "בן כמה עשוי להיות ג׳ונתן, צב הענק מסיישל שחי באי סנט הלנה – אחד מבעלי החיים היבשתיים הוותיקים בעולם?",
+    "unit": "שנים",
+    "answer": 194,
+    "explanation": "אולי 194! הוא בקע בערך כשהמציאו את המצלמה, ועדיין אוכל חסה בשקט. וכנראה לא מבין על מה כל המהומה.",
+    "id": "animals-136",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Kangaroo — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kangaroo",
+        "evidence": [
+          "after a gestation of 31–36 days"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה ימים נמשך היריון של קנגורו?",
+    "unit": "ימים",
+    "answer": 33,
+    "explanation": "רק כחודש – 31 עד 36 ימים! הגור נולד בגודל של שעועית, זוחל לבד לכיס, ונשאר שם כתשעה חודשים עד שהוא מעז לצאת.",
+    "manualCheck": "Source: \"after a gestation of 31–36 days\" (midpoint ≈ 33 days).",
+    "id": "animals-137",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Pig — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pig",
+        "evidence": [
+          "a pig called big bill weighed 1157 kg (2551 lb)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילו שקל החזיר הכבד ביותר שתועד אי פעם?",
+    "unit": "ק\"ג",
+    "answer": 1157,
+    "explanation": "1,157 ק״ג! ״ביג ביל״ היה בגובה של 1.5 מטר בכתפיים. כלומר, חזיר בגודל של פרה גדולה במיוחד.",
+    "id": "animals-138",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "שעתיים = 2 × 3,600 = 7,200 שניות",
+      "99 × 7,200 = 712,800"
+    ],
+    "assumptions": [
+      "יונק דבש קטן: עד 99 נפנופים בשנייה בריחוף"
+    ],
+    "sources": [
+      {
+        "title": "Hummingbird — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hummingbird",
+        "evidence": [
+          "has a wing-beat frequency of 99 per second during hovering"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "יונק דבש זעיר מרחף מול המסך כל הסרט. כמה פעמים הוא מנפנף בכנפיים במהלך סרט של שעתיים?",
+    "unit": "נפנופים",
+    "answer": 712800,
+    "explanation": "כ-712,800 נפנופים – 99 בשנייה! עד הכתוביות הוא כבר רעב. יונקי דבש צריכים לאכול כל הזמן כדי לממן את הקצב הזה.",
+    "id": "animals-139",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "42.195 ÷ 70 ≈ 0.603 שעות",
+      "0.603 × 60 ≈ 36"
+    ],
+    "assumptions": [
+      "מרתון: 42.195 ק״מ; יען רץ עד 70 קמ״ש"
+    ],
+    "sources": [
+      {
+        "title": "Ostrich — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ostrich",
+        "evidence": [
+          "with the ability to run at 70 km/h (43 mph) , they are the fastest birds on land"
+        ]
+      },
+      {
+        "title": "Marathon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Marathon",
+        "evidence": [
+          "the marathon is a long-distance foot race with a distance of 42.195 kilometres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "יען שומר על המהירות המרבית שלו לאורך כל המרתון. בכמה דקות הוא מסיים?",
+    "unit": "דקות",
+    "answer": 36,
+    "explanation": "כ-36 דקות – פחות מחצי מהזמן של שיאן העולם, שרץ קצת יותר משעתיים. בפועל יען לא מחזיק את המהירות הזאת זמן רב, אז המדליה בטוחה.",
+    "id": "animals-140",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "6,300 ק״מ = 630,000,000 ס״מ",
+      "אורך גוף ממוצע: (7 + 9) ÷ 2 = 8 ס״מ",
+      "630,000,000 ÷ 8 = 78,750,000 ≈ 79 מיליון"
+    ],
+    "assumptions": [
+      "מסלול נדידה: כ-6,300 ק״מ; אורך הגוף: 7–9 ס״מ"
+    ],
+    "sources": [
+      {
+        "title": "Hummingbird — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hummingbird",
+        "evidence": [
+          "traveling twice per year between alaska and mexico , a distance of about 3900 miles (6300 km)"
+        ]
+      },
+      {
+        "title": "Rufous hummingbird — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rufous_hummingbird",
+        "evidence": [
+          "measures 7–9 cm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "יונק דבש אדמוני נודד מאלסקה למקסיקו. כמה ״אורכי גוף״ שלו הוא עובר בדרך לכיוון אחד, במיליונים?",
+    "unit": "מיליון",
+    "answer": 79,
+    "explanation": "כ-79 מיליון פעמים אורך הגוף שלו! אדם שהיה עושה מסע כזה ביחס לגובה שלו היה מקיף את כדור הארץ יותר משלוש פעמים. וכל זה בגוף של 3–4 גרם.",
+    "id": "animals-141",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Spider silk — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Spider_silk",
+        "evidence": [
+          "a strand long enough to circle the earth would weigh about 2 kilograms"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילו ישקול חוט של משי עכביש, ארוך מספיק כדי להקיף את כל כדור הארץ?",
+    "unit": "ק\"ג",
+    "answer": 2,
+    "explanation": "רק כשני קילו! משי עכביש קל פי שישה מפלדה, ובאותו משקל – חזק ממנה פי חמישה.",
+    "id": "animals-142",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tardigrade — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tardigrade",
+        "evidence": [
+          "on mosses, they can reach a density of over 2 million per square metre"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה דובוני מים יכולים לחיות על מטר רבוע אחד של טחב?",
+    "unit": "דובונים",
+    "answer": 2000000,
+    "explanation": "יותר משני מיליון! דובוני מים הם יצורים זעירים, באורך של כחצי מילימטר, ונחשבים לאחד מבעלי החיים העמידים ביותר שמוכרים.",
+    "id": "animals-143",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "900 × 3.6 = 3,240"
+    ],
+    "assumptions": [
+      "שרידות בפגיעה של עד כ-900 מטר לשנייה"
+    ],
+    "sources": [
+      {
+        "title": "Tardigrade — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tardigrade",
+        "evidence": [
+          "tardigrades can survive impacts up to about 900 metres per second"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "באיזו מהירות, בקמ״ש, יכול דובון מים להיטח בקיר – ולשרוד?",
+    "unit": "קמ\"ש",
+    "answer": 3240,
+    "explanation": "כ-3,240 קמ״ש – יותר מפי שניים וחצי ממהירות הקול! בניסויים, דובוני מים שרדו פגיעות של עד 900 מטר לשנייה.",
+    "id": "animals-144",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Cockroach — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cockroach",
+        "evidence": [
+          "cockroaches can remain submerged for up to 40 minutes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה דקות יכול תיקן להחזיק מעמד כשהוא שקוע כולו מתחת למים?",
+    "unit": "דקות",
+    "answer": 40,
+    "explanation": "עד 40 דקות! אז אם חשבתם להיפטר ממנו בכיור, כדאי שתהיה לכם סבלנות.",
+    "id": "animals-145",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mosquito — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mosquito",
+        "evidence": [
+          "traveling up to 12 km (7.5 mi) in a night"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים יכול יתוש אנופלס לעוף בלילה אחד?",
+    "unit": "ק\"מ",
+    "answer": 12,
+    "explanation": "עד 12 ק״מ בלילה – עד ארבע שעות של מעוף רצוף, במהירות של 1–2 קמ״ש. אז הוא בהחלט יכול להגיע אליכם מהשכונה הבאה.",
+    "id": "animals-146",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Shark — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shark",
+        "evidence": [
+          "their liver constitutes up to 30% of their total body mass"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה אחוזים, לכל היותר, ממשקל הגוף של כריש הם הכבד שלו?",
+    "unit": "אחוז",
+    "answer": 30,
+    "explanation": "עד 30%! הכבד מלא שמן, וזה עוזר לכריש לצוף – כי אין לו שלפוחית שחייה כמו לרוב הדגים.",
+    "id": "animals-147",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "6.17 מטר = 617 ס״מ",
+      "617 ÷ 20 ≈ 31"
+    ],
+    "assumptions": [
+      "בבקיעה: כ-20 ס״מ; לולונג: 6.17 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Crocodile — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Crocodile",
+        "evidence": [
+          "crocodiles start their lives at around 20 cm (7.9 in) long"
+        ]
+      },
+      {
+        "title": "Crocodile — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Crocodile",
+        "evidence": [
+          "measured at 6.17 m (20.2 ft) and weighed at 1075 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "תנין מים מלוחים בוקע מהביצה באורך של כ-20 ס״מ. פי כמה הוא התארך, אם הגיע לאורך של התנין הארוך ביותר שנלכד חי?",
+    "unit": "פי",
+    "answer": 31,
+    "explanation": "פי 31 בערך! לולונג, התנין הארוך ביותר שנלכד חי, נמדד באורך 6.17 מטר ושקל יותר מטון.",
+    "id": "animals-148",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Horse — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Horse",
+        "evidence": [
+          "sugar puff , who had been listed in guinness world records as the world's oldest living pony, died in 2007 at age 56"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2007,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בגיל כמה מת הפוני הזקן בעולם לפי ספר השיאים של גינס, ב-2007?",
+    "unit": "שנים",
+    "answer": 56,
+    "explanation": "בגיל 56! סוס בית חי בדרך כלל 25–30 שנה, אז שוגר פאף חי כמעט פי שניים.",
+    "id": "animals-149",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Chicken — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chicken",
+        "evidence": [
+          "the world's oldest known chicken lived for 16 years"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה שנים חייתה התרנגולת הזקנה ביותר שידוע עליה?",
+    "unit": "שנים",
+    "answer": 16,
+    "explanation": "16 שנה! תרנגולת חיה בדרך כלל 5–10 שנים, תלוי בגזע. רוב התרנגולות בעולם, כמובן, לא מגיעות לזה.",
+    "id": "animals-150",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "760 ÷ 1.5 ≈ 507"
+    ],
+    "assumptions": [
+      "סגוארו בוגר יכול לספוג עד 760 ליטר"
+    ],
+    "sources": [
+      {
+        "title": "Cactus — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cactus",
+        "evidence": [
+          "a mature saguaro ( carnegiea gigantea ) is said to be able to absorb as much as 760 liters"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "קקטוס סגוארו בוגר יכול לספוג כמות מים עצומה אחרי גשם. כמה בקבוקים של ליטר וחצי זה?",
+    "unit": "בקבוקים",
+    "answer": 507,
+    "explanation": "כ-507 בקבוקים – עד 760 ליטר מים! אצל קקטוסים, עד 90% מהמשקל יכולים להיות מים. זו כל התוכנית שלהם לשרוד את המדבר.",
+    "id": "animals-151",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "19.2 מטר = 1,920 ס״מ",
+      "1,920 ÷ 1 = 1,920"
+    ],
+    "assumptions": [
+      "הגבוה: 19.2 מטר; הקטן: כ-1 ס״מ"
+    ],
+    "sources": [
+      {
+        "title": "Cactus — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cactus",
+        "evidence": [
+          "with a maximum recorded height of 19.2 m (63 ft) , and the smallest is blossfeldia liliputiana , only about 1 cm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה גבוה הקקטוס הגבוה בעולם מהקקטוס הקטן בעולם?",
+    "unit": "פי",
+    "answer": 1920,
+    "explanation": "פי 1,920 בערך! הגבוה הגיע ל-19.2 מטר – בניין של שש קומות – והקטן הוא בגובה של סנטימטר אחד בלבד.",
+    "id": "animals-152",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sequoiadendron giganteum — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sequoiadendron_giganteum",
+        "evidence": [
+          "the oldest known giant sequoia is 3200–3266 years old"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בת כמה שנים הסקוויה הענקית הזקנה ביותר שידוע עליה?",
+    "unit": "שנים",
+    "answer": 3200,
+    "explanation": "יותר מ-3,200 שנה! וסקוויות הן לא רק זקנות: הן מגיעות בממוצע לגובה של 50–85 מטר, עם גזע בקוטר של 6–8 מטר.",
+    "id": "animals-153",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Dung beetle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dung_beetle",
+        "evidence": [
+          "can pull 1141 times their own body weight, the equivalent of an average person pulling six double-decker buses full of people"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "חיפושית זבל זכר מושכת פי 1,141 ממשקל הגוף שלה. אם אדם ממוצע היה חזק כמוה, כמה אוטובוסים דו-קומתיים מלאים באנשים הוא היה גורר?",
+    "unit": "אוטובוסים",
+    "answer": 6,
+    "explanation": "שישה אוטובוסים דו-קומתיים, מלאים בנוסעים! והכול בשביל לגרור כדור של צואה. לכל אחד יש את התחביבים שלו.",
+    "id": "animals-154",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sloth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sloth",
+        "evidence": [
+          "sloths descend about once every eight days to defecate on the ground"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "עצלן יורד מהעץ רק כדי לעשות את צרכיו על הקרקע. אחת לכמה ימים, בערך?",
+    "unit": "ימים",
+    "answer": 8,
+    "explanation": "פעם בשמונה ימים בערך! זה מסע מסוכן ואיטי, ומדענים עדיין מתווכחים למה הוא בכלל טורח לרדת.",
+    "id": "animals-155",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Alpheidae — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alpheidae",
+        "evidence": [
+          "a temperature of the emitter over 5000 k (4700 °c) would be required"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "שרימפס האקדח סוגר את הצבת כל כך מהר שנוצרת בועה שמבזיקה באור. לפי ההבזק, לכמה מעלות צלזיוס היא מגיעה?",
+    "unit": "מעלות",
+    "answer": 4700,
+    "explanation": "כ-4,700 מעלות – כמעט כמו פני השמש (כ-5,500)! והכול מצבת של שרימפס קטן מתחת למים.",
+    "id": "animals-156",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mantis shrimp — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mantis_shrimp",
+        "evidence": [
+          "speeds of 23 m/s (83 km/h ; 51 mph ) from a standing start"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "באיזו מהירות, בקמ״ש, מכה שרימפס גמל-שלמה בטרף שלו?",
+    "unit": "קמ\"ש",
+    "answer": 83,
+    "explanation": "83 קמ״ש, מעמידה! התאוצה של המכה גדולה פי 10,400 מכוח המשיכה. בזכותה הוא מנפץ קונכיות של חלזונות וסרטנים.",
+    "id": "animals-157",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Koala — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Koala",
+        "evidence": [
+          "koalas are largely sedentary and sleep up to twenty hours a day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שעות ביממה, לכל היותר, ישנה קואלה?",
+    "unit": "שעות",
+    "answer": 20,
+    "explanation": "עד 20 שעות ביום! עלי האקליפטוס שהיא אוכלת מזינים מעט ורעילים, אז היא חוסכת אנרגיה. בעצם, היא כל הזמן בשבת.",
+    "id": "animals-158",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Honey — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Honey",
+        "evidence": [
+          "collecting this quantity in nectar can require visits to more than one thousand flowers"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "דבורה ממלאת את ״קיבת הדבש״ שלה בצוף. לביקור בכמה פרחים היא עשויה להזדקק כדי למלא אותה פעם אחת?",
+    "unit": "פרחים",
+    "answer": 1000,
+    "explanation": "יותר מאלף פרחים! זה יכול לקחת לה יותר משעה של עבודה בלי הפסקה – רק כדי למלא ״מיכל״ אחד. תחשבו על זה כשאתם מורחים דבש על חלה.",
+    "id": "animals-159",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "100 ק״ג = 100,000 גרם",
+      "100,000 ÷ 365 ≈ 274"
+    ],
+    "assumptions": [
+      "כל פרה מגהקת כ-100 ק״ג מתאן בשנה"
+    ],
+    "sources": [
+      {
+        "title": "Cow — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cow",
+        "evidence": [
+          "with each cow belching out 100kg a year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פרה פולטת מתאן בעיקר בגיהוקים. כמה גרם מתאן, בממוצע, היא ״מגהקת״ ביום?",
+    "unit": "גרם",
+    "answer": 274,
+    "explanation": "כ-274 גרם ביום – 100 ק״ג בשנה לכל פרה! ומתאן הוא גז חממה חזק, אז הגיהוקים האלה הם עניין רציני מאוד לאקלים.",
+    "id": "animals-160",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mike the Headless Chicken — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mike_the_Headless_Chicken",
+        "evidence": [
+          "was a male wyandotte chicken that lived for 18 months after he was beheaded"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1945,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "״מייק התרנגול חסר הראש״ המשיך לחיות אחרי שכרתו לו את הראש ב-1945. כמה חודשים?",
+    "unit": "חודשים",
+    "answer": 18,
+    "explanation": "18 חודשים! רוב גזע המוח שלו נשאר שלם, וקריש דם מנע ממנו לדמם. הוא אפילו הופיע בירידים ובמופעי ראווה.",
+    "id": "animals-161",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Paul the Octopus — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paul_the_Octopus",
+        "evidence": [
+          "paul amassed an overall record of 12 correct predictions out of 14"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2010,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פול התמנון ״ניחש״ תוצאות של משחקי כדורגל בינלאומיים. בכמה ניחושים, מתוך 14, הוא צדק?",
+    "unit": "ניחושים",
+    "answer": 12,
+    "explanation": "12 מתוך 14 – כ-86% הצלחה! הוא אפילו ניחש נכון שספרד תזכה במונדיאל 2010. רוב הפרשנים בטלוויזיה היו מתים בשביל אחוזים כאלה.",
+    "id": "animals-162",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hachikō — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hachik%C5%8D",
+        "evidence": [
+          "faithfully waiting for the return of his deceased owner for more than nine years"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "הכלב היפני האצ׳יקו חיכה בתחנת הרכבת לבעליו שמת. כמה שנים הוא המשיך לחכות?",
+    "unit": "שנים",
+    "answer": 9,
+    "explanation": "יותר מתשע שנים, כל יום מחדש! היום עומד לו פסל ליד התחנה בטוקיו, והוא סמל לנאמנות.",
+    "id": "animals-163",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "מהירות ממוצעת של הטווח: (93 + 104) ÷ 2 ≈ 98.5 קמ״ש",
+      "20 ÷ 98.5 × 60 ≈ 12.2 → 12"
+    ],
+    "assumptions": [
+      "ברדלס: 93–104 קמ״ש; מרחק: כ-20 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Cheetah — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cheetah",
+        "evidence": [
+          "capable of running at 93–104 km/h"
+        ]
+      },
+      {
+        "title": "נמל התעופה בן גוריון — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%A0%D7%9E%D7%9C_%D7%94%D7%AA%D7%A2%D7%95%D7%A4%D7%94_%D7%91%D7%9F_%D7%92%D7%95%D7%A8%D7%99%D7%95%D7%9F",
+        "evidence": [
+          "וכ־20 ק\"מ מ תל אביב"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ברדלס יוצא מנמל התעופה בן גוריון לתל אביב, במהירות המרבית שלו. בכמה דקות הוא מגיע?",
+    "unit": "דקות",
+    "answer": 12,
+    "explanation": "בערך 12 דקות, בלי פקקים ובלי לחפש חניה! תל אביב נמצאת כ-20 ק״מ מהנמל. בפועל ברדלס בנוי לספרינטים קצרים, אז באמצע הדרך הוא כבר היה עוצר לנוח.",
+    "id": "animals-164",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(80 + 100) ÷ 2 = 90"
+    ],
+    "assumptions": [
+      "וומבט בוגר: 80–100 קוביות בלילה"
+    ],
+    "sources": [
+      {
+        "title": "Wombat — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wombat",
+        "evidence": [
+          "the adult wombat produces between 80 and 100, 2 cm (0.8 in) pieces of feces in a single night"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "וומבט מטיל צואה בצורת קוביות. כמה קוביות כאלה, בערך, הוא מייצר בלילה אחד?",
+    "unit": "קוביות",
+    "answer": 90,
+    "explanation": "כ-90 קוביות בלילה – בין 80 ל-100, כל אחת בגודל של כ-2 ס״מ! הוא מסדר אותן כדי לסמן טריטוריה, וקוביות פשוט לא מתגלגלות.",
+    "id": "animals-165",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Naked mole-rat — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Naked_mole-rat",
+        "evidence": [
+          "naked mole-rats can live longer than any other rodent, with lifespans in excess of 37 years"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "חולד עירום הוא מכרסם קטן ומקומט. עד כמה שנים הוא יכול לחיות?",
+    "unit": "שנים",
+    "answer": 37,
+    "explanation": "יותר מ-37 שנה – יותר מכל מכרסם אחר! המקום השני, הדורבן האפריקאי, ״רק״ 28. ומוזר עוד יותר: הסיכוי שלו למות לא עולה עם הגיל.",
+    "id": "animals-166",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Capybara — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Capybara",
+        "evidence": [
+          "40% were recaptured within 100m of the marking site"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "חוקרים סימנו קפיברות בטבע ומצאו אותן שוב אחרי שנתיים. איזה אחוז מהן היו במרחק של פחות מ-100 מטר מהמקום שבו סומנו?",
+    "unit": "אחוז",
+    "answer": 40,
+    "explanation": "40%! שנתיים – ולא זזו מהשכונה. ו-80% נמצאו במרחק של פחות מקילומטר. הקפיברה היא, מסתבר, האלופה העולמית של ״למה לצאת מהבית״.",
+    "id": "animals-167",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bombardier beetle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bombardier_beetle",
+        "evidence": [
+          "the released energy raises the temperature of the mixture to near 100 °c"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "חיפושית ההפצצה מגינה על עצמה בריסוס של נוזל רותח. לאיזו טמפרטורה, במעלות צלזיוס, הוא מגיע?",
+    "unit": "מעלות",
+    "answer": 100,
+    "explanation": "כמעט 100 מעלות – כמו מים רותחים! תגובה כימית בגוף שלה מחממת את התערובת, וחלק ממנה הופך לאדים ונורה החוצה בפיצוץ קטן.",
+    "id": "animals-168",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Guinness World Records — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Guinness_World_Records",
+        "evidence": [
+          "the winner for heaviest cat, himmy, had to be transported in a wheelbarrow and weighed 21.3 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1986,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "החתול הכבד ביותר ברשומות גינס היה צריך לנסוע במריצה. כמה קילו הוא שקל?",
+    "unit": "ק\"ג",
+    "answer": 21.3,
+    "explanation": "21.3 ק״ג – בערך כמו ארבעה-חמישה חתולים רגילים ביחד! בגלל שיאים כאלה, גינס הפסיקו לרשום את ״חיית המחמד הכבדה ביותר״: זה עודד אנשים להאכיל יותר מדי.",
+    "id": "animals-169",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Flamingo — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Flamingo",
+        "evidence": [
+          "a greater flamingo who was at least 83 years old and believed to be the oldest in the world, died at the adelaide zoo"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2014,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בגיל כמה, לפחות, מתה ב-2014 הפלמינגו הזקנה בעולם, בגן החיות של אדלייד באוסטרליה?",
+    "unit": "שנים",
+    "answer": 83,
+    "explanation": "לפחות 83 שנים! קראו לה פשוט ״גרייטר״ (״הגדולה״). היא כנראה בקעה עוד לפני מלחמת העולם השנייה.",
+    "id": "animals-170",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Gecko — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gecko",
+        "evidence": [
+          "their colour vision in low light is 350 times more sensitive than human eyes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה רגישה ראיית הצבעים של שממית באור חלש, לעומת העין האנושית?",
+    "unit": "פי",
+    "answer": 350,
+    "explanation": "פי 350! רוב השממיות פעילות בלילה, ובזכות זה הן רואות צבעים גם כשאנחנו כבר רואים רק אפור. אז השממית על התקרה רואה אתכם מצוין.",
+    "id": "animals-171",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Cow tipping — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cow_tipping",
+        "evidence": [
+          "at least four and possibly as many as fourteen people would be required to achieve this"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "לפי הערכות של חוקרים, לפחות כמה אנשים צריך כדי ״להפיל פרה״ שעומדת, בדחיפה?",
+    "unit": "אנשים",
+    "answer": 4,
+    "explanation": "לפחות ארבעה, ואולי אפילו 14! צריך כוח של 3,000 עד 4,000 ניוטון. וחוץ מזה, פרות לא קל להפתיע – הן פשוט מתנגדות. אז ״הפלת פרות״ היא בעיקר אגדה אורבנית.",
+    "id": "animals-172",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Goldfish — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Goldfish",
+        "evidence": [
+          "goldfish have a memory span of at least three months"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "לפי האגדה, לדג זהב יש זיכרון של שלוש שניות. בפועל, לפחות כמה חודשים הוא זוכר?",
+    "unit": "חודשים",
+    "answer": 3,
+    "explanation": "לפחות שלושה חודשים! דגי זהב גם יודעים להבחין בין צורות שונות, ולומדים לאכול מהיד של מי שמאכיל אותם. אז הוא כנראה זוכר גם אתכם.",
+    "id": "animals-173",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Cat righting reflex — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cat_righting_reflex",
+        "evidence": [
+          "one cat fell 40 stories without injury, having apparently bounced off a canopy and into a planter"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "במחקר על חתולים שנפלו מבניינים בניו יורק, חתול אחד נפל מגובה עצום – ולא נפצע בכלל. מכמה קומות הוא נפל?",
+    "unit": "קומות",
+    "answer": 40,
+    "explanation": "40 קומות! הוא כנראה ניתר מסוכך ונחת בעציץ. ומוזר עוד יותר: במחקר, מעל שבע קומות החתולים נפצעו פחות – אולי כי הם מספיקים להירגע ולהתפרש כמו מצנח.",
+    "id": "animals-174",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "High-rise syndrome — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/High-rise_syndrome",
+        "evidence": [
+          "the overall survival rate is 90 percent of those treated"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "מבין החתולים שנפלו מגובה של שתיים עד 32 קומות והגיעו חיים לווטרינר, איזה אחוז שרדו אחרי טיפול?",
+    "unit": "אחוז",
+    "answer": 90,
+    "explanation": "כ-90%! חתולים מסתובבים באוויר כך שינחתו על הרגליים. ובכל זאת – רשת על החלון עדיפה על כל הסטטיסטיקה הזאת.",
+    "id": "animals-175",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Swift (bird) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Swift_(bird)",
+        "evidence": [
+          "in a single year the common swift can cover at least 200000 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים, לפחות, עף סיס חומות בשנה אחת?",
+    "unit": "ק\"מ",
+    "answer": 200000,
+    "explanation": "לפחות 200,000 ק״מ בשנה – וכשני מיליון ק״מ במשך החיים! שם המשפחה המדעי שלו פירושו ״חסר רגליים״: הרגליים שלו קטנות וחלשות, והוא תופס את האוכל שלו באוויר.",
+    "id": "animals-176",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "60 × 0.2 = 12"
+    ],
+    "assumptions": [
+      "ביצת קיווי: עד 20% ממשקל הנקבה; אישה של 60 ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Kiwi (bird) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kiwi_(bird)",
+        "evidence": [
+          "kiwi eggs are one of the largest in proportion to body size (up to 20% of the female's weight)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ביצה של קיווי יכולה לשקול עד 20% ממשקל הנקבה. אם לאישה של 60 ק״ג הייתה ״ביצת קיווי״ באותו יחס, כמה קילו היא הייתה שוקלת?",
+    "unit": "ק\"ג",
+    "answer": 12,
+    "explanation": "12 ק״ג – כמו אבטיח ענק! הביצה של הקיווי היא מהגדולות בעולם ביחס לגוף. אין פלא שהיא נראית מותשת.",
+    "id": "animals-177",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Albatross — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Albatross",
+        "evidence": [
+          "this maneuver allows the bird to cover almost 1000 km/d (620 mi/d) without flapping its wings"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים ביום יכול אלבטרוס לעבור, בלי לנפנף בכנפיים כמעט בכלל?",
+    "unit": "ק\"מ",
+    "answer": 1000,
+    "explanation": "כמעט 1,000 ק״מ ביום – בדאייה על הרוח מעל הגלים! המאמץ היחיד שלו הוא בפניות. עם מוטת כנפיים של עד 3.5 מטר, הוא בעצם רחפן.",
+    "id": "animals-178",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bar-tailed godwit — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bar-tailed_godwit",
+        "evidence": [
+          "migrate directly across the pacific to australasia 11000 km (7000 mi) away"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "ציפור חוף נודדת מהסוג שנאי עפה מאלסקה עד ניו זילנד בלי לעצור לאכול. כמה קילומטרים זה המסע?",
+    "unit": "ק\"מ",
+    "answer": 11000,
+    "explanation": "כ-11,000 ק״מ בלי הפסקה מעל האוקיינוס השקט – הטיסה הרצופה הארוכה ביותר של ציפור, והמסע הארוך ביותר של חיה בלי לעצור לאכול!",
+    "id": "animals-179",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1.5 ק״ג = 1,500 גרם",
+      "1,500 ÷ 0.5 = 3,000"
+    ],
+    "assumptions": [
+      "ביצת יען: כ-1.5 ק״ג; ביצת יונק-דבש דבורה: כחצי גרם"
+    ],
+    "sources": [
+      {
+        "title": "Egg — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Egg",
+        "evidence": [
+          "at 1.5 kg (3.3 lb) and up to 17.8 cm × 14 cm (7.0 in × 5.5 in) , the ostrich egg is the largest egg of any living bird"
+        ]
+      },
+      {
+        "title": "Egg — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Egg",
+        "evidence": [
+          "the bee hummingbird produces the smallest known bird egg, which measures between 6.35–11.4 millimetres (0.250–0.449 in) long and weighs half of a gram"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ביצים של יונק-דבש דבורה – הביצה הקטנה ביותר של ציפור – שוקלות ביחד כמו ביצת יען אחת?",
+    "unit": "ביצים",
+    "answer": 3000,
+    "explanation": "כ-3,000 ביצים! ביצת יען שוקלת כ-1.5 ק״ג, וביצת יונק-דבש דבורה רק חצי גרם. חביתה אחת מיען = שלושת אלפים חביתות מיניאטוריות.",
+    "id": "animals-180",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Egg — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Egg",
+        "evidence": [
+          "large fish are capable of producing over 100 million eggs in one spawning"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "דגים גדולים יכולים להטיל כמות עצומה של ביצים בהטלה אחת. יותר מכמה?",
+    "unit": "ביצים",
+    "answer": 100000000,
+    "explanation": "יותר ממאה מיליון ביצים בהטלה אחת! הן נשארות לגורלן בלי שום השגחה של ההורים, ולכן צריך כל כך הרבה.",
+    "id": "animals-181",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Arctic tern — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Arctic_tern",
+        "evidence": [
+          "eleven birds that bred in greenland or iceland covered 70900 km (38300 nmi) on average in a year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים, בממוצע, עפה שחפית קוטב שמקננת בגרינלנד או באיסלנד בשנה אחת?",
+    "unit": "ק\"מ",
+    "answer": 70900,
+    "explanation": "כ-70,900 ק״מ בשנה! היא חיה כ-30 שנה, ובמהלך החיים עפה כ-2.4 מיליון ק״מ. כל זה בגוף של כ-100 גרם.",
+    "id": "animals-182",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "120 ÷ 1.5 = 80"
+    ],
+    "assumptions": [
+      "מרחק: 50–120 ק״מ על הקרח; הנחה: קצב הליכה של 1.5 קמ״ש"
+    ],
+    "sources": [
+      {
+        "title": "Emperor penguin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emperor_penguin",
+        "evidence": [
+          "emperor penguins trek 50–120 km (31–75 mi) over the ice to breeding colonies"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פינגווין קיסרי הולך ברגל אל מושבת הקינון שלו על הקרח. אם הוא הולך בקצב של 1.5 קמ״ש, כמה שעות הליכה יש לו בדרך הארוכה ביותר?",
+    "unit": "שעות",
+    "answer": 80,
+    "explanation": "כ-80 שעות של הליכה בתנאי חורף אנטארקטי! המרחק מגיע עד 120 ק״מ. זה הפינגווין היחיד שמקנן דווקא בחורף.",
+    "id": "animals-183",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Spider silk — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Spider_silk",
+        "evidence": [
+          "over 10 times tougher than kevlar"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "המשי של העכביש ״קרוסטריס דרוויני״ הוא החזק שהתגלה. פי כמה יותר עמיד הוא מקוולר – החומר של אפודים חסיני כדורים?",
+    "unit": "פי",
+    "answer": 10,
+    "explanation": "פי 10 ויותר! הוא גם עמיד פי שניים מכל משי עכביש שתואר לפניו, ונמתח עד 65% לפני שהוא נקרע. לפחות לא צריך לכבס אותו.",
+    "id": "animals-184",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tardigrade — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tardigrade",
+        "evidence": [
+          "temperatures from as low as -272 °c (-458 °f) to as much as +149 °c"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "דובון מים מיובש יכול לשרוד קור עצום. עד כמה מעלות מתחת לאפס, לפחות לזמן קצר?",
+    "unit": "מעלות מתחת לאפס",
+    "answer": 272,
+    "explanation": "עד מינוס 272 מעלות – כמעט האפס המוחלט! והוא שורד גם חום של 149 מעלות. היצור הקטן הזה פשוט לא מתרגש מכלום.",
+    "id": "animals-185",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "97 ÷ 3.5 ≈ 27.7 → 28"
+    ],
+    "assumptions": [
+      "הארוך: 97 מ״מ; הקטן: כ-3.5 מ״מ"
+    ],
+    "sources": [
+      {
+        "title": "Cockroach — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cockroach",
+        "evidence": [
+          "the longest cockroach species is megaloblatta longipennis , which can reach 97 mm"
+        ]
+      },
+      {
+        "title": "Cockroach — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cockroach",
+        "evidence": [
+          "growing to about 3.5 mm in length"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה ארוך הג׳וק הארוך בעולם מהג׳וק הקטן בעולם?",
+    "unit": "פי",
+    "answer": 28,
+    "explanation": "פי 28 בערך! הארוך מגיע ל-97 מ״מ, כמעט עשרה סנטימטרים, והקטנטנים – כ-3.5 מ״מ, והם חיים בתוך קיני נמלים. שניהם, כמובן, לא מוזמנים למטבח.",
+    "id": "animals-186",
+    "origin": "editorial"
+  }
+]

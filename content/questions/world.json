@@ -1,0 +1,5937 @@
+[
+  {
+    "sources": [
+      {
+        "title": "Mount Everest — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+        "evidence": [
+          "elevation 8848.86 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה מטר גובהו של האוורסט?",
+    "unit": "מטרים",
+    "answer": 8849,
+    "explanation": "8,848.86 מטר לפי המדידה המשותפת של סין ונפאל. מטוסי נוסעים טסים רק 2–3 ק״מ מעליו. ובפסגה יש כבר תורים.",
+    "id": "world-001",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Challenger Deep — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Challenger_Deep",
+        "evidence": [
+          "(10840 m; 35580 ft) in depth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מטר עמוקה הנקודה העמוקה ביותר באוקיינוס?",
+    "unit": "מטרים",
+    "answer": 10840,
+    "explanation": "כ-10,840 מטר. אם מניחים שם את האוורסט, הפסגה שלו עדיין תהיה כמעט 2 ק״מ מתחת למים.",
+    "id": "world-002",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Great Wall of China — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+        "evidence": [
+          "size 21196.18 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קילומטר אורכה של החומה הסינית, עם כל הענפים שלה?",
+    "unit": "ק\"מ",
+    "answer": 21196,
+    "explanation": "21,196 ק״מ, לפי סקר רשמי מ-2012 – יותר מחצי מהיקף כדור הארץ. ולא, מהחלל לא רואים אותה בעין. זה מיתוס.",
+    "id": "world-003",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Great Pyramid of Giza — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+        "evidence": [
+          "an estimated 2.3 million large blocks, weighing 6 million tonnes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה אבנים גדולות יש בפירמידה הגדולה בגיזה?",
+    "unit": "אבנים",
+    "answer": 2300000,
+    "explanation": "כ-2.3 מיליון, במשקל כולל של כ-6 מיליון טון. בלי מנוף אחד, ואיכשהו בלי איחורים בלוח הזמנים.",
+    "id": "world-004",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sahara — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sahara",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"9200000\"}"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה שטחה של מדבר סהרה, בקמ\"ר?",
+    "unit": "קמ\"ר",
+    "answer": 9200000,
+    "explanation": "כ-9.2 מיליון קמ״ר – בערך כמו כל ארצות הברית. או 400 פעמים ישראל. מספיק חול לכל ארגז חול בעולם, לנצח.",
+    "id": "world-005",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Vatican City — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vatican_City",
+        "evidence": [
+          "\"population_estimate\":{\"wt\":\"882"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה תושבים יש בוותיקן, המדינה הקטנה בעולם?",
+    "unit": "תושבים",
+    "answer": 882,
+    "explanation": "882 בלבד. בכמה מגדלי מגורים בתל אביב גרים יותר אנשים. ויש להם אפילו צבא (טוב, משמר שווייצרי).",
+    "id": "world-006",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Vatican City — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vatican_City",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"0.49"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה שטחה של מדינת הוותיקן, בקמ\"ר?",
+    "unit": "קמ\"ר",
+    "answer": 0.49,
+    "explanation": "0.49 קמ״ר – פחות מחצי קילומטר רבוע. אפשר להקיף את כל המדינה בהליכה של פחות משעה. כולל עצירה לגלידה.",
+    "id": "world-007",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Pacific Ocean — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+        "evidence": [
+          "surface area 165250000 km 2"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה שטח הפנים של האוקיינוס השקט, בקמ\"ר?",
+    "unit": "קמ\"ר",
+    "answer": 165250000,
+    "explanation": "כ-165 מיליון קמ״ר – יותר מכל היבשות של כדור הארץ ביחד. אם תשאלו את כדור הארץ, זה בעצם כוכב לכת של מים עם כמה איים גדולים.",
+    "id": "world-008",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Finland — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Finland",
+        "evidence": [
+          "with over 180000 recorded lakes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה אגמים יש בפינלנד?",
+    "unit": "אגמים",
+    "answer": 180000,
+    "explanation": "יותר מ-180 אלף! קוראים לה ״ארץ אלף האגמים״ – הערכת חסר של פי 180. הפינים צנועים.",
+    "id": "world-009",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Language — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Language",
+        "evidence": [
+          "varies from 6000 to 7000"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שפות חיות מדוברות בעולם, לפי הערכה עליונה?",
+    "unit": "שפות",
+    "answer": 7000,
+    "explanation": "בין 6,000 ל-7,000, תלוי איך מגדירים 'שפה'. כמחצית מהן בסכנת הכחדה. והעברית היא הדוגמה היחידה לשפה שקמה לתחייה כשפה מדוברת.",
+    "id": "world-010",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Colosseum — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Colosseum",
+        "evidence": [
+          "an estimated 50000 to 80000 spectators"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה צופים נכנסו לקולוסיאום ברומא, לכל היותר?",
+    "unit": "צופים",
+    "answer": 80000,
+    "explanation": "בין 50 ל-80 אלף – כמו אצטדיון גדול של היום. והיציאה משם, אגב, הייתה מהירה יותר מהיציאה מבלומפילד.",
+    "id": "world-011",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mona Lisa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mona_Lisa",
+        "evidence": [
+          "dimensions 77 cm × 53 cm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה סנטימטר גובהה של המונה ליזה?",
+    "unit": "ס\"מ",
+    "answer": 77,
+    "explanation": "77 ס״מ בלבד (על 53). מי שמגיע ללובר מגלה ציור קטן, מאחורי זכוכית, מאחורי 500 טלפונים.",
+    "id": "world-012",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Statue of Liberty — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+        "evidence": [
+          "from ground level to torch: 305 feet 1 inch (93 meters)"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה הגובה של פסל החירות, מפני הקרקע ועד הלפיד, במטרים?",
+    "unit": "מטרים",
+    "answer": 93,
+    "explanation": "93 מטר, כולל הכן. הפסל עצמו 'רק' 46 מטר. והוא היה במקור בצבע נחושת מבריק – הירוק הגיע מחמצון.",
+    "id": "world-013",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Angel Falls — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Angel_Falls",
+        "evidence": [
+          "{{convert|979|m|ft|abbr=on}}"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה גובהו של מפל אנחל בוונצואלה, המפל הגבוה בעולם, במטרים?",
+    "unit": "מטרים",
+    "answer": 979,
+    "explanation": "979 מטר – פי 17 בערך ממפלי הניאגרה. המים נופלים מגובה כזה שחלק מהם מתאדה עוד לפני שהם מגיעים למטה.",
+    "id": "world-014",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Lake Baikal — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lake_Baikal",
+        "evidence": [
+          "{{cvt|1642|m}}"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה העומק המקסימלי של אגם באיקל, האגם העמוק בעולם, במטרים?",
+    "unit": "מטרים",
+    "answer": 1642,
+    "explanation": "1,642 מטר. והוא מחזיק 22–23% מהמים המתוקים הזמינים על פני כדור הארץ – יותר מכל האגמים הגדולים של צפון אמריקה ביחד.",
+    "id": "world-015",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Lake Baikal — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lake_Baikal",
+        "evidence": [
+          "22–23% of the world's fresh surface water"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה אחוז מהמים המתוקים שעל פני כדור הארץ נמצאים באגם אחד בסיביר – באיקל?",
+    "unit": "אחוזים",
+    "answer": 22.5,
+    "explanation": "22–23%! כמעט רבע מכל המים המתוקים בעולם, באגם אחד. כל השאר מסתדרים עם השאר.",
+    "id": "world-016",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Venice — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Venice",
+        "evidence": [
+          "situated on a group of 118 small islands that are separated by canals and linked by 438 bridges"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "על כמה איים בנויה ונציה?",
+    "unit": "איים",
+    "answer": 118,
+    "explanation": "118 איים, מחוברים ב-438 גשרים. אין שם מכוניות בכלל, ולכן גם אין פקקים. רק תיירים.",
+    "id": "world-017",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Panama Canal — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Panama_Canal",
+        "evidence": [
+          "length 82 km"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה אורכה של תעלת פנמה, בקילומטרים?",
+    "unit": "ק\"מ",
+    "answer": 82,
+    "explanation": "82 ק״מ, והיא חוסכת לספינות הפלגה ארוכה מאוד סביב דרום אמריקה. אחד מקיצורי הדרך הטובים בהיסטוריה.",
+    "id": "world-018",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Suez Canal — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Suez_Canal",
+        "evidence": [
+          "out of 193 km (120 mi)"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה אורכה של תעלת סואץ, בקילומטרים?",
+    "unit": "ק\"מ",
+    "answer": 193,
+    "explanation": "193 ק״מ, בין הים התיכון לים סוף. ספינה אחת שנתקעה בה ב-2021 שיבשה את הסחר העולמי לשבוע שלם. לא לחץ בכלל.",
+    "id": "world-019",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Channel Tunnel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Channel_Tunnel",
+        "evidence": [
+          "{{cvt|50.46|km}}"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה אורכה של מנהרת התעלה בין אנגליה לצרפת, בקילומטרים?",
+    "unit": "ק\"מ",
+    "answer": 50.5,
+    "explanation": "כ-50.5 ק״מ, מתוכם כ-38 מתחת לים – הקטע התת-ימי הארוך בעולם. 35 דקות ברכבת מבריטניה ליבשת. הברקזיט לקח יותר.",
+    "id": "world-020",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hyperion (tree) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hyperion_(tree)",
+        "evidence": [
+          "height 116.22 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מטר גובהו של היפריון, העץ הגבוה בעולם?",
+    "unit": "מטרים",
+    "answer": 116,
+    "explanation": "יותר מ-116 מטר – יותר מבניין של 35 קומות. המיקום שלו בקליפורניה שמור בסוד, כדי להגן עליו מתיירים.",
+    "id": "world-021",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Burj Khalifa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+        "evidence": [
+          "{{convert|828|m|ft|0|abbr=on}}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה מטר גובהו של בורג׳ ח׳ליפה בדובאי?",
+    "unit": "מטרים",
+    "answer": 828,
+    "explanation": "828 מטר. בקומות העליונות השקיעה מגיעה כמה דקות אחרי השקיעה למטה – אז בחודש הרמדאן שוברים שם את הצום מאוחר יותר.",
+    "id": "world-022",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Time in Russia — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Time_in_Russia",
+        "evidence": [
+          "there are 11 time zones in russia"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה אזורי זמן יש ברוסיה?",
+    "unit": "אזורי זמן",
+    "answer": 11,
+    "explanation": "11 אזורי זמן! כשמתחילים לאכול ארוחת ערב בקלינינגרד, בקמצ'טקה כבר מתעוררים למחרת. תיאום זום משפחתי שם הוא סיוט.",
+    "id": "world-023",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Member states of the United Nations — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Member_states_of_the_United_Nations",
+        "evidence": [
+          "193 united nations member states"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה מדינות חברות באו\"ם?",
+    "unit": "מדינות",
+    "answer": 193,
+    "explanation": "193 מדינות חברות, ועוד שתי משקיפות (הוותיקן ופלסטין). קשה לדמיין שכולן מסכימות על משהו, אבל זה כבר סיפור אחר.",
+    "id": "world-024",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Amazon rainforest — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amazon_rainforest",
+        "evidence": [
+          "{{convert|5500000|km2|abbr=on}}"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה שטחו של יער האמזונס, בקמ\"ר?",
+    "unit": "קמ\"ר",
+    "answer": 5500000,
+    "explanation": "כ-5.5 מיליון קמ״ר – יותר מחצי משטח אירופה. היער הגדול בעולם מחזיק כ-10% ממיני בעלי החיים הידועים.",
+    "id": "world-025",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Africa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Africa",
+        "evidence": [
+          "54 recognised states"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה מדינות מוכרות יש באפריקה?",
+    "unit": "מדינות",
+    "answer": 54,
+    "explanation": "54 מדינות מוכרות, ועוד שתיים שמוכרות חלקית. אפריקה ענקית יותר ממה שנראה במפות: ארה״ב, סין והודו יחד נכנסות בה.",
+    "id": "world-026",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "India — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/India",
+        "evidence": [
+          "1.48 billion"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2026,
+    "question": "כמה תושבים יש בהודו, המדינה המאוכלסת בעולם?",
+    "unit": "תושבים",
+    "answer": 1480000000,
+    "explanation": "כ-1.48 מיליארד – פי 148 מישראל. הודו עקפה את סין ב-2023 והפכה למדינה המאוכלסת בעולם.",
+    "id": "world-027",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Antarctic ice sheet — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Antarctic_ice_sheet",
+        "evidence": [
+          "containing 26.5 million cubic kilometres"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה קמ\"ק קרח יש בכיפת הקרח של אנטארקטיקה?",
+    "unit": "קמ\"ק",
+    "answer": 26500000,
+    "explanation": "26.5 מיליון קמ״ק של קרח. אם כולו יימס, מפלס הים יעלה בעשרות מטרים. תל אביב תהפוך לוונציה. בלי הגונדולות.",
+    "id": "world-028",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Greenland — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Greenland",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"2166086"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה שטחו של גרינלנד, האי הגדול בעולם, בקמ\"ר?",
+    "unit": "קמ\"ר",
+    "answer": 2166086,
+    "explanation": "כ-2.17 מיליון קמ״ר – כמעט 100 פעמים ישראל. במפות נראה ענק עוד יותר, בגלל עיוות של היטל מרקטור.",
+    "id": "world-029",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Great Pyramid of Giza — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+        "evidence": [
+          "original: {{convert|146.6|m"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה היה גובהה המקורי של הפירמידה הגדולה בגיזה, במטרים?",
+    "unit": "מטרים",
+    "answer": 146.6,
+    "explanation": "146.6 מטר – הבניין הגבוה בעולם במשך כ-3,800 שנה! היום היא נמוכה יותר כי אבני הציפוי העליונות נלקחו לבנייה אחרת.",
+    "id": "world-030",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Leaning Tower of Pisa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa",
+        "evidence": [
+          "by 1990, the tilt had reached 5.5 degrees"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "בכמה מעלות נטה מגדל פיזה ב-1990, לפני שייצבו אותו?",
+    "unit": "מעלות",
+    "answer": 5.5,
+    "explanation": "5.5 מעלות! עבודות הייצוב החזירו אותו לכ-4 מעלות. הוא עדיין נוטה, רק פחות דרמטי.",
+    "id": "world-031",
+    "origin": "editorial",
+    "year": 1990,
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sinking of the Titanic — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sinking_of_the_Titanic",
+        "evidence": [
+          "resulting in the deaths of around 1500 people"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה אנשים נספו בטביעת הטיטאניק, בערך?",
+    "unit": "אנשים",
+    "answer": 1500,
+    "explanation": "כ-1,500 איש, מתוך כ-2,200 שהיו על הספינה – בעיקר כי לא היו מספיק סירות הצלה לכולם. אחד האסונות הימיים הקטלניים בזמן שלום.",
+    "id": "world-032",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Machu Picchu — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Machu_Picchu",
+        "evidence": [
+          "elevation 2430 m"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "באיזה גובה מעל פני הים נמצאת מאצ'ו פיצ'ו, במטרים?",
+    "unit": "מטרים",
+    "answer": 2430,
+    "explanation": "2,430 מטר – כמעט כמו החלק הישראלי של החרמון. הספרדים מעולם לא מצאו אותה, ולכן היא נשמרה כל כך טוב.",
+    "id": "world-033",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Big Ben — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Big_Ben",
+        "evidence": [
+          "(13.7 tonnes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה טונות שוקל הפעמון ״ביג בן״ בלונדון?",
+    "unit": "טונות",
+    "answer": 13.7,
+    "explanation": "13.7 טון. ו״ביג בן״ הוא בכלל שם הפעמון, לא המגדל. עכשיו אפשר לתקן אנשים במסיבות.",
+    "id": "world-034",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Golden Gate Bridge — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
+        "evidence": [
+          "8981 feet (2737 m)"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה אורכו של גשר שער הזהב בסן פרנסיסקו, במטרים?",
+    "unit": "מטרים",
+    "answer": 2737,
+    "explanation": "2,737 מטר מקצה לקצה. הצבע הכתום-אדום המפורסם נבחר בין השאר כדי שיראו אותו בערפל של סן פרנסיסקו.",
+    "id": "world-035",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Taj Mahal — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Taj_Mahal",
+        "evidence": [
+          "employed more than 20000 workers and artisans"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה פועלים ואומנים הועסקו בבניית הטאג' מהאל?",
+    "unit": "פועלים",
+    "answer": 20000,
+    "explanation": "יותר מ-20 אלף איש. הבנייה נמשכה שנים, וכל זה – כקבר לאישה אחת. הגדרה חדשה למחווה רומנטית.",
+    "id": "world-036",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mount Kilimanjaro — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro",
+        "evidence": [
+          "elevation 5895 m"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה גובהו של הר קילימנג'רו, ההר הגבוה באפריקה, במטרים?",
+    "unit": "מטרים",
+    "answer": 5895,
+    "explanation": "5,895 מטר – ההר החופשי (שאינו חלק מרכס) הגבוה בעולם. ויש בפסגה שלג, למרות שהוא קרוב לקו המשווה.",
+    "id": "world-037",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Iceland — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Iceland",
+        "evidence": [
+          "roughly 395000 residents"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה תושבים יש באיסלנד?",
+    "unit": "תושבים",
+    "answer": 395000,
+    "explanation": "כ-395 אלף – פחות מחצי מירושלים. לכן יש שם אפליקציה שבודקת שאתם לא קרובי משפחה לפני דייט.",
+    "id": "world-038",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Monaco — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Monaco",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"2.084"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה השטח של מונקו, בקמ״ר?",
+    "unit": "קמ\"ר",
+    "answer": 2.08,
+    "explanation": "כ-2.08 קמ״ר – ויש בה מרוץ פורמולה 1, קזינו ונסיך. פארק הירקון גדול ממנה.",
+    "id": "world-039",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Indonesia — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indonesia",
+        "evidence": [
+          "comprising more than 17000 islands"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מכמה איים מורכבת אינדונזיה?",
+    "unit": "איים",
+    "answer": 17000,
+    "explanation": "יותר מ-17 אלף. ברבים מהם לא גר אף אחד – אם אתם מחפשים שקט.",
+    "id": "world-040",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Philippines — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Philippines",
+        "evidence": [
+          "it consists of about 7641 islands"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מכמה איים מורכבות הפיליפינים?",
+    "unit": "איים",
+    "answer": 7641,
+    "explanation": "כ-7,641 איים, בשטח כולל של כ-300 אלף קמ״ר. במשך שנים ספרו 7,107 – ואז מצאו עוד כמה מאות. כמו גרביים במכונת כביסה.",
+    "id": "world-041",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Venice — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Venice",
+        "evidence": [
+          "linked by 438 bridges"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה גשרים מחברים בין האיים של ונציה?",
+    "unit": "גשרים",
+    "answer": 438,
+    "explanation": "438 גשרים! הכי מפורסם הוא גשר ריאלטו. ובוונציה גם מזמינים מונית – רק שהיא סירה.",
+    "id": "world-042",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Vincent van Gogh — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
+        "evidence": [
+          "including around 860 oil paintings"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה ציורי שמן צייר ואן גוך?",
+    "unit": "ציורים",
+    "answer": 860,
+    "explanation": "כ-860, רובם בשנתיים האחרונות לחייו. בחייו הוא כמעט לא מכר כלום. היום כל אחד שווה הון.",
+    "id": "world-043",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Colossus of Rhodes — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Colossus_of_Rhodes",
+        "evidence": [
+          "or 33 metres (108 feet) high"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה היה גובהו של הקולוסוס של רודוס, אחד משבעת פלאי תבל, במטרים?",
+    "unit": "מטרים",
+    "answer": 33,
+    "explanation": "כ-33 מטר – בערך שני שליש מפסל החירות בלי הכן. הוא עמד רק 54 שנים לפני שרעידת אדמה הפילה אותו. פלא קצר מועד.",
+    "id": "world-044",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Black Death — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Black_Death",
+        "evidence": [
+          "leading to the death of up to 50 million people"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה אנשים (לכל היותר, לפי ההערכה) מתו במגפת 'המוות השחור'?",
+    "unit": "אנשים",
+    "answer": 50000000,
+    "explanation": "עד 50 מיליון – 30% עד 60% מאוכלוסיית אירופה. אחת המגפות הקטלניות בהיסטוריה האנושית.",
+    "id": "world-045",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Spanish flu — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Spanish_flu",
+        "evidence": [
+          "an estimated 500 million people, had been infected"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה אנשים נדבקו בשפעת הספרדית של 1918, לפי ההערכה?",
+    "unit": "אנשים",
+    "answer": 500000000,
+    "explanation": "כ-500 מיליון – שליש מאוכלוסיית העולם אז. מספר המתים הוערך בעשרות מיליונים.",
+    "id": "world-046",
+    "origin": "editorial",
+    "year": 1918,
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Louis XIV — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Louis_XIV",
+        "evidence": [
+          "reigning for 72 years and 110 days"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שנים ישב לואי ה-14 על כס המלוכה בצרפת?",
+    "unit": "שנים",
+    "answer": 72,
+    "explanation": "72 שנה ו-110 ימים! הוא הוכתר בגיל 4. כשמת, הכתר עבר לנין שלו – כל מי שביניהם כבר הספיק למות.",
+    "id": "world-047",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Elizabeth II — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elizabeth_II",
+        "evidence": [
+          "her reign of 70 years and 214 days"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שנים מלכה המלכה אליזבת השנייה?",
+    "unit": "שנים",
+    "answer": 70,
+    "explanation": "70 שנה ו-214 ימים – הארוכה ביותר בהיסטוריה הבריטית. במהלכן כיהנו תחתיה 15 ראשי ממשלה בריטים.",
+    "id": "world-048",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Russia — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Russia",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"17098246"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה שטחה של רוסיה, המדינה הגדולה בעולם, בקמ\"ר?",
+    "unit": "קמ\"ר",
+    "answer": 17098246,
+    "explanation": "כ-17.1 מיליון קמ״ר – כמעט כמו כל שטח הפנים של כוכב הלכת הננסי פלוטו. ו-775 פעמים ישראל.",
+    "id": "world-049",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "FIFA World Cup — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup",
+        "evidence": [
+          "about 1.5 billion people watching the final match"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה אנשים צפו בגמר המונדיאל ב-2022?",
+    "unit": "צופים",
+    "answer": 1500000000,
+    "explanation": "כ-1.5 מיליארד. אם חיפשתם זמן שקט לסופר – זה היה הרגע.",
+    "id": "world-050",
+    "origin": "editorial",
+    "year": 2022,
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Titanic — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Titanic",
+        "evidence": [
+          "length 882 ft 9 in (269.1 m) overall"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה אורכה של הטיטאניק, במטרים?",
+    "unit": "מטרים",
+    "answer": 269,
+    "explanation": "כ-269 מטר – כמעט שלושה מגרשי כדורגל באורך. בזמנה הייתה הספינה הגדולה ביותר בעולם. לא, היא לא הייתה 'בלתי ניתנת לטביעה'.",
+    "id": "world-051",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Caspian Sea — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Caspian_Sea",
+        "evidence": [
+          "{{cvt|389000|km2|0}}"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה שטחו של הים הכספי, הגוף המים הסגור הגדול בעולם, בקמ\"ר?",
+    "unit": "קמ\"ר",
+    "answer": 389000,
+    "explanation": "כ-389 אלף קמ״ר – יותר מגרמניה כולה. ויכוח של עשרות שנים: האם זה ים או אגם? התשובה המשפטית משפיעה על זכויות לנפט.",
+    "id": "world-052",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Death Valley — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Death_Valley",
+        "evidence": [
+          "recorded a temperature of 134 °f (56.7 °c) at furnace creek"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1913,
+    "question": "מה הטמפרטורה הגבוהה ביותר שנמדדה בעמק המוות בקליפורניה, במעלות צלזיוס?",
+    "unit": "מעלות צלזיוס",
+    "answer": 56.7,
+    "explanation": "56.7 מעלות, ב-1913 – שיא העולם הרשמי. בימי קיץ רגילים מגיעים שם לכ-47. אנשים באים במיוחד כדי להצטלם עם המדחום.",
+    "id": "world-053",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "San Marino — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/San_Marino",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"61.19\"}"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה שטחה של סן מרינו, אחת המדינות הקטנות באירופה, בקמ\"ר?",
+    "unit": "קמ\"ר",
+    "answer": 61,
+    "explanation": "כ-61 קמ״ר – בערך כמו עיר בינונית. היא אחת הרפובליקות העתיקות בעולם, ומוקפת כולה באיטליה.",
+    "id": "world-054",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Japan — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Japan",
+        "evidence": [
+          "over 14000 smaller islands"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה איים קטנים (מלבד ארבעת הגדולים) יש ביפן?",
+    "unit": "איים",
+    "answer": 14000,
+    "explanation": "יותר מ-14 אלף איים קטנים לצד ארבעת האיים הגדולים. רובם לא מיושבים. ובכל זאת, בטוקיו קשה למצוא דירה.",
+    "id": "world-055",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Antarctica — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Antarctica",
+        "evidence": [
+          "antarctica covers more than 14.2 million km 2"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה שטחה של אנטארקטיקה, בקמ\"ר?",
+    "unit": "קמ\"ר",
+    "answer": 14200000,
+    "explanation": "יותר מ-14.2 מיליון קמ״ר – כמעט כפול מאוסטרליה. ואין בה אף תושב קבע. רק חוקרים, פינגווינים ושקט.",
+    "id": "world-056",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mount Everest — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+        "evidence": [
+          "as of may 2024, 340 people have died on everest"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2024,
+    "question": "כמה בני אדם מתו בניסיונות לטפס על האוורסט, נכון למאי 2024?",
+    "unit": "אנשים",
+    "answer": 340,
+    "explanation": "340 בני אדם, ויותר מ-200 גופות עדיין נמצאות על ההר – קשה ומסוכן מדי להוריד אותן. האוורסט מזכיר שהטבע לא סולח.",
+    "id": "world-057",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏5 קמ״ש × 8 שעות = 40 ק״מ ביום",
+      "‏21,196 ÷ 40 ≈ 530 ימים"
+    ],
+    "assumptions": [
+      "הליכה רציפה לאורך כל הענפים, 40 ק״מ ביום"
+    ],
+    "sources": [
+      {
+        "title": "Great Wall of China — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+        "evidence": [
+          "size 21196.18 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה ימים ייקח ללכת את כל החומה הסינית, 8 שעות ביום ב-5 קמ״ש?",
+    "unit": "ימים",
+    "answer": 530,
+    "explanation": "כ-530 ימים – כמעט שנה וחצי בלי יום מנוחה. ובסוף מגלים שבחלקים שלמים כבר אין חומה.",
+    "id": "world-058",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏21,196 ÷ 40,075 ≈ 0.53",
+      "0.53 ≈ 53%"
+    ],
+    "assumptions": [
+      "אורך כל הענפים יחד, בקו ישר"
+    ],
+    "sources": [
+      {
+        "title": "Great Wall of China — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+        "evidence": [
+          "size 21196.18 km"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "circumference 40075 .017 km equatorial"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "אם מיישרים את החומה הסינית, איזה אחוז מהדרך סביב כדור הארץ היא תכסה?",
+    "unit": "אחוזים",
+    "answer": 53,
+    "explanation": "כ-53% – יותר מחצי הדרך מסביב לעולם. וכל זה בלי היתר בנייה.",
+    "id": "world-059",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏17,098,246 ÷ 22,072 ≈ 775"
+    ],
+    "assumptions": [
+      "שטח ישראל לפי הנתון של 22,072 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Russia — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Russia",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"17098246"
+        ]
+      },
+      {
+        "title": "Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Israel",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"22072"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "פי כמה רוסיה גדולה מישראל?",
+    "unit": "פי",
+    "answer": 775,
+    "explanation": "פי 775 בערך. ברוסיה יש 11 אזורי זמן; בישראל יש ויכוח על שעון קיץ.",
+    "id": "world-060",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏9,200,000 ÷ 22,072 ≈ 417"
+    ],
+    "assumptions": [
+      "שטח ישראל לפי הנתון של 22,072 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Sahara — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sahara",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"9200000\"}"
+        ]
+      },
+      {
+        "title": "Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Israel",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"22072"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "פי כמה מדבר סהרה גדול מכל שטח ישראל?",
+    "unit": "פי",
+    "answer": 417,
+    "explanation": "פי 417 בערך. ובכל זאת, מדבר יהודה לבדו מספיק כדי לאבד את הדרך בלי ווייז.",
+    "id": "world-061",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Pacific Ocean — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+        "evidence": [
+          "average depth 4280 m"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה העומק הממוצע של האוקיינוס השקט, במטרים?",
+    "unit": "מטרים",
+    "answer": 4280,
+    "explanation": "כ-4,280 מטר בממוצע – יותר מגובה הר מירון פי שלוש וחצי. ובחלק הארי של העומק הזה עדיין לא הגיע אף אדם.",
+    "id": "world-062",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏21,196 ÷ 1,080 ≈ 19.6"
+    ],
+    "assumptions": [
+      "אורך החומה כולל כל הענפים"
+    ],
+    "sources": [
+      {
+        "title": "Great Wall of China — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+        "evidence": [
+          "size 21196.18 km"
+        ]
+      },
+      {
+        "title": "Israel National Trail — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Israel_National_Trail",
+        "evidence": [
+          "length 1080 kilometres"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה פעמים נכנס שביל ישראל לאורך החומה הסינית?",
+    "unit": "פעמים",
+    "answer": 19.6,
+    "explanation": "כמעט 20 שבילי ישראל. ואחרי שסיימתם את כולם, עדיין לא ראיתם את כל החומה.",
+    "id": "world-063",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Niagara Falls — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Niagara_Falls",
+        "evidence": [
+          "average flow rate 85000 cu ft/s (2400 m 3 /s)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מטר מעוקב של מים נופלים במפלי הניאגרה בכל שנייה?",
+    "unit": "מ\"ק",
+    "answer": 2400,
+    "explanation": "כ-2,400 – בערך בריכה אולימפית בכל שנייה. ובלילה מפנים חלק מהמים לתחנות כוח, כך שהמפל ״מתוכנן״ לשעות התיירים.",
+    "id": "world-064",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Great Pyramid of Giza — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+        "evidence": [
+          "weighing 6 million tonnes in total"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה טונות שוקלות כל האבנים של הפירמידה הגדולה בגיזה ביחד?",
+    "unit": "טונות",
+    "answer": 6000000,
+    "explanation": "כ-6 מיליון טונות של אבן, שנחצבו, הועברו והונחו לפני כ-4,500 שנה – בלי משאית אחת ובלי מנוף.",
+    "id": "world-065",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Titanic — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Titanic",
+        "evidence": [
+          "displacement 52310 tonnes"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה טונות הייתה ההדחקה (המשקל) של הטיטאניק?",
+    "unit": "טונות",
+    "answer": 52310,
+    "explanation": "כ-52,310 טונות. בהשוואה לאוניות תענוגות של היום – כמעט קטנה. אבל אז, הייתה הספינה הגדולה בעולם.",
+    "id": "world-066",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Vincent van Gogh — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vincent_van_Gogh",
+        "evidence": [
+          "he created about 2100 artworks"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה יצירות אמנות יצר ואן גוך במהלך עשור היצירה שלו?",
+    "unit": "יצירות",
+    "answer": 2100,
+    "explanation": "כ-2,100 יצירות בעשר שנים – בממוצע יותר מיצירה לכל יומיים. ומכר בחייו כמעט כלום. מוטיבציה פנימית במיטבה.",
+    "id": "world-067",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Elizabeth II — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elizabeth_II",
+        "evidence": [
+          "as the monarch of 15 realms at her death"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2022,
+    "question": "על כמה ממלכות שלטה המלכה אליזבת השנייה ביום מותה?",
+    "unit": "ממלכות",
+    "answer": 15,
+    "explanation": "15 ממלכות, כולל קנדה, אוסטרליה וניו זילנד. אז כשהבריטים אומרים 'המלכה שלנו' – זה מצב קצת יותר מסובך.",
+    "id": "world-068",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mount Everest — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+        "evidence": [
+          "over 200 bodies remain on the mountain"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2024,
+    "question": "כמה גופות של מטפסים נותרו על הר האוורסט, לפי ההערכה (מאי 2024)?",
+    "unit": "גופות",
+    "answer": 200,
+    "explanation": "יותר מ-200, כי קשה ומסוכן מדי להוריד אותן. חלקן אף משמשות 'ציוני דרך' למטפסים. הר האוורסט לא מצחיק תמיד.",
+    "id": "world-069",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hyperion (tree) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hyperion_(tree)",
+        "evidence": [
+          "volume of trunk 530 m 3"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה נפח הגזע של היפריון, העץ הגבוה בעולם, במטרים מעוקבים?",
+    "unit": "מ\"ק",
+    "answer": 530,
+    "explanation": "כ-530 מ״ק של עץ בגזע אחד. מיקומו המדויק נשמר בסוד כדי להגן עליו, והוא ממשיך לגדול בשקט.",
+    "id": "world-070",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Angel Falls — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Angel_Falls",
+        "evidence": [
+          "{{convert|807|m|ft|abbr=on}}"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה אורך הנפילה החופשית הארוכה ביותר במפל אנחל, במטרים?",
+    "unit": "מטרים",
+    "answer": 807,
+    "explanation": "807 מטר בנפילה אחת רציפה – יותר מגובהו של בורג' ח'ליפה כמעט. המים פשוט מתאדים לערפל לפני שהם נוחתים.",
+    "id": "world-071",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Statue of Liberty — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+        "evidence": [
+          "height of copper statue (to torch): 151 feet 1 inch (46 meters)"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה גובה הפסל עצמו של פסל החירות (בלי הכן), במטרים?",
+    "unit": "מטרים",
+    "answer": 46,
+    "explanation": "46 מטר מהרגליים ועד הלפיד – וכמעט עוד כמותם של כן. בתוך הראש יש מרפסת תצפית, למי שלא מפחד ממדרגות.",
+    "id": "world-072",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Greenland — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Greenland",
+        "evidence": [
+          "(410449 ice-free)"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה שטח היבשה שאינו מכוסה קרח בגרינלנד, בקמ\"ר?",
+    "unit": "קמ\"ר",
+    "answer": 410449,
+    "explanation": "כ-410 אלף קמ״ר בלבד מתוך כ-2.17 מיליון – רק כחמישית מהאי 'הירוק' באמת לא מכוסה בקרח. שיווק של המאה העשירית.",
+    "id": "world-073",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Iceland — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Iceland",
+        "evidence": [
+          "home to about 35% of the country's roughly 395000 residents"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "איזה אחוז מתושבי איסלנד גרים ברייקיאוויק עצמה?",
+    "unit": "אחוזים",
+    "answer": 35,
+    "explanation": "כ-35% – כמעט כל איסלנדי שלישי גר בבירה. השאר? מוקפים בגייזרים, סוסים קטנים וחושך בחורף.",
+    "id": "world-074",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏6,000,000 טון ÷ 2,300,000 אבנים ≈ 2.6"
+    ],
+    "assumptions": [
+      "משקל כולל מחולק במספר האבנים (בפועל יש אבנים כבדות בהרבה)"
+    ],
+    "sources": [
+      {
+        "title": "Great Pyramid of Giza — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+        "evidence": [
+          "an estimated 2.3 million large blocks, weighing 6 million tonnes in total"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה טונות שוקלת בממוצע כל אבן בפירמידה הגדולה בגיזה?",
+    "unit": "טונות",
+    "answer": 2.6,
+    "explanation": "כ-2.6 טון לאבן – כמו מכונית גדולה. ויש כ-2.3 מיליון כאלה. תחשבו על זה בפעם הבאה שהמעלית מתקלקלת.",
+    "id": "world-075",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏17,098,246 ÷ 2,166,086 ≈ 7.9"
+    ],
+    "assumptions": [
+      "שטחים לפי הנתונים בערכים"
+    ],
+    "sources": [
+      {
+        "title": "Russia — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Russia",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"17098246"
+        ]
+      },
+      {
+        "title": "Greenland — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Greenland",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"2166086"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "פי כמה רוסיה גדולה מגרינלנד?",
+    "unit": "פי",
+    "answer": 7.9,
+    "explanation": "פי 7.9 בערך. במפה הרגילה הן נראות כמעט באותו גודל – כי המפה מותחת את כל מה שקרוב לקטבים.",
+    "id": "world-076",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hartsfield–Jackson Atlanta International Airport — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hartsfield%E2%80%93Jackson_Atlanta_International_Airport",
+        "evidence": [
+          "\"stat1_data\":{\"wt\":\"106302208"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה נוסעים עברו בשדה התעופה של אטלנטה, העמוס בעולם, בשנה האחרונה בנתונים?",
+    "unit": "נוסעים",
+    "answer": 106300000,
+    "explanation": "כ-106 מיליון נוסעים – פי 5.5 מנתב״ג. אם אתם טסים דרך אטלנטה, תביאו נעלי ריצה.",
+    "id": "world-077",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Shinjuku Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shinjuku_Station",
+        "evidence": [
+          "an average of 3.59 million people per day in 2018"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2018,
+    "question": "כמה אנשים עוברים ביום בתחנת שינג׳וקו בטוקיו, התחנה העמוסה בעולם?",
+    "unit": "אנשים",
+    "answer": 3590000,
+    "explanation": "כ-3.59 מיליון ביום – יותר משליש מישראל, בתחנה אחת. ואיכשהו, הרכבות מגיעות בזמן.",
+    "id": "world-078",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Louvre — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Louvre",
+        "evidence": [
+          "\"visitors\":{\"wt\":\"9.0 million (2025)"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2025,
+    "question": "כמה מבקרים הגיעו ללובר בפריז ב-2025?",
+    "unit": "מבקרים",
+    "answer": 9000000,
+    "explanation": "כ-9 מיליון מבקרים – ורובם רצים ישר למונה ליזה, מצלמים אותה מעל ראשים של 200 אנשים, והולכים.",
+    "id": "world-079",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Eiffel Tower — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+        "evidence": [
+          "the tower received 5889000 visitors in 2022"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2022,
+    "question": "כמה מבקרים עלו למגדל אייפל ב-2022?",
+    "unit": "מבקרים",
+    "answer": 5889000,
+    "explanation": "כ-5.9 מיליון מבקרים – המונומנט בתשלום המתויר בעולם. בכל יום כ-16 אלף איש מטפסים או עולים במעלית.",
+    "id": "world-080",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "אטלנטה: כ-106.3 מיליון נוסעים",
+      "נתב״ג (2025): כ-19.16 מיליון",
+      "‏106.3 ÷ 19.16 ≈ 5.5"
+    ],
+    "assumptions": [
+      "נתוני השנה האחרונה בכל ערך"
+    ],
+    "sources": [
+      {
+        "title": "Hartsfield–Jackson Atlanta International Airport — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hartsfield%E2%80%93Jackson_Atlanta_International_Airport",
+        "evidence": [
+          "\"stat1_data\":{\"wt\":\"106302208"
+        ]
+      },
+      {
+        "title": "Ben Gurion Airport — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ben_Gurion_Airport",
+        "evidence": [
+          "\"stat1_data\":{\"wt\":\"19160160"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "פי כמה עמוס שדה התעופה של אטלנטה מנתב\"ג?",
+    "unit": "פי",
+    "answer": 5.5,
+    "explanation": "פי 5.5 בערך. ובכל זאת, תור הבידוק בנתב״ג מרגיש ארוך יותר. כנראה בגלל האווירה.",
+    "id": "world-081",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏9,000,000 ÷ 365 ≈ 24,700"
+    ],
+    "assumptions": [
+      "פיזור אחיד על פני השנה (בפועל המוזיאון סגור יום בשבוע)"
+    ],
+    "sources": [
+      {
+        "title": "Louvre — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Louvre",
+        "evidence": [
+          "\"visitors\":{\"wt\":\"9.0 million (2025)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "estimate",
+    "year": 2025,
+    "question": "כמה מבקרים נכנסים ללובר ביום, בממוצע?",
+    "unit": "מבקרים",
+    "answer": 24700,
+    "explanation": "כ-24,700 ביום. ורובם נדחסים מול אותו ציור קטן של 77 ס״מ.",
+    "id": "world-082",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "General Sherman (tree) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/General_Sherman_(tree)",
+        "evidence": [
+          "volume of trunk 1487 m 3"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "מה נפח הגזע של 'הגנרל שרמן', העץ הגדול בעולם בנפח, במטרים מעוקבים?",
+    "unit": "מ\"ק",
+    "answer": 1487,
+    "explanation": "כ-1,487 מ״ק – פי שלושה בערך מהיפריון, העץ הגבוה בעולם. הוא לא הכי גבוה, הוא פשוט הכי… רחב.",
+    "id": "world-083",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "6,000,000 ÷ 575 ≈ 10,400"
+    ],
+    "assumptions": [
+      "הפירמידה שוקלת כ-6 מיליון טון",
+      "A380 מלא במשקל המראה מרבי: 575 טון"
+    ],
+    "sources": [
+      {
+        "title": "Great Pyramid of Giza — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+        "evidence": [
+          "weighing 6 million tonnes in total"
+        ]
+      },
+      {
+        "title": "Airbus A380 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Airbus_A380",
+        "evidence": [
+          "maximum take-off weight to 575 t"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטוסי A380 מלאים שוקלים ביחד כמו הפירמידה הגדולה בגיזה?",
+    "unit": "מטוסים",
+    "answer": 10400,
+    "explanation": "כ-10,400 מטוסים. כלומר, אם תרצו להטיס את הפירמידה לחו״ל, תצטרכו את כל צי ה-A380 בעולם – יותר מ-40 פעם.",
+    "id": "world-084",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "600,000,000,000 ק״ג ÷ 6,000,000,000 ק״ג ≈ 100"
+    ],
+    "assumptions": [
+      "המסה הכוללת של כל בני האדם: כ-6×10¹¹ ק״ג",
+      "הפירמידה הגדולה: כ-6×10⁹ ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "total mass of the world's human population"
+        ]
+      },
+      {
+        "title": "Great Pyramid of Giza — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+        "evidence": [
+          "weighing 6 million tonnes in total"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה פירמידות גיזה שוקלים כל בני האדם בעולם ביחד?",
+    "unit": "פירמידות",
+    "answer": 100,
+    "explanation": "בערך 100 פירמידות. כל האנושות ביחד – 600 מיליון טון. נשמע הרבה, עד שזוכרים שהפרעונים הסתדרו עם פירמידה אחת לכל אחד.",
+    "id": "world-085",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1 ק״ג = 1,000,000,000,000 ננוגרם",
+      "1,000,000,000,000 ÷ 350 ≈ 2,860,000,000"
+    ],
+    "assumptions": [
+      "גרגיר חול דק בקוטר 0.063 מ״מ שוקל 350 ננוגרם"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "grain of sand (0.063 mm diameter, 350 nanograms)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה גרגירי חול דק יש בקילו אחד של חול?",
+    "unit": "גרגירים",
+    "answer": 2900000000,
+    "explanation": "כ-2.9 מיליארד גרגירים – בקילו אחד! אז בפעם הבאה שאתם מנערים חול מהנעליים אחרי חוף בבת ים, תדעו שהחזרתם לים מיליונים.",
+    "id": "world-086",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5,200 ÷ 478.7 ≈ 10.9"
+    ],
+    "assumptions": [
+      "המנצח בלה-מאן עובר כ-5,200 ק״מ ב-24 שעות",
+      "מטולה–אילת: 478.7 ק״מ לאורך כביש 90"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "typical distance covered by the winner of the 24 hours of le mans automobile endurance race"
+        ]
+      },
+      {
+        "title": "כביש 90 — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%91%D7%99%D7%A9_90",
+        "evidence": [
+          "הכביש הארוך במדינה – 478.7 קילומטר"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים אפשר לנסוע ממטולה לאילת במרחק שעובר המנצח במרוץ 24 השעות של לה-מאן?",
+    "unit": "פעמים",
+    "answer": 10.9,
+    "explanation": "כמעט 11 פעמים – 5,200 ק״מ ביממה אחת. באותו זמן, בכביש 1 בשעת עומס, מגיעים בקושי למחלף גנות.",
+    "id": "world-087",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,900,000,000 טון ÷ 365 ≈ 5,200,000 טון ביום",
+      "5,200,000 ÷ 7,300 ≈ 712"
+    ],
+    "assumptions": [
+      "ייצור פלדה עולמי ב-2023: כמעט 1.9 מיליארד טון",
+      "שלד הברזל של מגדל אייפל שוקל 7,300 טון"
+    ],
+    "sources": [
+      {
+        "title": "List of countries by steel production — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_countries_by_steel_production",
+        "evidence": [
+          "total world crude steel production was nearly 1.9 billion tons"
+        ]
+      },
+      {
+        "title": "Eiffel Tower — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+        "evidence": [
+          "the puddle iron (wrought iron) of the eiffel tower weighs 7300 tonnes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2023,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מגדלי אייפל אפשר לבנות בכל יום מהפלדה שהעולם מייצר?",
+    "unit": "מגדלים",
+    "answer": 710,
+    "explanation": "כ-710 מגדלי אייפל ביום! כלומר בזמן ארוחת צהריים, העולם מייצר מספיק פלדה לעוד 25 מגדלים. פריז, תתכונני.",
+    "id": "world-088",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3,040,000,000,000 ÷ 8,300,000,000 ≈ 366"
+    ],
+    "assumptions": [
+      "הערכה של 3.04 טריליון עצים (2015)",
+      "כ-8.3 מיליארד בני אדם"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "an estimate says there were 3.04 × 10 12 trees on earth in 2015"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה עצים יש על כדור הארץ לכל בן אדם?",
+    "unit": "עצים",
+    "answer": 370,
+    "explanation": "כ-370 עצים לכל אחד! אז בפעם הבאה שמבקשים מכם לנטוע עץ בט״ו בשבט – יש לכם כבר יער קטן משלכם.",
+    "id": "world-089",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "the duration of the anglo-zanzibar war , the shortest war in recorded history"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה דקות נמשכה המלחמה הקצרה בהיסטוריה?",
+    "unit": "דקות",
+    "answer": 38,
+    "explanation": "38 דקות! המלחמה בין בריטניה לזנזיבר ב-1896. פחות זמן מפרק של סדרה עם פרסומות.",
+    "manualCheck": "Source row \"2.28 ks: the duration of the anglo-zanzibar war, the shortest war in recorded history\"; 2,280 s = 38 minutes.",
+    "id": "world-090",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "approximate distance the tropical circles of latitude are moving towards the equator"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בכמה מטרים זזים בכל שנה קווי חוג הסרטן וחוג הגדי לכיוון קו המשווה?",
+    "unit": "מטרים",
+    "answer": 15,
+    "explanation": "כ-15 מטר בשנה! כדור הארץ מתנדנד לאט על הציר שלו, אז גם הקווים ״הקבועים״ במפה זזים. השלטים שמסמנים אותם בשטח כבר לא במקום.",
+    "id": "world-091",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "70 metres – length of the bayeux tapestry"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר אורכו של שטיח באייה – רקמה מימי הביניים שמספרת את סיפור הכיבוש של אנגליה?",
+    "unit": "מטרים",
+    "answer": 70,
+    "explanation": "כ-70 מטר של רקמה ביד! כמו קומיקס ענק בן כמעט אלף שנה. ויש בו אפילו שביט שעובר בשמיים.",
+    "id": "world-092",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "225 metres — length of the bagger 293"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר אורכו של כלי הרכב היבשתי הגדול בעולם – מחפר ענק במכרה בגרמניה?",
+    "unit": "מטרים",
+    "answer": 225,
+    "explanation": "225 מטר – יותר משני מגרשי כדורגל. המחפר ״באגר 293״ זוחל לאט מאוד, וכנראה אף פעם לא מחפש חניה.",
+    "id": "world-093",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "182 metres – height of the statue of unity , the world's tallest statue"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר גובהו של הפסל הגבוה בעולם, בהודו?",
+    "unit": "מטרים",
+    "answer": 182,
+    "explanation": "182 מטר – כמעט פי 2 מפסל החירות, כולל הכן. ״פסל האחדות״ גבוה כמעט כמו מגדל עזריאלי העגול.",
+    "id": "world-094",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,500 ÷ 105 ≈ 24"
+    ],
+    "assumptions": [
+      "נפח של אוטובוס קומתיים: 105 מ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "volume of a rear-engine leyland titan london double-decker bus"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה אוטובוסים לונדוניים בני שתי קומות נכנסים בבריכה אולימפית?",
+    "unit": "אוטובוסים",
+    "answer": 24,
+    "explanation": "כ-24 אוטובוסים. ואם הם נכנסים לבריכה, כנראה שהנהג באמת התבלבל במסלול.",
+    "id": "world-095",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2 × 828 ÷ 9.81 ≈ 169",
+      "‏√169 = 13"
+    ],
+    "assumptions": [
+      "נפילה חופשית בלי התנגדות אוויר: הזמן = שורש (2 × הגובה ÷ 9.81)",
+      "גובה בורג׳ ח׳ליפה: 828 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "828 metres – height of burj khalifa"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שניות ייקח לכדור ליפול מראש בורג׳ ח׳ליפה, אם לא היה אוויר בכלל?",
+    "unit": "שניות",
+    "answer": 13,
+    "explanation": "כ-13 שניות. עם אוויר זה לוקח יותר – אבל עדיין מספיק לכמה צעקות ״נזהר למטה!״.",
+    "id": "world-096",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "highest speed recorded during a free fall set by felix baumgartner"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2012,
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "באיזו מהירות, בקמ״ש, נפל פליקס באומגרטנר בקפיצה שלו מהסטרטוספרה?",
+    "unit": "קמ\"ש",
+    "answer": 1343,
+    "explanation": "כ-1,343 קמ״ש – מהר יותר מהקול! אדם בחליפה, בלי מטוס, שבר את מחסום הקול. ואז פתח מצנח.",
+    "manualCheck": "Source table row: 373 m/s = 1342.8 km/h, \"highest speed recorded during a free fall set by felix baumgartner\".",
+    "id": "world-097",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "650,000 מ״ק ÷ 0.159 מ״ק ≈ 4,090,000"
+    ],
+    "assumptions": [
+      "נפח נפט במכלית נוק נוויס: 650,000 מ״ק",
+      "חבית נפט: כ-159 ליטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "volume of crude oil that can be carried aboard the knock nevis supertanker",
+          "one oil barrel , 42 us gallons"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "458 metres – length of the knock nevis",
+          "390 metres – height of the empire state building"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה חביות נפט נכנסו במכלית הגדולה שנבנתה אי פעם?",
+    "unit": "חביות",
+    "answer": 4100000,
+    "explanation": "כ-4.1 מיליון חביות. המכלית עצמה הייתה ארוכה יותר מגובה האמפייר סטייט בילדינג – 458 מטר. חנייה במקביל? לא בדיוק.",
+    "id": "world-098",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "40,000,000,000,000 ÷ 8,300,000,000 ≈ 4,820 ק״ג לאדם בשנה",
+      "4,820 ÷ 365 ≈ 13.2"
+    ],
+    "assumptions": [
+      "פליטה עולמית שנתית: כ-4×10¹³ ק״ג",
+      "כ-8.3 מיליארד בני אדם"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "global annual human carbon dioxide emission"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילו פחמן דו-חמצני פולטת האנושות ביום, על כל אדם?",
+    "unit": "ק\"ג",
+    "answer": 13,
+    "explanation": "כ-13 ק״ג ביום לכל אחד מאיתנו – יותר משקית קניות מלאה, כל יום, מאוורר החוצה לשמיים.",
+    "id": "world-099",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "0.0004 מטר בשנייה × 86,400 ≈ 34.6"
+    ],
+    "assumptions": [
+      "מהירות הקרחון יאקובסהאבן ב-2003: כ-4×10⁻⁴ מטר בשנייה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "speed of jakobshavn isbræ , one of the fastest glaciers , in 2003"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 2003,
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר ביום זחל ב-2003 אחד הקרחונים המהירים בעולם, בגרינלנד?",
+    "unit": "מטרים",
+    "answer": 35,
+    "explanation": "כ-35 מטר ביום! ״קרחון זוחל״ זה לא תמיד לאט – זה מהיר יותר מכמה תורים בקופת חולים.",
+    "id": "world-100",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Chewing gum — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chewing_gum",
+        "evidence": [
+          "a quarter of a million black or white blobs of chewing gum were stuck to its pavement"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2000,
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה כתמי מסטיק נספרו ב-2000 על המדרכות של רחוב אוקספורד בלונדון?",
+    "unit": "כתמים",
+    "answer": 250000,
+    "explanation": "רבע מיליון כתמי מסטיק, ברחוב אחד! ניקוי מסטיק מהמדרכה עולה לעיריות יותר מהמסטיק עצמו. אז בפעם הבאה – לפח.",
+    "manualCheck": "Source: \"a quarter of a million black or white blobs of chewing gum were stuck to its pavement\" (Oxford Street study, 2000) = 250,000.",
+    "id": "world-101",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "120,000,000,000 ÷ 8,300,000,000 ≈ 14.5"
+    ],
+    "assumptions": [
+      "כ-120 מיליארד לידות של בני אדם מודרניים מאז ומעולם",
+      "כ-8.3 מיליארד חיים היום"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "number of humans that have ever lived"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "על כל אדם שחי היום, כמה בני אדם חיו אי פעם על כדור הארץ?",
+    "unit": "אנשים",
+    "answer": 14.5,
+    "explanation": "כ-14.5. כלומר רוב בני האדם בהיסטוריה כבר לא כאן – אבל אנחנו, החיים, הם בערך 7% מכל מי שנולד אי פעם. לא מעט בכלל.",
+    "id": "world-102",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "each regular verb in cherokee can have 21262 inflected forms"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה צורות שונות יכולות להיות לפועל רגיל אחד בשפת הצ׳רוקי?",
+    "unit": "צורות",
+    "answer": 21262,
+    "explanation": "21,262 צורות לפועל אחד! ואתם חשבתם שבניינים בעברית זה מסובך.",
+    "id": "world-103",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "1128: number of known extant works by johann sebastian bach"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה יצירות של יוהאן סבסטיאן באך שרדו ומוכרות היום?",
+    "unit": "יצירות",
+    "answer": 1128,
+    "explanation": "1,128 יצירות! אם תשמעו אחת ביום, תסיימו בעוד שלוש שנים. ובאך, אגב, גם הספיק להביא 20 ילדים.",
+    "id": "world-104",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "4200 (republic) or 5200 (empire) was the standard size of a roman legion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה חיילים היו בלגיון רומי בתקופת הקיסרות?",
+    "unit": "חיילים",
+    "answer": 5200,
+    "explanation": "כ-5,200 חיילים – בערך כמו עיירה קטנה שהולכת ברגל, עם מגינים ומסמרים בסנדלים.",
+    "id": "world-105",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "490,000 מ״ר = 490,000,000,000 מ״מ²",
+      "490,000,000,000 ÷ 500 = 980,000,000"
+    ],
+    "assumptions": [
+      "שטח הוותיקן: 490,000 מ״ר",
+      "בול דואר טיפוסי: 500 מ״מ²"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "490000 m 2 vatican city",
+          "500 mm 2 area of a typical postage stamp"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה בולי דואר צריך כדי לרצף את כל מדינת הוותיקן?",
+    "unit": "בולים",
+    "answer": 980000000,
+    "explanation": "כמיליארד בולים. והוותיקן, אגב, באמת מוציא בולים משלו – אז יש מאיפה להתחיל.",
+    "id": "world-106",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "110 km 2 walt disney world",
+          "105 km 2 paris (inner city only)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה קמ״ר שטחו של אתר דיסני וורלד בפלורידה?",
+    "unit": "קמ\"ר",
+    "answer": 110,
+    "explanation": "110 קמ״ר – גדול יותר מהעיר פריז עצמה (105 קמ״ר)! אז כשהילדים אומרים ״הלכנו לאיבוד בדיסני״ – זה מובן.",
+    "id": "world-107",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "41,943,040 ÷ 11,796,480 ≈ 3.6"
+    ],
+    "assumptions": [
+      "כל כתבי שייקספיר: כ-5 מביבייט",
+      "דיסקט 3.5 אינץ׳: 11,796,480 ביט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (data) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)",
+        "evidence": [
+          "approximate size of the complete works of shakespeare",
+          "capacity of a 3.5 in floppy disk"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה דיסקטים צריך כדי לשמור את כל הכתבים של שייקספיר?",
+    "unit": "דיסקטים",
+    "answer": 3.6,
+    "explanation": "רק כ-3.6 דיסקטים! כל המחזות, כל השירים, כל ה״להיות או לא להיות״ – בערך כמו שיר אחד ב-MP3, ועוד קצת.",
+    "id": "world-108",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "68,870 ÷ 166 ≈ 415"
+    ],
+    "assumptions": [
+      "אגם ויקטוריה: 68,870 קמ״ר",
+      "הכנרת: 166 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "68870 km 2 lake victoria"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "surface area 166 km 2"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה כנרות נכנסות באגם ויקטוריה שבאפריקה?",
+    "unit": "כנרות",
+    "answer": 415,
+    "explanation": "כ-415 כנרות! ואם המפלס שם יורד בסנטימטר, אף אחד לא מדווח על זה בחדשות.",
+    "id": "world-109",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "600,000 ÷ 490,000 ≈ 1.22"
+    ],
+    "assumptions": [
+      "שטח הרצפות הכולל בפנטגון: 600,000 מ״ר",
+      "הוותיקן: 490,000 מ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "600000 m 2 total floor area of the pentagon",
+          "490000 m 2 vatican city"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה שטח הרצפות בבניין הפנטגון גדול מכל מדינת הוותיקן?",
+    "unit": "פי",
+    "answer": 1.22,
+    "explanation": "פי 1.22 – בניין משרדים אחד גדול ממדינה שלמה! ובשתיהן, כנראה, יש מסדרונות שאף אחד לא יודע לאן הם מובילים.",
+    "id": "world-110",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏2 × 9.81 × 8,849 ≈ 173,600",
+      "‏√173,600 ≈ 417 מטר בשנייה",
+      "417 × 3.6 ≈ 1,500"
+    ],
+    "assumptions": [
+      "נפילה חופשית בלי התנגדות אוויר: מהירות = שורש (2 × 9.81 × גובה)"
+    ],
+    "sources": [
+      {
+        "title": "Mount Everest — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+        "evidence": [
+          "elevation 8848.86 m"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "maximum speed a human can attain during a face-down free-fall"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם הייתם נופלים מגובה פסגת האוורסט בלי אוויר שמאט אתכם, באיזו מהירות, בקמ״ש, הייתם מגיעים לגובה פני הים?",
+    "unit": "קמ\"ש",
+    "answer": 1500,
+    "explanation": "כ-1,500 קמ״ש – מהר יותר מהקול! למזלנו יש אוויר: בנפילה חופשית על הבטן, אדם מגיע לכ-195 קמ״ש ולא יותר.",
+    "id": "world-111",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "12,756 ק״מ = 12,756,000 מטר = 12,756,000 ימים",
+      "12,756,000 ÷ 365 ≈ 34,900"
+    ],
+    "assumptions": [
+      "קוטר כדור הארץ בקו המשווה: 12,756 ק״מ",
+      "מטר ביום, בלי סופי שבוע"
+    ],
+    "sources": [
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "equatorial diameter of 12756 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שנים ייקח לחפור עד הצד השני של כדור הארץ, אם חופרים מטר אחד ביום?",
+    "unit": "שנים",
+    "answer": 35000,
+    "explanation": "כ-35 אלף שנה. כשתגיעו, הם כבר ידברו שפה אחרת. וגם החום בדרך קצת מעיק – 5,000 מעלות בגלעין.",
+    "id": "world-112",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3,843,000,000,000 ק״ג ÷ 850 ק״ג למ״ק ≈ 4,520,000,000 מ״ק בשנה",
+      "4,520,000,000 ÷ 365 ≈ 12,400,000 מ״ק ביום",
+      "12,400,000 ÷ 2,500 ≈ 4,950"
+    ],
+    "assumptions": [
+      "הפקת נפט עולמית ב-2009: 3,843 מיליון טון",
+      "צפיפות נפט גולמי: כ-850 ק״ג למ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "world crude oil production in 2009 (3843 mt)"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 2009,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה בריכות אולימפיות של נפט שאב העולם בכל יום, בשנת 2009?",
+    "unit": "בריכות",
+    "answer": 4950,
+    "explanation": "כ-4,950 בריכות נפט ביום. אם הייתם שוחים בכל אחת שעה, הייתם צריכים יותר מחצי שנה בשביל יום אחד של נפט.",
+    "id": "world-113",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "60,000,000,000 ÷ 6,000,000,000 = 10"
+    ],
+    "assumptions": [
+      "בטון בסכר: כ-6×10¹⁰ ק״ג",
+      "הפירמידה הגדולה: כ-6×10⁹ ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "amount of concrete in the three gorges dam , the world's largest concrete structure",
+          "6 × 10 9 kg great pyramid of giza"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה פירמידות גיזה של בטון יצקו בסכר הגדול בעולם, סכר שלושת הנקיקים בסין?",
+    "unit": "פירמידות",
+    "answer": 10,
+    "explanation": "כ-10 פירמידות של בטון! הפרעונים בנו אחת בעשרים שנה. סין יצקה עשר בסכר אחד.",
+    "id": "world-114",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "the approximate lifespan of time capsule crypt of civilization , 28 may 1940 – 28 may 8113"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה שנים אמורה להישאר סגורה ״קריפטת הציוויליזציה״ – קפסולת זמן שנאטמה בארה״ב ב-1940?",
+    "unit": "שנים",
+    "answer": 6173,
+    "explanation": "6,173 שנים – היא אמורה להיפתח רק בשנת 8113! בפנים יש, בין השאר, תסריט של ״חלף עם הרוח״. נקווה שמישהו עוד יזכור איפה שמו את המפתח.",
+    "manualCheck": "Source row: \"194.67 Gs (6.173 ka): the approximate lifespan of time capsule crypt of civilization, 28 May 1940 – 28 May 8113\" = 6,173 years.",
+    "id": "world-115",
+    "origin": "editorial",
+    "year": 1940
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "the british library holds more than 150 million items"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה פריטים יש בספרייה הבריטית בלונדון?",
+    "unit": "פריטים",
+    "answer": 150000000,
+    "explanation": "יותר מ-150 מיליון פריטים – ספרים, כתבי יד, מפות, הקלטות. אם תקראו אחד ביום, תסיימו בעוד 400 אלף שנה. בערך.",
+    "manualCheck": "Source: \"the british library holds more than 150 million items\".",
+    "id": "world-116",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "458 − 330 = 128"
+    ],
+    "assumptions": [
+      "אורך המכלית נוק נוויס: 458 מטר",
+      "מגדל אייפל: 330 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "458 metres – length of the knock nevis"
+        ]
+      },
+      {
+        "title": "Eiffel Tower — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+        "evidence": [
+          "the tower is 330 metres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם המכלית הגדולה בהיסטוריה הייתה נעמדת על הקצה, בכמה מטרים היא הייתה גבוהה ממגדל אייפל?",
+    "unit": "מטרים",
+    "answer": 128,
+    "explanation": "ב-128 מטר! ספינה אחת, באורך 458 מטר, גבוהה יותר מהאמפייר סטייט בילדינג. ואי אפשר היה לעבור איתה בתעלת סואץ.",
+    "id": "world-117",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "31,415,926,535,897 ÷ 31,557,600 ≈ 995,000"
+    ],
+    "assumptions": [
+      "כל הספרות הידועות ב-2019: כ-31.4 טריליון",
+      "ספרה בשנייה, בלי הפסקה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "the number of known digits of π is 31415926535897"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 2019,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שנים ייקח להקריא בקול את כל הספרות הידועות של פאי (נכון ל-2019), ספרה אחת בכל שנייה?",
+    "unit": "שנים",
+    "answer": 1000000,
+    "explanation": "כמיליון שנה! 31 טריליון ספרות, ואף אחת לא חוזרת על עצמה בסדר קבוע. ואחרי כל זה – עדיין לא תגיעו לסוף.",
+    "id": "world-118",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(20,000 + 40,000) ÷ 2 = 30,000 סימנים",
+      "30,000 ÷ 22 ≈ 1,360"
+    ],
+    "assumptions": [
+      "סינית: 20–40 אלף סימנים בשימוש שאינו נדיר (אמצע הטווח)",
+      "עברית: 22 אותיות"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "there are 20000–40000 distinct chinese characters in more than occasional use"
+        ]
+      },
+      {
+        "title": "Hebrew alphabet — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hebrew_alphabet",
+        "evidence": [
+          "the hebrew alphabet has 22 letters"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה יותר סימנים צריך להכיר כדי לקרוא סינית, לעומת עברית?",
+    "unit": "פי",
+    "answer": 1360,
+    "explanation": "פי 1,360 בערך! 20 עד 40 אלף סימנים בשימוש, מול 22 אותיות. אז כשאתם מתלוננים על ניקוד – תחשבו על ילד בבייג׳ינג.",
+    "id": "world-119",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "approximately 100000 verses ( shlokas ) in the mahabharata"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה בתים יש באפוס ההודי ״מהבהרטה״, מהיצירות הספרותיות הארוכות בעולם?",
+    "unit": "בתים",
+    "answer": 100000,
+    "explanation": "כ-100 אלף בתים! פי עשרה בערך מהאיליאדה והאודיסיאה ביחד. ספר שאי אפשר לסיים בטיסה אחת להודו.",
+    "id": "world-120",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "110,000,000 פסקל × 0.0005 מ״ר = 55,000 ניוטון",
+      "55,000 ÷ 9.81 ≈ 5,600 ק״ג",
+      "5,600 ÷ 4,350 ≈ 1.3"
+    ],
+    "assumptions": [
+      "לחץ בתחתית תעלת מריאנה: 110 מגה-פסקל",
+      "בול דואר: 500 מ״מ² (0.0005 מ״ר)",
+      "פיל ממוצע: 4,350 ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (pressure) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(pressure)",
+        "evidence": [
+          "pressure at bottom of mariana trench , about 11 km below ocean surface (1100 bar)"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "500 mm 2 area of a typical postage stamp"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "2700–6000 kg adult elephant"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "הלחץ בתחתית תעלת מריאנה שווה למשקל של כמה פילים שעומדים על בול דואר אחד?",
+    "unit": "פילים",
+    "answer": 1.3,
+    "explanation": "כמו פיל ורבע על בול דואר! זה הלחץ שצוללות מיוחדות צריכות לעמוד בו. וגם הדגים שם נראים בהתאם.",
+    "id": "world-121",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8.849 ÷ 12,756 ≈ 0.000694",
+      "0.000694 × 240 מ״מ ≈ 0.17"
+    ],
+    "assumptions": [
+      "כדור כדורסל בקוטר 24 ס״מ",
+      "האוורסט: 8,849 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Mount Everest — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+        "evidence": [
+          "elevation 8848.86 m"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "equatorial diameter of 12756 km"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "basketball (diameter 24 cm)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "אם כדור הארץ היה בגודל של כדור כדורסל, כמה מילימטרים היה בולט האוורסט מעל פני הכדור?",
+    "unit": "מ\"מ",
+    "answer": 0.17,
+    "explanation": "כ-0.17 מ״מ – פחות מעובי של דף נייר! כדור הארץ, עם כל ההרים שלו, חלק יותר מכדור כדורסל אמיתי.",
+    "id": "world-122",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "1.29 m – length of the cross island chapel , the smallest church in the world"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר אורכה של הכנסייה הקטנה בעולם?",
+    "unit": "מטרים",
+    "answer": 1.29,
+    "explanation": "1.29 מטר בלבד! קטנה יותר ממעלית בבניין. חתונה שם? רק לחתן, לכלה – ואולי לכומר שמחכה בחוץ.",
+    "id": "world-123",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "625 metres – height of the tallest bridge in the world as of october 2026"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2026,
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר גובהו של הגשר הגבוה בעולם, נכון לסוף 2026?",
+    "unit": "מטרים",
+    "answer": 625,
+    "explanation": "625 מטר מעל הקרקע – יותר מפי שלושה מגדל עזריאלי העגול. גשר ״חואג׳יאנג״ בסין. מי שמפחד גבהים – שייסע בעיניים עצומות. (לא הנהג.)",
+    "id": "world-124",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "364.75 metres – length of the icon of the seas"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר אורכה של ״אייקון אוף דה סיז״ – ספינת התענוגות הגדולה בעולם?",
+    "unit": "מטרים",
+    "answer": 364.75,
+    "explanation": "כ-365 מטר – יותר מגובה מגדל אייפל! עיר צפה עם פארקי מים, מסעדות ותור לבופה שמתחיל בשש בבוקר.",
+    "id": "world-125",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "5.8 km – elevation of cerro aucanquilcha, highest road in the world"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "באיזה גובה, במטרים, עובר הכביש הגבוה בעולם, בצ׳ילה?",
+    "unit": "מטרים",
+    "answer": 5800,
+    "explanation": "כ-5,800 מטר – כמעט בגובה פסגת הקילימנג׳רו! ושם האוויר כל כך דליל, שגם המנוע של הרכב מתנשף.",
+    "id": "world-126",
+    "origin": "editorial",
+    "manualCheck": "Source row: 5.8 km elevation of Cerro Aucanquilcha, highest road in the world = 5,800 metres."
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "1.008 km – proposed height of the jeddah tower"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר אמור להיות גובהו של מגדל ג׳דה, שנבנה כדי להיות הבניין הראשון שעובר קילומטר?",
+    "unit": "מטרים",
+    "answer": 1008,
+    "explanation": "1,008 מטר – יותר מקילומטר! כמו שלושה מגדלי אייפל זה על זה. והמעלית, כנראה, תצטרך שיר ארוך במיוחד.",
+    "id": "world-127",
+    "origin": "editorial",
+    "manualCheck": "Source row: 1.008 km proposed height of the Jeddah Tower = 1,008 metres."
+  },
+  {
+    "calculation": [
+      "8,300,000,000 דקות ÷ 60 ≈ 138,000,000 שעות",
+      "138,000,000 ÷ 8,766 ≈ 15,800"
+    ],
+    "assumptions": [
+      "דקה בדיוק לכל אדם, בלי הפסקות",
+      "כ-8.3 מיליארד בני אדם"
+    ],
+    "sources": [
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כל בני האדם בעולם יעמדו בתור אחד לשירותים, דקה לכל אחד, כמה שנים יימשך התור?",
+    "unit": "שנים",
+    "answer": 15800,
+    "explanation": "כ-15,800 שנה! מי שעומד בסוף יחכה בערך פי שלושה מכל ההיסטוריה הכתובה. וכמובן, תמיד מישהו עוקף.",
+    "id": "world-128",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "בכל דקה כל יודע מוסיף שניים → מספר היודעים גדל פי 3",
+      "‏3²⁰ ≈ 3,500,000,000 – עוד לא מספיק; ‏3²¹ ≈ 10,500,000,000 – כבר כולם",
+      "מספר הדקות: log₃ 8,300,000,000 ≈ 20.8 → 21"
+    ],
+    "assumptions": [
+      "כל מי שיודע מספר לשני אנשים חדשים בכל דקה, ואף אחד לא שומע פעמיים",
+      "כ-8.3 מיליארד בני אדם"
+    ],
+    "sources": [
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "שמועה: כל מי ששומע אותה מספר לשני אנשים חדשים בכל דקה. תוך כמה דקות כל בני האדם בעולם יודעים?",
+    "unit": "דקות",
+    "answer": 21,
+    "explanation": "תוך כ-21 דקות בלבד! בכל דקה מספר היודעים גדל פי 3 – וזה מתפוצץ מהר מאוד. בגלל זה קבוצות הוואטסאפ של ההורים עובדות כל כך טוב.",
+    "id": "world-129",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "930000 words in the king james version of the bible"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מילים יש בתרגום האנגלי הקלאסי של כל כתבי הקודש הנוצריים (קינג ג׳יימס)?",
+    "unit": "מילים",
+    "answer": 930000,
+    "explanation": "כ-930 אלף מילים – בערך פי 1.6 מ״מלחמה ושלום״. תרגום מ-1611 שעדיין מצוטט בכל סרט אמריקאי שני.",
+    "id": "world-130",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "11206310 words in devta by mohiuddin nawab"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מילים יש ב״דבטה״ – הסיפור הארוך ביותר שפורסם ברציפות בעולם?",
+    "unit": "מילים",
+    "answer": 11206310,
+    "explanation": "כ-11.2 מיליון מילים – פי 20 בערך מ״מלחמה ושלום״! הוא פורסם בהמשכים במגזין בפקיסטן במשך יותר משלושה עשורים. ספוילר: לא נקרא בטיסה אחת.",
+    "id": "world-131",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "the new oxford dictionary of english contains about 360000 definitions for english words"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה הגדרות למילים יש במילון האוקספורד החדש לאנגלית?",
+    "unit": "הגדרות",
+    "answer": 360000,
+    "explanation": "כ-360 אלף הגדרות! ובכל זאת, אין אף מילה אנגלית אחת שמתרגמת כמו שצריך ״תכלס״ או ״סבבה״.",
+    "id": "world-132",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2 מטר × 0.2 מטר = 0.4 מ״ר לכל מטר אורך",
+      "3,330,000 ÷ 0.4 = 8,325,000 מטר ≈ 8,300 ק״מ"
+    ],
+    "assumptions": [
+      "בטון בסכר הובר: 3.33 מיליון מ״ק",
+      "מדרכה ברוחב 2 מטר ובעובי 20 ס״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "volume of concrete in hoover dam"
+        ]
+      },
+      {
+        "title": "כביש 90 — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%91%D7%99%D7%A9_90",
+        "evidence": [
+          "הכביש הארוך במדינה – 478.7 קילומטר"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים של מדרכה, ברוחב 2 מטר ובעובי 20 ס״מ, אפשר לצקת מכל הבטון של סכר הובר?",
+    "unit": "ק\"מ",
+    "answer": 8300,
+    "explanation": "כ-8,300 ק״מ של מדרכה – יותר מ-17 פעמים מטולה–אילת! סכר אחד היה יכול לרצף טיילת מכאן ועד סין.",
+    "id": "world-133",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1.76 ÷ 2 = 0.88 = 88%"
+    ],
+    "assumptions": [
+      "שטח הרצפות הכולל בבניין: 1.76 קמ״ר",
+      "מונקו: כ-2 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "1.76 km 2 new century global center , chengdu, china (largest building by total floor area)",
+          "2 km 2 monaco"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "שטח הרצפות בבניין הגדול בעולם, בעיר צ׳נגדו שבסין, שווה לכמה אחוז מכל מדינת מונקו?",
+    "unit": "אחוזים",
+    "answer": 88,
+    "explanation": "כ-88%! בניין אחד, עם חנויות, מלונות ואפילו פארק מים עם חוף מלאכותי, כמעט בגודל של מדינה שלמה. רק בלי הפורמולה 1.",
+    "id": "world-134",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "887,800 ÷ 490,000 ≈ 1.8"
+    ],
+    "assumptions": [
+      "המבנה הראשי של אבטוואז בטוליאטי: 887,800 מ״ר",
+      "הוותיקן: 490,000 מ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "887800 m 2 avtovaz main assembly building, tolyatti, russia (largest building by footprint)",
+          "490000 m 2 vatican city"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה גדול שטח הבניין הגדול בעולם לפי שטח קרקע – מפעל רכב ברוסיה – מכל מדינת הוותיקן?",
+    "unit": "פי",
+    "answer": 1.8,
+    "explanation": "פי 1.8! תחת גג אחד של מפעל מכוניות נכנסות כמעט שתי מדינות ותיקן. בלי האפיפיור, אבל עם הרבה יותר חניה.",
+    "id": "world-135",
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — Vatican floor area (same as world-110)"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "10 km – height of mauna kea in hawaii , measured from its base on the ocean floor"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים גובהו של הר הגעש מאונה קאה בהוואי, אם מודדים אותו מקרקעית האוקיינוס?",
+    "unit": "ק\"מ",
+    "answer": 10,
+    "explanation": "כ-10 ק״מ – יותר מהאוורסט! רוב ההר פשוט מתחת למים. אז ״ההר הגבוה בעולם״ תלוי מאיפה מתחילים לספור.",
+    "id": "world-136",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "distance from point nemo , the farthest place anyone could get from any land"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים מהיבשה הקרובה ביותר נמצאת ״פוינט נמו״ – הנקודה המבודדת ביותר באוקיינוס?",
+    "unit": "ק\"מ",
+    "answer": 2688,
+    "explanation": "2,688 ק״מ! האנשים הכי קרובים אליה הם בדרך כלל… האסטרונאוטים בתחנת החלל, שחולפים כ-400 ק״מ מעליה.",
+    "manualCheck": "Source row: \"2.688 Mm – distance from Point Nemo, the farthest place anyone could get from any land, to the closest point of land, Easter Island\" = 2,688 km.",
+    "id": "world-137",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "450 km – length of the grand canyon"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים אורכו של הגרנד קניון בארה״ב?",
+    "unit": "ק\"מ",
+    "answer": 450,
+    "explanation": "כ-450 ק״מ – כמעט כמו כל כביש 90, ממטולה לאילת! תחשבו על נסיעה של כמעט חמש שעות לאורך תהום אחת.",
+    "id": "world-138",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "20000 (metric, french) leagues"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים הם ״עשרים אלף מיל מתחת לים״ – בליגות הצרפתיות של ז׳ול ורן?",
+    "unit": "ק\"מ",
+    "answer": 80000,
+    "explanation": "80,000 ק״מ – פעמיים מסביב לכדור הארץ! והכותרת מתכוונת למרחק שהצוללת עברה, לא לעומק. עשרים אלף ליגות בעומק היו יוצאות בצד השני של כדור הארץ, פי כמה.",
+    "manualCheck": "Source row: \"80.000 Mm – 20000 (metric, French) leagues (see Jules Verne, Twenty Thousand Leagues Under the Seas)\" = 80,000 km.",
+    "id": "world-139",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "length of the meridian arc from the north pole to the equator"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים יש מהקוטב הצפוני ועד קו המשווה – המרחק שעליו הגדירו פעם את המטר?",
+    "unit": "ק\"מ",
+    "answer": 10001,
+    "explanation": "כ-10,000 ק״מ! במאה ה-18 החליטו שמטר יהיה עשר-מיליונית מהמרחק הזה. כמעט הצליחו – טעו בערך במאית האחוז.",
+    "manualCheck": "Source row: \"10.001 Mm – length of the meridian arc from the North Pole to the Equator (the original definition of the metre was based on this length)\" = 10,001 km.",
+    "id": "world-140",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(3 + 5) ÷ 2 = 4 × 10⁸ מ״ק של בני אדם",
+      "(3.2 + 3.35) ÷ 2 ≈ 3.3 × 10⁸ מ״ק של חומה",
+      "4 ÷ 3.3 ≈ 1.2"
+    ],
+    "assumptions": [
+      "נפח כל בני האדם: 3–5 × 10⁸ מ״ק (אמצע הטווח)",
+      "נפח החומה הסינית: 3.2–3.35 × 10⁸ מ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "volume of all humans alive on the planet",
+          "volume of the great wall of china"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כל בני האדם בעולם ביחד, בנפח, הם בערך כמו כמה חומות סין?",
+    "unit": "חומות",
+    "answer": 1.2,
+    "explanation": "בערך חומה סינית אחת ועוד קצת! כל האנושות, דחוסה לגוש אחד, תופסת נפח כמו חומה שבנו במשך כאלפיים שנה.",
+    "id": "world-141",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "300,000,000,000 ÷ 5,000,000,000 = 60"
+    ],
+    "assumptions": [
+      "כל הנפט הגולמי: כ-3×10¹¹ מ״ק",
+      "צריכה עולמית: כ-5 מיליארד מ״ק בשנה, קבועה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "volume of crude oil on earth",
+          "volume of crude oil consumed by the world in a year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בקצב הצריכה העולמי, לכמה שנים היה מספיק כל הנפט הגולמי שעל כדור הארץ, לפי ההערכה?",
+    "unit": "שנים",
+    "answer": 60,
+    "explanation": "כ-60 שנה בלבד! ההערכות משתנות כל הזמן, אבל הכיוון ברור: הנפט שנוצר במשך מיליוני שנים נשרף אצלנו בשני דורות.",
+    "id": "world-142",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "43,000,000 ÷ 2,600,600 ≈ 16.5"
+    ],
+    "assumptions": [
+      "נפח סכר אסואן: 4.3×10⁷ מ״ק",
+      "נפח האבן בפירמידה הגדולה: 2,600,600 מ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "volume of aswan dam",
+          "volume of stone in the great pyramid of giza"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "סכר אסואן במצרים מכיל חומר בנפח של כמה פירמידות גיזה?",
+    "unit": "פירמידות",
+    "answer": 16.5,
+    "explanation": "כ-16.5 פירמידות! מצרים העתיקה בנתה פירמידה אחת לפרעה. מצרים המודרנית בנתה שש-עשרה וחצי – בסכר אחד, על אותו נילוס.",
+    "id": "world-143",
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — pyramid volume (same as world-114)"
+  },
+  {
+    "calculation": [
+      "132,000,000 ÷ 525,960 דקות בשנה ≈ 251 תינוקות בדקה",
+      "251 × 5 ≈ 1,255"
+    ],
+    "assumptions": [
+      "כ-132 מיליון לידות בשנה (2024)",
+      "סבב של 5 דקות"
+    ],
+    "sources": [
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "the total number of births globally, as of 2024, is approximately 132 million/year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2024,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בזמן שאתם משחקים סבב של 20 שאלות בזרוקלי (בערך 5 דקות), כמה תינוקות נולדים בעולם?",
+    "unit": "תינוקות",
+    "answer": 1260,
+    "explanation": "כ-1,260 תינוקות! עד שתסיימו את הסבב, נולדה כיתה שלמה של אנשים שגם הם, יום אחד, ינחשו כמה שניצלים צריך כדי להגיע לירח.",
+    "id": "world-144",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,400 מ״ק בשנייה × 60 = 144,000 מ״ק",
+      "144,000 ÷ 7,140 ≈ 20"
+    ],
+    "assumptions": [
+      "ספיקה ממוצעת: 2,400 מ״ק בשנייה",
+      "מגרש כדורגל: 7,140 מ״ר, עם קירות דמיוניים"
+    ],
+    "sources": [
+      {
+        "title": "Niagara Falls — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Niagara_Falls",
+        "evidence": [
+          "average flow rate 85000 cu ft/s (2400 m 3 /s)"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "7140 m 2 size of a typical football (soccer) field"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם שופכים דקה אחת של מים ממפלי הניאגרה על מגרש כדורגל, לאיזה גובה, במטרים, יגיעו המים?",
+    "unit": "מטרים",
+    "answer": 20,
+    "explanation": "כ-20 מטר – בניין של שש-שבע קומות של מים! דקה אחת של ניאגרה, והמגרש הופך לאקווריום.",
+    "id": "world-145",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏∛400,000,000 ≈ 737"
+    ],
+    "assumptions": [
+      "נפח כל בני האדם: כ-4×10⁸ מ״ק (אמצע הטווח 3–5)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "volume of all humans alive on the planet"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם דוחסים את כל בני האדם בעולם לקובייה אחת, מה יהיה אורך הצלע שלה, במטרים?",
+    "unit": "מטרים",
+    "answer": 740,
+    "explanation": "כ-740 מטר – נמוכה מבורג׳ ח׳ליפה! כל האנושות, כל 8 מיליארד, נכנסת בקובייה שאפשר להקיף ברגל בפחות משעה.",
+    "id": "world-146",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,200,000 ÷ 4,350 ≈ 276"
+    ],
+    "assumptions": [
+      "המסמרות שקלו יותר מ-1,200 טון",
+      "פיל בוגר ממוצע: 4,350 ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Titanic — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Titanic",
+        "evidence": [
+          "the hull was held together with over three million iron and steel rivets , which by themselves weighed over 1200 tonnes"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "2700–6000 kg adult elephant"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "המסמרות לבדן, שהחזיקו את גוף הטיטאניק, שקלו כמו כמה פילים?",
+    "unit": "פילים",
+    "answer": 276,
+    "explanation": "כ-276 פילים של מסמרות! יותר משלושה מיליון מסמרות, 1,200 טון. וכל אחת הוכנסה במקום, אחת-אחת.",
+    "id": "world-147",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Golden Gate Bridge — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
+        "evidence": [
+          "a 36.5-inch-wide (93 cm) cross-section of the cable, containing 27572 wires"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה חוטי פלדה נפרדים יש בכבל ראשי אחד של גשר שער הזהב?",
+    "unit": "חוטים",
+    "answer": 27572,
+    "explanation": "27,572 חוטים בכבל אחד, בקוטר של כמעט מטר! כל אחד מהם דק, אבל ביחד הם מחזיקים את אחד הגשרים המפורסמים בעולם.",
+    "id": "world-148",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Statue of Liberty — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+        "evidence": [
+          "the copper need be only 0.094 inches (2.4 mm) thick"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מילימטרים עובי ״העור״ מנחושת של פסל החירות?",
+    "unit": "מ\"מ",
+    "answer": 2.4,
+    "explanation": "רק 2.4 מ״מ – בערך כמו שני מטבעות זה על זה! פסל בגובה 46 מטר, עם עור דק כמו קליפה. כל השאר – שלד פלדה שתכנן גוסטב אייפל.",
+    "id": "world-149",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sydney Opera House — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sydney_Opera_House",
+        "evidence": [
+          "a subtle chevron pattern composed of 1056006 tiles"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה אריחים מכסים את ״המפרשים״ של בית האופרה בסידני?",
+    "unit": "אריחים",
+    "answer": 1056006,
+    "explanation": "1,056,006 אריחים – יותר ממיליון! מרחוק זה נראה לבן חלק, אבל מקרוב יש דוגמה עדינה של שני גוונים. מישהו בטח ספר אותם פעמיים.",
+    "id": "world-150",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Christ the Redeemer (statue) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Christ_the_Redeemer_(statue)",
+        "evidence": [
+          "the arms stretch 28 metres (92 ft) wide"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "28 metres – length of a standard fiba basketball court"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר מוטת הידיים של פסל ישו הגואל בריו דה ז׳נרו?",
+    "unit": "מטרים",
+    "answer": 28,
+    "explanation": "28 מטר – בדיוק כמו אורך של מגרש כדורסל! זה חיבוק שהעיר כולה רואה. והוא אפילו נפגע מברקים כמה פעמים בשנה.",
+    "id": "world-151",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "14,500 ÷ 7,300 ≈ 2"
+    ],
+    "assumptions": [
+      "מגדל פיזה: כ-14,500 טון",
+      "שלד הברזל של אייפל: 7,300 טון"
+    ],
+    "sources": [
+      {
+        "title": "Leaning Tower of Pisa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa",
+        "evidence": [
+          "its weight is estimated at 14500 tonnes"
+        ]
+      },
+      {
+        "title": "Eiffel Tower — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+        "evidence": [
+          "the puddle iron (wrought iron) of the eiffel tower weighs 7300 tonnes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "מגדל פיזה הנטוי, הקטן יחסית, כבד פי כמה ממגדל אייפל?",
+    "unit": "פי",
+    "answer": 2,
+    "explanation": "פי 2 בערך! מגדל אבן קצר של 56 מטר שוקל כפליים משלד הברזל של אייפל, שגבוה פי שש. אין פלא שהוא שוקע ונוטה.",
+    "id": "world-152",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "היקף: 2 × π × 4.3 ≈ 27 מטר בכל סיבוב (שעה)",
+      "27 × 8,766 שעות ≈ 237,000 מטר ≈ 237"
+    ],
+    "assumptions": [
+      "מחוג דקות באורך 4.3 מטר",
+      "סיבוב שלם בכל שעה"
+    ],
+    "sources": [
+      {
+        "title": "Big Ben — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Big_Ben",
+        "evidence": [
+          "copper minute hands are 8.75 feet (2.7 m) and 14 feet (4.3 m) long respecti"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים עובר קצה מחוג הדקות של השעון ״ביג בן״ במשך שנה?",
+    "unit": "ק\"מ",
+    "answer": 237,
+    "explanation": "כ-237 ק״מ – חצי כביש 90, בלי לזוז מהקיר! מחוג באורך 4.3 מטר, שמסתובב 24 פעמים ביום כבר יותר מ-150 שנה.",
+    "id": "world-153",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Statue of Liberty — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+        "evidence": [
+          "index finger 8 ft 1 in 2.44 m"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "2.45 m – highest high jump by a human ( javier sotomayor )"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר אורכה של האצבע המורה של פסל החירות?",
+    "unit": "מטרים",
+    "answer": 2.44,
+    "explanation": "2.44 מטר – כמעט בדיוק שיא העולם בקפיצה לגובה (2.45)! אצבע אחת גבוהה יותר מכל שחקן כדורסל שאי פעם שיחק.",
+    "id": "world-154",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Burj Khalifa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+        "evidence": [
+          "more than 26000 reflective glass panels"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה לוחות זכוכית מבריקים מכסים את בורג׳ ח׳ליפה?",
+    "unit": "לוחות",
+    "answer": 26000,
+    "explanation": "יותר מ-26,000 לוחות! ניקוי החלונות לוקח חודשים – וכשמסיימים, מתחילים שוב מלמעלה. העבודה הכי עם נוף בעולם.",
+    "id": "world-155",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Panama Canal — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Panama_Canal",
+        "evidence": [
+          "gatun lake , an artificial fresh water lake 26 meters (85 ft) above sea l"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "לאיזה גובה מעל פני הים מרימים התאים של תעלת פנמה את האוניות?",
+    "unit": "מטרים",
+    "answer": 26,
+    "explanation": "26 מטר – בניין של תשע קומות, עם אונייה של עשרות אלפי טונות בפנים! הכול כדי לעבור דרך אגם מלאכותי באמצע היבשה.",
+    "id": "world-156",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Leaning Tower of Pisa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa",
+        "evidence": [
+          "the tower has 296 or 294 step"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מדרגות יש עד ראש מגדל פיזה הנטוי?",
+    "unit": "מדרגות",
+    "answer": 296,
+    "explanation": "296 מדרגות (או 294, תלוי את מי שואלים) – וכולן קצת עקומות. אחרי הטיפוס, כל מי שלמעלה מצטלם ״מחזיק״ את המגדל. בכיוון ההפוך.",
+    "id": "world-157",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Empire State Building — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Empire_State_Building",
+        "evidence": [
+          "the building also contains 6514 windows"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה חלונות יש בבניין האמפייר סטייט בניו יורק?",
+    "unit": "חלונות",
+    "answer": 6514,
+    "explanation": "6,514 חלונות! מנקי החלונות שם עובדים כל השנה – וכשהם מגיעים לחלון האחרון, הראשון כבר מלוכלך שוב.",
+    "id": "world-158",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Titanic — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Titanic",
+        "evidence": [
+          "the hull was held together with over three million iron and steel rivets"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מסמרות (ריבטים) החזיקו את גוף הטיטאניק?",
+    "unit": "מסמרות",
+    "answer": 3000000,
+    "explanation": "יותר משלושה מיליון מסמרות! חלקן במכונות הידראוליות וחלקן ביד, אחת-אחת. ובכל זאת, קרחון אחד הספיק.",
+    "id": "world-159",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "430.76 ÷ 365 ≈ 1.18"
+    ],
+    "assumptions": [
+      "פינלנד: 430.76 ק״ג חלב לאדם בשנה (2013)",
+      "ליטר חלב שוקל בערך קילו"
+    ],
+    "sources": [
+      {
+        "title": "List of countries by milk consumption per capita — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_countries_by_milk_consumption_per_capita",
+        "evidence": [
+          "finland 430.76"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2013,
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה ליטר חלב ביום, בערך, צורך פיני ממוצע – מדינת שיא צריכת החלב בעולם?",
+    "unit": "ליטר",
+    "answer": 1.18,
+    "explanation": "כ-1.18 ליטר ביום, כל יום! יותר מחבילה של שקית חלב. בישראל, לעומת זאת, בערך חצי מזה – וכנראה שרובו הולך לקפה.",
+    "id": "world-160",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3,160 גרם ÷ 2 גרם = 1,580 כוסות בשנה",
+      "1,580 ÷ 365 ≈ 4.3"
+    ],
+    "assumptions": [
+      "טורקיה: 3.16 ק״ג תה לאדם בשנה (2016)",
+      "2 גרם עלי תה לכוס"
+    ],
+    "sources": [
+      {
+        "title": "List of countries by tea consumption per capita — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_countries_by_tea_consumption_per_capita",
+        "evidence": [
+          "1 turkey 3.16 kg (6.96 lb)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2016,
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה כוסות תה ביום שותה טורקי ממוצע, אם כל כוס צורכת 2 גרם תה?",
+    "unit": "כוסות",
+    "answer": 4.3,
+    "explanation": "כ-4.3 כוסות ביום, לכל אחד – כולל תינוקות! טורקיה היא אלופת העולם בתה. ובכוסות הקטנות שלהם, כנראה שזה הרבה יותר.",
+    "id": "world-161",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "211,890 מ״ק × 0.0898 ק״ג למ״ק ≈ 19,000 ק״ג ≈ 19"
+    ],
+    "assumptions": [
+      "נפח הגז בהינדנבורג: 211,890 מ״ק",
+      "צפיפות מימן: 0.0898 ק״ג למ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "volume of gas in the hindenburg zeppelin"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (density) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(density)",
+        "evidence": [
+          "hydrogen 0.0898"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה טונות שקל כל גז המימן שמילא את ספינת האוויר הינדנבורג?",
+    "unit": "טונות",
+    "answer": 19,
+    "explanation": "רק כ-19 טון – כמו ארבעה פילים, בספינה באורך 245 מטר! מימן הוא הגז הקל ביותר, ולכן הוא הרים את כל הענק הזה לשמיים. (והוא גם בוער מצוין. עצוב.)",
+    "id": "world-162",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "916.7 ÷ 1,030 ≈ 0.89 מתחת למים",
+      "1 − 0.89 = 0.11 = 11%"
+    ],
+    "assumptions": [
+      "צפיפות קרח: 916.7 ק״ג למ״ק",
+      "צפיפות מי ים (מליחות 3%): 1,030"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (density) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(density)",
+        "evidence": [
+          "ice 916.7",
+          "water (salt) 1030"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "איזה אחוז מקרחון שצף בים נמצא מעל פני המים?",
+    "unit": "אחוזים",
+    "answer": 11,
+    "explanation": "רק כ-11%! כל השאר – כמעט תשע עשיריות – מתחת לים. מכאן ״קצה הקרחון״. ומכאן גם מה שקרה לטיטאניק.",
+    "id": "world-163",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1 ÷ 0.0000014 ≈ 714,000"
+    ],
+    "assumptions": [
+      "הסתברות שנתית להתפרצות יוצרת-קלדרה: 1.4×10⁻⁶ (לפי שלוש ההתפרצויות האחרונות)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (probability) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(probability)",
+        "evidence": [
+          "annual probability of a caldera-forming eruption by the yellowstone supervolcano"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "לפי הקצב של שלוש ההתפרצויות האחרונות, כל כמה שנים בממוצע מתפרץ סופר-הר-הגעש ילוסטון?",
+    "unit": "שנים",
+    "answer": 714000,
+    "explanation": "כ-714 אלף שנה, בממוצע. אז לא צריך לבטל את הטיול לארה״ב. אבל זה הר געש שיכול לכסות חצי יבשת באפר – טוב שהוא עצלן.",
+    "id": "world-164",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "132,000,000 ÷ 525,960 ≈ 251 תינוקות בדקה",
+      "29,400 ÷ 251 ≈ 117"
+    ],
+    "assumptions": [
+      "כ-132 מיליון לידות בשנה (2024)",
+      "קיבולת בלומפילד: 29,400"
+    ],
+    "sources": [
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "the total number of births globally, as of 2024, is approximately 132 million/year"
+        ]
+      },
+      {
+        "title": "Bloomfield Stadium — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bloomfield_Stadium",
+        "evidence": [
+          "capacity 29400"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2024,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "תוך כמה דקות נולדים בעולם מספיק תינוקות כדי למלא את אצטדיון בלומפילד?",
+    "unit": "דקות",
+    "answer": 117,
+    "explanation": "תוך כשעתיים בלבד – בערך משחק כדורגל עם הארכה! עד שהשופט שורק לסיום, יש קהל חדש לגמרי. רק שהוא בוכה הרבה יותר.",
+    "id": "world-165",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "15,000,000,000 ÷ 31,557,600 ≈ 475"
+    ],
+    "assumptions": [
+      "כ-15 מיליארד עצים נכרתים בשנה (וכ-5 מיליארד ניטעים)"
+    ],
+    "sources": [
+      {
+        "title": "Tree — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tree",
+        "evidence": [
+          "about 15 billion trees are cut down annually and about 5 billion are planted"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה עצים נכרתים בעולם בכל שנייה, בממוצע?",
+    "unit": "עצים",
+    "answer": 475,
+    "explanation": "כ-475 עצים בכל שנייה! ובאותה שנייה נוטעים רק כ-160. כלומר, עד שסיימתם לקרוא את התשובה – נעלם חורשה קטנה.",
+    "id": "world-166",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Toilet paper — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Toilet_paper",
+        "evidence": [
+          "it was recorded in 1393 that an annual supply of 720000 sheets of toilet paper"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בשושלת מינג בסין תועדה הזמנה שנתית של נייר טואלט לחצר הקיסר. כמה גיליונות היו בה?",
+    "unit": "גיליונות",
+    "answer": 720000,
+    "explanation": "720,000 גיליונות, וכל אחד בגודל של כ-60 על 90 סנטימטר – בערך כמו מגבת. ולמשפחת הקיסר עצמה הכינו בנפרד 15,000 גיליונות מיוחדים, רכים ומבושמים.",
+    "id": "world-167",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Lego — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lego",
+        "evidence": [
+          "in 1997, more than five million lego pieces were swept into the sea when a wave hit a cargo ship off the coast of cornwall"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1997,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ב-1997 גל ענק פגע באוניית משא מול חופי אנגליה. כמה חלקי לגו נשטפו לים?",
+    "unit": "חלקים",
+    "answer": 5000000,
+    "explanation": "יותר מחמישה מיליון חלקים! ובמשך העשורים שאחרי, חלקים ממשיכים להיפלט לחופים, ומושכים את תשומת הלב של כלי התקשורת ושל הרשתות.",
+    "id": "world-168",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Elevator — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elevator",
+        "evidence": [
+          "the roman colosseum , completed in 80 ad, had roughly 25 elevators that were used for raising animals up to the floor"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בקולוסיאום ברומא היו מעליות שהעלו חיות לזירה. כמה מעליות כאלה היו שם?",
+    "unit": "מעליות",
+    "answer": 25,
+    "explanation": "כ-25 מעליות! כל אחת הרימה כ-270 ק״ג – בערך שני אריות – לגובה של שבעה מטרים, בכוח של עד שמונה אנשים שסובבו אותה.",
+    "id": "world-169",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3,500 ÷ 21 ≈ 167"
+    ],
+    "assumptions": [
+      "21 שלבים, כ-3,500 ק״מ בסך הכול"
+    ],
+    "sources": [
+      {
+        "title": "Tour de France — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tour_de_France",
+        "evidence": [
+          "21 day-long stages over a 23- or 24-day period and cover approximately 3500 kilometres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים, בממוצע, רוכבים ביום אחד של הטור דה פראנס?",
+    "unit": "ק\"מ",
+    "answer": 167,
+    "explanation": "כ-167 ק״מ ביום, 21 ימי מרוץ בתוך 23–24 ימים – כלומר רק שניים או שלושה ימי מנוחה. נסו לרכוב את זה פעם אחת, ואז דמיינו שלושה שבועות.",
+    "id": "world-170",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Great Wall of China — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+        "evidence": [
+          "in 2019, a daily limit of 65000 visitors was instated"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2019,
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה מבקרים ביום, לכל היותר, מותר להכניס מאז 2019 לקטע באדאלינג של החומה הסינית?",
+    "unit": "מבקרים",
+    "answer": 65000,
+    "explanation": "עד 65,000 ביום! ב-2018 עברו בקטע הזה כמעט עשרה מיליון מבקרים – והתור לסלפי ליד המגדלים בהתאם.",
+    "id": "world-171",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Great Pyramid of Giza — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+        "evidence": [
+          "about 3500 quarry-men could have produced the 250 blocks/day needed to complete the great pyramid in 27 years"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה אבנים ביום היה צריך לחצוב כדי לבנות את הפירמידה הגדולה בגיזה ב-27 שנה, לפי ניסוי ארכאולוגי?",
+    "unit": "אבנים",
+    "answer": 250,
+    "explanation": "כ-250 אבנים ביום, כל אחת שוקלת בממוצע כ-2.5 טון. לפי החישוב, כ-3,500 חוצבים היו מספיקים לעבודה.",
+    "id": "world-172",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "335 × 97 = 32,495 קמ״ר",
+      "32,495 ÷ 22,072 ≈ 1.5"
+    ],
+    "assumptions": [
+      "הקרחון הגדול שנמדד: 335 × 97 ק״מ; שטח יבשתי של ישראל: 22,072 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Iceberg — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Iceberg",
+        "evidence": [
+          "the largest iceberg on record was an antarctic tabular iceberg measuring 335 by 97 kilometres"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "שטח יבשתי 22072 קמ\"ר"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "הקרחון הגדול ביותר שנמדד אי פעם – פי כמה השטח שלו גדול משטח היבשה של ישראל?",
+    "unit": "פי",
+    "answer": 1.5,
+    "explanation": "בערך פי 1.5! קרחון של 335 על 97 קילומטרים, שצף ליד אנטארקטיקה. בטח לא ייכנס למקפיא.",
+    "id": "world-173",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Rain — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rain",
+        "evidence": [
+          "there is a 22% higher chance of rain on saturdays than on mondays"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בחוף המזרחי של ארה״ב, בכמה אחוזים גבוה יותר הסיכוי לגשם בשבת מאשר ביום שני?",
+    "unit": "אחוז",
+    "answer": 22,
+    "explanation": "בכ-22%! זה לא מזל רע – זה זיהום: הוא מצטבר במשך שבוע העבודה, ועוזר לעננים להוריד גשם. בדיוק כשיוצאים לים.",
+    "id": "world-174",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Snowflake — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Snowflake",
+        "evidence": [
+          "which were claimed to be 38 cm (15 inches) wide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 1887,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פתיתי השלג הגדולים ביותר ברשומות גינס ירדו במונטנה ב-1887. כמה סנטימטרים רוחב, לפי הדיווח, היה כל אחד?",
+    "unit": "ס\"מ",
+    "answer": 38,
+    "explanation": "38 ס״מ – בגודל של צלחת גדולה! זו הייתה רק טענה של עד, והיא רחוקה מאוד מהגודל המתועד הרגיל, של 7.5 עד 10 ס״מ לפתית מצטבר.",
+    "id": "world-175",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hail — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hail",
+        "evidence": [
+          "hailstones can grow to 15 cm (6 in) and weigh more than 0.5 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה גרם יכולה לשקול אבן ברד אחת, במקרים הקיצוניים?",
+    "unit": "גרם",
+    "answer": 500,
+    "explanation": "יותר מחצי קילו! אבני ברד יכולות להגיע לקוטר של 15 ס״מ – בגודל של אשכולית. אבן ברד בקוטר של 2 ס״מ ומעלה כבר נחשבת כזאת שגורמת נזק.",
+    "manualCheck": "Source: \"weigh more than 0.5 kg (1.1 lb)\" = 500 g.",
+    "id": "world-176",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "ספיקה ממוצעת: (215,000 + 230,000) ÷ 2 = 222,500 מ״ק לשנייה",
+      "222,500 ÷ 2,500 = 89"
+    ],
+    "assumptions": [
+      "ספיקה: 215,000–230,000 מ״ק לשנייה; בריכה אולימפית: 2,500 מ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Amazon River — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amazon_River",
+        "evidence": [
+          "the amazon river has an average discharge of about 215000 to 230000 cubic meters per second"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה בריכות אולימפיות של מים שופך נהר האמזונס לאוקיינוס בכל שנייה?",
+    "unit": "בריכות",
+    "answer": 89,
+    "explanation": "כ-89 בריכות אולימפיות – בכל שנייה! האמזונס לבדו אחראי לכחמישית מכל המים שהנהרות בעולם שופכים לים.",
+    "id": "world-177",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "9,200,000 ÷ 22,072 ≈ 417"
+    ],
+    "assumptions": [
+      "שטח הסהרה: 9.2 מיליון קמ״ר; שטח יבשתי של ישראל: 22,072 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Sahara — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sahara",
+        "evidence": [
+          "with an area of 9200000 square kilometres (3600000 sq mi) , it is the largest hot desert in the world"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "שטח יבשתי 22072 קמ\"ר"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מדינות בגודל של ישראל אפשר להכניס במדבר סהרה?",
+    "unit": "מדינות",
+    "answer": 417,
+    "explanation": "כ-417! הסהרה משתרעת על כ-31% משטח יבשת אפריקה, ויש בה דיונות חול שמתנשאות לגובה של יותר מ-180 מטר.",
+    "id": "world-178",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Earthquake — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earthquake",
+        "evidence": [
+          "a 7.0 magnitude earthquake releases about 1000 times as much energy"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה יותר אנרגיה משחררת רעידת אדמה בעוצמה 7, לעומת רעידה בעוצמה 5?",
+    "unit": "פי",
+    "answer": 1000,
+    "explanation": "בערך פי 1,000! כל דרגה בסולם היא פי 32 בערך באנרגיה. כלומר, ״רק שתי דרגות״ זה הבדל עצום.",
+    "id": "world-179",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mount Everest — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+        "evidence": [
+          "giant theodolites , each weighing 500 kg (1100 lb) and requiring 12 men to carry"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "במדידות שגילו שהאוורסט הוא ההר הגבוה בעולם, השתמשו במכשירי מדידה ענקיים. כמה אנשים היו צריכים לסחוב כל אחד מהם?",
+    "unit": "אנשים",
+    "answer": 12,
+    "explanation": "12 איש! כל תאודוליט כזה שקל כ-500 ק״ג. והמודדים עבדו ממרחק של יותר מ-170 ק״מ מההר.",
+    "id": "world-180",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Printing press — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Printing_press",
+        "evidence": [
+          "by 1500, printing presses throughout western europe had produced over 20 million copies"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 1500,
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה עותקים הספיקו בתי הדפוס במערב אירופה להדפיס עד שנת 1500, כחמישים שנה אחרי גוטנברג?",
+    "unit": "עותקים",
+    "answer": 20000000,
+    "explanation": "יותר מ-20 מיליון! ועד שנת 1600 כבר 150–200 מיליון. מכונת הדפוס של גוטנברג הומצאה בסביבות 1440.",
+    "id": "world-181",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mattress — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mattress",
+        "evidence": [
+          "the oldest known mattress dates to around 77000 years ago from south africa"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בן כמה שנים המזרן העתיק ביותר שנמצא?",
+    "unit": "שנים",
+    "answer": 77000,
+    "explanation": "כ-77,000 שנה! הוא נמצא בדרום אפריקה, והיה עשוי משכבות של זרדים ועלים – כולל עלים שמרחיקים חרקים. לא נשמע נוח, אבל חכם.",
+    "id": "world-182",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Oak — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oak",
+        "evidence": [
+          "has an estimated age of 1637 years, making it the oldest oak in europe"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בן כמה שנים, לפי ההערכה, עץ האלון הזקן ביותר באירופה?",
+    "unit": "שנים",
+    "answer": 1637,
+    "explanation": "כ-1,637 שנה! הוא נבט בערך במאה הרביעית לספירה, כשהאימפריה הרומית עוד הייתה קיימת.",
+    "id": "world-183",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Speed limit — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Speed_limit",
+        "evidence": [
+          "who was fined 1 shilling plus costs for speeding at 8 mph (13 km/h)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1896,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ב-1896 הורשע באנגליה האדם הראשון בנהיגה במהירות מופרזת. באיזו מהירות, בקמ״ש, הוא נסע?",
+    "unit": "קמ\"ש",
+    "answer": 13,
+    "explanation": "13 קמ״ש – בערך כמו ריצה קלה! לפי החוק של אז, בתוך עיירות היה מותר לנסוע רק 3 קמ״ש. העונש: קנס של שילינג אחד.",
+    "id": "world-184",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "14,500 ÷ 478.7 ≈ 30.3 → 30"
+    ],
+    "assumptions": [
+      "כביש 1 באוסטרליה: יותר מ-14,500 ק״מ; כביש 90: 478.7 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Highway — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Highway",
+        "evidence": [
+          "australia's highway 1 is the longest national highway in the world at over 14500 kilometres"
+        ]
+      },
+      {
+        "title": "כביש 90 — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%91%D7%99%D7%A9_90",
+        "evidence": [
+          "הכביש הארוך במדינה – 478.7 קילומטר"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "הכביש הלאומי הארוך בעולם מקיף כמעט את כל אוסטרליה. כמה פעמים כביש 90 כולו נכנס בו?",
+    "unit": "פעמים",
+    "answer": 30,
+    "explanation": "כ-30 פעמים! כביש 1 באוסטרליה ארוך מ-14,500 ק״מ, ומקיף כמעט את כל היבשת. כביש 90, הארוך בישראל, ״רק״ 478.7 ק״מ.",
+    "id": "world-185",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Taxicab — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Taxicab",
+        "evidence": [
+          "gathered about six hundred taxicabs at les invalides in central paris to carry soldiers to the front"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 1914,
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "ב-1914 גייס המושל הצבאי של פריז מוניות כדי להסיע חיילים לחזית. כמה מוניות בערך הוא אסף?",
+    "unit": "מוניות",
+    "answer": 600,
+    "explanation": "כשש מאות מוניות! הן נאספו במרכז פריז, והסיעו חיילים לחזית בתחילת מלחמת העולם הראשונה. כנראה הנסיעה המשותפת הכי מפורסמת בהיסטוריה.",
+    "id": "world-186",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "The Beatles — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Beatles",
+        "evidence": [
+          "the beatles are the best-selling music act of all time , with estimated sales of over 600 million units worldwide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה יחידות (תקליטים, דיסקים ושירים) מכרו הביטלס, לפי ההערכה?",
+    "unit": "יחידות",
+    "answer": 600000000,
+    "explanation": "יותר מ-600 מיליון – הלהקה הנמכרת ביותר בכל הזמנים. ובבריטניה לבד הם מכרו 21.9 מיליון סינגלים.",
+    "id": "world-187",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bohemian Rhapsody — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bohemian_Rhapsody",
+        "evidence": [
+          "may, mercury, and taylor reportedly sang their vocal parts continually for 10 to 12 hours a day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1975,
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כשהקליטו את ״בוהמיאן רפסודי״ ב-1975, כמה שעות ביום, לכל היותר, שרו חברי הלהקה את הקולות שלהם?",
+    "unit": "שעות",
+    "answer": 12,
+    "explanation": "10–12 שעות ביום! באולפן היו רק 24 ערוצי הקלטה, אז הם הקליטו את עצמם שוב ושוב, שכבה על שכבה, כדי ליצור את ״המקהלה״.",
+    "id": "world-188",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "776 + 1,896 − 1 = 2,671 (אין שנת אפס)"
+    ],
+    "assumptions": [
+      "המשחקים העתיקים: 776 לפנה״ס; המודרניים: 1896"
+    ],
+    "sources": [
+      {
+        "title": "Olympic Games — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+        "evidence": [
+          "the most widely accepted inception date for the ancient olympics is 776 bc"
+        ]
+      },
+      {
+        "title": "Olympic Games — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+        "evidence": [
+          "leading to the first modern games in athens in 1896"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה שנים עברו מהאולימפיאדה העתיקה הראשונה ועד האולימפיאדה המודרנית הראשונה, באתונה?",
+    "unit": "שנים",
+    "answer": 2671,
+    "explanation": "כ-2,671 שנה! לפי המקובל, המשחקים העתיקים התחילו ב-776 לפני הספירה. המשחקים המודרניים חזרו ב-1896.",
+    "id": "world-189",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1.9 ק״מ = 1,900 מטר",
+      "1,900 ÷ 187 ≈ 10.2 → 10"
+    ],
+    "assumptions": [
+      "עובי ממוצע: 1.9 ק״מ; מגדל עזריאלי העגול: 187 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Antarctica — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Antarctica",
+        "evidence": [
+          "with an average thickness of 1.9 km (1.2 mi)"
+        ]
+      },
+      {
+        "title": "Azrieli Center — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Azrieli_Center",
+        "evidence": [
+          "height roof circular: 187 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "שכבת הקרח שמכסה את אנטארקטיקה עבה מאוד. כמה מגדלי עזריאלי עגולים, אחד על השני, צריך כדי להגיע לעובי הממוצע שלה?",
+    "unit": "מגדלים",
+    "answer": 10,
+    "explanation": "כעשרה מגדלי עזריאלי! העובי הממוצע הוא 1.9 ק״מ. ובקרח הזה כלואים כ-70% מכל המים המתוקים בעולם.",
+    "id": "world-190",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Antarctica — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Antarctica",
+        "evidence": [
+          "would raise global sea levels by almost 60 metres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "אם כל הקרח של אנטארקטיקה יימס, בכמה מטרים יעלה גובה פני הים בעולם?",
+    "unit": "מטר",
+    "answer": 60,
+    "explanation": "כמעט 60 מטר! זה בערך גובה של בניין בן 20 קומות. באנטארקטיקה כלואים כ-70% מכל המים המתוקים בעולם.",
+    "id": "world-191",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Monaco — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Monaco",
+        "evidence": [
+          "the company numbers exactly 116 officers and men"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה חיילים וקצינים יש בפלוגת השומרים של נסיך מונקו – חלק מרכזי מכל הכוח הצבאי של המדינה?",
+    "unit": "חיילים",
+    "answer": 116,
+    "explanation": "בדיוק 116! הפלוגה הוקמה ב-1817, והיא שומרת על הנסיך, על הארמון – וגם מפטרלת בחופים.",
+    "id": "world-192",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Monaco — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Monaco",
+        "evidence": [
+          "with over 48000 workers who commute from france and italy each day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה עובדים נכנסים כל יום למונקו מצרפת ומאיטליה כדי לעבוד בה?",
+    "unit": "עובדים",
+    "answer": 48000,
+    "explanation": "יותר מ-48,000 בכל יום! במונקו עצמה האבטלה היא 2% בלבד. המדינה הקטנטנה פשוט צריכה עוד ידיים.",
+    "id": "world-193",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "25 ÷ 1 = 25"
+    ],
+    "assumptions": [
+      "אז: כ-25% יער; היום: כ-1%"
+    ],
+    "sources": [
+      {
+        "title": "Iceland — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Iceland",
+        "evidence": [
+          "about 25% of iceland was covered with forest, compared to 1% in the present day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כשהגיעו המתיישבים הראשונים לאיסלנד, כרבע ממנה היה מכוסה ביער. פי כמה זה יותר מהיום?",
+    "unit": "פי",
+    "answer": 25,
+    "explanation": "פי 25! בתקופת ההתיישבות כ-25% מהאי היו מכוסים ביער, והיום רק כ-1%. מי שמחפש צל באיסלנד – שיביא מטרייה.",
+    "id": "world-194",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Ice cream — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ice_cream",
+        "evidence": [
+          "records, kept by a merchant from chatham street, new york, show george washington spending approximately $200 on ice cream in the summer of 1790"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 1790,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה דולר הוציא ג׳ורג׳ וושינגטון על גלידה בקיץ אחד, ב-1790?",
+    "unit": "דולר",
+    "answer": 200,
+    "explanation": "כ-200 דולר בקיץ אחד – כך לפי פנקסי החשבונות של סוחר מניו יורק. הנשיא הראשון של ארה״ב, מסתבר, אהב גלידה.",
+    "id": "world-195",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "200 − 187 = 13"
+    ],
+    "assumptions": [
+      "צינור הצריח: 200 מטר; מגדל עזריאלי העגול: 187 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Burj Khalifa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+        "evidence": [
+          "the central pinnacle pipe weighs 350 tonnes (390 short tons; 340 long tons) and has a height of 200 m"
+        ]
+      },
+      {
+        "title": "Azrieli Center — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Azrieli_Center",
+        "evidence": [
+          "height roof circular: 187 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "רק הצינור שבקצה הצריח של בורג׳ ח׳ליפה – בכמה מטרים הוא גבוה ממגדל עזריאלי העגול כולו?",
+    "unit": "מטר",
+    "answer": 13,
+    "explanation": "בכ-13 מטר! הצינור המרכזי בראש הצריח לבדו גבוה 200 מטר ושוקל 350 טון. וזה רק ״הקישוט״ בקצה.",
+    "id": "world-196",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3,600 ÷ 18 = 200"
+    ],
+    "assumptions": [
+      "צפירה כל 18 שניות"
+    ],
+    "sources": [
+      {
+        "title": "Golden Gate Bridge — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
+        "evidence": [
+          "producing a 2-second blast every 18 seconds"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בלילה ערפילי, כמה פעמים בשעה צופרת צופרי הערפל שמתחת לגשר שער הזהב?",
+    "unit": "פעמים",
+    "answer": 200,
+    "explanation": "כ-200 פעמים בשעה – צפירה של שתי שניות כל 18 שניות. ב-2013 אחד הצופרים נתקע וצפר בלי הפסקה כמעט שעה, באמצע הלילה.",
+    "id": "world-197",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "אמצע המאה ה-26 לפנה״ס ≈ 2550 לפנה״ס",
+      "2,550 + 1,311 − 1 = 3,860"
+    ],
+    "assumptions": [
+      "נבנתה במאה ה-26 לפנה״ס; נעקפה ב-1311"
+    ],
+    "sources": [
+      {
+        "title": "Skyscraper — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Skyscraper",
+        "evidence": [
+          "the tallest structure in ancient times was the 146 m (479 ft) great pyramid of giza in ancient egypt , built in the 26th century bc"
+        ]
+      },
+      {
+        "title": "Skyscraper — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Skyscraper",
+        "evidence": [
+          "the 160 m (520 ft) lincoln cathedral having exceeded it in 1311"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "הפירמידה הגדולה בגיזה הייתה המבנה הגבוה בעולם עד שקתדרלת לינקולן עקפה אותה, ב-1311. כמה שנים בערך היא החזיקה בשיא?",
+    "unit": "שנים",
+    "answer": 3860,
+    "explanation": "כ-3,860 שנה! הפירמידה (146 מטר) נבנתה במאה ה-26 לפני הספירה. ובסוף, גם הצריח של הקתדרלה התמוטט.",
+    "id": "world-198",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Skyscraper — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Skyscraper",
+        "evidence": [
+          "a florentine law of 1251 decreed that all urban buildings be immediately reduced to less than 26 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "חוק בפירנצה של המאה ה-13 הורה לקצר מיד את כל הבניינים בעיר. מתחת לאיזה גובה, במטרים?",
+    "unit": "מטר",
+    "answer": 26,
+    "explanation": "26 מטר – בערך בניין של שמונה קומות! כל מגדל גבוה יותר היה צריך ״להתקצר״ מיד.",
+    "id": "world-199",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8 שעות ו-58 דקות = 8 × 60 + 58 = 538"
+    ],
+    "assumptions": [
+      "שיא גינס: 8 שעות ו-58 דקות"
+    ],
+    "sources": [
+      {
+        "title": "Rainbow — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rainbow",
+        "evidence": [
+          "the guinness world records holder of the longest-lasting rainbow observed was 8 hours 58 minutes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 2017,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "הקשת בענן הארוכה ביותר שנצפתה נראתה בטייוואן ב-2017. כמה דקות היא נמשכה?",
+    "unit": "דקות",
+    "answer": 538,
+    "explanation": "538 דקות – כמעט תשע שעות! הקשת נצפתה בהרים של טאיפיי, ונכנסה לספר השיאים של גינס.",
+    "id": "world-200",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Speed of sound — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Speed_of_sound",
+        "evidence": [
+          "in an exceptionally stiff material such as diamond , sound travels at 12000 m/s (39000 ft/s), – about 35 times its speed in air"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה מהר עובר צליל בתוך יהלום, לעומת באוויר?",
+    "unit": "פי",
+    "answer": 35,
+    "explanation": "בערך פי 35 – כ-12,000 מטר בשנייה! יהלום קשיח מאוד, וזה בערך הכי מהר שקול יכול לנוע בתנאים רגילים.",
+    "id": "world-201",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,349 ÷ 5 ≈ 270 שעות",
+      "270 ÷ 24 ≈ 11.2 → 11"
+    ],
+    "assumptions": [
+      "אורך המדפים: כ-1,349 ק״מ; הליכה רצופה ב-5 קמ״ש"
+    ],
+    "sources": [
+      {
+        "title": "Library of Congress — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Library_of_Congress",
+        "evidence": [
+          "its collection fills about 838 mi (1349 km) of bookshelves"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ספריית הקונגרס בוושינגטון: אם הולכים לאורך כל המדפים שלה בהליכה רגילה של 5 קמ״ש, בלי לעצור, כמה ימים זה ייקח?",
+    "unit": "ימים",
+    "answer": 11,
+    "explanation": "כ-11 ימים של הליכה רצופה, יום ולילה! המדפים שם משתרעים על כ-1,349 ק״מ, ועליהם יותר מ-167 מיליון פריטים.",
+    "id": "world-202",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "China National Highway 110 traffic jam — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/China_National_Highway_110_traffic_jam",
+        "evidence": [
+          "the traffic jam slowed thousands of vehicles for more than 100 kilometers (60 mi) and lasted for 12 days"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2010,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ימים נמשך הפקק הארוך ביותר בהיסטוריה, בכביש מהיר בסין ב-2010?",
+    "unit": "ימים",
+    "answer": 12,
+    "explanation": "12 ימים! הפקק השתרע על יותר מ-100 ק״מ, והיו נהגים שהתקדמו קילומטר אחד ביום. חלק דיווחו שנתקעו בו חמישה ימים.",
+    "id": "world-203",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10,000 ÷ 986 ≈ 10.1 → 10"
+    ],
+    "assumptions": [
+      "10,000 כדורים; 986 אמו"
+    ],
+    "sources": [
+      {
+        "title": "Emu War — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emu_War",
+        "evidence": [
+          "armed with two lewis guns and 10000 rounds of ammunition"
+        ]
+      },
+      {
+        "title": "Emu War — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emu_War",
+        "evidence": [
+          "986 emus confirmed killed"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 1932,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ב-1932 צבא אוסטרליה יצא ל״מלחמה״ נגד ציפורי אמו, עם 10,000 כדורים. 986 אמו נהרגו. כמה כדורים, בערך, נורו על כל אמו?",
+    "unit": "כדורים",
+    "answer": 10,
+    "explanation": "כעשרה כדורים לכל אמו – אם השתמשו בכולם! ״המלחמה״ נמשכה יותר מחודש, ולפי הסיכום הרשמי ההשפעה על אוכלוסיית האמו הייתה מינימלית. האמו ניצחו.",
+    "id": "world-204",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Exploding whale — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Exploding_whale",
+        "evidence": [
+          "the explosion threw whale flesh up to 800 feet (240 metres) away"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1970,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ב-1970 פוצצו באורגון לווייתן מת עם דינמיט, כדי להיפטר ממנו. למרחק של כמה מטרים עפו חתיכות ממנו?",
+    "unit": "מטר",
+    "answer": 240,
+    "explanation": "עד 240 מטר! חלק מהחתיכות עפו בחזרה לעבר הצופים והמכוניות שלהם, והריח נשאר באזור עוד הרבה זמן. לא התוכנית הכי מוצלחת של מחלקת הכבישים.",
+    "id": "world-205",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tanganyika laughter epidemic — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tanganyika_laughter_epidemic",
+        "evidence": [
+          "in all, 14 schools were shut down and 1000 people were affected"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 1962,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ב-1962 פרצה בטנזניה ״מגפת צחוק״ שהתחילה בבית ספר. כמה בתי ספר נסגרו בגללה?",
+    "unit": "בתי ספר",
+    "answer": 14,
+    "explanation": "14 בתי ספר! כאלף אנשים ״נדבקו״, והתופעה נמשכה כשנה וחצי. מתברר שצחוק באמת מדבק.",
+    "id": "world-206",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu",
+        "evidence": [
+          "with a name that is 85 characters long"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "לגבעה קטנה בניו זילנד יש את שם המקום הארוך ביותר במדינה דוברת אנגלית. כמה אותיות יש בשם שלה?",
+    "unit": "אותיות",
+    "answer": 85,
+    "explanation": "85 אותיות! השם, בשפה המאורית, מתחיל ב״טאומטה...״ – וכך גם כולם קוראים לה בקיצור. נסו לבקש הוראות הגעה.",
+    "id": "world-207",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Smoot — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Smoot",
+        "evidence": [
+          "the bridge's length was measured to be 364.4 smoots"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1958,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ב-1958 סטודנטים מדדו את הגשר שבין בוסטון לקיימברידג׳ בעזרת חבר שלהם, ששכב שוב ושוב על הקרקע. כמה ״אורכי סטודנט״ יצא הגשר?",
+    "unit": "אורכי סטודנט",
+    "answer": 364.4,
+    "explanation": "364.4 ״סמוטים״, ועוד ״± אוזן אחת״! הסטודנט, אוליבר סמוט, היה בגובה 1.70 מטר. עד היום המספרים צבועים על המדרכה של הגשר.",
+    "id": "world-208",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Moment (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moment_(time)",
+        "evidence": [
+          "on average, a medieval moment corresponded to 90 seconds"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "״רגע״ היה פעם יחידת זמן רשמית. כמה שניות, בממוצע, נמשך רגע אחד בימי הביניים?",
+    "unit": "שניות",
+    "answer": 90,
+    "explanation": "90 שניות! אז ״רגע אחד, אני כבר בא״ היה כמעט דקה וחצי. וזה, מסתבר, די מדויק גם היום.",
+    "id": "world-209",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "List of humorous units of measurement — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_humorous_units_of_measurement",
+        "evidence": [
+          "a measure of distance equal to about 7 ⁄ 8 of a mile (1.4 km ) , defined as the closest distance at which sheep remain picturesque"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ה״שפי״ היא יחידת מרחק הומוריסטית: המרחק הקרוב ביותר שבו כבשים עדיין נראות ציוריות. כמה קילומטרים היא?",
+    "unit": "ק\"מ",
+    "answer": 1.4,
+    "explanation": "כ-1.4 ק״מ! קרוב יותר – ורואים שהכבשים מלוכלכות ולועסות. את היחידה המציאו דאגלס אדמס (״מדריך הטרמפיסט לגלקסיה״) וג׳ון לויד.",
+    "id": "world-210",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,600 ÷ 25 = 64"
+    ],
+    "assumptions": [
+      "שביל צ׳ישולם: 1,600 ק״מ; קצב ״בריא״: כ-25 ק״מ ביום"
+    ],
+    "sources": [
+      {
+        "title": "Cowboy — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cowboy",
+        "evidence": [
+          "the chisholm trail, for example, was 1000 miles (1600 km) miles long"
+        ]
+      },
+      {
+        "title": "Cowboy — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cowboy",
+        "evidence": [
+          "a herd could maintain a healthy weight moving about 15 miles (25 km) per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "במערב הפרוע הובילו עדרי בקר לאורך שביל צ׳ישולם, 1,600 ק״מ. בקצב שבו הפרות לא מאבדות משקל, כמה ימים לקח המסע?",
+    "unit": "ימים",
+    "answer": 64,
+    "explanation": "כ-64 ימים, יותר מחודשיים! אפשר היה ללכת 40 ק״מ ביום, אבל אז הפרות היו מגיעות רזות מדי – ואף אחד לא היה קונה אותן.",
+    "id": "world-211",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Knight — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Knight",
+        "evidence": [
+          "the knight generally held his lands by military tenure which was measured through military service that usually lasted 40 days a year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "אביר בימי הביניים קיבל אדמה, ובתמורה היה צריך לשרת בצבא. בדרך כלל, כמה ימים בשנה?",
+    "unit": "ימים",
+    "answer": 40,
+    "explanation": "40 ימים בשנה בדרך כלל. את שאר הזמן הוא העביר באחוזה שלו – בתנאי שלא פרצה מלחמה ארוכה יותר.",
+    "id": "world-212",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "36 × 60 = 2,160"
+    ],
+    "assumptions": [
+      "36 קרונות; עד 60 איש בכל קרון"
+    ],
+    "sources": [
+      {
+        "title": "Ferris wheel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ferris_wheel",
+        "evidence": [
+          "there were 36 cars, each fitted with 40 revolving chairs and able to accommodate up to 60 people, giving a total capacity of 2160"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 1893,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "לגלגל הענק הראשון, משיקגו 1893, היו 36 קרונות, ובכל אחד מהם היה מקום לעד 60 אנשים. כמה נוסעים הוא יכול היה להסיע בבת אחת?",
+    "unit": "נוסעים",
+    "answer": 2160,
+    "explanation": "2,160 נוסעים בבת אחת! כל ״קרון״ היה בעצם חדר קטן עם 40 כיסאות מסתובבים. הגלגל התנשא לגובה 80 מטר, והסיבוב הרצוף נמשך תשע דקות.",
+    "id": "world-213",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Westray to Papa Westray flight — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Westray_to_Papa_Westray_flight",
+        "evidence": [
+          "the record for the fastest flight is 53 seconds"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "הטיסה הסדירה הקצרה בעולם עוברת בין שני איים בסקוטלנד. כמה שניות נמשכה הטיסה המהירה ביותר במסלול?",
+    "unit": "שניות",
+    "answer": 53,
+    "explanation": "53 שניות בלבד! הטיסה מתוכננת לדקה וחצי, למרחק של 2.7 ק״מ. עד שמסיימים להדק חגורה, כבר צריך לשחרר אותה.",
+    "id": "world-214",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Trans-Siberian Railway — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway",
+        "evidence": [
+          "it spans a record eight time zones"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "מסילת הרכבת הטרנס-סיבירית, ממוסקבה לוולדיווסטוק, חוצה שיא עולמי של אזורי זמן. כמה?",
+    "unit": "אזורי זמן",
+    "answer": 8,
+    "explanation": "שמונה אזורי זמן! המסע לאורך 9,289 ק״מ לוקח שמונה ימים. כדאי לכוון את השעון כמעט כל יום.",
+    "id": "world-215",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "60 + 18.81 = 78.81 ≈ 79"
+    ],
+    "assumptions": [
+      "שיא הגברים: דקה ו-18.81 שניות"
+    ],
+    "sources": [
+      {
+        "title": "Bog snorkelling — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bog_snorkelling",
+        "evidence": [
+          "the men's world record was set by neil rutter in 2018, with a time of 1 min 18.81 seconds"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 2018,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "באליפות העולם ב״שנירקול בביצה״ שוחים פעמיים לאורך תעלה של 55 מטר, רק בעזרת סנפירים. כמה שניות לקח לשיאן העולם ב-2018?",
+    "unit": "שניות",
+    "answer": 79,
+    "explanation": "1 דקה ו-18.81 שניות – כ-79 שניות! בלי לשחות בידיים, בתוך מים של ביצת כבול בוויילס. השיא אצל הנשים: 1:22.56.",
+    "id": "world-216",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Extreme ironing — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Extreme_ironing",
+        "evidence": [
+          "the reported height was 5440 metres (17850 ft) above sea level"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ב״גיהוץ אקסטרים״ מגהצים בגדים במקומות הכי לא הגיוניים. באיזה גובה, במטרים, גיהצו דגל בריטניה ליד מחנה הבסיס של האוורסט?",
+    "unit": "מטר",
+    "answer": 5440,
+    "explanation": "5,440 מטר מעל פני הים! זה נחשב לשיא הגובה של הענף. כי חולצה מגוהצת זה דבר חשוב, גם בדרך לאוורסט.",
+    "id": "world-217",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,955 − 1,903 = 52"
+    ],
+    "assumptions": [
+      "נזרק ב-1903; נמצא ב-1955"
+    ],
+    "sources": [
+      {
+        "title": "Message in a bottle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Message_in_a_bottle",
+        "evidence": [
+          "in 1955, a bottle from a 1903 german antarctic expedition was found in new zealand , about 5500 kilometres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 1955,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בקבוק עם מכתב, שנזרק לים במשלחת גרמנית לאנטארקטיקה ב-1903, נמצא בניו זילנד ב-1955. כמה שנים הוא היה בדרך?",
+    "unit": "שנים",
+    "answer": 52,
+    "explanation": "52 שנה, ו-5,500 ק״מ מהמקום שבו נזרק! נקווה שזה לא היה מכתב דחוף.",
+    "id": "world-218",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tornado — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tornado",
+        "evidence": [
+          "the most extreme tornadoes can attain wind speeds of more than 480 kilometers per hour"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "באיזו מהירות, בקמ״ש, יכולות לנשוב הרוחות בטורנדו הקיצוניים ביותר?",
+    "unit": "קמ\"ש",
+    "answer": 480,
+    "explanation": "יותר מ-480 קמ״ש! והם יכולים להיות ברוחב של יותר משלושה קילומטרים. רוב הטורנדו ״רק״ פחות מ-180 קמ״ש, ברוחב של כ-80 מטר.",
+    "id": "world-219",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tornado — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tornado",
+        "evidence": [
+          "the 2021 western kentucky tornado was on the ground continuously for 165.6 miles (266.5 km)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2021,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "טורנדו בקנטקי ב-2021 נשאר צמוד לקרקע ברצף, בלי להתרומם. כמה קילומטרים הוא עבר כך?",
+    "unit": "ק\"מ",
+    "answer": 266.5,
+    "explanation": "266.5 ק״מ ברצף! טורנדו ממוצע בארה״ב עובר על הקרקע רק כ-8 ק״מ לפני שהוא מתפוגג.",
+    "id": "world-220",
+    "origin": "editorial"
+  }
+]

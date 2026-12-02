@@ -1,0 +1,3293 @@
+[
+  {
+    "sources": [
+      {
+        "title": "Big Mac — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Big_Mac",
+        "evidence": [
+          "energy 580 kcal"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה קלוריות יש בביג מק אחד?",
+    "unit": "קלוריות",
+    "answer": 580,
+    "explanation": "כ-580 קלוריות. כדי לשרוף אותן צריך ללכת בערך 8 קילומטר. או לוותר על הצ׳יפס, שזה הרבה פחות הליכה.",
+    "id": "food-001",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Coca-Cola — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+        "evidence": [
+          "contains 39 grams of sugar"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה גרם סוכר יש בפחית קולה רגילה?",
+    "unit": "גרם",
+    "answer": 39,
+    "explanation": "39 גרם – כמעט 10 כפיות סוכר. בערך כל הסוכר שממליצים לאכול ביום שלם, בפחית אחת.",
+    "id": "food-002",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Coca-Cola — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+        "evidence": [
+          "34 mg of caffeine"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מיליגרם קפאין יש בפחית קולה?",
+    "unit": "מ\"ג",
+    "answer": 34,
+    "explanation": "34 מ״ג בלבד, פחות משליש מכוס קפה. אם קולה מעירה אתכם, זה בעיקר הסוכר.",
+    "id": "food-003",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Saffron — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Saffron",
+        "evidence": [
+          "150000 crocus flowers per kilogram"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה פרחים צריך לקטוף ביד בשביל קילו זעפרן אחד?",
+    "unit": "פרחים",
+    "answer": 150000,
+    "explanation": "כ-150 אלף פרחים, ועוד כ-40 שעות של קטיפה ביד. לכן כל חוט זעפרן באורז שלכם הוא קטן ויקר.",
+    "id": "food-004",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Chicken — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chicken",
+        "evidence": [
+          "can lay over 300 eggs per year"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה ביצים בשנה יכולה להטיל תרנגולת מגזע מטילות?",
+    "unit": "ביצים",
+    "answer": 300,
+    "explanation": "יותר מ-300 ביצים בשנה – כמעט ביצה ביום. לשם השוואה, תרנגולות בר מטילות רק כמה עשרות. אז כן, החביתה שלכם היא תוצר של הנדסה גנטית עתיקה.",
+    "id": "food-005",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "McDonald's — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/McDonald's",
+        "evidence": [
+          "there are 41800 mcdonald's locations as of 2023"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה סניפים של מקדונלד'ס היו בעולם ב-2023?",
+    "unit": "סניפים",
+    "answer": 41800,
+    "explanation": "כ-41,800 סניפים ביותר מ-100 מדינות, שמגישים ל-68 מיליון לקוחות ביום. זה בערך כמו להאכיל את כל צרפת כל יום.",
+    "id": "food-006",
+    "origin": "editorial",
+    "year": 2023,
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "McDonald's — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/McDonald's",
+        "evidence": [
+          "serve 68 million customers daily"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה לקוחות נכנסים למקדונלד׳ס בעולם בכל יום?",
+    "unit": "לקוחות",
+    "answer": 68000000,
+    "explanation": "כ-68 מיליון ביום – פי 7 מכל תושבי ישראל. ורובם אמרו לעצמם ״רק הפעם״.",
+    "id": "food-007",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Rice — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rice",
+        "evidence": [
+          "in 2023, 800 million tons were produced"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2023,
+    "question": "כמה טונות אורז יוצרו בעולם ב-2023?",
+    "unit": "טונות",
+    "answer": 800000000,
+    "explanation": "כ-800 מיליון טונות, רק אחרי קני סוכר ותירס. זה יותר מ-100 ק״ג לכל אדם על כדור הארץ. אז מי שעוד לא אכל את שלו – יש לו קצת השלמות.",
+    "id": "food-008",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tomato — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tomato",
+        "evidence": [
+          "world 192.3"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2023,
+    "question": "כמה טונות עגבניות יוצרו בעולם ב-2023?",
+    "unit": "טונות",
+    "answer": 192000000,
+    "explanation": "כ-192 מיליון טונות, יותר משליש מהן בסין לבדה. וויכוח האם עגבנייה היא פרי או ירק עדיין לא נפתר בשום ארוחה משפחתית.",
+    "id": "food-009",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Cucumber — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cucumber",
+        "evidence": [
+          "cucumber fruits consist of 95% water"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה אחוז מהמלפפון הם מים?",
+    "unit": "אחוזים",
+    "answer": 95,
+    "explanation": "95%! מלפפון הוא בעצם בקבוק מים עם קליפה ירוקה.",
+    "id": "food-010",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Pepper X — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pepper_X",
+        "evidence": [
+          "on average: 2693000 shu"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה יחידות חריפות (סקוביל) יש בפלפל X, החריף בעולם?",
+    "unit": "יחידות סקוביל",
+    "answer": 2693000,
+    "explanation": "כ-2.7 מיליון. ג׳לפניו, לשם השוואה, מגיע לכמה אלפים. מי שאוכל את זה בכיף – צריך לדבר עם מישהו.",
+    "id": "food-011",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Carolina Reaper — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Carolina_Reaper",
+        "evidence": [
+          "scoville scale 1641183 average shu"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה יחידות סקוביל יש בממוצע בפלפל קרולינה ריפר?",
+    "unit": "יחידות סקוביל",
+    "answer": 1641183,
+    "explanation": "כ-1.64 מיליון יחידות סקוביל. הוא החזיק בתואר 'הפלפל החריף בעולם' במשך עשור, עד שהגיע פלפל X של אותו מגדל בדיוק.",
+    "id": "food-012",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Pomegranate — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pomegranate",
+        "evidence": [
+          "the number of seeds in a pomegranate can vary from 200 to about 1400"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה גרעינים יכולים להיות ברימון אחד, לכל היותר?",
+    "unit": "זרעים",
+    "answer": 1400,
+    "explanation": "עד כ-1,400. יש רימונים עם 200 בלבד – כך ש-613 גרעינים זו מסורת יפה, לא סטטיסטיקה.",
+    "id": "food-013",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Cocoa bean — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cocoa_bean",
+        "evidence": [
+          "global cocoa bean production reached 5.8 million tonnes, with ivory coast leading at 38%"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2024,
+    "question": "כמה טונות פולי קקאו יוצרו בעולם ב-2024?",
+    "unit": "טונות",
+    "answer": 5800000,
+    "explanation": "כ-5.8 מיליון טונות, 38% מהם בחוף השנהב. בפעם הבאה שאתם שוברים קוביית שוקולד – יש מאחוריה שרשרת אספקה בינלאומית שלמה.",
+    "id": "food-014",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Avocado — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Avocado",
+        "evidence": [
+          "supplying 25% of the global harvest of 11.2 million tonnes"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה טונות אבוקדו נקטפים בעולם בשנה?",
+    "unit": "טונות",
+    "answer": 11200000,
+    "explanation": "כ-11.2 מיליון טונות, רבע מהם במקסיקו. וכל מי שקנה אבוקדו 'בשל' שהתברר כאבן יודע שזה לא אומר כלום על האיכות.",
+    "id": "food-015",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Giant pumpkin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Giant_pumpkin",
+        "evidence": [
+          "commonly weighing from 68 kilograms (150 lb) to over 910 kilograms"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה קילו יכולה לשקול דלעת ענק של תחרויות?",
+    "unit": "ק\"ג",
+    "answer": 910,
+    "explanation": "יותר מ-900 ק״ג – יותר מפרה! ומה עושים איתה אחרי התחרות? בעיקר מצטלמים.",
+    "id": "food-016",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Honey — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Honey",
+        "evidence": [
+          "a hive will produce about 29 kilograms (65 lb) of honey per year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה קילו דבש מוציאים מכוורת אחת בשנה?",
+    "unit": "ק\"ג",
+    "answer": 29,
+    "explanation": "כ-29 ק״ג. כל דבורה תורמת לזה טיפה זעירה, אז בכל צנצנת יש עבודה של אלפי דבורים.",
+    "id": "food-017",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Banana — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Banana",
+        "evidence": [
+          "world production of bananas and plantains combined was 179 million tonnes"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2022,
+    "question": "כמה טונות בננות (כולל פלנטיין) יוצרו בעולם ב-2022?",
+    "unit": "טונות",
+    "answer": 179000000,
+    "explanation": "כ-179 מיליון טונות. הבננה היא אחד הפירות הנאכלים בעולם, והזן הנפוץ (קוונדיש) הוא בעצם שיבוט אחד ענק. כל הבננות בסופר הן תאומות.",
+    "id": "food-018",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sugarcane — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sugarcane",
+        "evidence": [
+          "totalling 1.9 billion tonnes in 2020"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2020,
+    "question": "כמה טונות קני סוכר יוצרו בעולם ב-2020, הגידול הגדול בעולם?",
+    "unit": "טונות",
+    "answer": 1900000000,
+    "explanation": "1.9 מיליארד טונות – הגידול החקלאי הגדול בעולם לפי כמות, 40% מזה בברזיל. חלק גדול הולך לדלק ביולוגי. וחלק לקולה שלכם.",
+    "id": "food-019",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Maize — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maize",
+        "evidence": [
+          "in 2020, world production was 1.1 billion tonnes"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2020,
+    "question": "כמה טונות תירס יוצרו בעולם ב-2020?",
+    "unit": "טונות",
+    "answer": 1100000000,
+    "explanation": "1.1 מיליארד טונות – יותר מכל דגן אחר. רוב התירס בכלל לא נאכל ישירות על ידי בני אדם אלא הולך למספוא ולדלק.",
+    "id": "food-020",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Potato — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Potato",
+        "evidence": [
+          "china 94.8"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2024,
+    "question": "כמה טונות תפוחי אדמה גידלה סין ב-2024?",
+    "unit": "טונות",
+    "answer": 94800000,
+    "explanation": "כ-94.8 מיליון טונות – היצרנית הגדולה בעולם. אם מחלקים לכל תושב, יוצא כ-67 ק״ג. זה הרבה צ'יפס.",
+    "id": "food-021",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Watermelon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Watermelon",
+        "evidence": [
+          "weighing 159 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שקל האבטיח הכבד ביותר שנשקל אי פעם?",
+    "unit": "ק\"ג",
+    "answer": 159,
+    "explanation": "159 ק״ג – כמו שני גברים מבוגרים. מספיק לכל המשפחה המורחבת בשבת, ועוד היה נשאר.",
+    "id": "food-022",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Coca-Cola — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+        "evidence": [
+          "more than 1.8 billion company beverage servings each day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2013,
+    "question": "כמה מנות של משקאות קוקה-קולה שותים בעולם בכל יום?",
+    "unit": "מנות",
+    "answer": 1800000000,
+    "explanation": "יותר מ-1.8 מיליארד ביום. בערך מנה אחת לכל ארבעה אנשים על הפלנטה, כל יום.",
+    "id": "food-023",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Pizza — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pizza",
+        "evidence": [
+          "in 2017, the world pizza market was us$128 billion"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2017,
+    "question": "כמה דולר היה שווה שוק הפיצה העולמי ב-2017?",
+    "unit": "דולר",
+    "answer": 128000000000,
+    "explanation": "כ-128 מיליארד דולר. רק בארה״ב היו 76 אלף פיצריות. ולא, פיצה עם אננס לא נספרת. (סתם, היא כן.)",
+    "id": "food-024",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Milk — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Milk",
+        "evidence": [
+          "dairy farms produced around 730 million tonnes"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2011,
+    "question": "כמה טונות חלב ייצרו המשקים בעולם ב-2011?",
+    "unit": "טונות",
+    "answer": 730000000,
+    "explanation": "כ-730 מיליון טונות, מ-260 מיליון פרות. בממוצע כ-2.8 טון חלב לפרה בשנה. מספיק לכמה מיליארדי קפוצ'ינו.",
+    "id": "food-025",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Milk — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Milk",
+        "evidence": [
+          "from 260 million dairy cows"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2011,
+    "question": "כמה פרות חלב היו בעולם ב-2011?",
+    "unit": "פרות",
+    "answer": 260000000,
+    "explanation": "כ-260 מיליון פרות חלב. ביחד הן מייצרות מאות מיליוני טונות חלב בשנה. ויש להן מעט מאוד ימי חופש.",
+    "id": "food-026",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Peanut — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peanut",
+        "evidence": [
+          "was 54 million tonnes"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה טונות בוטנים יוצרו בעולם בשנה (לפי נתוני FAO)?",
+    "unit": "טונות",
+    "answer": 54000000,
+    "explanation": "כ-54 מיליון טונות, יותר משליש בסין. ובישראל, כמובן, חלק מכובד מהם הופך לבמבה.",
+    "id": "food-027",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tabasco sauce — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tabasco_sauce",
+        "evidence": [
+          "scoville scale 2500–5000 shu"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה יחידות סקוביל (הגבול העליון) יש ברוטב טבסקו?",
+    "unit": "יחידות סקוביל",
+    "answer": 5000,
+    "explanation": "בין 2,500 ל-5,000 יחידות סקוביל – חריף-בינוני. לעומת פלפל X עם 2.7 מיליון, טבסקו הוא בעצם מיץ עגבניות עם עצבים.",
+    "id": "food-028",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Egg as food — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Egg_as_food",
+        "evidence": [
+          "the united states produced 9.41 billion eggs"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2019,
+    "question": "כמה ביצים ייצרה ארה\"ב בחודש ינואר 2019 לבדו?",
+    "unit": "ביצים",
+    "answer": 9410000000,
+    "explanation": "9.41 מיליארד ביצים בחודש אחד! כמעט 30 ביצים לכל אמריקאי. וזה רק ינואר.",
+    "id": "food-029",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Potato — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Potato",
+        "evidence": [
+          "a tetraploid with 48 chromosomes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה כרומוזומים יש לתפוח אדמה?",
+    "unit": "כרומוזומים",
+    "answer": 48,
+    "explanation": "48 – שניים יותר מלבני אדם (46). לא, זה לא אומר שהוא חכם יותר מכם. כנראה.",
+    "id": "food-030",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Coffee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coffee",
+        "evidence": [
+          "world production of green coffee beans was 11 million tonnes"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2023,
+    "question": "כמה טונות פולי קפה ירוקים יוצרו בעולם ב-2023?",
+    "unit": "טונות",
+    "answer": 11000000,
+    "explanation": "כ-11 מיליון טונות, 31% מהם בברזיל. בהנחה של כ-10 גרם לכוס, זה מספיק לטריליון כוסות. ועדיין, ביום ראשון בבוקר זה מרגיש מעט.",
+    "id": "food-031",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tea — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tea",
+        "evidence": [
+          "china 14.53"
+        ]
+      },
+      {
+        "title": "Tea — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tea",
+        "evidence": [
+          "after plain drinking water , tea is the most widely consumed beverage"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2022,
+    "question": "כמה טונות תה ייצרה סין ב-2022?",
+    "unit": "טונות",
+    "answer": 14530000,
+    "explanation": "כ-14.5 מיליון טונות – הרבה יותר מכל מדינה אחרת (הודו שנייה, עם כ-6). אחרי מים, תה הוא המשקה הנצרך ביותר בעולם.",
+    "id": "food-032",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Beer — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Beer",
+        "evidence": [
+          "more than 133 billion litres"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2006,
+    "question": "כמה ליטרים של בירה נמכרים בעולם בשנה (נכון ל-2006)?",
+    "unit": "ליטר",
+    "answer": 133000000000,
+    "explanation": "יותר מ-133 מיליארד ליטר בשנה – בערך 20 ליטר לכל אדם בעולם. כמובן, הממוצע הזה לא מתחלק שווה בין מדינות.",
+    "id": "food-033",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Chickpea — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chickpea",
+        "evidence": [
+          "in 2023, world production of chickpeas was 16.5 million tonnes"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2023,
+    "question": "כמה טונות חומוס (גרגירי חומוס) גודלו בעולם ב-2023?",
+    "unit": "טונות",
+    "answer": 16500000,
+    "explanation": "כ-16.5 מיליון טונות, 75% מהם בהודו. וכמה מזה הגיע לצלחת שלכם בשבת? לפי הקצב – לא מספיק.",
+    "id": "food-034",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sesame — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sesame",
+        "evidence": [
+          "world production in 2024 was 6.7 million tonnes"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2024,
+    "question": "כמה טונות שומשום (חומר הגלם של הטחינה) יוצרו בעולם ב-2024?",
+    "unit": "טונות",
+    "answer": 6700000,
+    "explanation": "כ-6.7 מיליון טונות. רובו מהודו, מיאנמר וסודן. הטחינה הישראלית היא בעצם תוצר של שרשרת אספקה אפריקאית-אסייתית.",
+    "id": "food-035",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orange (fruit) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orange_(fruit)",
+        "evidence": [
+          "in 2024, 67 million tonnes of oranges were grown worldwide"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2024,
+    "question": "כמה טונות תפוזים גודלו בעולם ב-2024?",
+    "unit": "טונות",
+    "answer": 67000000,
+    "explanation": "כ-67 מיליון טונות. 'תפוזי יפו' היו פעם מותג עולמי – היום ברזיל היא המלכה הבלתי מעורערת.",
+    "id": "food-036",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Apple — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Apple",
+        "evidence": [
+          "world production of apples was 98 million tonnes"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2024,
+    "question": "כמה טונות תפוחי עץ יוצרו בעולם ב-2024?",
+    "unit": "טונות",
+    "answer": 98000000,
+    "explanation": "כ-98 מיליון טונות, יותר מחצי בסין. תפוח ביום מרחיק את הרופא – אבל צריך הרבה תפוחים כדי להרחיק 8 מיליארד רופאים.",
+    "id": "food-037",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Salt — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Salt",
+        "evidence": [
+          "annual global production of around three hundred million tonnes"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה טונות מלח מיוצרים בעולם בשנה?",
+    "unit": "טונות",
+    "answer": 300000000,
+    "explanation": "כ-300 מיליון טונות – ורק חלק קטן ממנו מגיע לשולחן. רובו הולך לתעשייה הכימית ולפיזור על כבישים מושלגים.",
+    "id": "food-038",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Instant noodles — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Instant_noodles",
+        "evidence": [
+          "approximately 103 billion servings of instant noodles were eaten worldwide every year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2018,
+    "question": "כמה מנות נודלס אינסטנט אוכלים בעולם בשנה?",
+    "unit": "מנות",
+    "answer": 103000000000,
+    "explanation": "כ-103 מיליארד מנות – בערך 13 לכל אדם. ארוחת הסטודנטים הרשמית של כדור הארץ.",
+    "id": "food-039",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Pineapple — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pineapple",
+        "evidence": [
+          "after 12 to 20 months, the stem grows into a spike-like inflorescence"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה חודשים, לכל היותר, לוקח לצמח אננס עד שהוא מתחיל לפרוח?",
+    "unit": "חודשים",
+    "answer": 20,
+    "explanation": "עד 20 חודשים, ועוד כמה חודשים עד שהפרי מבשיל. וכל צמח נותן בדרך כלל אננס אחד בכל פעם. סבלנות.",
+    "id": "food-040",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Garlic — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Garlic",
+        "evidence": [
+          "world production of garlic was 30 million tonnes"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2024,
+    "question": "כמה טונות שום יוצרו בעולם ב-2024?",
+    "unit": "טונות",
+    "answer": 30000000,
+    "explanation": "כ-30 מיליון טונות, 73% מהם בסין. מספיק כדי להרחיק את כל הערפדים בגלקסיה. ואת כל המשתתפים בפגישה שאחרי ארוחת הצהריים.",
+    "id": "food-041",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Red Bull — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Red_Bull",
+        "evidence": [
+          "more than 100 billion cans of red bull have been sold worldwide"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה פחיות רד בול נמכרו בעולם מאז ההשקה בשנות ה-80?",
+    "unit": "פחיות",
+    "answer": 100000000000,
+    "explanation": "יותר מ-100 מיליארד פחיות. 'רד בול נותן לך כנפיים' – אבל אף אחד עוד לא המריא באמת. בדקנו.",
+    "id": "food-042",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "יותר מ-100 מיליארד פחיות לאורך כ-38 שנה",
+      "‏38 × 31.56 מיליון שניות ≈ 1.2 מיליארד שניות",
+      "‏100 מיליארד ÷ 1.2 מיליארד ≈ 83"
+    ],
+    "assumptions": [
+      "קצב מכירות אחיד לאורך התקופה 1987–2025 (בפועל הוא עלה עם השנים)"
+    ],
+    "sources": [
+      {
+        "title": "Red Bull — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Red_Bull",
+        "evidence": [
+          "since its launch in 1987, more than 100 billion cans of red bull have been sold worldwide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה פחיות רד בול נמכרו בממוצע בכל שנייה מאז שהמשקה הושק?",
+    "unit": "פחיות",
+    "answer": 83,
+    "explanation": "כ-83 פחיות בשנייה, כבר כמעט 40 שנה. עד שסיימתם לקרוא את זה – עוד כמה מאות.",
+    "id": "food-043",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏68 מיליון לקוחות ÷ 41,800 סניפים ≈ 1,630"
+    ],
+    "assumptions": [
+      "פיזור אחיד בין הסניפים"
+    ],
+    "sources": [
+      {
+        "title": "McDonald's — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/McDonald's",
+        "evidence": [
+          "serve 68 million customers daily",
+          "there are 41800 mcdonald's locations as of 2023"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2023,
+    "question": "כמה לקוחות מגיעים בממוצע לכל סניף מקדונלד'ס ביום?",
+    "unit": "לקוחות",
+    "answer": 1600,
+    "explanation": "כ-1,600 לקוחות לסניף ביום. כלומר, יותר ממאה בכל שעה, גם בשעות הקטנות של הלילה. ההמבורגר אף פעם לא ישן.",
+    "id": "food-044",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Coffee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coffee",
+        "evidence": [
+          "led by brazil with 31% of the total"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2023,
+    "question": "איזה אחוז מתפוקת הקפה העולמית מגיע מברזיל?",
+    "unit": "אחוזים",
+    "answer": 31,
+    "explanation": "31% – כמעט כל כוס שלישית בעולם. בברזיל יש חוות קפה בגודל של ערים קטנות.",
+    "id": "food-045",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Avocado — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Avocado",
+        "evidence": [
+          "supplying 25% of the global harvest"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "איזה אחוז מהאבוקדו בעולם מגדלת מקסיקו?",
+    "unit": "אחוזים",
+    "answer": 25,
+    "explanation": "רבע מהאבוקדו בעולם. ואם אתם תוהים למה הגוואקמולי במסעדה כל כך יקר – זה כנראה לא בגלל מקסיקו.",
+    "id": "food-046",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Chickpea — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chickpea",
+        "evidence": [
+          "led by india with 75% of the total"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2023,
+    "question": "כמה אחוז מהחומוס (הגרגירים) בעולם מגדלת הודו?",
+    "unit": "אחוזים",
+    "answer": 75,
+    "explanation": "75%! ושם מבשלים ממנו בעיקר תבשילים. צלחת חומוס עם טחינה היא בעצם מיעוט עולמי.",
+    "id": "food-047",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Garlic — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Garlic",
+        "evidence": [
+          "with china accounting for 73% of the total"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2024,
+    "question": "איזה אחוז מהשום בעולם מגדלת סין?",
+    "unit": "אחוזים",
+    "answer": 73,
+    "explanation": "כמעט שלושה רבעים מהשום בעולם. כנראה שגם השום בשקית בסופר שלכם עשה דרך ארוכה מאוד.",
+    "id": "food-048",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Apple — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Apple",
+        "evidence": [
+          "with china producing 52% of the total"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2024,
+    "question": "איזה אחוז מתפוחי העץ בעולם מגדלת סין?",
+    "unit": "אחוזים",
+    "answer": 52,
+    "explanation": "יותר ממחצית – 52%. אז 'תפוח ביום' זה בעיקר סיפור סיני.",
+    "id": "food-049",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏800 מיליון טונות = 800 מיליארד ק״ג",
+      "‏800 מיליארד ÷ 8.3 מיליארד ≈ 96"
+    ],
+    "assumptions": [
+      "כל האורז מחולק שווה (בפועל חלק הולך לבעלי חיים ולתעשייה)"
+    ],
+    "sources": [
+      {
+        "title": "Rice — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rice",
+        "evidence": [
+          "in 2023, 800 million tons were produced"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2023,
+    "question": "כמה קילו אורז מגדל העולם בשנה לכל בן אדם?",
+    "unit": "ק\"ג",
+    "answer": 96,
+    "explanation": "כ-96 ק״ג לאדם – יותר מרבע קילו ביום. אם אתם לא אוכלים את שלכם, מישהו אחר אוכל בשבילכם.",
+    "id": "food-050",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏179 מיליון טונות = 179 מיליארד ק״ג",
+      "‏179 מיליארד ÷ 8.3 מיליארד ≈ 21.6"
+    ],
+    "assumptions": [
+      "הייצור מחולק שווה בין כל תושבי העולם"
+    ],
+    "sources": [
+      {
+        "title": "Banana — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Banana",
+        "evidence": [
+          "world production of bananas and plantains combined was 179 million tonnes"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "estimate",
+    "year": 2022,
+    "question": "כמה קילו בננות מגדל העולם בשנה לכל בן אדם?",
+    "unit": "ק\"ג",
+    "answer": 21.6,
+    "explanation": "כ-21.6 ק״ג לאדם, בערך 150 בננות לכל אחד. הקופים כבר הגישו עתירה.",
+    "id": "food-051",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "retiredReason": "v1.1 editorial: template duplicate of food-050"
+  },
+  {
+    "calculation": [
+      "‏11 מיליון טונות = 11 מיליארד ק״ג",
+      "כ-10 גרם פולים לכוס: 1.1 טריליון כוסות",
+      "‏1.1 טריליון ÷ 8.3 מיליארד ≈ 133"
+    ],
+    "assumptions": [
+      "10 גרם קפה לכוס, ייצור מחולק שווה"
+    ],
+    "sources": [
+      {
+        "title": "Coffee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coffee",
+        "evidence": [
+          "world production of green coffee beans was 11 million tonnes"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 2023,
+    "question": "כמה כוסות קפה בשנה יוצאות מכל הקפה בעולם, לכל אדם?",
+    "unit": "כוסות",
+    "answer": 133,
+    "explanation": "כ-133 כוסות לאדם בשנה – כוס כל שלושה ימים. אם אתם שותים שלוש ביום, מישהו בעולם מוותר בשבילכם.",
+    "id": "food-052",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Coca-Cola — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+        "evidence": [
+          "no potassium, and 140 calories"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה קלוריות יש בפחית קוקה-קולה רגילה (355 מ\"ל)?",
+    "unit": "קלוריות",
+    "answer": 140,
+    "explanation": "140 קלוריות – כמעט כולן מסוכר. כדי לשרוף אותן צריך בערך חצי שעה של הליכה מהירה. או שלוש פחיות דיאט.",
+    "id": "food-053",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Big Mac — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Big_Mac",
+        "evidence": [
+          "per 1 sandwich 7.6 oz (220 g)"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה גרם שוקל ביג מק אחד?",
+    "unit": "גרם",
+    "answer": 220,
+    "explanation": "כ-220 גרם – פחות ממה שנראה בפרסומת. סוד מקצועי: את ההמבורגרים בצילומים מכינים סטייליסטים של אוכל, לא טבחים.",
+    "id": "food-054",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Saffron — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Saffron",
+        "evidence": [
+          "forty hours of labour are need"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שעות עבודה נדרשות כדי לקטוף את הפרחים לקילוגרם אחד של זעפרן?",
+    "unit": "שעות",
+    "answer": 40,
+    "explanation": "כ-40 שעות של קטיפה ביד – שבוע עבודה שלם, בשביל קילו תבלין. מעכשיו, כל חוט זעפרן באורז מקבל כבוד.",
+    "id": "food-055",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "ביג מק: 580 קלוריות; פחית: 140",
+      "‏580 ÷ 140 ≈ 4.1"
+    ],
+    "assumptions": [
+      "פחית רגילה של 355 מ״ל"
+    ],
+    "sources": [
+      {
+        "title": "Big Mac — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Big_Mac",
+        "evidence": [
+          "energy 580 kcal"
+        ]
+      },
+      {
+        "title": "Coca-Cola — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+        "evidence": [
+          "no potassium, and 140 calories"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה פחיות קולה צריך לשתות כדי לקבל את הקלוריות של ביג מק?",
+    "unit": "פחיות",
+    "answer": 4.1,
+    "explanation": "בערך 4 פחיות. כלומר ארוחה עם קולה גדולה שווה בערך לחמש פחיות. בתיאבון.",
+    "id": "food-056",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏30 מיליון טונות = 30 מיליארד ק״ג",
+      "‏30 מיליארד ÷ 8.3 מיליארד ≈ 3.6"
+    ],
+    "assumptions": [
+      "הייצור העולמי של 2024 מחולק שווה"
+    ],
+    "sources": [
+      {
+        "title": "Garlic — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Garlic",
+        "evidence": [
+          "world production of garlic was 30 million tonnes"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2024,
+    "question": "כמה קילוגרם שום מיוצר בשנה על כל אדם בעולם?",
+    "unit": "ק\"ג",
+    "answer": 3.6,
+    "explanation": "כ-3.6 ק״ג שום לאדם בשנה – בערך 70 ראשי שום. הערפדים בהחלט בצרות.",
+    "id": "food-057",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Takeru Kobayashi — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Takeru_Kobayashi",
+        "evidence": [
+          "he ate 50 hot dogs in 12 minutes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2001,
+    "question": "כמה נקניקיות אכל טאקרו קובאיאשי בתחרות הראשונה שלו, ב-2001?",
+    "unit": "נקניקיות",
+    "answer": 50,
+    "explanation": "50 נקניקיות ב-12 דקות – יותר מפי שניים מהשיא הקודם. התחרות לא הייתה אותו דבר מאז.",
+    "id": "food-058",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Maple syrup — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maple_syrup",
+        "evidence": [
+          "quebec alone accounting for 72% of global output"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה אחוז מסירופ המייפל בעולם מגיע ממחוז קוויבק בלבד?",
+    "unit": "אחוזים",
+    "answer": 72,
+    "explanation": "72%! ויש להם אפילו ״עתודה אסטרטגית״ של סירופ מייפל. כן, זה אמיתי.",
+    "id": "food-059",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Oreo — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oreo",
+        "evidence": [
+          "over 450 billion oreos had been sold worldwide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה עוגיות אוראו נמכרו בעולם מאז שהומצאו?",
+    "unit": "עוגיות",
+    "answer": 450000000000,
+    "explanation": "יותר מ-450 מיליארד. רובן, כמובן, פורקו לשני חצאים לפני האכילה.",
+    "id": "food-060",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Cavendish banana — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cavendish_banana",
+        "evidence": [
+          "cavendish bananas accounted for 47% of global banana production"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה אחוז מהבננות בעולם היו מזן אחד – קוונדיש?",
+    "unit": "אחוזים",
+    "answer": 47,
+    "explanation": "47% (בסוף שנות ה-90) – כמעט חצי, וכולן שיבוטים זהים. לכן מחלה אחת יכולה לאיים על כל הבננות בסופר.",
+    "id": "food-061",
+    "origin": "editorial",
+    "year": 2000,
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Wheat — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wheat",
+        "evidence": [
+          "in 2024, world wheat production was 799 million tonnes"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2024,
+    "question": "כמה טונות חיטה יוצרו בעולם ב-2024?",
+    "unit": "טונות",
+    "answer": 799000000,
+    "explanation": "כ-799 מיליון טונות – הגידול השני בעולם אחרי תירס. רוב הלחם, הפיתות והבורקס של העולם מתחילים כאן.",
+    "id": "food-062",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Starbucks — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Starbucks",
+        "evidence": [
+          "the company had 35711 stores in 80 countries"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2022,
+    "question": "כמה סניפים היו לסטארבקס בעולם ב-2022?",
+    "unit": "סניפים",
+    "answer": 35711,
+    "explanation": "35,711 סניפים ב-80 מדינות. בישראל הרשת סגרה הכול כבר ב-2003. ההפוך שלנו ניצח.",
+    "id": "food-063",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Subway (restaurant) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Subway_(restaurant)",
+        "evidence": [
+          "has over 37000 locations"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2023,
+    "question": "כמה סניפים יש לרשת סאבוויי בעולם?",
+    "unit": "סניפים",
+    "answer": 37000,
+    "explanation": "יותר מ-37 אלף סניפים ביותר מ-100 מדינות – בתקופות מסוימות יותר מכל רשת אוכל אחרת. בכל סניף, כנראה, מישהו מתלבט על סוג הלחם.",
+    "id": "food-064",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Spam (food) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Spam_(food)",
+        "evidence": [
+          "the billionth can of spam was sold in 1959"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1959,
+    "question": "כמה פחיות ספאם נמכרו עד 1959?",
+    "unit": "פחיות",
+    "answer": 1000000000,
+    "explanation": "מיליארד פחיות! הבשר המשומר הזה האכיל צבאות שלמים – ונתן את השם לדואר הזבל.",
+    "id": "food-065",
+    "origin": "editorial",
+    "manualCheck": "Source: \"the billionth can of spam was sold in 1959\" = 1,000,000,000 cans by 1959.",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏450 מיליארד ÷ 8.3 מיליארד ≈ 54"
+    ],
+    "assumptions": [
+      "כל המכירות המצטברות מחולקות שווה"
+    ],
+    "sources": [
+      {
+        "title": "Oreo — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oreo",
+        "evidence": [
+          "over 450 billion oreos had been sold worldwide"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה עוגיות אוראו נמכרו לאורך השנים על כל אדם בעולם?",
+    "unit": "עוגיות",
+    "answer": 54,
+    "explanation": "כ-54 עוגיות לאדם. אם לא אכלתם את שלכם – מישהו כנראה פירק אותן בשבילכם.",
+    "id": "food-066",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Kit Kat — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kit_Kat",
+        "evidence": [
+          "to produce more than one billion kit kat bars each year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה חטיפי קיט-קט מייצר בשנה מפעל אחד בעיר יורק שבאנגליה?",
+    "unit": "חטיפים",
+    "answer": 1000000000,
+    "explanation": "יותר ממיליארד חטיפים בשנה, ממפעל אחד. וכל אחד נשבר בדיוק באותה צורה.",
+    "id": "food-067",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tuber magnatum — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tuber_magnatum",
+        "evidence": [
+          "sold for between $2200–$4800 per kilogram"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2001,
+    "question": "כמה דולר עלה קילו כמהין לבנות איטלקיות, במחיר הגבוה, ב-2001?",
+    "unit": "דולר לק\"ג",
+    "answer": 4800,
+    "explanation": "עד 4,800 דולר לקילו! מוצאים אותן מתחת לאדמה רק בעזרת כלבים מאומנים. פרוסה דקה על פסטה מקפיצה את החשבון.",
+    "id": "food-068",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "384,399 ק״מ = 384,399,000,000 מ״מ",
+      "384,399,000,000 ÷ 4 ≈ 96,100,000,000"
+    ],
+    "assumptions": [
+      "שניצל וינאי בעובי של כ-4 מ״מ",
+      "המרחק הממוצע לירח, בלי לחשב פירורים"
+    ],
+    "sources": [
+      {
+        "title": "Moon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moon",
+        "evidence": [
+          "semi-major axis 384399 km"
+        ]
+      },
+      {
+        "title": "Wiener schnitzel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wiener_schnitzel",
+        "evidence": [
+          "about 4 mm ( 3 ⁄ 16 in) in thickness"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שניצלים צריך לערום אחד על השני כדי להגיע לירח?",
+    "unit": "שניצלים",
+    "answer": 96000000000,
+    "explanation": "כ-96 מיליארד שניצלים. אם כל ישראלי מטגן שניצל אחד ביום, נגיע לירח בעוד כ-26 שנה. תביאו לימון.",
+    "id": "food-069",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "נפח גרגיר בקוטר 2 מ״מ: ‎π ÷ 6 × 2³ ≈ 4.19 מ״מ³",
+      "2,500 מ״ק × 0.64 = 1,600 מ״ק של קוסקוס",
+      "1,600 מ״ק = 1,600,000,000,000 מ״מ³",
+      "1,600,000,000,000 ÷ 4.19 ≈ 382,000,000,000"
+    ],
+    "assumptions": [
+      "גרגיר קוסקוס כדור בקוטר 2 מ״מ",
+      "גרגירים שנשפכים באקראי ממלאים כ-64% מהנפח"
+    ],
+    "sources": [
+      {
+        "title": "Couscous — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Couscous",
+        "evidence": [
+          "usually about 2 mm ( 1 ⁄ 16 in) in diameter"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      },
+      {
+        "title": "Random close packing — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Random_close_packing",
+        "evidence": [
+          "approximately 64% of the volume of a container is occupied by the spheres"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה גרגירי קוסקוס נכנסים בבריכה אולימפית?",
+    "unit": "גרגירים",
+    "answer": 380000000000,
+    "explanation": "כ-380 מיליארד גרגירים – כ-38 אלף לכל ישראלי. מספיק לארוחת שישי של כל המדינה, לכמה שבועות. רק בלי לשחות.",
+    "id": "food-070",
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — olympic pool (grains-in-pool, same as absurd-004)"
+  },
+  {
+    "calculation": [
+      "(2.5 + 4) ÷ 2 = 3.25 ק״ג = 3,250 גרם",
+      "3,250 ÷ 0.5 ≈ 6,500"
+    ],
+    "assumptions": [
+      "תינוק ממוצע ביום הלידה: 3.25 ק״ג",
+      "צימוק אחד: חצי גרם (שני צימוקים שוקלים כגרם)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "two raisins (approximately 1 gram)",
+          "2.5–4 kg newborn human baby"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה צימוקים שוקלים כמו תינוק שרק נולד?",
+    "unit": "צימוקים",
+    "answer": 6500,
+    "explanation": "כ-6,500 צימוקים. סבתא בטח הייתה אומרת שהתינוק ״רזה מדי״ גם אז.",
+    "id": "food-071",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(1,300 + 1,600) ÷ 2 = 1,450 ק״ג",
+      "1,450 ÷ 0.15 ≈ 9,670"
+    ],
+    "assumptions": [
+      "מכונית פרטית: 1,450 ק״ג",
+      "תפוז ממוצע: 150 גרם (אמצע הטווח 100–200)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "an orange (100–200 grams)",
+          "1300–1600 kg typical passenger cars"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה תפוזים שוקלים כמו מכונית משפחתית?",
+    "unit": "תפוזים",
+    "answer": 9700,
+    "explanation": "כ-9,700 תפוזים. מספיק לסחוט מיץ טרי לכל השכונה. או להטביע את המכונית בפרדס.",
+    "id": "food-072",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1 מ״ק × 0.64 = 0.64 מ״ק של אפונים",
+      "0.64 ÷ 0.0000002 = 3,200,000"
+    ],
+    "assumptions": [
+      "מקרר-מקפיא גדול: כמטר מעוקב",
+      "אפונה ממוצעת: 0.2 סמ״ק",
+      "אפונים שנשפכים באקראי ממלאים כ-64% מהנפח"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "average volume of a pea",
+          "volume of a large domestic fridge-freezer"
+        ]
+      },
+      {
+        "title": "Random close packing — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Random_close_packing",
+        "evidence": [
+          "approximately 64% of the volume of a container is occupied by the spheres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה אפונים נכנסים במקרר גדול, אם ממלאים אותו מהרצפה עד התקרה?",
+    "unit": "אפונים",
+    "answer": 3200000,
+    "explanation": "כ-3.2 מיליון אפונים. קציצות של אפונה לכל החיים – ואין מקום אפילו לחלב.",
+    "id": "food-073",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "40,075 ק״מ = 40,075,000 מטר",
+      "40,075,000 ÷ 0.19 ≈ 211,000,000"
+    ],
+    "assumptions": [
+      "בננה באורך 19 ס״מ",
+      "היקף כדור הארץ בקו המשווה: 40,075 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "19 cm = 1.9 dm – length of a banana"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "circumference 40075 .017 km equatorial"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה בננות צריך לסדר בשורה כדי להקיף את כדור הארץ?",
+    "unit": "בננות",
+    "answer": 211000000,
+    "explanation": "כ-211 מיליון בננות. בקצב שבו העולם מגדל בננות, אפשר לעשות את זה שוב ושוב – כמה פעמים ביום.",
+    "id": "food-074",
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — around-the-Earth line-up template"
+  },
+  {
+    "calculation": [
+      "15,600 ÷ 2,500 ≈ 6.2"
+    ],
+    "assumptions": [
+      "תפוקת המייפל של קוויבק ב-2001: 15,600 מ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "quebec 's 2001 output of maple syrup"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה בריכות אולימפיות של סירופ מייפל ייצר מחוז קוויבק בשנת 2001 לבדה?",
+    "unit": "בריכות",
+    "answer": 6.2,
+    "explanation": "יותר משש בריכות אולימפיות של סירופ! זה גם המחוז שמחזיק ״עתודה אסטרטגית״ של מייפל. ואין לנו שאלות נוספות.",
+    "id": "food-075",
+    "origin": "editorial",
+    "year": 2001
+  },
+  {
+    "calculation": [
+      "33.1 מ״ק × 0.64 ≈ 21.2 מ״ק של אורז",
+      "21.2 ÷ 0.00000002 ≈ 1,060,000,000"
+    ],
+    "assumptions": [
+      "גרגיר אורז קטן: כ-0.02 סמ״ק (2 מ״מ על 5 מ״מ)",
+      "גרגירים שנשפכים באקראי ממלאים כ-64% מהנפח"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "volume of a small grain of rice 2 mm wide by 5 mm long",
+          "which has a capacity of 33.1 cubic metres"
+        ]
+      },
+      {
+        "title": "Random close packing — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Random_close_packing",
+        "evidence": [
+          "approximately 64% of the volume of a container is occupied by the spheres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה גרגירי אורז נכנסים במכולת משלוח רגילה, של 20 רגל?",
+    "unit": "גרגירים",
+    "answer": 1060000000,
+    "explanation": "כמיליארד גרגירים. מספיק למנת סושי לכל אחד בסין. ועוד כמה לאורז של סבתא.",
+    "id": "food-076",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "166 קמ״ר = 166,000,000 מ״ר",
+      "166,000,000 × 0.01 מטר = 1,660,000 מ״ק ≈ 1,660,000,000 ק״ג ביצה",
+      "1,660,000,000 ÷ 0.05 ≈ 33,200,000,000"
+    ],
+    "assumptions": [
+      "שטח הכנרת: 166 קמ״ר",
+      "ביצה גדולה בלי קליפה: 50 גרם, ונוזל ביצה שוקל בערך כמו מים"
+    ],
+    "sources": [
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "surface area 166 km 2"
+        ]
+      },
+      {
+        "title": "Egg as food — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Egg_as_food",
+        "evidence": [
+          "yields 50 grams of egg without shell"
+        ]
+      },
+      {
+        "title": "Chicken — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chicken",
+        "evidence": [
+          "the global live population of chicken exceeded 26.5 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ביצים צריך כדי להכין חביתה אחת בגודל הכנרת, בעובי של סנטימטר?",
+    "unit": "ביצים",
+    "answer": 33000000000,
+    "explanation": "כ-33 מיליארד ביצים. כל התרנגולות בעולם יצטרכו להטיל יותר מביצה כל אחת רק בשביל הארוחה הזאת. ומחבת? נדבר על זה אחר כך.",
+    "id": "food-077",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Water footprint — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Water_footprint",
+        "evidence": [
+          "product global average water footprint, l/kg",
+          "beef 15415"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה ליטר מים צריך, בממוצע עולמי, כדי לייצר קילו אחד של בשר בקר?",
+    "unit": "ליטר",
+    "answer": 15415,
+    "explanation": "כ-15,400 ליטר – בערך 100 אמבטיות מלאות, בשביל קילו אחד. רוב המים הולכים לגדל את המזון של הפרה. בתיאבון.",
+    "id": "food-078",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "17,196 ליטר לקילו × 0.1 ק״ג ≈ 1,720"
+    ],
+    "assumptions": [
+      "טבלת שוקולד של 100 גרם",
+      "טביעת מים עולמית ממוצעת של שוקולד: 17,196 ליטר לקילו"
+    ],
+    "sources": [
+      {
+        "title": "Water footprint — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Water_footprint",
+        "evidence": [
+          "product global average water footprint, l/kg",
+          "chocolate 17196"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה ליטר מים ״מסתתרים״ בטבלת שוקולד אחת של 100 גרם?",
+    "unit": "ליטר",
+    "answer": 1720,
+    "explanation": "כ-1,720 ליטר – יותר מעשר אמבטיות, בשביל טבלה אחת. ובכל זאת, אף אחד לא קורא לזה ״שתייה״.",
+    "id": "food-079",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,500,000 ÷ 15,415 ≈ 162"
+    ],
+    "assumptions": [
+      "טביעת מים עולמית ממוצעת של בשר בקר: 15,415 ליטר לקילו"
+    ],
+    "sources": [
+      {
+        "title": "Water footprint — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Water_footprint",
+        "evidence": [
+          "product global average water footprint, l/kg",
+          "beef 15415"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילו בשר בקר צריך לייצר כדי ״להשתמש״ במים של בריכה אולימפית שלמה?",
+    "unit": "ק\"ג",
+    "answer": 162,
+    "explanation": "רק כ-162 ק״ג בשר – בערך מנגל של חתונה בינונית. בריכה אולימפית שלמה של מים, בשביל קבב.",
+    "id": "food-080",
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — olympic pool (water-footprint variant)"
+  },
+  {
+    "sources": [
+      {
+        "title": "Water footprint — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Water_footprint",
+        "evidence": [
+          "product global average water footprint, l/kg",
+          "vanilla beans 126505"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה ליטר מים צריך, בממוצע, כדי לגדל קילו אחד של וניל?",
+    "unit": "ליטר",
+    "answer": 126505,
+    "explanation": "כ-126 אלף ליטר! הוניל הוא אחד הגידולים ״הצמאים״ ביותר בעולם – פי 8 מבשר בקר. וכל זה בשביל כמה טיפות בעוגה.",
+    "id": "food-081",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,200,000 ÷ 4,200 ≈ 286"
+    ],
+    "assumptions": [
+      "סניקרס: כ-1.2 מיליון ג׳אול",
+      "גרם TNT משחרר כ-4,200 ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "approximate food energy of a snack such as a snickers bar (280 food calories)",
+          "energy released by explosion of 1 gram of tnt"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה גרם חומר נפץ TNT יש באנרגיה של חטיף סניקרס אחד?",
+    "unit": "גרם",
+    "answer": 286,
+    "explanation": "כ-286 גרם TNT! לחטיף שוקולד יש יותר אנרגיה מכמעט שליש קילו של חומר נפץ. ההבדל: TNT משחרר אותה בבת אחת, ואתם – לאט, על הספה.",
+    "id": "food-082",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5 מ״ל × 0.64 = 3.2 מ״ל של פרג = 3,200 מ״מ³",
+      "3,200 ÷ 0.5 = 6,400"
+    ],
+    "assumptions": [
+      "כפית: 5 מ״ל",
+      "גרגיר פרג בקוטר מילימטר: כ-0.5 מ״מ³",
+      "גרגירים ממלאים כ-64% מהנפח"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "volume of a poppy seed of 1-millimetre diameter",
+          "3.55–5 × 10 -6 one teaspoon"
+        ]
+      },
+      {
+        "title": "Random close packing — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Random_close_packing",
+        "evidence": [
+          "approximately 64% of the volume of a container is occupied by the spheres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה גרגירי פרג נכנסים בכפית אחת?",
+    "unit": "גרגירים",
+    "answer": 6400,
+    "explanation": "כ-6,400 גרגירים. אז בעוגת פרג של סבתא יש כנראה יותר גרגירים מתושבים בכמה מושבים ביחד.",
+    "id": "food-083",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏2⁶⁴ − 1 ≈ 18,400,000,000,000,000,000 גרגירים ≈ 1,199,000,000,000 טון",
+      "1,199,000,000,000 ÷ 842,000,000 ≈ 1,420"
+    ],
+    "assumptions": [
+      "יבול חיטה עולמי: כ-842 מיליון טון בשנה (2025/2026)"
+    ],
+    "sources": [
+      {
+        "title": "Wheat and chessboard problem — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wheat_and_chessboard_problem",
+        "evidence": [
+          "weighing about 1199000000000 metric tons",
+          "this is over 1400 times the global production of wheat"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "גרגיר חיטה על המשבצת הראשונה בלוח שחמט, שניים על השנייה, ארבעה על השלישית… כמה שנים של כל יבול החיטה בעולם צריך כדי למלא את הלוח?",
+    "unit": "שנים",
+    "answer": 1400,
+    "explanation": "יותר מ-1,400 שנה של כל החיטה בעולם! על המשבצת האחרונה לבד יש יותר מ-9 קווינטיליון גרגירים. לכן אומרים שאסור לזלזל בהכפלות.",
+    "id": "food-084",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4,000,000,000,000 ÷ 8,300,000,000 ≈ 482 ק״ג לאדם בשנה",
+      "482 ÷ 365 ≈ 1.32"
+    ],
+    "assumptions": [
+      "ייצור מזון עולמי שנתי: כ-4×10¹² ק״ג",
+      "כ-8.3 מיליארד בני אדם"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "global annual human food production"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילו אוכל מייצרת האנושות ביום על כל אדם?",
+    "unit": "ק\"ג",
+    "answer": 1.3,
+    "explanation": "כ-1.3 ק״ג לאדם ביום. כלומר יש מספיק בשביל כולם – הבעיה היא בעיקר מי מקבל מה.",
+    "id": "food-085",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "15,415 ÷ 214 ≈ 72"
+    ],
+    "assumptions": [
+      "טביעות מים עולמיות ממוצעות"
+    ],
+    "sources": [
+      {
+        "title": "Water footprint — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Water_footprint",
+        "evidence": [
+          "product global average water footprint, l/kg",
+          "beef 15415",
+          "tomatoes, fresh 214"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה יותר מים צריך כדי לגדל קילו בשר בקר מאשר קילו עגבניות?",
+    "unit": "פי",
+    "answer": 72,
+    "explanation": "פי 72! קילו עגבניות – כ-214 ליטר. קילו בקר – כ-15,400. אז שקשוקה היא לא רק טעימה, היא גם חסכונית.",
+    "id": "food-086",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hot dog — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hot_dog",
+        "evidence": [
+          "the world's longest hot dog stretched 60 meters (197 ft)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2006,
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר אורכה של הנקניקייה הארוכה בעולם, שהוכנה ב-2006?",
+    "unit": "מטרים",
+    "answer": 60,
+    "explanation": "60 מטר של נקניקייה, בלחמנייה של 60.3 מטר! בערך חצי מגרש כדורגל. החרדל, כנראה, הגיע במשאית.",
+    "id": "food-087",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hamburger — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hamburger",
+        "evidence": [
+          "the $295 le burger extravagant"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2012,
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה דולר עלה ההמבורגר היקר בעולם לפי שיא גינס ב-2012?",
+    "unit": "דולר",
+    "answer": 295,
+    "explanation": "295 דולר להמבורגר אחד! עם כמהין, קוויאר ועלי זהב. מה שבטוח – הוא לא הגיע עם צ׳יפס בחינם.",
+    "id": "food-088",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "450,000,000,000 ÷ 120,000,000,000 = 3.75"
+    ],
+    "assumptions": [
+      "יותר מ-450 מיליארד אוראו שנמכרו",
+      "כ-120 מיליארד בני אדם שנולדו אי פעם"
+    ],
+    "sources": [
+      {
+        "title": "Oreo — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oreo",
+        "evidence": [
+          "over 450 billion oreos had been sold worldwide"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "number of humans that have ever lived"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה עוגיות אוראו נמכרו על כל אדם שחי אי פעם על כדור הארץ?",
+    "unit": "עוגיות",
+    "answer": 3.75,
+    "explanation": "כ-3.75 לכל אחד – כולל קליאופטרה, יוליוס קיסר וסבא של סבא שלכם. רובם, כמובן, פספסו את ההזדמנות.",
+    "id": "food-089",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(400 + 600) ÷ 2 = 500 קילו-פסקל",
+      "(180 + 250) ÷ 2 = 215 קילו-פסקל",
+      "500 ÷ 215 ≈ 2.3"
+    ],
+    "assumptions": [
+      "לחץ פחמן דו-חמצני בבקבוק שמפניה: 400–600 קילו-פסקל",
+      "לחץ בצמיג של מכונית: 180–250 קילו-פסקל (מעל לחץ האוויר)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (pressure) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(pressure)",
+        "evidence": [
+          "carbon dioxide pressure in a champagne bottle",
+          "air pressure in an automobile tire relative to atmosphere"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה גדול הלחץ בבקבוק שמפניה סגור מהלחץ בצמיג של מכונית?",
+    "unit": "פי",
+    "answer": 2.3,
+    "explanation": "פי 2.3 בערך! בקבוק זכוכית אחד מחזיק לחץ גדול יותר מגלגל של רכב. לכן הפקק עף כמו טיל – ולכן לא מכוונים אותו לאף אחד.",
+    "id": "food-090",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "גרגיר סוכר כקובייה של 0.5 מ״מ: 0.125 מ״מ³",
+      "5,000 מ״מ³ × 0.64 = 3,200 מ״מ³ של סוכר",
+      "3,200 ÷ 0.125 = 25,600"
+    ],
+    "assumptions": [
+      "כפית: 5 מ״ל = 5,000 מ״מ³",
+      "גרגיר סוכר: קובייה בצלע 0.5 מ״מ",
+      "הגרגירים ממלאים כ-64% מהנפח"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "500 μm – average length of a grain of sugar"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "3.55–5 × 10 -6 one teaspoon"
+        ]
+      },
+      {
+        "title": "Random close packing — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Random_close_packing",
+        "evidence": [
+          "approximately 64% of the volume of a container is occupied by the spheres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה גרגירי סוכר יש בכפית אחת?",
+    "unit": "גרגירים",
+    "answer": 25600,
+    "explanation": "כ-25 אלף גרגירים! אז כשמישהו ביקש ״רק קצת סוכר״ לקפה – הוא בעצם ביקש עשרות אלפים.",
+    "id": "food-091",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,000 × 365 = 730,000 קלוריות",
+      "730,000 ÷ 580 ≈ 1,260"
+    ],
+    "assumptions": [
+      "צריכה יומית של 2,000 קלוריות",
+      "ביג מק: 580 קלוריות"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "recommended food energy intake per day for a moderately active woman (2000 food calories)"
+        ]
+      },
+      {
+        "title": "Big Mac — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Big_Mac",
+        "evidence": [
+          "energy 580 kcal"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כל האוכל שאתם אוכלים בשנה שווה בקלוריות לכמה ביג מקים?",
+    "unit": "ביג מקים",
+    "answer": 1260,
+    "explanation": "כ-1,260 ביג מקים בשנה – שלושה וחצי ביום. אל דאגה, זה רק חישוב. לא המלצה.",
+    "id": "food-092",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(27 + 200) ÷ 2 ≈ 113.5 מ״ג קפאין בכוס",
+      "113.5 ÷ 34 ≈ 3.3"
+    ],
+    "assumptions": [
+      "כוס קפה: 27–200 מ״ג קפאין (אמצע הטווח)",
+      "פחית קולה: 34 מ״ג"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "range of amounts of caffeine in one cup of coffee (27–200 milligrams)"
+        ]
+      },
+      {
+        "title": "Coca-Cola — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+        "evidence": [
+          "34 mg of caffeine"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה פחיות קולה צריך לשתות כדי לקבל את כמות הקפאין של כוס קפה ממוצעת?",
+    "unit": "פחיות",
+    "answer": 3.3,
+    "explanation": "כ-3.3 פחיות! עם כמעט 130 גרם סוכר בדרך. אז אם אתם צריכים להתעורר – הקפה הרבה יותר יעיל (ומתוק פחות).",
+    "id": "food-093",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "50 ניוטון ÷ 9.8 ניוטון לק״ג ≈ 5.1"
+    ],
+    "assumptions": [
+      "ביצה של תרנגולת צעירה נשברת בכוח ממוצע של 50 ניוטון",
+      "קילו אחד שוקל 9.8 ניוטון"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (force) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(force)",
+        "evidence": [
+          "average force to break the shell of a chicken egg from a young hen",
+          "nominal weight of a 1 kg (2.2 lb) object at sea level on earth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילו צריך להניח, בממוצע, על ביצה כדי שהקליפה שלה תישבר?",
+    "unit": "ק\"ג",
+    "answer": 5.1,
+    "explanation": "כ-5 ק״ג – יותר מחתול בית שלם! הצורה המעוגלת מפזרת את הלחץ. לכן קשה לשבור ביצה כשלוחצים מהקצוות, וקל כשמכים בשולי הקערה.",
+    "id": "food-094",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "50 ניוטון ÷ 9.8 ≈ 5.1 ק״ג שכל ביצה מחזיקה",
+      "70 ÷ 5.1 ≈ 13.7 → 14"
+    ],
+    "assumptions": [
+      "ביצה נשברת בכוח ממוצע של 50 ניוטון",
+      "המשקל מתחלק בדיוק שווה בין הביצים"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (force) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(force)",
+        "evidence": [
+          "average force to break the shell of a chicken egg from a young hen",
+          "nominal weight of a 1 kg (2.2 lb) object at sea level on earth"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "70 kg adult human"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "על כמה ביצים צריך לעמוד, אם המשקל מתחלק שווה, כדי שאדם של 70 ק״ג לא ישבור אף אחת?",
+    "unit": "ביצים",
+    "answer": 14,
+    "explanation": "על כ-14 ביצים! זה תרגיל מפורסם בשיעורי פיזיקה – וזה עובד, כל עוד אף אחד לא זז. מומלץ לנסות עם ניילון מתחת.",
+    "id": "food-095",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "22.4 מ״ג ב-25 גרם → כ-0.9 מ״ג לגרם",
+      "34 ÷ 0.9 ≈ 38"
+    ],
+    "assumptions": [
+      "מנה של 25 גרם שוקולד מריר: 22.4 מ״ג קפאין",
+      "פחית קולה: 34 מ״ג קפאין"
+    ],
+    "sources": [
+      {
+        "title": "Chocolate — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chocolate",
+        "evidence": [
+          "a 25-g single serving of dark chocolate has 22.4 mg of caffeine"
+        ]
+      },
+      {
+        "title": "Coca-Cola — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+        "evidence": [
+          "34 mg of caffeine"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה גרם שוקולד מריר צריך לאכול כדי לקבל אותה כמות קפאין כמו בפחית קולה?",
+    "unit": "גרם",
+    "answer": 38,
+    "explanation": "כ-38 גרם – כמעט חצי טבלה! אז אם השוקולד ״מעורר״ אתכם – זה לא רק הסוכר. אבל כוס קפה, כמובן, עדיין מנצחת.",
+    "id": "food-096",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "842,000,000,000 ק״ג ÷ 0.5 ק״ג = 1,684,000,000,000 כיכרות בשנה",
+      "1,684,000,000,000 ÷ 8,300,000,000 ÷ 365 ≈ 0.55"
+    ],
+    "assumptions": [
+      "יבול חיטה עולמי: כ-842 מיליון טון (2025/2026)",
+      "כיכר לחם: 500 גרם קמח (וקמח ≈ חיטה במשקל)",
+      "כ-8.3 מיליארד בני אדם"
+    ],
+    "sources": [
+      {
+        "title": "Wheat and chessboard problem — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wheat_and_chessboard_problem",
+        "evidence": [
+          "842.12 million tonnes in 2025/2026"
+        ]
+      },
+      {
+        "title": "Bread — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bread",
+        "evidence": [
+          "dough recipes commonly call for 500 grams (about 1.1 pounds) of flour, which yields a single loaf of bread"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2025,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כל החיטה שהעולם מגדל בשנה הייתה הופכת ללחם, כמה כיכרות ליום היו לכל אדם?",
+    "unit": "כיכרות",
+    "answer": 0.55,
+    "explanation": "כחצי כיכר ליום לכל אדם בעולם! מספיק לסנדוויץ׳ טוב בבוקר. השאר, כמובן, הולך גם לפסטה, לעוגות – ולבורקס.",
+    "id": "food-097",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Pizza — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pizza",
+        "evidence": [
+          "about 11% of the us population consumed pizza on any given day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "בכל יום נתון, כמה אחוז מתושבי ארצות הברית אוכלים פיצה?",
+    "unit": "אחוז",
+    "answer": 11,
+    "explanation": "כ-11% – יותר מאחד מכל עשרה אמריקאים, בכל יום מחדש. בארצות הברית לבד היו 76,000 פיצריות.",
+    "id": "food-098",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Banana — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Banana",
+        "evidence": [
+          "with a growth rate of the sheathing leaves of up to 1.6 metres (5.2 ft) per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה סנטימטרים ביום יכול לגדול עלה של צמח בננה?",
+    "unit": "ס\"מ",
+    "answer": 160,
+    "explanation": "עד 1.6 מטר ביום! כמעט אפשר לראות אותו גדל. ובסוף העלה יכול להגיע לאורך של 2.7 מטר.",
+    "manualCheck": "Source gives \"1.6 metres (5.2 ft) per day\" = 160 cm.",
+    "id": "food-099",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "שבוע = 7 × 24 × 3,600 = 604,800 שניות",
+      "12,000,000 ÷ 604,800 ≈ 19.8 → 20"
+    ],
+    "assumptions": [
+      "12 מיליון ביצים בשבוע"
+    ],
+    "sources": [
+      {
+        "title": "Egg as food — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Egg_as_food",
+        "evidence": [
+          "the largest egg factory in british columbia, for example, ships 12 million eggs per week"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "מפעל הביצים הגדול בקולומביה הבריטית שבקנדה שולח 12 מיליון ביצים בשבוע. כמה ביצים זה בכל שנייה?",
+    "unit": "ביצים",
+    "answer": 20,
+    "explanation": "כ-20 ביצים בכל שנייה, יום ולילה. בזמן שקראתם את השאלה, יצאו משם בערך מאה.",
+    "id": "food-100",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "540 ÷ 89 ≈ 6.07",
+      "6.07 × 100 ≈ 607"
+    ],
+    "assumptions": [
+      "100 גרם שוקולד חלב: 540 קלוריות; 100 גרם בננה: 89 קלוריות"
+    ],
+    "sources": [
+      {
+        "title": "Chocolate — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chocolate",
+        "evidence": [
+          "one hundred grams of milk chocolate supplies 540 calories"
+        ]
+      },
+      {
+        "title": "Banana — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Banana",
+        "evidence": [
+          "a reference amount of 100 grams (3.5 oz) supplies 89 calories"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה גרם בננה צריך לאכול כדי לקבל אנרגיה כמו מטבלת שוקולד חלב של 100 גרם?",
+    "unit": "גרם",
+    "answer": 607,
+    "explanation": "כ-600 גרם בננה! ב-100 גרם שוקולד חלב יש 540 קלוריות, ובאותה כמות בננה רק 89. מצד שני, קשה מאוד לאכול חצי קילו בננות בטעות.",
+    "id": "food-101",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "טחינה — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%98%D7%97%D7%99%D7%A0%D7%94",
+        "evidence": [
+          "צריכת הטחינה הגולמית בישראל עמד על כ-11000 טון"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2021,
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה טון טחינה גולמית צרכו בישראל בשנת 2021?",
+    "unit": "טון",
+    "answer": 11000,
+    "explanation": "כ-11,000 טון! בערך קילו לכל תושב בשנה – וזה בלי לספור את הטחינה שבתוך סלטי החומוס.",
+    "id": "food-102",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "11,000 טון = 11,000,000 ק״ג",
+      "250,000,000 ÷ 11,000,000 ≈ 22.7 → 23"
+    ],
+    "assumptions": [
+      "11,000 טון בשווי של כ-250 מיליון ש״ח"
+    ],
+    "sources": [
+      {
+        "title": "טחינה — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%98%D7%97%D7%99%D7%A0%D7%94",
+        "evidence": [
+          "צריכת הטחינה הגולמית בישראל עמד על כ-11000 טון בשווי של כ-250מיליון ש\"ח ב-2021"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 2021,
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "לפי היקף שוק הטחינה בישראל ב-2021, כמה שקלים עלה בממוצע קילו טחינה גולמית?",
+    "unit": "ש\"ח",
+    "answer": 23,
+    "explanation": "כ-23 ש״ח לקילו בממוצע – 250 מיליון שקל על 11,000 טון. מחירים בפועל, כמובן, משתנים לפי מותג וגודל אריזה.",
+    "id": "food-103",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Popcorn — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Popcorn",
+        "evidence": [
+          "a pressure of approximately 930 kpa (135 psi) and a temperature of 180 °c"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "באיזו טמפרטורה, במעלות צלזיוס, מתפוצץ גרעין של פופקורן?",
+    "unit": "מעלות",
+    "answer": 180,
+    "explanation": "בערך 180 מעלות. המים שבתוך הגרעין הופכים לאדים, הלחץ עולה עד שהקליפה נקרעת – והגרעין מתנפח פי 20 עד 50.",
+    "id": "food-104",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "24 ק״ג = 24,000 גרם",
+      "24,000 ÷ 365 ≈ 65.8 → 66"
+    ],
+    "assumptions": [
+      "צריכה עולמית ממוצעת: כ-24 ק״ג לאדם בשנה"
+    ],
+    "sources": [
+      {
+        "title": "Sugar — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sugar",
+        "evidence": [
+          "globally, on average, a person consumes about 24 kilograms (53 pounds) of sugar each year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה גרם סוכר אוכל בממוצע אדם בעולם בכל יום?",
+    "unit": "גרם",
+    "answer": 66,
+    "explanation": "כ-66 גרם ביום – 24 ק״ג בשנה. ביבשת אמריקה אוכלים עד 50 ק״ג בשנה לאדם, ובאפריקה פחות מ-20.",
+    "id": "food-105",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bread — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bread",
+        "evidence": [
+          "more than 99 percent of the acrylamide in bread is found in the crust"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "איזה אחוז מהאקרילאמיד – חומר שנוצר באפייה – נמצא בקרום של הלחם, ולא בתוכו?",
+    "unit": "אחוז",
+    "answer": 99,
+    "explanation": "יותר מ-99%! האקרילאמיד נוצר במאכלים עמילניים שמתחממים מעל 120 מעלות, ואת החום הזה מקבל בעיקר הקרום.",
+    "id": "food-106",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "טבסקו בממוצע: (2,500 + 5,000) ÷ 2 = 3,750",
+      "1,641,183 ÷ 3,750 ≈ 438"
+    ],
+    "assumptions": [
+      "קרולינה ריפר: 1,641,183 SHU בממוצע; טבסקו: 2,500–5,000 SHU"
+    ],
+    "sources": [
+      {
+        "title": "Carolina Reaper — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Carolina_Reaper",
+        "evidence": [
+          "scoville scale 1641183 average shu"
+        ]
+      },
+      {
+        "title": "Tabasco sauce — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tabasco_sauce",
+        "evidence": [
+          "scoville scale 2500–5000 shu"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה חריף הפלפל ״קרולינה ריפר״ מרוטב טבסקו רגיל?",
+    "unit": "פי",
+    "answer": 438,
+    "explanation": "בערך פי 438! לפי סולם סקוביל, קרולינה ריפר מגיע בממוצע ל-1.64 מיליון יחידות, וטבסקו ל-2,500–5,000 בלבד. מומלץ להחזיק כוס חלב קרוב.",
+    "id": "food-107",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10 דקות = 600 שניות",
+      "600 ÷ 66 ≈ 9.1"
+    ],
+    "assumptions": [
+      "66 נקניקיות ב-10 דקות"
+    ],
+    "sources": [
+      {
+        "title": "Nathan's Hot Dog Eating Contest — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nathan's_Hot_Dog_Eating_Contest",
+        "evidence": [
+          "joey chestnut, who ate 66 hot dogs in the 2026 contest"
+        ]
+      },
+      {
+        "title": "Nathan's Hot Dog Eating Contest — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nathan's_Hot_Dog_Eating_Contest",
+        "evidence": [
+          "since 2008, 10 minutes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2026,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בתחרות אכילת הנקניקיות המפורסמת בניו יורק, האלוף אכל 66 נקניקיות בלחמנייה ב-2026. כמה שניות, בממוצע, לקחה לו כל אחת?",
+    "unit": "שניות",
+    "answer": 9.1,
+    "explanation": "כ-9 שניות לנקניקייה, כולל הלחמנייה! התחרות נמשכת עשר דקות בדיוק. רוב האנשים צריכים יותר זמן רק כדי לבחור רוטב.",
+    "id": "food-108",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,246.9 ÷ 70 ≈ 17.8 → 18"
+    ],
+    "assumptions": [
+      "הדלעת: 1,246.9 ק״ג; אדם: 70 ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Pumpkin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pumpkin",
+        "evidence": [
+          "in october 2023, the record for heaviest pumpkin was set at 1246.9 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2023,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "הדלעת הכבדה בעולם נשקלה ב-2023. כמה אנשים של 70 ק״ג ביחד שוקלים כמוה?",
+    "unit": "אנשים",
+    "answer": 18,
+    "explanation": "כ-18 אנשים! הדלעת שקלה 1,246.9 ק״ג – בערך כמו מכונית קטנה. מספיק מרק לכל השכונה, לכמה חורפים.",
+    "id": "food-109",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "יממה = 24 × 3,600 = 86,400 שניות",
+      "4,500,000 ÷ 86,400 ≈ 52"
+    ],
+    "assumptions": [
+      "יותר מ-4.5 מיליון עוגיות ביום"
+    ],
+    "sources": [
+      {
+        "title": "Fortune cookie — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fortune_cookie",
+        "evidence": [
+          "they make over 4.5 million fortune cookies per day"
+        ]
+      },
+      {
+        "title": "Fortune cookie — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fortune_cookie",
+        "evidence": [
+          "approximately 3 billion fortune cookies made each year globally, the majority of them consumed in the us"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "יצרנית עוגיות המזל הגדולה בעולם, בניו יורק, אופה יותר מ-4.5 מיליון עוגיות ביום. כמה עוגיות זה בכל שנייה?",
+    "unit": "עוגיות",
+    "answer": 52,
+    "explanation": "כ-52 עוגיות מזל בכל שנייה, יום ולילה! בעולם כולו נאפות כשלושה מיליארד בשנה – רובן נאכלות דווקא בארה״ב, לא בסין.",
+    "id": "food-110",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "שנה = 31,536,000 שניות",
+      "20,000,000,000 ÷ 31,536,000 ≈ 634"
+    ],
+    "assumptions": [
+      "20 מיליארד נקניקיות בשנה"
+    ],
+    "sources": [
+      {
+        "title": "Hot dog — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hot_dog",
+        "evidence": [
+          "annually, americans consume 20 billion hot dogs"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה נקניקיות אוכלים האמריקאים בכל שנייה?",
+    "unit": "נקניקיות",
+    "answer": 634,
+    "explanation": "כ-634 נקניקיות בכל שנייה – 20 מיליארד בשנה! רשת אחת, קוסטקו, מוכרת לבדה 135 מיליון בשנה בדוכני האוכל שלה.",
+    "id": "food-111",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Potato chip — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Potato_chip",
+        "evidence": [
+          "about 80% of salt on chips is not sensed by the tongue before being swallowed"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "איזה אחוז מהמלח שעל צ׳יפס תפוחי אדמה בכלל לא מורגש בלשון לפני שבולעים?",
+    "unit": "אחוז",
+    "answer": 80,
+    "explanation": "כ-80%, לפי מחקר של פפסיקו! לכן חברות מפתחות גבישי מלח קטנים יותר – אותו טעם, פחות מלח.",
+    "id": "food-112",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,615 + 2,026 − 1 = 3,640 (אין שנת אפס)"
+    ],
+    "assumptions": [
+      "מתוארכת עד 1615 לפנה״ס; ספירה לשנת 2026"
+    ],
+    "sources": [
+      {
+        "title": "Cheese — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cheese",
+        "evidence": [
+          "the earliest ever discovered preserved cheese was found on mummies in xiaohe cemetery in the taklamakan desert in xinjiang , china , dating back as early as 1615 bce"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "הגבינה העתיקה ביותר שנמצאה התגלתה על מומיות במדבר טקלמקאן בסין. בת כמה שנים היא?",
+    "unit": "שנים",
+    "answer": 3640,
+    "explanation": "כ-3,640 שנה! היא מתוארכת לשנת 1615 לפני הספירה בערך. ותאריך התפוגה? עבר מזמן.",
+    "id": "food-113",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Doughnut — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Doughnut",
+        "evidence": [
+          "yeast-raised doughnuts contain about 25% oil by weight"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "סופגנייה מבצק שמרים: איזה אחוז מהמשקל שלה הוא שמן?",
+    "unit": "אחוז",
+    "answer": 25,
+    "explanation": "כ-25% – רבע מהמשקל! סופגניות מבצק שמרים נשארות בטיגון זמן רב יותר, ולכן סופגות יותר שמן. ככה זה בחנוכה.",
+    "id": "food-114",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hamburger — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hamburger",
+        "evidence": [
+          "created five holes in each patty, which helped them cook evenly"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "רשת ההמבורגרים הוותיקה ״וייט קאסל״ ניקבה חורים בכל קציצה, כדי שתתבשל אחיד ומהר. כמה חורים?",
+    "unit": "חורים",
+    "answer": 5,
+    "explanation": "חמישה חורים בכל קציצה! הקציצות היו קטנות ומרובעות, והחורים עזרו להן להתבשל באופן אחיד. מכאן גם הכינוי שלהן בארה״ב: ״סליידרס״.",
+    "id": "food-115",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Cheese — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cheese",
+        "evidence": [
+          "france , iceland, finland, denmark and germany were the highest consumers of cheese in 2014, averaging 25 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2014,
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "במדינות שאוכלות הכי הרבה גבינה בעולם, כמו צרפת ודנמרק, כמה קילו גבינה אוכל אדם בשנה?",
+    "unit": "ק\"ג",
+    "answer": 25,
+    "explanation": "כ-25 ק״ג לאדם בשנה! זה בערך 70 גרם בכל יום – משולש גבינה צהובה גדול, כל יום, כל השנה.",
+    "id": "food-116",
+    "origin": "editorial"
+  }
+]

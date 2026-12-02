@@ -1,0 +1,3915 @@
+[
+  {
+    "sources": [
+      {
+        "title": "Lunar distance — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lunar_distance",
+        "evidence": [
+          "384399 km (238854 mi), is the moon's average distance to earth"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה המרחק הממוצע מכדור הארץ לירח, בקילומטרים?",
+    "unit": "ק\"מ",
+    "answer": 384399,
+    "explanation": "כ-384 אלף ק״מ. נשמע רחוק, אבל אפשר להכניס ביניהם את כל כוכבי הלכת של מערכת השמש, עם קצת מקום פנוי.",
+    "id": "space-001",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sunlight — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sunlight",
+        "evidence": [
+          "sunlight takes about 8.3 minutes to reach earth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה דקות לוקח לאור מהשמש להגיע אלינו?",
+    "unit": "דקות",
+    "answer": 8.3,
+    "explanation": "כ-8.3 דקות. כלומר, השמש שאתם רואים (אל תסתכלו עליה!) היא השמש של לפני 8 דקות.",
+    "id": "space-002",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "קוטר השמש ≈ פי 109 מקוטר כדור הארץ",
+      "נפח ∝ קוטר בחזקת 3: ‏109³ ≈ 1.3 מיליון"
+    ],
+    "assumptions": [
+      "מתייחסים לנפח בלבד, בלי רווחים בין הכדורים"
+    ],
+    "sources": [
+      {
+        "title": "Sun — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sun",
+        "evidence": [
+          "around 109 times that of earth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה כדורי ארץ נכנסים בתוך השמש?",
+    "unit": "כדורי ארץ",
+    "answer": 1300000,
+    "explanation": "בערך 1.3 מיליון. הקוטר שלה גדול פי 109, והנפח גדל בחזקה שלישית. וזה כוכב ממוצע לגמרי.",
+    "id": "space-003",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sun — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sun",
+        "evidence": [
+          "the sun's mass is around 330000 times that of earth"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "פי כמה מסת השמש גדולה ממסת כדור הארץ?",
+    "unit": "פי",
+    "answer": 330000,
+    "explanation": "פי 330 אלף בערך. השמש מחזיקה 99.86% מכל המסה של מערכת השמש. כל השאר, כולל אנחנו, זה בעצם פירורים.",
+    "id": "space-004",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Light-year — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Light-year",
+        "evidence": [
+          "approximately 9.46 trillion kilometres"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קילומטרים יש בשנת אור אחת?",
+    "unit": "ק\"מ",
+    "answer": 9460000000000,
+    "explanation": "כ-9.46 טריליון ק״מ. וגם הכוכב הקרוב אלינו (אחרי השמש) נמצא במרחק של יותר מ-4 שנות אור. אז לא, לא נגיע לשם בחופשה הבאה.",
+    "id": "space-005",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Milky Way — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Milky_Way",
+        "evidence": [
+          "estimated to contain 100–400 billion stars"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה כוכבים יש בשביל החלב?",
+    "unit": "כוכבים",
+    "answer": 200000000000,
+    "explanation": "בין 100 ל-400 מיליארד, ולפחות אותו מספר של כוכבי לכת. השמש שלנו היא אחד מהם – בינונית לגמרי.",
+    "id": "space-006",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Observable universe — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Observable_universe",
+        "evidence": [
+          "as many as an estimated 2 trillion galaxies"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה גלקסיות יש ביקום הנצפה?",
+    "unit": "גלקסיות",
+    "answer": 2000000000000,
+    "explanation": "עד כ-2 טריליון, ובהן אולי 10²⁴ כוכבים – יותר מכל גרגירי החול בכל החופים בעולם. מרגישים קטנים? יופי.",
+    "id": "space-007",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "International Space Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+        "evidence": [
+          "orbits per day 15.5"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה פעמים ביום מקיפה תחנת החלל את כדור הארץ?",
+    "unit": "הקפות",
+    "answer": 15.5,
+    "explanation": "15.5 פעמים ביום, קצת יותר משעה וחצי להקפה. האסטרונאוטים רואים 16 זריחות ביום, ועדיין צריכים לקום בבוקר.",
+    "id": "space-008",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "International Space Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+        "evidence": [
+          "7.67 km/s; 27600 km/h"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "באיזו מהירות טסה תחנת החלל הבינלאומית, בקמ\"ש?",
+    "unit": "קמ\"ש",
+    "answer": 27600,
+    "explanation": "כ-27,600 קמ״ש – 7.67 ק״מ בכל שנייה. מתל אביב לאילת בפחות מ-40 שניות.",
+    "id": "space-009",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Age of the universe — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Age_of_the_universe",
+        "evidence": [
+          "the age of the universe is 13.8 billion years"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "בן כמה היקום, במיליארדי שנים?",
+    "unit": "מיליארד שנים",
+    "answer": 13.8,
+    "explanation": "13.8 מיליארד שנה. אם כל ההיסטוריה של היקום הייתה שנה אחת, בני האדם הופיעו בשעה 23:52 בערב השנה החדשה.",
+    "id": "space-010",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Age of Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Age_of_Earth",
+        "evidence": [
+          "estimated to be 4.54 ± 0.05 billion years"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "בן כמה כדור הארץ, במיליארדי שנים?",
+    "unit": "מיליארד שנים",
+    "answer": 4.54,
+    "explanation": "כ-4.54 מיליארד שנה. הגיל נקבע בעיקר לפי בידוד רדיואקטיבי של מטאוריטים וסלעים עתיקים. מחזיק מעמד לא רע לגילו.",
+    "id": "space-011",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sun — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sun",
+        "evidence": [
+          "a temperature of close to 15.7 million kelvins"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "מה הטמפרטורה בליבת השמש, בקלווין?",
+    "unit": "קלווין",
+    "answer": 15700000,
+    "explanation": "כ-15.7 מיליון מעלות. בפני השטח 'רק' כ-5,800. ובקיץ בתל אביב זה מרגיש איפשהו באמצע.",
+    "id": "space-012",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sun — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sun",
+        "evidence": [
+          "from 5620 k (9660 °f) to 5772 k"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה הטמפרטורה האפקטיבית של פני השמש, בקלווין?",
+    "unit": "קלווין",
+    "answer": 5772,
+    "explanation": "5,772 קלווין – כ-5,500 מעלות צלזיוס. מספיק חם כדי להתיך כל חומר שאנחנו מכירים, ועדיין 'קר' לעומת הליבה.",
+    "id": "space-013",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Venus — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Venus",
+        "evidence": [
+          "venusian sidereal day , 243 earth days, lasts longer than a venusian year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה ימים שלנו נמשך סיבוב אחד של נוגה סביב עצמו?",
+    "unit": "ימים",
+    "answer": 243,
+    "explanation": "243 ימים – יותר מהשנה של נוגה (224.7 ימים)! שם היום ארוך מהשנה. נסו להסביר את זה בעבודה.",
+    "id": "space-014",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Neptune — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Neptune",
+        "evidence": [
+          "* 164.8 [[julian year (astronomy)|yr]]"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שנים לוקח לנפטון להקיף את השמש פעם אחת?",
+    "unit": "שנים",
+    "answer": 164.8,
+    "explanation": "כמעט 165 שנה. גילו אותו ב-1846, והוא השלים הקפה אחת רק ב-2011. יום הולדת ראשון שמח, נפטון.",
+    "id": "space-015",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Apollo program — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Apollo_program",
+        "evidence": [
+          "twelve people walked on the moon"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה בני אדם הלכו על הירח?",
+    "unit": "אנשים",
+    "answer": 12,
+    "explanation": "12, כולם אמריקאים, כולם בין 1969 ל-1972. מאז – אף אחד. כנראה שמעו על המחירים.",
+    "id": "space-016",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Proxima Centauri — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Proxima_Centauri",
+        "evidence": [
+          "located 4.25 light-years"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שנות אור רחוק הכוכב הקרוב ביותר אלינו אחרי השמש, פרוקסימה קנטאורי?",
+    "unit": "שנות אור",
+    "answer": 4.25,
+    "explanation": "4.25 שנות אור – כ-40 טריליון ק״מ. בחללית המהירה ביותר שבנינו, הנסיעה הייתה לוקחת אלפי שנים.",
+    "id": "space-017",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Earth's rotation — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth's_rotation",
+        "evidence": [
+          "earth's rotational speed is about 1674.7 km/h"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "באיזו מהירות מסתובב כדור הארץ סביב עצמו בקו המשווה, בקמ״ש?",
+    "unit": "קמ\"ש",
+    "answer": 1675,
+    "explanation": "כ-1,675 קמ״ש – מהר יותר ממטוס נוסעים. ובכל זאת הקפה על השולחן לא נשפך.",
+    "id": "space-018",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Earth's orbit — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth's_orbit",
+        "evidence": [
+          "earth's orbital speed averages 29.78 km/s"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "באיזו מהירות טס כדור הארץ במסלולו סביב השמש, בקמ\"ש?",
+    "unit": "קמ\"ש",
+    "answer": 107000,
+    "explanation": "כ-107 אלף קמ״ש (29.78 ק״מ בשנייה). בזמן שקראתם את המשפט הזה, עברתם בערך 150 ק״מ. בלי לזוז מהספה.",
+    "id": "space-019",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Neutron star — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Neutron_star",
+        "evidence": [
+          "would have a mass over 5.5 × 10 12 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה שוקלת כפית אחת של חומר מכוכב נייטרונים, בקילוגרם?",
+    "unit": "ק\"ג",
+    "answer": 5500000000000,
+    "explanation": "יותר מ-5.5 טריליון ק״ג – פי 900 בערך מהפירמידה הגדולה. בכפית אחת. סוכר לא מומלץ.",
+    "id": "space-020",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Lightning — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lightning",
+        "evidence": [
+          "approximately 44 (± 5) times per second"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה ברקים מכים בכדור הארץ בכל שנייה?",
+    "unit": "פעמים בשנייה",
+    "answer": 44,
+    "explanation": "בערך 44 בשנייה – כמעט 1.4 מיליארד בשנה. רובם בכלל לא מגיעים לקרקע.",
+    "id": "space-021",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Lightning — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lightning",
+        "evidence": [
+          "rapidly heats to temperatures of about 30000 °c"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "לכמה מעלות מתחמם האוויר בתוך ברק?",
+    "unit": "מעלות צלזיוס",
+    "answer": 30000,
+    "explanation": "כ-30 אלף מעלות – פי חמישה מפני השמש. האוויר מתרחב בבת אחת, וזה הרעם ששומעים.",
+    "id": "space-022",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Speed of sound — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Speed_of_sound",
+        "evidence": [
+          "the speed of sound in air is about 343 m/s"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה מהירות הקול באוויר בטמפרטורה של 20 מעלות, במטרים לשנייה?",
+    "unit": "מטר לשנייה",
+    "answer": 343,
+    "explanation": "343 מטר בשנייה – כקילומטר בשלוש שניות. ככה יודעים כמה רחוק הברק: סופרים שניות עד הרעם ומחלקים ב-3.",
+    "id": "space-023",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Periodic table — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Periodic_table",
+        "evidence": [
+          "the first 118 elements were known"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה יסודות כימיים יש בטבלה המחזורית המלאה (שבעה מחזורים)?",
+    "unit": "יסודות",
+    "answer": 118,
+    "explanation": "118 יסודות, והשורה השביעית הושלמה ב-2010. רק כ-90 מהם מופיעים בטבע, השאר נוצרו במעבדה – חלקם לשברירי שנייה.",
+    "id": "space-024",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Jupiter — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jupiter",
+        "evidence": [
+          "{{val|fmt=commas|1321|u=× of [[volume of earth|earth's]]}}"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה כדורי ארץ נכנסים בנפח של צדק?",
+    "unit": "כדורי ארץ",
+    "answer": 1321,
+    "explanation": "כ-1,321. וכל זה בעיקר מימן והליום – צדק כמעט נהיה כוכב בעצמו. כמעט.",
+    "id": "space-025",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mars — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mars",
+        "evidence": [
+          "{{convert|686.980|d"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה ימי כדור ארץ נמשכת שנה אחת על מאדים?",
+    "unit": "ימים",
+    "answer": 687,
+    "explanation": "כ-687 ימים – כמעט שנתיים שלנו. כלומר, ילד בן 10 על כדור הארץ היה חוגג על מאדים רק יום הולדת חמישי. חסכון רציני בעוגות.",
+    "id": "space-026",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Saturn — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Saturn",
+        "evidence": [
+          "{{val|0.6871|0.0002|u=g/cm3}}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה הצפיפות של שבתאי, בגרם לסמ״ק?",
+    "unit": "גרם לסמ\"ק",
+    "answer": 0.687,
+    "explanation": "כ-0.69 – פחות ממים. באמבטיה גדולה מספיק, שבתאי היה צף. הניקיון אחר כך זה כבר סיפור אחר.",
+    "id": "space-027",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Rings of Saturn — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rings_of_Saturn",
+        "evidence": [
+          "an estimated local thickness of as little as 10 meters"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה מטר עובי הטבעות של שבתאי, במקומות הדקים ביותר?",
+    "unit": "מטרים",
+    "answer": 10,
+    "explanation": "כ-10 מטר בלבד, לעומת רוחב של עשרות אלפי קילומטרים. ביחס, זה כמו דף נייר ברוחב של כ-3 מטרים.",
+    "id": "space-028",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sun — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sun",
+        "evidence": [
+          "making up about 99.86% of the total mass of the solar system"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה אחוז מכל המסה במערכת השמש נמצאים בשמש עצמה?",
+    "unit": "אחוזים",
+    "answer": 99.86,
+    "explanation": "99.86%! כל כוכבי הלכת, הירחים והאסטרואידים ביחד הם פחות מ-0.15%. אנחנו בעצם פירורים.",
+    "id": "space-029",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Space debris — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Space_debris",
+        "evidence": [
+          "around 34000 of pieces larger than 10 cm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה חלקי פסולת גדולים מ-10 ס״מ חגים סביב כדור הארץ?",
+    "unit": "פיסות",
+    "answer": 34000,
+    "explanation": "כ-34,000, ועוד כ-900 אלף בגודל 1–10 ס״מ. במהירות של מסלול, גם בורג קטן הוא קליע.",
+    "id": "space-030",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Messier 87 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Messier_87",
+        "evidence": [
+          "a central mass of five billion solar masses"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "מה המסה של המסה המרכזית בגלקסיה M87 (החור השחור), בכמה מסות שמש?",
+    "unit": "מסות שמש",
+    "answer": 5000000000,
+    "explanation": "כ-5 מיליארד מסות שמש, לפי המדידות המוקדמות (מדידות מאוחרות יותר הגיעו אף ל-6.5 מיליארד). זה החור השחור הראשון שצולם אי פעם, ב-2019.",
+    "id": "space-031",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Andromeda Galaxy — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Andromeda_Galaxy",
+        "evidence": [
+          "(2.5 million light-years) from earth"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שנות אור רחוקה מאיתנו גלקסיית אנדרומדה?",
+    "unit": "שנות אור",
+    "answer": 2500000,
+    "explanation": "כ-2.5 מיליון שנות אור. האור שאתם רואים ממנה בלילה חשוך יצא לדרך כשאבות האדם עוד הסתובבו באפריקה. היא האובייקט הרחוק ביותר שרואים בעין.",
+    "id": "space-032",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Halley's Comet — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Halley's_Comet",
+        "evidence": [
+          "appearing roughly every 74–79 years"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כל כמה שנים בערך נראה השביט האלי מכדור הארץ?",
+    "unit": "שנים",
+    "answer": 76,
+    "explanation": "כל 74–79 שנה. רוב בני האדם רואים אותו לכל היותר פעם אחת בחיים. ביקורו הבא צפוי ב-2061 – תרשמו ביומן.",
+    "id": "space-033",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Vostok 1 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vostok_1",
+        "evidence": [
+          "gagarin's mission lasted 106 minutes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה דקות נמשכה הטיסה של יורי גגארין, האדם הראשון בחלל?",
+    "unit": "דקות",
+    "answer": 106,
+    "explanation": "106 דקות (ולא 108, כמו שדווח במשך 50 שנה). פחות משעתיים, הקפה שלמה של העולם, וחזרה הביתה.",
+    "id": "space-034",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Apollo 11 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Apollo_11",
+        "evidence": [
+          "sample mass 47.51 lb (21.55 kg)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קילו סלעים מהירח הביאה איתה אפולו 11?",
+    "unit": "ק\"ג",
+    "answer": 21.55,
+    "explanation": "21.55 ק״ג של ירח. היום כל פירור מהם שווה הון – ואסור לאנשים פרטיים בכלל להחזיק אותם.",
+    "id": "space-035",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Kármán line — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/K%C3%A1rm%C3%A1n_line",
+        "evidence": [
+          "perigees at 100 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "בכמה קילומטר מעלינו מתחיל ״החלל״, לפי ההגדרה המקובלת?",
+    "unit": "ק\"מ",
+    "answer": 100,
+    "explanation": "100 ק״מ – פחות מתל אביב–חיפה, רק למעלה. במעלית מהירה הייתם מגיעים בפחות משעה.",
+    "id": "space-036",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Space debris — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Space_debris",
+        "evidence": [
+          "about 900000 pieces of debris 1–10 cm"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה שברי פסולת קטנים, בין סנטימטר לעשרה סנטימטרים, חגים סביב כדור הארץ?",
+    "unit": "פיסות",
+    "answer": 900000,
+    "explanation": "כ-900 אלף פיסות בגודל 1–10 ס״מ – גדולות מספיק לפגוע בלוויין, קטנות מכדי לעקוב אחרי כולן. החלל סביבנו הוא קצת מגרש גרוטאות.",
+    "id": "space-037",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mars — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mars",
+        "evidence": [
+          "{{val|3389.5|0.2|u=km}}"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה הרדיוס הממוצע של מאדים, בקילומטרים?",
+    "unit": "ק\"מ",
+    "answer": 3390,
+    "explanation": "כ-3,390 ק״מ – בערך חצי מכדור הארץ. ובכל זאת, השטח היבשתי שלו דומה לכל היבשות שלנו ביחד, כי אין לו אוקיינוסים.",
+    "id": "space-038",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mercury (planet) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mercury_(planet)",
+        "evidence": [
+          "one solar day (sunrise to sunrise) on mercury lasts for around 176 e"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה ימים שלנו נמשך יום אחד על כוכב חמה, מזריחה לזריחה?",
+    "unit": "ימים",
+    "answer": 176,
+    "explanation": "כ-176 ימים – שתי שנים שלמות של כוכב חמה. משמרת לילה שם דורשת הרבה קפה.",
+    "id": "space-039",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "which covers 70.8% of earth's crust"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה אחוזים משטח כדור הארץ מכוסים באוקיינוס?",
+    "unit": "אחוזים",
+    "answer": 70.8,
+    "explanation": "כ-70.8%. לכן קוראים לו 'הכוכב הכחול', ולכן כנראה גם היה צריך לקרוא לו 'מים' ולא 'ארץ'.",
+    "id": "space-040",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Earth's inner core — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth's_inner_core",
+        "evidence": [
+          "approximately 5700 k (5430 °c"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה מעלות חם במרכז כדור הארץ, על פני הגלעין הפנימי?",
+    "unit": "מעלות צלזיוס",
+    "answer": 5430,
+    "explanation": "כ-5,430 מעלות – בערך כמו פני השמש! כ-5,000 ק״מ מתחת לרגליים שלכם יש כדור ברזל לוהט.",
+    "id": "space-041",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Gold — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gold",
+        "evidence": [
+          "gold has a density of 19.3 g/cm 3"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה הצפיפות של זהב, בגרם לסמ\"ק?",
+    "unit": "גרם לסמ\"ק",
+    "answer": 19.3,
+    "explanation": "19.3 – פי 19 ממים. מטיל זהב סטנדרטי שוקל כ-12.4 ק״ג, וזה בגודל של לבנה קטנה. לכן בסרטי שוד הם תמיד מתנשפים.",
+    "id": "space-042",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Iron — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Iron",
+        "evidence": [
+          "melting point 1811 k (1538 °c"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "באיזו טמפרטורה נמס ברזל, במעלות צלזיוס?",
+    "unit": "מעלות צלזיוס",
+    "answer": 1538,
+    "explanation": "1,538 מעלות. לכן היה צריך אלפי שנות התפתחות כדי לעבור מתקופת הברונזה לתקופת הברזל: פשוט לא היה תנור מספיק חם.",
+    "id": "space-043",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tungsten — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tungsten",
+        "evidence": [
+          "melting point 3695 k (3422 °c"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "באיזו טמפרטורה נמס טונגסטן – המתכת עם נקודת ההיתוך הגבוהה ביותר, במעלות צלזיוס?",
+    "unit": "מעלות צלזיוס",
+    "answer": 3422,
+    "explanation": "3,422 מעלות! לכן השתמשו בו לחוטי להט בנורות. הוא מחזיק מעמד גם כשהחוט זוהר בלבן.",
+    "id": "space-044",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Avogadro constant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Avogadro_constant",
+        "evidence": [
+          "exact value 6.022140"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה מולקולות יש במול אחד של חומר (מספר אבוגדרו)?",
+    "unit": "מולקולות",
+    "answer": 6.022e+23,
+    "explanation": "כ-6.022×10²³. אם תיקחו מול של גרגירי פופקורן, הם יכסו את ארה״ב בשכבה בעובי של קילומטרים. ובכל זאת, מול של מים הוא רק 18 מ״ל.",
+    "id": "space-045",
+    "origin": "editorial",
+    "manualCheck": "Source: exact value 6.022140 76 × 10^23 mol⁻¹.",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Voyager 1 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Voyager_1",
+        "evidence": [
+          "traveling at about 17 km/s"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "באיזו מהירות מתרחקת החללית וויאג'ר 1 מהשמש, בקילומטרים לשנייה?",
+    "unit": "ק\"מ לשנייה",
+    "answer": 17,
+    "explanation": "כ-17 ק״מ בשנייה. היא שוגרה ב-1977 והיא העצם האנושי הרחוק ביותר. על הסיפון: תקליט זהב עם ברכות בעשרות שפות, למקרה שמישהו ימצא.",
+    "id": "space-046",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Galactic year — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Galactic_year",
+        "evidence": [
+          "average speed of 230 km/s (828000 km/h)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "באיזו מהירות טסה מערכת השמש סביב מרכז שביל החלב, בקמ״ש?",
+    "unit": "קמ\"ש",
+    "answer": 828000,
+    "explanation": "כ-828 אלף קמ״ש! ועדיין, סיבוב אחד לוקח כ-230 מיליון שנה. בפעם האחרונה שהיינו כאן, הדינוזאורים רק התחילו.",
+    "id": "space-047",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏384,399 ÷ 299,792 ≈ 1.28 שניות"
+    ],
+    "assumptions": [
+      "מרחק ממוצע"
+    ],
+    "sources": [
+      {
+        "title": "Lunar distance — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lunar_distance",
+        "evidence": [
+          "384399 km (238854 mi), is the moon's average distance to earth"
+        ]
+      },
+      {
+        "title": "Speed of light — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+        "evidence": [
+          "exactly 299792"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה שניות לוקח לאור להגיע מהירח לכדור הארץ?",
+    "unit": "שניות",
+    "answer": 1.28,
+    "explanation": "כ-1.28 שניות. כשהאסטרונאוטים דיברו עם מרכז הבקרה, כל תשובה הגיעה באיחור של כ-2.6 שניות הלוך-חזור. כמו שיחת זום עם סבתא.",
+    "id": "space-048",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "כ-200 מיליארד כוכבים (באמצע טווח של 100–400 מיליארד)",
+      "‏200 מיליארד ÷ 8.3 מיליארד ≈ 24"
+    ],
+    "assumptions": [
+      "200 מיליארד כוכבים בגלקסיה"
+    ],
+    "sources": [
+      {
+        "title": "Milky Way — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Milky_Way",
+        "evidence": [
+          "estimated to contain 100–400 billion stars"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "אם מחלקים את כוכבי שביל החלב בין כל בני האדם, כמה כוכבים יקבל כל אחד?",
+    "unit": "כוכבים",
+    "answer": 24,
+    "explanation": "כ-24 כוכבים לכל אחד. אז אם רציתם לקרוא לכוכב על שמכם – יש מספיק, ועוד נשאר לרזרבה.",
+    "id": "space-049",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏2 טריליון ÷ 8.3 מיליארד ≈ 240"
+    ],
+    "assumptions": [
+      "ההערכה העליונה של 2 טריליון גלקסיות"
+    ],
+    "sources": [
+      {
+        "title": "Observable universe — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Observable_universe",
+        "evidence": [
+          "as many as an estimated 2 trillion galaxies"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה גלקסיות יש ביקום הנצפה על כל אדם בכדור הארץ?",
+    "unit": "גלקסיות",
+    "answer": 240,
+    "explanation": "כ-240 גלקסיות לכל אחד – כל אחת עם מיליארדי כוכבים. ויש עדיין אנשים שמתווכחים על מקום חניה.",
+    "id": "space-050",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏27,600 קמ״ש × 24 שעות ≈ 662,400 ק״מ"
+    ],
+    "assumptions": [
+      "מהירות מסלול קבועה"
+    ],
+    "sources": [
+      {
+        "title": "International Space Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+        "evidence": [
+          "7.67 km/s; 27600 km/h"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה קילומטר עוברת תחנת החלל ביום אחד?",
+    "unit": "ק\"מ",
+    "answer": 662000,
+    "explanation": "כ-662 אלף ק״מ ביום – כמעט נסיעה לירח וחזרה, כל יום. ועדיין אין לאסטרונאוטים לאן לצאת בערב.",
+    "id": "space-051",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏29.78 ק״מ בשנייה × 86,400 שניות ≈ 2.57 מיליון ק״מ"
+    ],
+    "assumptions": [
+      "מהירות מסלול ממוצעת"
+    ],
+    "sources": [
+      {
+        "title": "Earth's orbit — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth's_orbit",
+        "evidence": [
+          "earth's orbital speed averages 29.78 km/s"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה קילומטר עובר כדור הארץ סביב השמש ביום אחד?",
+    "unit": "ק\"מ",
+    "answer": 2570000,
+    "explanation": "כ-2.57 מיליון ק״מ! גם ביום שלא קמתם מהמיטה, עשיתם יותר משש נסיעות לירח.",
+    "id": "space-052",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏424 ק״מ ÷ 299,792 ק״מ בשנייה ≈ 0.0014 שניות"
+    ],
+    "assumptions": [
+      "קו ישר מצפון לדרום"
+    ],
+    "sources": [
+      {
+        "title": "Geography of Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Israel",
+        "evidence": [
+          "israel stretches 424 km (263 mi) from north to south"
+        ]
+      },
+      {
+        "title": "Speed of light — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+        "evidence": [
+          "exactly 299792"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "question": "כמה אלפיות שנייה לוקח לאור לחצות את ישראל מצפון לדרום?",
+    "unit": "מילישניות",
+    "answer": 1.4,
+    "explanation": "כ-1.4 אלפיות שנייה. הרכבת מנהריה לאילת לוקחת קצת יותר. (טוב, אין רכבת לאילת.)",
+    "id": "space-053",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Speed of light — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+        "evidence": [
+          "exactly 299792"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה מהירות האור, בקילומטרים לשנייה?",
+    "unit": "ק\"מ לשנייה",
+    "answer": 299792,
+    "explanation": "כ-299,792 ק״מ בשנייה – בשנייה אחת אור מקיף את כדור הארץ כ-7.5 פעמים. ובכל זאת, אין מה למהר: הוא כבר הגיע.",
+    "id": "space-054",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Olympus Mons — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympus_Mons",
+        "evidence": [
+          "{{cvt|21.9|km|abbr=on}}"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קילומטר גובהו של הר אולימפוס במאדים, ההר הגבוה במערכת השמש?",
+    "unit": "ק\"מ",
+    "answer": 21.9,
+    "explanation": "כ-21.9 ק״מ לפי אחת המדידות – פי 2.5 מהאוורסט. והבסיס שלו כל כך רחב, שמי שעומד עליו לא שם לב שהוא על הר.",
+    "id": "space-055",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mars — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mars",
+        "evidence": [
+          "{{ra|24|39|36}}\"},\"sidereal_day\""
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שעות נמשך יום אחד על מאדים?",
+    "unit": "שעות",
+    "answer": 24.66,
+    "explanation": "24 שעות ו-39 דקות – כמעט כמו אצלנו! צוותים בנאס״א שעבדו ״לפי שעון מאדים״ הגיעו כל יום 40 דקות מאוחר יותר.",
+    "id": "space-056",
+    "origin": "editorial",
+    "manualCheck": "Source infobox: solar day 24 h 39 min 36 s = 24.66 hours.",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏384,399 ק״מ ÷ 17 ק״מ בשנייה ≈ 22,600 שניות",
+      "‏22,600 ÷ 3,600 ≈ 6.3 שעות"
+    ],
+    "assumptions": [
+      "המהירות הנוכחית של וויאג'ר (כ-17 ק״מ בשנייה)"
+    ],
+    "sources": [
+      {
+        "title": "Voyager 1 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Voyager_1",
+        "evidence": [
+          "traveling at about 17 km/s"
+        ]
+      },
+      {
+        "title": "Lunar distance — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lunar_distance",
+        "evidence": [
+          "384399 km (238854 mi), is the moon's average distance to earth"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שעות לוקח לחללית וויאג׳ר 1 לעבור את המרחק מכאן לירח?",
+    "unit": "שעות",
+    "answer": 6.3,
+    "explanation": "כ-6.3 שעות! לאפולו 11 זה לקח שלושה ימים. וויאג׳ר פשוט לא עוצרת לתדלק.",
+    "id": "space-057",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "retiredReason": "v1.1 audit: overused frame — moon"
+  },
+  {
+    "calculation": [
+      "מרחק: 4.25 × 9.46 טריליון ק״מ ≈ 40.2 טריליון ק״מ",
+      "‏40.2 טריליון ÷ 17 ≈ 2.36 טריליון שניות",
+      "‏2.36 טריליון ÷ 31.56 מיליון ≈ 75,000 שנה"
+    ],
+    "assumptions": [
+      "מהירות קבועה של 17 ק״מ בשנייה, בכיוון הנכון"
+    ],
+    "sources": [
+      {
+        "title": "Voyager 1 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Voyager_1",
+        "evidence": [
+          "traveling at about 17 km/s"
+        ]
+      },
+      {
+        "title": "Proxima Centauri — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Proxima_Centauri",
+        "evidence": [
+          "located 4.25 light-years"
+        ]
+      },
+      {
+        "title": "Light-year — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Light-year",
+        "evidence": [
+          "approximately 9.46 trillion kilometres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "question": "כמה שנים ייקח לוויאג׳ר 1 להגיע לכוכב הקרוב אלינו, במהירות שלה היום?",
+    "unit": "שנים",
+    "answer": 75000,
+    "explanation": "כ-75 אלף שנה. גם החללית המהירה שבנינו צריכה יותר זמן מכל ההיסטוריה האנושית. סבלנות.",
+    "id": "space-058",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏1,110 ימים × 15.5 הקפות ביום ≈ 17,200"
+    ],
+    "assumptions": [
+      "קצב הקפות של תחנת החלל לאורך כל השהייה"
+    ],
+    "sources": [
+      {
+        "title": "Oleg Kononenko — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oleg_Kononenko",
+        "evidence": [
+          "time in space 1110 days"
+        ]
+      },
+      {
+        "title": "International Space Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+        "evidence": [
+          "orbits per day 15.5"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה פעמים הקיף אולג קוננקו את כדור הארץ, לפי זמן השהייה שלו בחלל?",
+    "unit": "הקפות",
+    "answer": 17200,
+    "explanation": "כ-17,200 הקפות. בכל אחת מהן הוא ראה זריחה ושקיעה. כ-34 אלף זריחות – יותר מכל אדם אחר בהיסטוריה.",
+    "id": "space-059",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏27,600 קמ״ש × 24 ≈ 662,400 ק״מ ביום",
+      "‏662,400 × 1,110 ≈ 735 מיליון ק״מ"
+    ],
+    "assumptions": [
+      "מהירות תחנת החלל לאורך כל ימי השהייה"
+    ],
+    "sources": [
+      {
+        "title": "International Space Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+        "evidence": [
+          "7.67 km/s; 27600 km/h"
+        ]
+      },
+      {
+        "title": "Oleg Kononenko — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oleg_Kononenko",
+        "evidence": [
+          "time in space 1110 days"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "question": "כמה קילומטר ״נסע״ האסטרונאוט אולג קוננקו בכל הימים שלו בחלל?",
+    "unit": "ק\"מ",
+    "answer": 735000000,
+    "explanation": "כ-735 מיליון ק״מ – בערך חמש פעמים המרחק לשמש. ובלי לצאת מהמעגל.",
+    "id": "space-060",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Gold — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gold",
+        "evidence": [
+          "a single gram of gold can be beaten into a sheet of 1 square meter"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מטר רבוע אפשר לרדד מגרם אחד של זהב?",
+    "unit": "מ\"ר",
+    "answer": 1,
+    "explanation": "מטר רבוע שלם! הזהב כל כך גמיש שאפשר להפוך אותו לדף כמעט שקוף. מטבעת נישואין אחת אפשר לכסות שולחן אוכל.",
+    "id": "space-061",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sputnik 1 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sputnik_1",
+        "evidence": [
+          "\"orbits_completed\":{\"wt\":\"1440"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה הקפות סביב כדור הארץ השלים ספוטניק 1, הלוויין המלאכותי הראשון?",
+    "unit": "הקפות",
+    "answer": 1440,
+    "explanation": "1,440 הקפות, במשך שלושה חודשים, עד שנשרף באטמוספרה. כל מה שהוא עשה זה לצפצף – וזה הספיק כדי להתחיל את מרוץ החלל.",
+    "id": "space-062",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Space Shuttle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Space_Shuttle",
+        "evidence": [
+          "[[list of space shuttle missions|135]]"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שיגורים ביצעו מעבורות החלל האמריקאיות לאורך השנים?",
+    "unit": "שיגורים",
+    "answer": 135,
+    "explanation": "135 שיגורים בין 1981 ל-2011. המעבורת הייתה החללית הראשונה שאפשר היה להשתמש בה שוב ושוב – כמו מונית, רק יקרה הרבה יותר.",
+    "id": "space-063",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "מרחק לשמש: כ-149.6 מיליון ק״מ",
+      "‏149,600,000 ÷ 70,900 ק״מ בשנה ≈ 2,110 שנה"
+    ],
+    "assumptions": [
+      "אותו קצב שנתי לאורך כל הדרך (ושחפיות בנות אלמוות)"
+    ],
+    "sources": [
+      {
+        "title": "Astronomical unit — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Astronomical_unit",
+        "evidence": [
+          "149597870.700 kilometres (exactly)"
+        ]
+      },
+      {
+        "title": "Arctic tern — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Arctic_tern",
+        "evidence": [
+          "covered 70900 km (38300 nmi) on average in a year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "question": "כמה שנים ייקח לשחפית קוטב לעוף מכדור הארץ לשמש, בקצב הנדידה השנתי שלה?",
+    "unit": "שנים",
+    "answer": 2110,
+    "explanation": "כ-2,110 שנה. שחפית שיצאה לדרך בימי בית שני – בדיוק מגיעה עכשיו.",
+    "id": "space-064",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "PSR J1748−2446ad — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/PSR_J1748%E2%88%922446ad",
+        "evidence": [
+          "716.35556(3) [[hertz|hz]]"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה פעמים בשנייה מסתובב כוכב הנייטרונים המהיר ביותר שידוע?",
+    "unit": "סיבובים בשנייה",
+    "answer": 716,
+    "explanation": "כ-716 פעמים בשנייה! כדור בגודל של עיר, כבד מהשמש, מסתובב מהר יותר מבלנדר.",
+    "id": "space-065",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Venus — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Venus",
+        "evidence": [
+          "\"mean_temp_1\":{\"wt\":\"737 k"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מעלות קלווין יש על פני נוגה, בממוצע?",
+    "unit": "קלווין",
+    "answer": 737,
+    "explanation": "כ-737 קלווין – כ-464 מעלות צלזיוס, מספיק להתיך עופרת. ונוגה רחוק מהשמש יותר מכוכב חמה. אשמת אפקט החממה.",
+    "id": "space-066",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "1,674.7 קמ״ש × 1.5 שעות ≈ 2,512"
+    ],
+    "assumptions": [
+      "מהירות הסיבוב של כדור הארץ בקו המשווה: 1,674.7 קמ״ש",
+      "90 דקות בלי תוספת זמן"
+    ],
+    "sources": [
+      {
+        "title": "Earth's rotation — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth's_rotation",
+        "evidence": [
+          "earth's rotational speed is about 1674.7 km/h"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטר ״נוסע״ אוהד שיושב במשחק כדורגל של 90 דקות על קו המשווה, רק בגלל שכדור הארץ מסתובב?",
+    "unit": "ק\"מ",
+    "answer": 2500,
+    "explanation": "כ-2,500 ק״מ – בערך מתל אביב לאתונה וחזרה, בלי לקום מהכיסא. ועדיין הוא מתלונן שהשופט לא רץ מספיק.",
+    "id": "space-067",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "44 בשנייה × 120 שניות ≈ 5,280"
+    ],
+    "assumptions": [
+      "כ-44 ברקים בשנייה, בממוצע עולמי",
+      "צחצוח של שתי דקות, כמו שממליצים"
+    ],
+    "sources": [
+      {
+        "title": "Lightning — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lightning",
+        "evidence": [
+          "approximately 44 (± 5) times per second"
+        ]
+      },
+      {
+        "title": "Tooth brushing — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tooth_brushing",
+        "evidence": [
+          "brushing twice a day for two minutes each time"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ברקים מכים בכדור הארץ בזמן שאתם מצחצחים שיניים?",
+    "unit": "ברקים",
+    "answer": 5300,
+    "explanation": "כ-5,300 ברקים, בשתי דקות של צחצוח. אז כשאמא אמרה ״תצחצח כמו שצריך״ – היא לא דיברה על סערות.",
+    "id": "space-068",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "38 מ״מ × 80 = 3,040 מ״מ ≈ 3.04"
+    ],
+    "assumptions": [
+      "הירח מתרחק בכ-38 מ״מ בשנה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "average rate of the moon receding from the earth (approx. 38 mm/yr)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בכמה מטר מתרחק הירח מכדור הארץ במשך חיים שלמים של 80 שנה?",
+    "unit": "מטרים",
+    "answer": 3,
+    "explanation": "כ-3 מטר. הירח בורח מאיתנו בקצב של כ-3.8 ס״מ בשנה – בערך כמו שציפורניים צומחות. לאט, אבל בטוח.",
+    "id": "space-069",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(2,700 + 6,000) ÷ 2 = 4,350 ק״ג לפיל",
+      "417,000 ÷ 4,350 ≈ 96"
+    ],
+    "assumptions": [
+      "תחנת החלל: 417 טון",
+      "פיל בוגר ממוצע: 4.35 טון"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "international space station (417 tonnes)",
+          "2700–6000 kg adult elephant"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה פילים שוקלת תחנת החלל הבינלאומית?",
+    "unit": "פילים",
+    "answer": 96,
+    "explanation": "כ-96 פילים, שטסים מעל הראש שלכם במהירות של 27 אלף קמ״ש. ואף אחד מהם לא שילם על הכרטיס.",
+    "id": "space-070",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "the rotational period of planet jupiter, fastest planet to rotate"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה שעות נמשך יום אחד על צדק?",
+    "unit": "שעות",
+    "answer": 9.9,
+    "explanation": "פחות מ-10 שעות! צדק, הכוכב הכי גדול, הוא גם הכי מהיר להסתובב. שם בקושי מספיקים לסיים יום עבודה.",
+    "manualCheck": "Source row \"35.73 ks: the rotational period of planet jupiter, fastest planet to rotate\"; 35,730 s = 9.93 hours.",
+    "id": "space-071",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "1 ns : the time light takes to travel 30 cm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה סנטימטר עובר האור בננו-שנייה אחת?",
+    "unit": "ס\"מ",
+    "answer": 30,
+    "explanation": "רק 30 ס״מ – בערך אורך של סרגל. זו גם הסיבה שבמעבדים מהירים, אורך החוטים בתוך השבב באמת משנה.",
+    "id": "space-072",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1 ס״מ בחודש × 12 = 12 ס״מ בשנה",
+      "120 מ״מ ÷ 38 מ״מ ≈ 3.2"
+    ],
+    "assumptions": [
+      "שיער מתארך בכ-1 ס״מ בחודש",
+      "הירח מתרחק בכ-38 מ״מ בשנה"
+    ],
+    "sources": [
+      {
+        "title": "Hair — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hair",
+        "evidence": [
+          "hair grows about 1 cm per month on average"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "average rate of the moon receding from the earth (approx. 38 mm/yr)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה השיער שלכם צומח מהר יותר מהקצב שבו הירח מתרחק מאיתנו?",
+    "unit": "פי",
+    "answer": 3.2,
+    "explanation": "פי 3 בערך! השיער מתארך בכ-12 ס״מ בשנה, והירח בורח בכ-3.8 ס״מ בשנה. כלומר הספר שלכם עובד יותר קשה מכוח המשיכה.",
+    "id": "space-073",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,000,000,000 ÷ 8,400,000 ≈ 119"
+    ],
+    "assumptions": [
+      "ברק ממוצע: כמיליארד ג׳אול",
+      "צריכה יומית מומלצת (2,000 קלוריות): 8.4 מיליון ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "energy in an average lightning bolt (thunder)",
+          "recommended food energy intake per day for a moderately active woman (2000 food calories)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ימים אפשר לחיות על כל האנרגיה של ברק אחד, אם הייתה אפשרות לאכול אותה?",
+    "unit": "ימים",
+    "answer": 119,
+    "explanation": "כ-119 ימים – כמעט ארבעה חודשים של אוכל, מברק אחד. חבל שאי אפשר למרוח אותו על לחם.",
+    "id": "space-074",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "170,000,000,000,000,000 ÷ 8,400,000 ≈ 20,200,000,000"
+    ],
+    "assumptions": [
+      "כל אנרגיית השמש שפוגעת בכדור הארץ בשנייה: 1.7×10¹⁷ ג׳אול",
+      "אדם צורך 2,000 קלוריות (8.4 מיליון ג׳אול) ביום"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "total energy from the sun that strikes the face of the earth each second",
+          "recommended food energy intake per day for a moderately active woman (2000 food calories)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה אנשים אפשר להאכיל ליום שלם מהאנרגיה שהשמש שולחת לכדור הארץ בשנייה אחת?",
+    "unit": "אנשים",
+    "answer": 20000000000,
+    "explanation": "כ-20 מיליארד – פי 2.4 מכל האנושות, מכל שנייה של אור שמש. השמש היא בעצם מסעדה ענקית. רק שהצמחים מבשלים.",
+    "id": "space-075",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(2,700 + 6,000) ÷ 2 = 4,350 ק״ג לפיל",
+      "4,300,000,000 ÷ 4,350 ≈ 988,000"
+    ],
+    "assumptions": [
+      "השמש הופכת כ-4.3 מיליארד ק״ג חומר לאנרגיה בכל שנייה",
+      "פיל ממוצע: 4.35 טון"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "amount of matter converted into energy by the sun each second",
+          "2700–6000 kg adult elephant"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה פילים של מסה השמש הופכת לאנרגיה בכל שנייה?",
+    "unit": "פילים",
+    "answer": 990000,
+    "explanation": "כמיליון פילים בשנייה! השמש ״שורפת״ 4.3 מיליון טון בכל שנייה, וזה מה שמחמם לכם את הים בחוף. ויש לה דלק לעוד מיליארדי שנים.",
+    "id": "space-076",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "330 מטר = 330,000 מ״מ",
+      "330,000 ÷ 38 ≈ 8,680"
+    ],
+    "assumptions": [
+      "הירח מתרחק בכ-38 מ״מ בשנה",
+      "מגדל אייפל: 330 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "average rate of the moon receding from the earth (approx. 38 mm/yr)"
+        ]
+      },
+      {
+        "title": "Eiffel Tower — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+        "evidence": [
+          "the tower is 330 metres"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שנים ייקח לירח להתרחק מאיתנו בעוד גובה של מגדל אייפל?",
+    "unit": "שנים",
+    "answer": 8700,
+    "explanation": "כ-8,700 שנה. הירח בורח בכ-3.8 ס״מ בשנה – לאט, אבל בעקביות. כשהוא יסיים את המגדל הראשון, אף אחד מאיתנו כבר לא יבדוק.",
+    "id": "space-077",
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — moon recession, 3rd variant"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "there are 100 billion planets located in the milky way"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה כוכבי לכת יש בגלקסיה שלנו, לפי ההערכה?",
+    "unit": "כוכבי לכת",
+    "answer": 100000000000,
+    "explanation": "כ-100 מיליארד – בערך אחד לכל כוכב. אז הסיכוי שאנחנו לבד? תחליטו אתם.",
+    "manualCheck": "Source: \"there are 100 billion planets located in the milky way\".",
+    "id": "space-078",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "16.6 ÷ 17 ≈ 0.976 = 98%"
+    ],
+    "assumptions": [
+      "שטח הפנים של פלוטו: 16.6 מיליון קמ״ר",
+      "רוסיה: כ-17 מיליון קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "16.6 million km 2 surface area of pluto",
+          "17 million km 2 russia ( country ranked 1st by area )"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כל שטח הפנים של פלוטו שווה לכמה אחוז מהשטח של רוסיה?",
+    "unit": "אחוזים",
+    "answer": 98,
+    "explanation": "כ-98% – רוסיה גדולה יותר מכל פלוטו! אז אם תרצו לראות ״כוכב לכת שלם״ – פשוט תיסעו מקלינינגרד לוולדיווסטוק.",
+    "id": "space-079",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "38,000,000 ÷ 22,072 ≈ 1,722"
+    ],
+    "assumptions": [
+      "שטח הפנים של הירח: 38 מיליון קמ״ר",
+      "ישראל: 22,072 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "38 million km 2 surface area of the moon"
+        ]
+      },
+      {
+        "title": "Geography of Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Israel",
+        "evidence": [
+          "( syrians ) 1154 22072"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מדינות בגודל ישראל נכנסות בכל שטח הפנים של הירח?",
+    "unit": "מדינות",
+    "answer": 1720,
+    "explanation": "כ-1,720 מדינות ישראל. אז יש מקום, ואין שכנים. רק אין אוויר, אין מים, ואין חומוס.",
+    "id": "space-080",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "144 ÷ 150 = 0.96 = 96%"
+    ],
+    "assumptions": [
+      "שטח הפנים של מאדים: 144 מיליון קמ״ר",
+      "שטח היבשה של כדור הארץ: 150 מיליון קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "144 million km 2 surface area of mars",
+          "150 million km 2 land area of earth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כל שטח הפנים של מאדים שווה לכמה אחוז מכל היבשה על כדור הארץ?",
+    "unit": "אחוזים",
+    "answer": 96,
+    "explanation": "כ-96%! מאדים קטן מכדור הארץ, אבל אין לו ימים – אז כמעט כל השטח שלו ״יבשה״. מקום לנדל״ן יש.",
+    "id": "space-081",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4,000,000,000,000 ק״ג × 4,184 ג׳אול ≈ 16,700,000,000,000,000 ג׳אול",
+      "16,700,000,000,000,000 ÷ 1,000,000,000 ≈ 16,700,000 ברקים",
+      "16,700,000 ÷ 44 ≈ 380,000 שניות",
+      "380,000 ÷ 86,400 ≈ 4.4"
+    ],
+    "assumptions": [
+      "ברק ממוצע: מיליארד ג׳אול, וכולו הולך לחימום המים",
+      "כ-44 ברקים בשנייה בכל העולם",
+      "חימום ליטר מים במעלה: כ-4,184 ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "energy in an average lightning bolt (thunder)"
+        ]
+      },
+      {
+        "title": "Lightning — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lightning",
+        "evidence": [
+          "approximately 44 (± 5) times per second"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "water volume 4 km 3"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כל הברקים בעולם היו פוגעים רק בכנרת, כמה ימים היה לוקח להם לחמם אותה במעלה אחת?",
+    "unit": "ימים",
+    "answer": 4.4,
+    "explanation": "כ-4.4 ימים של סערת ברקים עולמית בלי הפסקה. ואחרי זה – הכנרת חמימה בדיוק במעלה אחת. שווה את זה?",
+    "id": "space-082",
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — kinneret (heat-by-one-degree, 2nd variant)"
+  },
+  {
+    "sources": [
+      {
+        "title": "Gravity train — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gravity_train",
+        "evidence": [
+          "the travel time equals 2530.30 seconds (nearly 42.2 minutes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם חופרים מנהרה ישר דרך מרכז כדור הארץ וקופצים פנימה, כמה דקות תיקח הנפילה עד הצד השני?",
+    "unit": "דקות",
+    "answer": 42,
+    "explanation": "כ-42 דקות בלבד (בלי חיכוך ובלי אוויר) – פחות מפרק של סדרה. והכי מוזר: זה יוצא אותו זמן בערך לכל מנהרה ישרה בין שתי נקודות על כדור הארץ.",
+    "manualCheck": "Source: \"the travel time equals 2530.30 seconds (nearly 42.2 minutes...)\" for a straight gravity train through Earth.",
+    "id": "space-083",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8.3 דקות ≈ 498 שניות",
+      "7.7 ק״מ בשנייה × 498 ≈ 3,830"
+    ],
+    "assumptions": [
+      "האור מהשמש מגיע אחרי כ-8.3 דקות",
+      "תחנת החלל טסה כ-7.7 ק״מ בשנייה"
+    ],
+    "sources": [
+      {
+        "title": "Sunlight — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sunlight",
+        "evidence": [
+          "sunlight takes about 8.3 minutes to reach earth"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "speed of international space station and typical speed of other satellites"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בזמן שהאור יוצא מהשמש ומגיע אלינו, כמה קילומטרים עוברת תחנת החלל הבינלאומית?",
+    "unit": "ק\"מ",
+    "answer": 3800,
+    "explanation": "כ-3,800 ק״מ – בערך מתל אביב ללונדון, בזמן שהאור עושה מסע של 150 מיליון ק״מ. עדיין, לא רע בשביל מעבדה מעופפת.",
+    "id": "space-084",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "29.78 ק״מ בשנייה × 9.58 שניות ≈ 285"
+    ],
+    "assumptions": [
+      "מהירות כדור הארץ במסלול: 29.78 ק״מ בשנייה",
+      "שיא העולם ב-100 מטר: 9.58 שניות"
+    ],
+    "sources": [
+      {
+        "title": "Earth's orbit — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth's_orbit",
+        "evidence": [
+          "earth's orbital speed averages 29.78 km/s"
+        ]
+      },
+      {
+        "title": "Usain Bolt — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Usain_Bolt",
+        "evidence": [
+          "with 9.58 seconds in 2009"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בזמן שאוסיין בולט רץ 100 מטר בשיא העולם, כמה קילומטרים עבר כדור הארץ במסלולו סביב השמש?",
+    "unit": "ק\"מ",
+    "answer": 285,
+    "explanation": "כ-285 ק״מ – בערך מתל אביב לאילת, בתשע וחצי שניות! אז בעצם, כולנו רצים מהר יותר מבולט. רק בלי להזיע.",
+    "id": "space-085",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "299,792 ק״מ בשנייה × 0.125 שניות ≈ 37,500"
+    ],
+    "assumptions": [
+      "מצמוץ: 125 אלפיות שנייה (אמצע הטווח 100–150)"
+    ],
+    "sources": [
+      {
+        "title": "Speed of light — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+        "evidence": [
+          "299792458 metres per second"
+        ]
+      },
+      {
+        "title": "Blinking — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blinking",
+        "evidence": [
+          "the duration of a blink is on average 100–150 milliseconds"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים עובר האור בזמן מצמוץ אחד של העין?",
+    "unit": "ק\"מ",
+    "answer": 37500,
+    "explanation": "כ-37,500 ק״מ – כמעט הקפה שלמה של כדור הארץ, בזמן שעצמתם את העיניים. אז לא, לא פספסתם כלום. האור כן.",
+    "id": "space-086",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3,664,883 ÷ 2,500 ≈ 1,466"
+    ],
+    "assumptions": [
+      "נפח בניין ההרכבה (VAB) בפלורידה: כ-3.66 מיליון מ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "volume of the nasa 's vehicle assembly building"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה בריכות אולימפיות נכנסות בבניין הענק שבו נאס״א הרכיבה את הטילים לירח?",
+    "unit": "בריכות",
+    "answer": 1470,
+    "explanation": "כ-1,470 בריכות! הבניין כל כך גדול שלפעמים נוצרים בו עננים מתחת לתקרה. ממש מזג אוויר פנימי.",
+    "id": "space-087",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4,500,000,000 ÷ 250,000,000 = 18"
+    ],
+    "assumptions": [
+      "גיל כדור הארץ: כ-4.5 מיליארד שנה",
+      "שנה גלקטית: כ-250 מיליון שנה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "the length of one galactic year or cosmic year",
+          "the age of the earth by our best estimates"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בת כמה ״שנים גלקטיות״ היא כדור הארץ – כמה פעמים השמש הקיפה את מרכז הגלקסיה מאז שנוצר?",
+    "unit": "סיבובים",
+    "answer": 18,
+    "explanation": "רק כ-18 סיבובים! כל ״שנה גלקטית״ נמשכת כ-250 מיליון שנה. בפעם הקודמת שהיינו באותה נקודה בגלקסיה – עוד לא היו דינוזאורים.",
+    "id": "space-088",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "413 ק״מ ÷ 100 קמ״ש ≈ 4.1"
+    ],
+    "assumptions": [
+      "גובה תחנת החלל: כ-413 ק״מ (נקודה נמוכה במסלול)",
+      "נסיעה קבועה ב-100 קמ״ש, בלי פקקים בדרך למעלה"
+    ],
+    "sources": [
+      {
+        "title": "International Space Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+        "evidence": [
+          "perigee altitude 413 km (256.6 mi) amsl"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם היה כביש ישר למעלה, כמה שעות הייתה לוקחת נסיעה ב-100 קמ״ש עד תחנת החלל הבינלאומית?",
+    "unit": "שעות",
+    "answer": 4.1,
+    "explanation": "רק כ-4 שעות! פחות מנסיעה לאילת ביום שישי. החלל ממש קרוב – הבעיה היא רק המהירות שצריך כדי להישאר שם.",
+    "id": "space-089",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "11,700,000,000 ÷ 2,074,000,000 ≈ 5.6"
+    ],
+    "assumptions": [
+      "מעבורת חלל בהמראה: כ-11.7 ג׳יגה-ואט",
+      "סכר הובר בשיא: 2.074 ג׳יגה-ואט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "power produced by the space shuttle in liftoff configuration",
+          "peak power generation of hoover dam"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "מעבורת חלל בהמראה הפיקה הספק כמו כמה סכרי הובר בשיא?",
+    "unit": "סכרים",
+    "answer": 5.6,
+    "explanation": "כמו 5.6 סכרי הובר! לכמה דקות, מעבורת אחת ייצרה יותר אנרגיה מתחנות כוח שמספקות חשמל לערים שלמות.",
+    "id": "space-090",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "9.81 ÷ 1.622 ≈ 6.05",
+      "70 ÷ 6.05 ≈ 11.6"
+    ],
+    "assumptions": [
+      "כוח המשיכה בירח: 1.622 מטר לשנייה בריבוע",
+      "המשקל מראה מסה לפי כוח המשיכה של כדור הארץ (9.81)"
+    ],
+    "sources": [
+      {
+        "title": "Moon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moon",
+        "evidence": [
+          "surface gravity 1.622 m/s 2"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילו תראה המשקל על הירח, אם על כדור הארץ אתם שוקלים 70 ק״ג?",
+    "unit": "ק\"ג",
+    "answer": 11.6,
+    "explanation": "כ-11.6 ק״ג! הדיאטה הכי טובה בעולם: לטוס לירח. הבעיה היחידה – אין שם מסעדות.",
+    "id": "space-091",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "9.81 ÷ 1.622 ≈ 6.05",
+      "2.45 × 6.05 ≈ 14.8"
+    ],
+    "assumptions": [
+      "גובה הקפיצה גדל ביחס הפוך לכוח המשיכה (הנחה פשטנית)",
+      "שיא העולם: 2.45 מטר, בלי חליפת חלל"
+    ],
+    "sources": [
+      {
+        "title": "Moon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moon",
+        "evidence": [
+          "surface gravity 1.622 m/s 2"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "2.45 m – highest high jump by a human ( javier sotomayor )"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "לאיזה גובה, במטרים, היה מגיע שיאן העולם בקפיצה לגובה אם היה קופץ על הירח?",
+    "unit": "מטרים",
+    "answer": 14.8,
+    "explanation": "כ-14.8 מטר – מעל בניין של ארבע קומות! בחליפת חלל, כמובן, זה היה הרבה פחות מרשים. ובנחיתה – לאט מאוד.",
+    "id": "space-092",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "15.5 × 182 ≈ 2,820"
+    ],
+    "assumptions": [
+      "תחנת החלל מקיפה את כדור הארץ 15.5 פעמים ביום, זריחה בכל הקפה",
+      "משימה של 182 ימים"
+    ],
+    "sources": [
+      {
+        "title": "International Space Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+        "evidence": [
+          "orbits per day 15.5"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה זריחות רואה אסטרונאוט במשימה של חצי שנה בתחנת החלל?",
+    "unit": "זריחות",
+    "answer": 2800,
+    "explanation": "כ-2,800 זריחות! 15.5 בכל יום. אסטרונאוטים אומרים שזה לא נמאס אף פעם. הבעיה היא רק לדעת מתי ללכת לישון.",
+    "id": "space-093",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(100 + 400) ÷ 2 = 250 מיליארד כוכבים",
+      "3,040,000,000,000 ÷ 250,000,000,000 ≈ 12"
+    ],
+    "assumptions": [
+      "כ-3.04 טריליון עצים (2015)",
+      "שביל החלב: 100–400 מיליארד כוכבים (אמצע הטווח)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "an estimate says there were 3.04 × 10 12 trees on earth in 2015"
+        ]
+      },
+      {
+        "title": "Milky Way — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Milky_Way",
+        "evidence": [
+          "estimated to contain 100–400 billion stars"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה יש יותר עצים על כדור הארץ מכוכבים בגלקסיה שלנו?",
+    "unit": "פי",
+    "answer": 12,
+    "explanation": "פי 12 בערך! 3 טריליון עצים, מול כ-250 מיליארד כוכבים. אז מי שאומר ״יותר כוכבים מעצים״ – טועה.",
+    "id": "space-094",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "417,000 ÷ 480 ≈ 869"
+    ],
+    "assumptions": [
+      "תחנת החלל: 417 טון",
+      "פסנתר כנף לקונצרטים: 480 ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "international space station (417 tonnes)"
+        ]
+      },
+      {
+        "title": "Grand piano — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Grand_piano",
+        "evidence": [
+          "the steinway concert grand (model d) weighs 480 kg"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה פסנתרי כנף שוקלת תחנת החלל הבינלאומית?",
+    "unit": "פסנתרים",
+    "answer": 870,
+    "explanation": "כ-870 פסנתרי כנף שמרחפים מעל הראש שלכם. מספיק לתזמורת שמנגנת בחוסר משקל – רק שאף צליל לא יגיע אליכם.",
+    "id": "space-095",
+    "origin": "editorial",
+    "retiredReason": "v1.1 editorial: template clone of a newer question"
+  },
+  {
+    "calculation": [
+      "2,170.8 ÷ 1,670 ≈ 1.3"
+    ],
+    "assumptions": [
+      "קונקורד: 2,170.8 קמ״ש",
+      "סיבוב כדור הארץ בקו המשווה: כ-1,670 קמ״ש"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "speed of the concorde airliner",
+          "speed of earth 's rotation at the equator"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה טס הקונקורד מהר יותר מהמהירות שבה כדור הארץ מסתובב בקו המשווה?",
+    "unit": "פי",
+    "answer": 1.3,
+    "explanation": "פי 1.3! כלומר בטיסה מערבה, הקונקורד יכול היה ״לברוח״ מהשקיעה – ולראות את השמש עולה מהמערב. ככה עושים חופשה ארוכה.",
+    "id": "space-096",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "243 × 24 = 5,832 שעות",
+      "5,832 ÷ 9.93 ≈ 587"
+    ],
+    "assumptions": [
+      "יום על נוגה (סיבוב סביב הציר): 243 ימים",
+      "יום על צדק: 9.93 שעות"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "the rotational period of planet jupiter, fastest planet to rotate",
+          "the rotational period of venus"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ימים שלמים של צדק עוברים בזמן שעובר יום אחד על נוגה?",
+    "unit": "ימים",
+    "answer": 587,
+    "explanation": "כ-587 ימים של צדק! על נוגה יום אחד נמשך 243 ימים שלנו, ועל צדק פחות מ-10 שעות. אם הם היו מתאמים פגישה – אחד מהם היה מאחר.",
+    "id": "space-097",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "30 × 365.25 = 10,957.5 ימים",
+      "10,957.5 ÷ 87.97 ≈ 124.5"
+    ],
+    "assumptions": [
+      "שנה על כוכב חמה: 87.97 ימים (7.6 מיליון שניות)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "one year on mercury"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "בני כמה הייתם ״בשנים של כוכב חמה״, אם אתם בני 30?",
+    "unit": "שנים",
+    "answer": 124.5,
+    "explanation": "כ-124.5! שנה על כוכב חמה נמשכת רק 88 ימים. אז שם הייתם חוגגים יום הולדת ארבע פעמים בשנה – וגם מקבלים מתנות בהתאם.",
+    "id": "space-098",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10 מיליטסלה = 10,000 מיקרוטסלה",
+      "10,000 ÷ 31 ≈ 323"
+    ],
+    "assumptions": [
+      "מגנט מקרר: כ-10 מיליטסלה (הערך הנמוך בטווח)",
+      "שדה כדור הארץ בקו המשווה: 31 מיקרוטסלה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (magnetic field) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(magnetic_field)",
+        "evidence": [
+          "refrigerator magnets",
+          "earth's magnetic field at 0° latitude (on the equator )"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה מגנט רגיל על המקרר חזק יותר מהשדה המגנטי של כדור הארץ, בקו המשווה?",
+    "unit": "פי",
+    "answer": 320,
+    "explanation": "פי 320 בערך! שדה כדור הארץ חלש מאוד – אבל הוא עוטף את כל הכוכב, מגן עלינו מקרינה מהשמש ומכוון כל מצפן בעולם.",
+    "id": "space-099",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "384,399 ÷ 12,756 ≈ 30.1 קטרים של כדור הארץ",
+      "30.1 × 0.24 מטר ≈ 7.2"
+    ],
+    "assumptions": [
+      "כדור כדורסל בקוטר 24 ס״מ",
+      "קוטר כדור הארץ: 12,756 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Moon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moon",
+        "evidence": [
+          "semi-major axis 384399 km"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "equatorial diameter of 12756 km"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "basketball (diameter 24 cm)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כדור הארץ היה בגודל של כדור כדורסל, כמה מטר מאיתנו היה הירח?",
+    "unit": "מטרים",
+    "answer": 7.2,
+    "explanation": "רק כ-7 מטר – בערך שני צדדים של סלון. וכל אנשי אפולו טסו בסך הכול את המרחק הזה, בקנה מידה. ועדיין, זה הדבר הכי רחוק שבני אדם הגיעו אליו.",
+    "id": "space-100",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8.3 דקות × 60 × 299,792 ק״מ בשנייה ≈ 149,000,000 ק״מ",
+      "149,000,000 ÷ 12,756 ≈ 11,700 קטרים של כדור הארץ",
+      "11,700 × 0.24 מטר ≈ 2,800 מטר ≈ 2.8"
+    ],
+    "assumptions": [
+      "המרחק לשמש מחושב מזמן ההגעה של האור (8.3 דקות)",
+      "כדור כדורסל בקוטר 24 ס״מ"
+    ],
+    "sources": [
+      {
+        "title": "Sunlight — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sunlight",
+        "evidence": [
+          "sunlight takes about 8.3 minutes to reach earth"
+        ]
+      },
+      {
+        "title": "Speed of light — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+        "evidence": [
+          "299792458 metres per second"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "equatorial diameter of 12756 km"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "basketball (diameter 24 cm)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כדור הארץ היה בגודל של כדור כדורסל, כמה קילומטרים מאיתנו הייתה השמש?",
+    "unit": "ק\"מ",
+    "answer": 2.8,
+    "explanation": "כ-2.8 ק״מ – הליכה של חצי שעה! ובקצה השני מחכה כדור אש ענק בקוטר של 26 מטר. מבחינת קנה מידה, החלל בעיקר… ריק.",
+    "id": "space-101",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "240 מ״מ ÷ 109 ≈ 2.2"
+    ],
+    "assumptions": [
+      "קוטר השמש גדול פי 109 מזה של כדור הארץ",
+      "כדור כדורסל בקוטר 24 ס״מ"
+    ],
+    "sources": [
+      {
+        "title": "Sun — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sun",
+        "evidence": [
+          "around 109 times that of earth"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "basketball (diameter 24 cm)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם השמש הייתה בגודל של כדור כדורסל, מה היה הקוטר של כדור הארץ, במילימטרים?",
+    "unit": "מ\"מ",
+    "answer": 2.2,
+    "explanation": "כ-2.2 מ״מ – בערך גרגר פלפל שחור! כל מה שאתם מכירים, כל ההיסטוריה – על גרגר פלפל ליד כדור כדורסל.",
+    "id": "space-102",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "413 ÷ 12,756 ≈ 0.0324",
+      "0.0324 × 240 מ״מ ≈ 7.8"
+    ],
+    "assumptions": [
+      "כדור כדורסל בקוטר 24 ס״מ",
+      "תחנת החלל בגובה כ-413 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "International Space Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+        "evidence": [
+          "perigee altitude 413 km (256.6 mi) amsl"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "equatorial diameter of 12756 km"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "basketball (diameter 24 cm)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כדור הארץ היה בגודל של כדור כדורסל, כמה מילימטרים מעל פני הכדור הייתה טסה תחנת החלל?",
+    "unit": "מ\"מ",
+    "answer": 7.8,
+    "explanation": "פחות מסנטימטר! כ-7.8 מ״מ מעל הכדור. אז ״חלל״ זה בעצם ממש מעל הראש – רק שצריך לטוס שם 27 אלף קמ״ש כדי לא ליפול.",
+    "id": "space-103",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "קוטר השמש: 12,756 × 109 ≈ 1,390,000 ק״מ",
+      "8.3 × 60 × 299,792 ≈ 149,000,000 ק״מ",
+      "149,000,000 ÷ 1,390,000 ≈ 107 קטרים × 0.24 מטר ≈ 25.7"
+    ],
+    "assumptions": [
+      "כדור כדורסל בקוטר 24 ס״מ",
+      "המרחק לשמש מחושב מזמן ההגעה של האור (8.3 דקות)"
+    ],
+    "sources": [
+      {
+        "title": "Sun — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sun",
+        "evidence": [
+          "around 109 times that of earth"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "equatorial diameter of 12756 km"
+        ]
+      },
+      {
+        "title": "Sunlight — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sunlight",
+        "evidence": [
+          "sunlight takes about 8.3 minutes to reach earth"
+        ]
+      },
+      {
+        "title": "Speed of light — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+        "evidence": [
+          "299792458 metres per second"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "basketball (diameter 24 cm)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם השמש הייתה בגודל של כדור כדורסל, כמה מטר ממנה היה כדור הארץ?",
+    "unit": "מטרים",
+    "answer": 26,
+    "explanation": "כ-26 מטר – בקצה של מגרש כדורסל, וקצת מעבר. ואתם? גרגר פלפל שמסתובב סביב הכדור פעם בשנה.",
+    "id": "space-104",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4.25 × 9,460,000,000,000 ≈ 40,200,000,000,000 ק״מ",
+      "קוטר השמש ≈ 1,390,000 ק״מ",
+      "40,200,000,000,000 ÷ 1,390,000 ≈ 28,900,000 קטרים × 0.24 מטר ≈ 6,940,000 מטר ≈ 6,940"
+    ],
+    "assumptions": [
+      "פרוקסימה קנטאורי, 4.25 שנות אור",
+      "קוטר השמש: פי 109 מזה של כדור הארץ",
+      "כדור כדורסל בקוטר 24 ס״מ"
+    ],
+    "sources": [
+      {
+        "title": "Proxima Centauri — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Proxima_Centauri",
+        "evidence": [
+          "located 4.25 light-years"
+        ]
+      },
+      {
+        "title": "Light-year — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Light-year",
+        "evidence": [
+          "approximately 9.46 trillion kilometres"
+        ]
+      },
+      {
+        "title": "Sun — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sun",
+        "evidence": [
+          "around 109 times that of earth"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "equatorial diameter of 12756 km"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "basketball (diameter 24 cm)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם השמש הייתה בגודל של כדור כדורסל, כמה קילומטרים ממנה היה הכוכב הקרוב ביותר?",
+    "unit": "ק\"מ",
+    "answer": 6900,
+    "explanation": "כ-6,900 ק״מ – בערך מישראל ועד תאילנד! ובאמצע: כלום. ככה נראה ״השכונה״ שלנו בגלקסיה.",
+    "id": "space-105",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Voyager 1 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Voyager_1",
+        "evidence": [
+          "signals from voyager 1 take 24 hours to reach earth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2026,
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה שעות לוקח לאות רדיו לעבור מהחללית וויאג׳ר 1 לכדור הארץ (2026)?",
+    "unit": "שעות",
+    "answer": 24,
+    "explanation": "יממה שלמה! וויאג׳ר נמצאת כבר כ-26 מיליארד ק״מ מאיתנו. כל ״הלו?״ שנאס״א שולחת – התשובה מגיעה רק למחרת.",
+    "id": "space-106",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4,000 ÷ 478.7 ≈ 8.4"
+    ],
+    "assumptions": [
+      "אורך הקניון: יותר מ-4,000 ק״מ",
+      "כביש 90: 478.7 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Valles Marineris — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Valles_Marineris",
+        "evidence": [
+          "length over 4000 km (2500 mi)"
+        ]
+      },
+      {
+        "title": "כביש 90 — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%91%D7%99%D7%A9_90",
+        "evidence": [
+          "הכביש הארוך במדינה – 478.7 קילומטר"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים כביש 90 כולו נכנס לאורך הקניון הגדול של מאדים, ואלס מרינריס?",
+    "unit": "פעמים",
+    "answer": 8.4,
+    "explanation": "כ-8.4 פעמים! קניון אחד ארוך יותר מכל ישראל פי שמונה. אם היה שם כביש, הנסיעה הייתה לוקחת שבוע. בלי תחנת דלק אחת.",
+    "id": "space-107",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Great Red Spot — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Red_Spot",
+        "evidence": [
+          "it produces wind speeds up to 496 km/h (308 mph)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "באיזו מהירות, בקמ״ש, נושבות הרוחות בכתם האדום הגדול שעל צדק?",
+    "unit": "קמ\"ש",
+    "answer": 496,
+    "explanation": "עד 496 קמ״ש! סופה שמסתובבת כבר לפחות מאז 1831 – ונראית מכדור הארץ בטלסקופ ביתי. מטריה לא תעזור.",
+    "id": "space-108",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "29.78 ק״מ בשנייה × 31,557,600 שניות × 30 ≈ 28,200,000,000 ק״מ ≈ 28"
+    ],
+    "assumptions": [
+      "מהירות כדור הארץ סביב השמש: 29.78 ק״מ בשנייה",
+      "וויאג׳ר 1 נמצאת כ-25.9 מיליארד ק״מ מאיתנו (2026)"
+    ],
+    "sources": [
+      {
+        "title": "Earth's orbit — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth's_orbit",
+        "evidence": [
+          "earth's orbital speed averages 29.78 km/s"
+        ]
+      },
+      {
+        "title": "Voyager 1 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Voyager_1",
+        "evidence": [
+          "at a distance of 173.02 au (25.9 billion km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מיליארדי קילומטרים ״נסעתם״ סביב השמש עד יום ההולדת ה-30 שלכם?",
+    "unit": "מיליארד ק\"מ",
+    "answer": 28,
+    "explanation": "כ-28 מיליארד ק״מ – יותר מהמרחק שבו נמצאת היום וויאג׳ר 1, החללית הרחוקה ביותר! רק שאתם עשיתם את זה במעגלים.",
+    "id": "space-109",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "110,000 ÷ 0.25 = 440,000"
+    ],
+    "assumptions": [
+      "אור שמש חזק: 110,000 לוקס",
+      "ירח מלא בלילה בהיר: 0.25 לוקס"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (illuminance) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(illuminance)",
+        "evidence": [
+          "110 kilolux bright sunlight",
+          "2.5 decilux full moon on a clear night"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ירחים מלאים היו צריכים להיות בשמיים כדי שיהיה בהיר כמו בצהרי יום שמשי?",
+    "unit": "ירחים",
+    "answer": 440000,
+    "explanation": "כ-440 אלף ירחים מלאים! העין שלנו פשוט מדהימה בהסתגלות – אנחנו רואים גם בלילה וגם בצהריים, בהפרש של פי מאות אלפים.",
+    "id": "space-110",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "600 ÷ 424 ≈ 1.4"
+    ],
+    "assumptions": [
+      "רוחב הר אולימפוס: 600 ק״מ",
+      "אורך ישראל מצפון לדרום: 424 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Olympus Mons — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympus_Mons",
+        "evidence": [
+          "width 600 km (370 mi)"
+        ]
+      },
+      {
+        "title": "Geography of Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Israel",
+        "evidence": [
+          "424 km (263 mi) from north to south"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה בסיס ההר הגבוה במאדים, הר אולימפוס, רחב יותר מכל ישראל לאורכה?",
+    "unit": "פי",
+    "answer": 1.4,
+    "explanation": "פי 1.4! הר אחד שהבסיס שלו מכסה את כל המדינה מהחרמון עד אילת, ועוד נשאר. והפסגה שלו גבוהה פי 2.5 מהאוורסט.",
+    "id": "space-111",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,366 ÷ 7 ≈ 195"
+    ],
+    "assumptions": [
+      "אור השמש מחוץ לאטמוספרה: 1,366 ואט למ״ר",
+      "נורת LED: 7 ואט, וכל האנרגיה מנוצלת"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "power per square meter received from the su"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "the power consumption of a typical light-emitting diode (led) light bulb"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה נורות LED אפשר להדליק עם כל אור השמש שנופל על מטר רבוע אחד מחוץ לאטמוספרה?",
+    "unit": "נורות",
+    "answer": 195,
+    "explanation": "כ-195 נורות! מטר רבוע אחד של אור שמש בחלל – תאורה לבניין שלם. על הקרקע זה פחות, כי האוויר והעננים בולעים חלק. ועדיין, הרבה.",
+    "id": "space-112",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "43 km – diameter difference of earth 's equatorial bulge"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בכמה קילומטרים גדול קוטר כדור הארץ בקו המשווה מהקוטר שלו בין הקטבים?",
+    "unit": "ק\"מ",
+    "answer": 43,
+    "explanation": "ב-43 ק״מ! כדור הארץ מסתובב כל כך מהר שהוא ״מתנפח״ באמצע. כדור? יותר כמו תפוז שמישהו ישב עליו קצת.",
+    "id": "space-113",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "974.6 ÷ 424 ≈ 2.3"
+    ],
+    "assumptions": [
+      "קוטר קרס (הגדול ביותר): 974.6 ק״מ",
+      "ישראל מצפון לדרום: 424 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "974.6 km – greatest diameter of 1 ceres"
+        ]
+      },
+      {
+        "title": "Geography of Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Israel",
+        "evidence": [
+          "424 km (263 mi) from north to south"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה קוטר האסטרואיד הגדול במערכת השמש, קרס, גדול מאורכה של ישראל?",
+    "unit": "פי",
+    "answer": 2.3,
+    "explanation": "פי 2.3! אסטרואיד אחד, ובו מקום לשתי מדינות ישראל לאורך – ועוד שוליים. רק אין שם חומוס, ואין כוח משיכה כמעט.",
+    "id": "space-114",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5,262 − 4,879 = 383"
+    ],
+    "assumptions": [
+      "קוטר גנימד: 5,262 ק״מ",
+      "קוטר כוכב חמה: 4,879 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "5.262 mm – diameter of jupiter's moon ganymede",
+          "4.879 mm – diameter of mercury"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בכמה קילומטרים קוטרו של גנימד, הירח הגדול של צדק, גדול מקוטר כוכב הלכת חמה?",
+    "unit": "ק\"מ",
+    "answer": 383,
+    "explanation": "ב-383 ק״מ! ירח גדול יותר מכוכב לכת שלם. אם גנימד היה מקיף את השמש לבד, אולי היינו קוראים לו כוכב לכת.",
+    "id": "space-115",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "690,000 קמ״ש ÷ 3,600 ≈ 192 ק״מ בשנייה",
+      "478.7 ÷ 192 ≈ 2.5"
+    ],
+    "assumptions": [
+      "מהירות שיא חזויה של פרקר: 690,000 קמ״ש",
+      "כביש 90: 478.7 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "predicted [ needs update ] top speed of the parker solar probe at its closest perihelion in 2024"
+        ]
+      },
+      {
+        "title": "כביש 90 — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%91%D7%99%D7%A9_90",
+        "evidence": [
+          "הכביש הארוך במדינה – 478.7 קילומטר"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בכמה שניות הייתה החללית ״פרקר״, במהירות השיא שלה ליד השמש, עוברת את כל כביש 90?",
+    "unit": "שניות",
+    "answer": 2.5,
+    "explanation": "כ-2.5 שניות ממטולה לאילת! זה החפץ המהיר ביותר שבני אדם בנו. בשביל פרקר, כל המדינה היא סיבוב בכיכר.",
+    "id": "space-116",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "the approximate time for the cycle of precession of the earth's axis"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כל כמה שנים משלים ציר כדור הארץ ״נדנוד״ שלם, כמו סביבון מאט?",
+    "unit": "שנים",
+    "answer": 25800,
+    "explanation": "כ-25,800 שנה! בגלל הנדנוד הזה, כוכב הצפון של היום לא יהיה כוכב הצפון בעוד כמה אלפי שנים. כדאי לעדכן את המפות.",
+    "manualCheck": "Source row: \"814 Gs (25.8 ka): the approximate time for the cycle of precession of the Earth's axis\" = 25,800 years.",
+    "id": "space-117",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "100 ÷ 12,756 ≈ 0.0078",
+      "0.0078 × 200 מ״מ ≈ 1.6"
+    ],
+    "assumptions": [
+      "גבול החלל (קו קרמן): 100 ק״מ",
+      "כדור הארץ מתכווץ לקוטר 20 ס״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "100 km – the kármán line"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "equatorial diameter of 12756 km"
+        ]
+      },
+      {
+        "title": "Pita — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pita",
+        "evidence": [
+          "large (eight or more inches in diameter)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כדור הארץ היה בגודל של פיתה (20 ס״מ), כמה מילימטרים עובי הייתה שכבת האוויר עד גבול החלל?",
+    "unit": "מ\"מ",
+    "answer": 1.6,
+    "explanation": "כ-1.6 מ״מ – דק יותר מהפיתה עצמה! כל מה שאנחנו נושמים, העננים ומזג האוויר – שכבה דקיקה סביב כדור עצום.",
+    "id": "space-118",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "384,399 ÷ 900 ≈ 427 שעות",
+      "427 ÷ 24 ≈ 17.8"
+    ],
+    "assumptions": [
+      "מהירות שיוט של מטוס נוסעים: 900 קמ״ש",
+      "המרחק הממוצע לירח, בקו ישר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "typical cruising speed of a modern jet airliner"
+        ]
+      },
+      {
+        "title": "Moon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moon",
+        "evidence": [
+          "semi-major axis 384399 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ימים ייקח לטוס לירח במטוס נוסעים רגיל, במהירות שיוט?",
+    "unit": "ימים",
+    "answer": 18,
+    "explanation": "כ-18 ימים של טיסה רצופה! כלומר הרבה סרטים, הרבה ארוחות של עוף או פסטה, ותור ארוך מאוד לשירותים.",
+    "id": "space-119",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,000,000,000 × 1.75 מטר = 1,750,000,000 מטר = 1,750,000 ק״מ",
+      "1,750,000 ÷ 384,399 ≈ 4.6"
+    ],
+    "assumptions": [
+      "יותר ממיליארד אופניים בעולם",
+      "אופניים באורך 1.75 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Bicycle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bicycle",
+        "evidence": [
+          "there were more than 1 billion bicycles"
+        ]
+      },
+      {
+        "title": "Moon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moon",
+        "evidence": [
+          "semi-major axis 384399 km"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם מסדרים את כל האופניים בעולם בשורה אחת, כמה פעמים השורה תגיע עד הירח?",
+    "unit": "פעמים",
+    "answer": 4.6,
+    "explanation": "כ-4.6 פעמים! מיליארד אופניים, שורה של 1.75 מיליון ק״מ. הדרך לירח, בפדלים. רק שיש בעיה קטנה עם העלייה.",
+    "id": "space-120",
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — moon (line-up template)"
+  },
+  {
+    "calculation": [
+      "160,000 ק״ג למ״ק × 0.001 מ״ק = 160"
+    ],
+    "assumptions": [
+      "צפיפות ליבת השמש: 33,000–160,000 ק״ג למ״ק (הערך העליון)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (density) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(density)",
+        "evidence": [
+          "the core of the sun 33000–160000"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילו שוקל ליטר אחד מהליבה של השמש, בחלק הצפוף ביותר שלה?",
+    "unit": "ק\"ג",
+    "answer": 160,
+    "explanation": "עד כ-160 ק״ג – בקבוק אחד שוקל כמו שני אנשים! ובכל זאת זה גז-פלזמה, לא מוצק. בלחץ ובחום כאלה, החוקים הרגילים פשוט לא עובדים.",
+    "id": "space-121",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "35,000,000 ÷ 1,900,000 ≈ 18"
+    ],
+    "assumptions": [
+      "דחף סטורן 5 בהמראה: 35 מגה-ניוטון",
+      "משקל הלווייתן הכחול הגדול ביותר: 1.9 מגה-ניוטון"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (force) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(force)",
+        "evidence": [
+          "thrust of saturn v rocket at lift-off",
+          "weight of the largest blue whale"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "הכוח שבו המריאה רקטת ״סטורן 5״ אל הירח היה יכול להרים כמה לווייתנים כחולים?",
+    "unit": "לווייתנים",
+    "answer": 18,
+    "explanation": "כ-18 לווייתנים כחולים! זו הרקטה שלקחה את אפולו 11 לירח. בדרך, למזלנו, היא לקחה רק שלושה אסטרונאוטים.",
+    "id": "space-122",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,600,000,000 ÷ 250 = 6,400,000"
+    ],
+    "assumptions": [
+      "בהירות דיסקת השמש בצהריים: 1.6 מיליארד קנדלה למ״ר",
+      "מסך LCD טיפוסי בשיא: 250 קנדלה למ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (illuminance) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(illuminance)",
+        "evidence": [
+          "1.6 gcd/m 2 solar disk at noon",
+          "250 cd/m 2 peak luminance of a typical lcd monitor"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה השמש בצהריים בוהקת יותר ממסך מחשב רגיל בעוצמה המלאה שלו?",
+    "unit": "פי",
+    "answer": 6400000,
+    "explanation": "פי 6.4 מיליון! לכן אסור להסתכל ישירות על השמש, ואילו במסך אתם בוהים שמונה שעות ביום. (גם זה לא מומלץ, אבל מסיבות אחרות.)",
+    "id": "space-123",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "570,000,000 ניוטון ÷ 9.8 ≈ 58,200,000 ק״ג = 58,200 טון",
+      "58,200 ÷ 7,300 ≈ 8"
+    ],
+    "assumptions": [
+      "כוח אור השמש על כדור הארץ: כ-570 מגה-ניוטון (הערכה פשטנית)",
+      "שלד מגדל אייפל: 7,300 טון"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (force) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(force)",
+        "evidence": [
+          "simplistic estimate of force of sunlight on earth",
+          "nominal weight of a 1 kg (2.2 lb) object at sea level on earth"
+        ]
+      },
+      {
+        "title": "Eiffel Tower — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+        "evidence": [
+          "the puddle iron (wrought iron) of the eiffel tower weighs 7300 tonnes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אור השמש ״דוחף״ את כדור הארץ בכוח השקול למשקל של כמה מגדלי אייפל?",
+    "unit": "מגדלים",
+    "answer": 8,
+    "explanation": "כשמונה מגדלי אייפל! אור, שאין לו משקל, דוחף כל הזמן – אבל כדור הארץ כבד כל כך שהוא פשוט לא שם לב.",
+    "id": "space-124",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "274 ÷ 9.81 ≈ 27.9",
+      "70 × 27.9 ≈ 1,950 ק״ג",
+      "1,950 ÷ 1,450 ≈ 1.35"
+    ],
+    "assumptions": [
+      "כוח המשיכה על פני השמש: 274 מטר לשנייה בריבוע",
+      "מכונית משפחתית: 1,450 ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Sun — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sun",
+        "evidence": [
+          "surface gravity 274 m/s 2"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "1300–1600 kg typical passenger cars"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אדם של 70 ק״ג שהיה עומד על ״פני״ השמש היה מרגיש כבד כמו כמה מכוניות משפחתיות?",
+    "unit": "מכוניות",
+    "answer": 1.35,
+    "explanation": "כמו מכונית וחצי בערך – כמעט שני טון של ״משקל״! כוח המשיכה על השמש חזק פי 28. כמובן, בעיית המשקל היא הבעיה הכי קטנה שלכם שם.",
+    "id": "space-125",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2 דקות = 120 שניות",
+      "600,000,000,000 × 120 = 72,000,000,000,000 ק״ג",
+      "72,000,000,000,000 ק״ג ÷ 1,000 = 72,000,000,000 טון ≈ 72 מיליארד טון"
+    ],
+    "assumptions": [
+      "בכל שנייה, ליבת השמש מתיכה כ-600 מיליארד ק״ג מימן"
+    ],
+    "sources": [
+      {
+        "title": "Sun — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sun",
+        "evidence": [
+          "every second, the sun's core fuses about 600 billion kilograms (kg) of hydrogen into helium"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מיליארד טון מימן ״שורפת״ השמש בזמן שאתם מצחצחים שיניים שתי דקות?",
+    "unit": "מיליארד טון",
+    "answer": 72,
+    "explanation": "כ-72 מיליארד טון – בשתי דקות בלבד! ואל דאגה: יש לה מספיק דלק לעוד מיליארדי שנים.",
+    "id": "space-126",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "30 ÷ 11.86 ≈ 2.5"
+    ],
+    "assumptions": [
+      "צדק מקיף את השמש פעם ב-11.86 שנים"
+    ],
+    "sources": [
+      {
+        "title": "Jupiter — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jupiter",
+        "evidence": [
+          "with an orbital period of 11.86 years"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ביום ההולדת ה-30 שלכם, בני כמה אתם ב״שנות צדק״?",
+    "unit": "שנים",
+    "answer": 2.5,
+    "explanation": "בערך בני 2.5! שנה על צדק נמשכת 11.86 שנים שלנו. כלומר, מי שגר על צדק חוגג יום הולדת פעם בכמעט 12 שנה.",
+    "id": "space-127",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Fe, Fi, Fo, Fum, and Phooey — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fe,_Fi,_Fo,_Fum,_and_Phooey",
+        "evidence": [
+          "were five mice who orbited the moon a record 75 times on the 1972 apollo 17 mission"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1972,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "חמישה עכברים טסו לירח ב-1972, במשימת אפולו 17. כמה פעמים הם הקיפו אותו?",
+    "unit": "הקפות",
+    "answer": 75,
+    "explanation": "75 פעמים – שיא של יצורים חיים! לעכברים קראו פי, פיי, פו, פאם ופוּאי, והם בילו יותר משישה ימים במסלול סביב הירח.",
+    "id": "space-128",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Helium — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Helium",
+        "evidence": [
+          "it is present at about 24% of the total elemental mass, which is more than 12 times the mass of all the heavier elements combined"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "איזה אחוז מכל המסה של היסודות ביקום הוא הליום – אותו גז של בלונים?",
+    "unit": "אחוז",
+    "answer": 24,
+    "explanation": "כ-24%! זה יותר מפי 12 מכל היסודות הכבדים ביחד – כל הברזל, הזהב והחמצן ביקום. רוב ההליום נוצר במפץ הגדול.",
+    "id": "space-129",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "50 × 25 = 1,250 שניות",
+      "1,250 ÷ 60 ≈ 20.8 → 21"
+    ],
+    "assumptions": [
+      "כ-25 שניות של ריחוף בכל קשת; טיסה של 50 קשתות (בטווח של 40–60)"
+    ],
+    "sources": [
+      {
+        "title": "Vomit Comet — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vomit_Comet",
+        "evidence": [
+          "giving them about 25 seconds of weightlessness out of 65 seconds of flight in each parabola"
+        ]
+      },
+      {
+        "title": "Vomit Comet — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vomit_Comet",
+        "evidence": [
+          "the airplane typically flies about 40–60 p"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "״כוכב השביט המקיא״ – מטוס שמאמן אסטרונאוטים בריחוף – טס בקשתות. כמה דקות של ריחוף מקבלים בטיסה של 50 קשתות?",
+    "unit": "דקות",
+    "answer": 21,
+    "explanation": "כ-21 דקות של ריחוף, ב-25 שניות בכל פעם! בכל טיסה עושים 40–60 קשתות כאלה. השם של המטוס מסביר מה קורה לחלק מהנוסעים.",
+    "id": "space-130",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Space toilet — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Space_toilet",
+        "evidence": [
+          "a $23 million next-generation space toilet called the universal waste management system"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה דולר עלתה האסלה החדשה שנאס״א פיתחה בשביל חלליות ותחנת החלל?",
+    "unit": "דולר",
+    "answer": 23000000,
+    "explanation": "23 מיליון דולר! בלי כוח משיכה, צריך מערכת שאובה מיוחדת כדי שהכול ילך לכיוון הנכון. זו כנראה הישיבה היקרה בעולם.",
+    "id": "space-131",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Ham (chimpanzee) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ham_(chimpanzee)",
+        "evidence": [
+          "ham was trained for 219 hours during a 15-month period"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "לפני שטס לחלל ב-1961, השימפנזה ״הֶם״ (Ham) התאמן ללחוץ על ידיות, ועל כל תשובה נכונה קיבל כדור בננה. כמה שעות אימון הוא עבר?",
+    "unit": "שעות",
+    "answer": 219,
+    "explanation": "219 שעות במשך 15 חודשים! הקפסולה שלו נחתה באוקיינוס האטלנטי, והוא חולץ באותו היום. השכר על כל העבודה הזאת: כדורי בננה.",
+    "id": "space-132",
+    "origin": "editorial",
+    "year": 1961
+  }
+]

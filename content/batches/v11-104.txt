@@ -1,0 +1,37 @@
+# v1.1 batch 104 — squeezable octopuses, deep-diving and giant penguins
+
+@ animals 2 fact
+s surprising
+? דרך חור בקוטר של כמה סנטימטרים יכול להשתחל תמנון ענק, ששוקל עשרות קילוגרמים?
+u ס"מ
+a 2.5
+e רק 2.5 ס״מ – בערך מטבע של עשרה שקלים! לתמנון אין שלד, ולכן הוא עובר כמעט בכל מקום שהמקור שלו עובר. אקווריומים מכירים את זה היטב.
+w Octopus | even the larger species can pass through a gap little more than 2.5 cm (1 in) in diameter
+
+@ animals 2 fact
+s surprising
+? לאיזה עומק, במטרים, מסוגלים פינגווינים מסוימים לצלול בחיפוש אחר מזון?
+u מטרים
+a 550
+e כ-550 מטר – כמעט שלושה מגדלי עזריאלי לעומק! בלי מיכל חמצן, בלי מסכה, ובחליפה של נוצות.
+w Penguin | they can dive to depths of approximately 550 meters (1800 feet)
+
+@ animals 1 estimate
+s absurd
+? ביצה אחת של פינגווין קיסרי שוקלת כמו כמה ביצי תרנגולת?
+u ביצים
+a 9
+e כמו 9 ביצים! שקשוקה משפחתית מביצה אחת. ואת הביצה הזאת, אגב, האבא מחזיק על הרגליים כל החורף האנטארקטי.
+c 450 ÷ 50 = 9
+h ביצת פינגווין קיסרי: 450 גרם
+h ביצת תרנגולת גדולה (בלי קליפה): 50 גרם
+w Penguin | the 450 g (1 lb) emperor
+w Egg_as_food | yields 50 grams of egg without shell
+
+@ animals 2 fact
+s surprising
+? כמה מטר היה גובהו של הפינגווין הגבוה ביותר שחי אי פעם (כיום נכחד)?
+u מטרים
+a 1.8
+e כמעט 1.8 מטר – גבוה יותר מרוב האנשים! פינגווין ענק שחי לפני עשרות מיליוני שנים באנטארקטיקה. תדמיינו אותו מנסה להיכנס למעלית.
+w Penguin | nordenskjoeld's giant penguin was the tallest, growing nearly 1.80 meters (5.9 feet) tall

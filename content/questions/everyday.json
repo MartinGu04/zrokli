@@ -1,0 +1,4246 @@
+[
+  {
+    "sources": [
+      {
+        "title": "Pedometer — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pedometer",
+        "evidence": [
+          "a total of 10000 steps per day, equivalent to 8 kilometres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה צעדים ביום הוא היעד המפורסם – שבכלל נולד מפרסומת?",
+    "unit": "צעדים",
+    "answer": 10000,
+    "explanation": "10,000 צעדים, כ-8 ק״מ. המספר העגול נולד בקמפיין יפני של מד צעדים בשנות ה-60. ובכל זאת, ללכת זה טוב.",
+    "id": "everyday-001",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Words per minute — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Words_per_minute",
+        "evidence": [
+          "auctioneers can speak at about 250 wpm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מילים בדקה מדבר כרוז במכירה פומבית?",
+    "unit": "מילים בדקה",
+    "answer": 250,
+    "explanation": "כ-250 – פי שניים מדיבור רגיל. מכרתי, מכרתי… כבר נמכר.",
+    "id": "everyday-002",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "LED lamp — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/LED_lamp",
+        "evidence": [
+          "have a short lifetime, typically 1000 hours"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שעות בממוצע מחזיקה נורת ליבון רגילה?",
+    "unit": "שעות",
+    "answer": 1000,
+    "explanation": "כ-1,000 שעות בלבד – לכן היא נעלמת מהמדפים. נורת LED מחזיקה פי עשרות יותר וצורכת חלק קטן מהחשמל.",
+    "id": "everyday-003",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "ISO/IEC 7810 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/ISO/IEC_7810",
+        "evidence": [
+          "all card sizes have a thickness of 760 ± 80 μm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מילימטרים עובי של כרטיס אשראי?",
+    "unit": "מ\"מ",
+    "answer": 0.76,
+    "explanation": "0.76 מ״מ, לפי תקן בינלאומי. כל הכרטיסים בארנק באותו עובי בדיוק – גם זה של המועדון ששכחתם.",
+    "id": "everyday-004",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bic Cristal — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bic_Cristal",
+        "evidence": [
+          "with the 100 billionth sold in september 2006"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2006,
+    "question": "כמה עטי ביק קלאסיים נמכרו עד 2006?",
+    "unit": "עטים",
+    "answer": 100000000000,
+    "explanation": "100 מיליארד! ובכל זאת אף פעם אין עט כשצריך לחתום על משהו.",
+    "id": "everyday-005",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hand washing — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hand_washing",
+        "evidence": [
+          "recommends washing hands for at least 20 seconds"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שניות לפחות צריך לשטוף ידיים, לפי ארגון הבריאות העולמי?",
+    "unit": "שניות",
+    "answer": 20,
+    "explanation": "לפחות 20 שניות – בערך פעמיים 'יום הולדת שמח'. לפי התחושה, רוב האנשים מסתפקים בשלוש.",
+    "id": "everyday-006",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Drinking water — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Drinking_water",
+        "evidence": [
+          "is 4.0 litres (141 imp fl oz; 135 us fl oz) per day for males older than 18"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה ליטר מים ביום (מכל המקורות, כולל אוכל) צורך גבר בוגר, לפי ההמלצה האמריקאית?",
+    "unit": "ליטר",
+    "answer": 4,
+    "explanation": "4 ליטר ביום, כולל המים שבאוכל. לנשים ההמלצה מעט נמוכה יותר. ובקיץ הישראלי – כנראה תוסיפו.",
+    "id": "everyday-007",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Piano — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Piano",
+        "evidence": [
+          "for a total of 88 keys"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה קלידים יש בפסנתר מודרני רגיל?",
+    "unit": "קלידים",
+    "answer": 88,
+    "explanation": "88 קלידים: 52 לבנים ו-36 שחורים, שבע אוקטבות ועוד קצת. ועדיין הילדים של השכנים מצליחים לנגן רק שלושה מהם.",
+    "id": "everyday-008",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Car — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Car",
+        "evidence": [
+          "there are over 1.6 billion cars in use worldwide"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2025,
+    "question": "כמה מכוניות נמצאות בשימוש בעולם?",
+    "unit": "מכוניות",
+    "answer": 1600000000,
+    "explanation": "יותר מ-1.6 מיליארד מכוניות, נכון ל-2025. ונראה שחצי מהן מנסות למצוא חניה בתל אביב ברגע זה.",
+    "id": "everyday-009",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Road traffic safety — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Road_traffic_safety",
+        "evidence": [
+          "more than 1 million people are killed on the world's roads each year"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה אנשים נהרגים בתאונות דרכים בעולם בכל שנה, לפי ארגון הבריאות העולמי?",
+    "unit": "אנשים",
+    "answer": 1000000,
+    "explanation": "יותר ממיליון בני אדם בשנה – בערך אחד כל חצי דקה. שאלה פחות מצחיקה, אבל כדאי לזכור אותה בפעם הבאה שבא לכם לבדוק את הטלפון בנהיגה.",
+    "id": "everyday-010",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Airline — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Airline",
+        "evidence": [
+          "in 2017, 4.1 billion passengers have been carried by airlines"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2017,
+    "question": "כמה נוסעים טסו בחברות תעופה בעולם ב-2017?",
+    "unit": "נוסעים",
+    "answer": 4100000000,
+    "explanation": "4.1 מיליארד נוסעים בכ-42 מיליון טיסות. זה יותר ממחצית האנושות – אבל רוב הנוסעים הם בעצם אותם אנשים שטסים שוב ושוב.",
+    "id": "everyday-011",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "פעמיים ביום × 2 דקות = 4 דקות ביום",
+      "4 × 365 = 1,460 דקות ≈ 24 שעות"
+    ],
+    "assumptions": [
+      "צחצוח פעמיים ביום, שתי דקות בכל פעם, כל יום"
+    ],
+    "sources": [
+      {
+        "title": "Tooth brushing — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tooth_brushing",
+        "evidence": [
+          "recommends brushing twice a day for two minutes each time"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה שעות בשנה מבלה אדם בצחצוח שיניים, אם הוא עושה את זה בדיוק לפי ההמלצה?",
+    "unit": "שעות",
+    "answer": 24,
+    "explanation": "בערך 24 שעות – יממה שלמה בשנה עם מברשת בפה. ולאורך החיים: כמעט שלושה חודשים.",
+    "id": "everyday-012",
+    "origin": "editorial",
+    "style": "everyday",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Microwave oven — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+        "evidence": [
+          "for household purposes, 2.45 ghz"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "באיזה תדר, בג'יגה-הרץ, עובד מיקרוגל ביתי?",
+    "unit": "ג'יגה-הרץ",
+    "answer": 2.45,
+    "explanation": "2.45 ג'יגה-הרץ – קרוב לתדר של ה-Wi-Fi. לכן לפעמים האינטרנט נחלש כשמחממים פיצה.",
+    "id": "everyday-013",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sneeze — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sneeze",
+        "evidence": [
+          "the maximum sneeze velocity derived was 4.5m/s"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "באיזו מהירות, במטרים לשנייה, נמדד האוויר בעיטוש?",
+    "unit": "מטר לשנייה",
+    "answer": 4.5,
+    "explanation": "כ-4.5 מטר בשנייה. המיתוס על עיטוש של 150 קמ״ש? יחסי ציבור.",
+    "id": "everyday-014",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Yawn — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yawn",
+        "evidence": [
+          "duration usually 6 seconds"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שניות נמשך פיהוק?",
+    "unit": "שניות",
+    "answer": 6,
+    "explanation": "כ-6 שניות. ואם פיהקתם עכשיו רק מלקרוא את זה – פיהוקים מדבקים.",
+    "id": "everyday-015",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Words per minute — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Words_per_minute",
+        "evidence": [
+          "closer to 100–125 wpm for a comfortable pace"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה מילים בדקה הוא קצב דיבור נוח, לפי הערכה מקובלת (הגבול העליון)?",
+    "unit": "מילים בדקה",
+    "answer": 125,
+    "explanation": "בין 100 ל-125 מילים בדקה. פודקאסטים רבים מדברים מהר יותר, ולכן חצי מהעולם מאזין להם במהירות 1.5.",
+    "id": "everyday-016",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Lego — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lego",
+        "evidence": [
+          "annual production of the bricks averages approximately 36 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה חלקי לגו מייצרים בשנה?",
+    "unit": "חלקים",
+    "answer": 36000000000,
+    "explanation": "כ-36 מיליארד – כ-1,140 בשנייה. וכל אחד מהם נועד בסוף לכף רגל יחפה באמצע הלילה.",
+    "id": "everyday-017",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Barbie — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Barbie",
+        "evidence": [
+          "three barbie dolls are sold every second"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה בובות ברבי נמכרות בכל שנייה?",
+    "unit": "בובות",
+    "answer": 3,
+    "explanation": "שלוש בשנייה, לפי היצרנית – יותר מ-250 אלף ביום. וקן? קן בסדר.",
+    "id": "everyday-018",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bicycle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bicycle",
+        "evidence": [
+          "there were more than 1 billion bicycles"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה אופניים היו בעולם בתחילת המאה ה-21?",
+    "unit": "אופניים",
+    "answer": 1000000000,
+    "explanation": "יותר ממיליארד אופניים! בהרבה מדינות הם אמצעי התחבורה העיקרי. ובישראל, אמצעי לאחסון בגינה עד שהגלגלים מתרוקנים.",
+    "id": "everyday-019",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Dishwasher — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dishwasher",
+        "evidence": [
+          "could use between 20 and 300 litres"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה ליטר מים (הגבול העליון) יכולה לצרוך הפעלה של מדיח כלים ביתי?",
+    "unit": "ליטר",
+    "answer": 300,
+    "explanation": "בין 20 ל-300 ליטר, תלוי בדגם ובשנה. מדיחים חדשים חסכוניים מאוד – לרוב יותר משטיפה ידנית. אז לא, זה לא תירוץ.",
+    "id": "everyday-020",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Refrigerator — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Refrigerator",
+        "evidence": [
+          "for perishable food storage is 3 to 5 °c"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה הטמפרטורה המקסימלית המומלצת במקרר לשמירת מזון מתכלה, במעלות צלזיוס?",
+    "unit": "מעלות צלזיוס",
+    "answer": 5,
+    "explanation": "בין 3 ל-5 מעלות. מעבר לזה החיידקים מתחילים לחגוג. ואם המקרר שלכם מראה 8 – אולי הגיע הזמן לבדוק את הגומי של הדלת.",
+    "id": "everyday-021",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Plastic bag — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Plastic_bag",
+        "evidence": [
+          "about 1 to 5 trillion plastic bags are used and discarded"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שקיות ניילון נזרקות בעולם בשנה, לפי ההערכה הגבוהה?",
+    "unit": "שקיות",
+    "answer": 5000000000000,
+    "explanation": "עד 5 טריליון. כל אחת משמשת כמה דקות ונשארת בטבע מאות שנים.",
+    "id": "everyday-022",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Plastic bottle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Plastic_bottle",
+        "evidence": [
+          "480 billion plastic drinking bottles were sold in 2017"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2017,
+    "question": "כמה בקבוקי פלסטיק לשתייה נמכרו בעולם ב-2017?",
+    "unit": "בקבוקים",
+    "answer": 480000000000,
+    "explanation": "480 מיליארד – כמיליון בכל דקה. פחות ממחציתם הגיעו למחזור.",
+    "id": "everyday-023",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Pizza delivery — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pizza_delivery",
+        "evidence": [
+          "which guaranteed orders in 30 minutes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "תוך כמה דקות הבטיחו רשתות פיצה אמריקאיות משלוח – או שהפיצה בחינם?",
+    "unit": "דקות",
+    "answer": 30,
+    "explanation": "30 דקות! ההבטחה בוטלה כשהתברר שהיא מעודדת את השליחים לנהוג כמו משוגעים.",
+    "id": "everyday-024",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Elevator — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elevator",
+        "evidence": [
+          "of the 20 to 30 elevator-related deaths each year"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מקרי מוות הקשורים במעליות יש בארה\"ב בשנה (הגבול העליון)?",
+    "unit": "מקרים",
+    "answer": 30,
+    "explanation": "20–30 בשנה, ורובם בכלל אצל טכנאי תחזוקה. בהתחשב במיליוני נסיעות ביום, מעלית היא מאמצעי התחבורה הבטוחים שיש. המדרגות – פחות.",
+    "id": "everyday-025",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Washing machine — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Washing_machine",
+        "evidence": [
+          "cubic feet (about 28.3 liters)"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה ליטרים יש בפוט מעוקב אחד, יחידת המידה האמריקאית לתוף של מכונת כביסה?",
+    "unit": "ליטר",
+    "answer": 28.3,
+    "explanation": "כ-28.3 ליטר. הנתון הזה מופיע במדדי יעילות של מכונות כביסה אמריקאיות – שמודדות כביסה בפוטים מעוקבים. כי למה שיהיה פשוט.",
+    "id": "everyday-026",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Harry Potter — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harry_Potter",
+        "evidence": [
+          "the books have sold more than 600 million copies"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2023,
+    "question": "כמה ספרי הארי פוטר נמכרו בעולם?",
+    "unit": "עותקים",
+    "answer": 600000000,
+    "explanation": "יותר מ-600 מיליון – בערך ספר לכל 14 אנשים בעולם.",
+    "id": "everyday-027",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Monopoly (game) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Monopoly_(game)",
+        "evidence": [
+          "the game had sold 275 million copies worldwide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה משחקי מונופול נמכרו בעולם?",
+    "unit": "עותקים",
+    "answer": 275000000,
+    "explanation": "כ-275 מיליון. כמה משפחות התפרקו באמצע משחק – את זה אף אחד לא סופר.",
+    "id": "everyday-028",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "The Beatles — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Beatles",
+        "evidence": [
+          "estimated sales of over 600 million units worldwide"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה יחידות (תקליטים, דיסקים והורדות) מכרו הביטלס, לפי ההערכה?",
+    "unit": "יחידות",
+    "answer": 600000000,
+    "explanation": "יותר מ-600 מיליון יחידות – האמנים המוזיקליים הנמכרים בכל הזמנים. ארבעה בחורים מליברפול, וחצי מהעולם יודע לשיר את כל המילים של Hey Jude.",
+    "id": "everyday-029",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "List of Friends episodes — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Friends_episodes",
+        "evidence": [
+          "with 236 episodes"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה פרקים יש בסדרה 'חברים'?",
+    "unit": "פרקים",
+    "answer": 236,
+    "explanation": "236 פרקים בעשר עונות, כל אחד באורך 22–23 דקות. כלומר, צפייה רצופה בכל הסדרה לוקחת כ-90 שעות. 'We were on a break' עדיין לא נסגר.",
+    "id": "everyday-030",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏10,000 מטר ÷ 343 מטר לשנייה ≈ 29 שניות"
+    ],
+    "assumptions": [
+      "מהירות קול באוויר בטמפרטורה של 20 מעלות"
+    ],
+    "sources": [
+      {
+        "title": "Speed of sound — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Speed_of_sound",
+        "evidence": [
+          "the speed of sound in air is about 343 m/s"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה שניות יעברו בין הברק לרעם, אם הברק פגע 10 ק\"מ מכם?",
+    "unit": "שניות",
+    "answer": 29,
+    "explanation": "כ-29 שניות. הטריק: סופרים שניות ומחלקים ב-3 – יוצאים קילומטרים.",
+    "id": "everyday-031",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏236 פרקים × 22.5 דקות ≈ 5,310 דקות ≈ 88.5 שעות"
+    ],
+    "assumptions": [
+      "ממוצע של 22.5 דקות לפרק, בלי פתיח מדולג"
+    ],
+    "sources": [
+      {
+        "title": "List of Friends episodes — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Friends_episodes",
+        "evidence": [
+          "with 236 episodes",
+          "the episodes are 22–23 minutes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה שעות ייקח לראות את כל 'חברים' ברצף?",
+    "unit": "שעות",
+    "answer": 88,
+    "explanation": "כ-88 שעות – כמעט ארבעה ימים בלי שינה. רוב האנשים עשו את זה פעמיים. בלי להודות.",
+    "id": "everyday-032",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "כ-88.5 שעות צפייה × 60 × 72 פעימות ≈ 382,000"
+    ],
+    "assumptions": [
+      "דופק מנוחה של 72 לאורך כל הצפייה"
+    ],
+    "sources": [
+      {
+        "title": "List of Friends episodes — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Friends_episodes",
+        "evidence": [
+          "with 236 episodes",
+          "the episodes are 22–23 minutes"
+        ]
+      },
+      {
+        "title": "Heart — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Heart",
+        "evidence": [
+          "close to 72 beats per minute"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה פעמים פועם הלב במהלך צפייה רצופה בכל פרקי 'חברים'?",
+    "unit": "פעימות",
+    "answer": 380000,
+    "explanation": "כ-380 אלף פעימות – וזה בלי לספור את הפרק שבו רוס ורייצ'ל נפרדים, שבו הדופק עולה.",
+    "id": "everyday-033",
+    "origin": "editorial",
+    "style": "everyday",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Scrabble — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Scrabble",
+        "evidence": [
+          "an english-language set contains 100 tiles"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה אריחים יש בערכת סקראבל באנגלית?",
+    "unit": "אריחים",
+    "answer": 100,
+    "explanation": "100 אריחים, מתוכם שני אריחים ריקים (ג'וקרים). ותמיד, איכשהו, אתם מקבלים שבע תנועות.",
+    "id": "everyday-034",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Speedcubing — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Speedcubing",
+        "evidence": [
+          "the 3×3×3 rubik's cube is 2.51 seconds"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "תוך כמה שניות נפתרה קובייה הונגרית בשיא העולם?",
+    "unit": "שניות",
+    "answer": 2.51,
+    "explanation": "2.51 שניות! פחות ממה שלוקח לכם למצוא את המשבצת הלבנה הראשונה.",
+    "id": "everyday-035",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Paper plane — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paper_plane",
+        "evidence": [
+          "the longest flight time is 27.9 seconds"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שניות החזיק מטוס נייר באוויר, בשיא העולם?",
+    "unit": "שניות",
+    "answer": 27.9,
+    "explanation": "27.9 שניות! רוב מטוסי הנייר בכיתה נוחתים אחרי שתיים – על המורה.",
+    "id": "everyday-036",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Lego minifigure — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lego_minifigure",
+        "evidence": [
+          "with over 4 billion produced worldwide as of 2020"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2020,
+    "question": "כמה דמויות לגו קטנות יוצרו עד 2020?",
+    "unit": "דמויות",
+    "answer": 4000000000,
+    "explanation": "יותר מ-4 מיליארד – מהאוכלוסיות הגדולות בעולם. כולן מחייכות, לאף אחת אין אף.",
+    "id": "everyday-037",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏5 טריליון ÷ 31.56 מיליון שניות ≈ 158,000"
+    ],
+    "assumptions": [
+      "ההערכה העליונה של 5 טריליון שקיות בשנה"
+    ],
+    "sources": [
+      {
+        "title": "Plastic bag — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Plastic_bag",
+        "evidence": [
+          "about 1 to 5 trillion plastic bags are used and discarded"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שקיות ניילון נזרקות בעולם בכל שנייה, לפי ההערכה העליונה?",
+    "unit": "שקיות",
+    "answer": 158000,
+    "explanation": "כ-158 אלף שקיות בכל שנייה (לפי ההערכה של 5 טריליון בשנה). כל שנייה – הר קטן של ניילון. שקית בד, מישהו?",
+    "id": "everyday-038",
+    "origin": "editorial",
+    "style": "everyday",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏36 מיליארד ÷ 8.3 מיליארד ≈ 4.3"
+    ],
+    "assumptions": [
+      "ייצור שנתי ממוצע מחולק שווה"
+    ],
+    "sources": [
+      {
+        "title": "Lego — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lego",
+        "evidence": [
+          "annual production of the bricks averages approximately 36 billion"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה חלקי לגו מייצרת החברה בשנה על כל אדם בעולם?",
+    "unit": "חלקים",
+    "answer": 4.3,
+    "explanation": "כ-4.3 חלקים לכל אדם בשנה. ועם זאת, איכשהו, כל הלגו בעולם נמצא מתחת לספה שלכם.",
+    "id": "everyday-039",
+    "origin": "editorial",
+    "style": "everyday",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏98 מיליון ÷ 10 מיליון ≈ 9.8"
+    ],
+    "assumptions": [
+      "כל המכירות העולמיות מחולקות בין תושבי ישראל"
+    ],
+    "sources": [
+      {
+        "title": "Tamagotchi — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tamagotchi",
+        "evidence": [
+          "over 98 million units have been sold worldwide"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2024,
+    "question": "כמה טמגוצ'י נמכרו בעולם על כל ישראלי?",
+    "unit": "טמגוצ'י",
+    "answer": 9.8,
+    "explanation": "כמעט 10 לכל אחד – ורובם לא שרדו את שבוע המבחנים.",
+    "id": "everyday-040",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Cigarette — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cigarette",
+        "evidence": [
+          "approximately 5.6 trillion cigarettes are smoked every year worldwide"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה סיגריות מעשנים בעולם בשנה?",
+    "unit": "סיגריות",
+    "answer": 5600000000000,
+    "explanation": "כ-5.6 טריליון. והבדלים שלהן הם סוג הפסולת הנפוץ ביותר בעולם. שאלה מצחיקה פחות, אבל מספר שקשה לשכוח.",
+    "id": "everyday-041",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Michael Phelps — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Michael_Phelps",
+        "evidence": [
+          "a total of 28 medals across four olympic games"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה מדליות אולימפיות זכה השחיין מייקל פלפס בסך הכול?",
+    "unit": "מדליות",
+    "answer": 28,
+    "explanation": "28 מדליות, 23 מהן זהב – הכי הרבה בהיסטוריה. אם פלפס היה מדינה, הוא היה מדורג גבוה מעשרות מדינות בטבלת המדליות של כל הזמנים.",
+    "id": "everyday-042",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Lionel Messi — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lionel_Messi",
+        "evidence": [
+          "including eight ballons d'or"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה פעמים זכה ליונל מסי בכדור הזהב?",
+    "unit": "פעמים",
+    "answer": 8,
+    "explanation": "שמונה כדורי זהב – שיא של כל הזמנים. בזמן שרוב השחקנים חולמים על אחד, מסי צריך מדף רק בשבילם.",
+    "id": "everyday-043",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Wayne Gretzky — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wayne_Gretzky",
+        "evidence": [
+          "gretzky amassed 894 goals, 1963 assists"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שערים כבש וויין גרצקי בליגת ההוקי NHL בעונות הסדירות?",
+    "unit": "שערים",
+    "answer": 894,
+    "explanation": "894 שערים ו-1,963 בישולים – כלומר, גם בלי אף שער היה מחזיק בשיא הנקודות. קוראים לו 'The Great One' לא סתם.",
+    "id": "everyday-044",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏894 שערים ÷ 1,487 משחקים ≈ 0.6"
+    ],
+    "assumptions": [
+      "משחקי עונה סדירה בלבד"
+    ],
+    "sources": [
+      {
+        "title": "Wayne Gretzky — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wayne_Gretzky",
+        "evidence": [
+          "894 goals, 1963 assists, for 2857 total points in 1487 regular-season"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שערים בממוצע למשחק כבש וויין גרצקי בעונות הסדירות?",
+    "unit": "שערים",
+    "answer": 0.6,
+    "explanation": "כ-0.6 שערים למשחק לאורך 1,487 משחקים. כמעט שער כל משחק וחצי – במשך עשרים שנה. מכונה.",
+    "id": "everyday-045",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hula hoop — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hula_hoop",
+        "evidence": [
+          "twenty-five million plastic hoops were sold in less than four months"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1958,
+    "question": "כמה חישוקי הולה הופ נמכרו תוך ארבעה חודשים ב-1958?",
+    "unit": "חישוקים",
+    "answer": 25000000,
+    "explanation": "25 מיליון! ואז, באותה מהירות, כולם הפסיקו. הטרנד הוויראלי הראשון.",
+    "id": "everyday-046",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Slinky — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Slinky",
+        "evidence": [
+          "in its first 60 years, about 300 million slinkys were sold"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה קפיצי סלינקי נמכרו ב-60 השנים הראשונות?",
+    "unit": "סלינקי",
+    "answer": 300000000,
+    "explanation": "כ-300 מיליון. רובם הסתבכו לגמרי אחרי יום וחצי.",
+    "id": "everyday-047",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "YKK Group — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/YKK_Group",
+        "evidence": [
+          "accounting for approximately 45%"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "איזה אחוז מכל הרוכסנים בעולם מייצרת חברה יפנית אחת?",
+    "unit": "אחוזים",
+    "answer": 45,
+    "explanation": "כ-45%! תבדקו את הרוכסן שלכם – כנראה כתוב עליו YKK.",
+    "id": "everyday-048",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Benford's law — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Benford's_law",
+        "evidence": [
+          "the number 1 appears as the leading significant digit about 30% of the time"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "באיזה אחוז מהמקרים הספרה הראשונה של מספרים 'מהחיים' היא 1?",
+    "unit": "אחוזים",
+    "answer": 30,
+    "explanation": "כ-30%, לא 11%! חוק בנפורד – ורואי חשבון משתמשים בו כדי לתפוס דוחות מזויפים.",
+    "id": "everyday-049",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Dunbar's number — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dunbar's_number",
+        "evidence": [
+          "humans can comfortably maintain 150 stable relationships"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "עם כמה אנשים, לפי 'מספר דנבר', אפשר לשמור על קשר אמיתי?",
+    "unit": "אנשים",
+    "answer": 150,
+    "explanation": "כ-150. אז מתוך 2,000 החברים בפייסבוק, רובם לא יבואו לעזור לכם לעבור דירה.",
+    "id": "everyday-050",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏150 ÷ 12 חודשים = 12.5"
+    ],
+    "assumptions": [
+      "ימי הולדת מתפלגים באופן אחיד לאורך השנה"
+    ],
+    "sources": [
+      {
+        "title": "Dunbar's number — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dunbar's_number",
+        "evidence": [
+          "humans can comfortably maintain 150 stable relationships"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "בקבוצה של 150 חברים (מספר דנבר), כמה ימי הולדת בממוצע תחגגו בכל חודש?",
+    "unit": "ימי הולדת",
+    "answer": 12.5,
+    "explanation": "כ-12.5 בחודש – כמעט אחד כל יומיים וחצי. אם תחגגו את כולם, כנראה לא תצטרכו לקנות עוגה לעצמכם אף פעם.",
+    "id": "everyday-051",
+    "origin": "editorial",
+    "style": "everyday",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "נפח בלון בקוטר 30 ס״מ: ‎4 ÷ 3 × π × 0.15³ ≈ 0.0141 מ״ק = 14.1 ליטר",
+      "כל ליטר הליום מרים כ-1.114 גרם → 14.1 × 1.114 ≈ 15.7 גרם לבלון",
+      "480,000 ÷ 15.7 ≈ 30,600"
+    ],
+    "assumptions": [
+      "פסנתר כנף לקונצרטים (סטיינווי D) שוקל 480 ק״ג",
+      "בלון צעצוע גדול בקוטר 30 ס״מ, בגובה פני הים",
+      "מתעלמים ממשקל הגומי והחוטים"
+    ],
+    "sources": [
+      {
+        "title": "Grand piano — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Grand_piano",
+        "evidence": [
+          "the steinway concert grand (model d) weighs 480 kg"
+        ]
+      },
+      {
+        "title": "Lifting gas — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lifting_gas",
+        "evidence": [
+          "(1.292 - 0.178) kg/m 3 = 1.114 kg/m 3"
+        ]
+      },
+      {
+        "title": "Balloon (toy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Balloon_(toy)",
+        "evidence": [
+          "most commonly 10 to 30 centimetres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה בלוני הליום צריך כדי להרים פסנתר כנף?",
+    "unit": "בלונים",
+    "answer": 30600,
+    "explanation": "כ-30 אלף בלונים גדולים – ועוד כמה אלפים, כי גם הגומי של הבלון שוקל. מעבר דירה הכי חגיגי שיש.",
+    "id": "everyday-052",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,500,000 ליטר = 2,500,000,000 מ״ל",
+      "2,500,000,000 ÷ 5 = 500,000,000 כפיות = 500,000,000 שניות",
+      "500,000,000 ÷ 31,557,600 ≈ 15.8"
+    ],
+    "assumptions": [
+      "כפית: 5 מ״ל",
+      "כפית בכל שנייה, 24/7"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "3.55–5 × 10 -6 one teaspoon"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שנים ייקח לרוקן בריכה אולימפית בכפית, כפית אחת בכל שנייה?",
+    "unit": "שנים",
+    "answer": 15.8,
+    "explanation": "כמעט 16 שנה, בלי לישון. עד שתסיימו, הילדים כבר יחזרו מהצבא – ויבקשו שתמלאו אותה שוב.",
+    "id": "everyday-053",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "45 דקות = 2,700 שניות",
+      "0.0476 × 2,700 ≈ 128.5"
+    ],
+    "assumptions": [
+      "מהירות סרט בקלטת: 4.76 ס״מ בשנייה",
+      "45 דקות לכל צד"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "compact cassette tape speed"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר סרט מגנטי יש בצד אחד של קלטת של 90 דקות?",
+    "unit": "מטרים",
+    "answer": 130,
+    "explanation": "כ-130 מטר – יותר ממגרש כדורגל של סרט חום. ומי שגדל בשנות ה-90 זוכר בדיוק כמה זמן לוקח לגלגל אותו חזרה עם עיפרון.",
+    "id": "everyday-054",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "speed of the fastest badminton shuttlecock",
+          "maximum speed recorded by a formula one car"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "באיזו מהירות, בקמ״ש, נמדד כדור הנוצה המהיר ביותר בבדמינטון?",
+    "unit": "קמ\"ש",
+    "answer": 565,
+    "explanation": "565 קמ״ש! מהר יותר ממכונית פורמולה 1 בשיא (כ-373 קמ״ש). והכול – עם 16 נוצות של אווז.",
+    "manualCheck": "Source table row: 156.9 m/s = 565 km/h = 351.1 mph, \"speed of the fastest badminton shuttlecock\"; F1 record row 372.6 km/h.",
+    "id": "everyday-055",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8 ק״מ × 365 × 80 = 233,600 ק״מ",
+      "233,600 ÷ 384,399 ≈ 0.61 = 61%"
+    ],
+    "assumptions": [
+      "10,000 צעדים ביום הם כ-8 ק״מ",
+      "כל יום במשך 80 שנה, בלי חופש"
+    ],
+    "sources": [
+      {
+        "title": "Pedometer — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pedometer",
+        "evidence": [
+          "a total of 10000 steps per day, equivalent to 8 kilometres"
+        ]
+      },
+      {
+        "title": "Moon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moon",
+        "evidence": [
+          "semi-major axis 384399 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "אם הולכים 10,000 צעדים כל יום במשך 80 שנה, איזה אחוז מהדרך לירח עוברים?",
+    "unit": "אחוזים",
+    "answer": 61,
+    "explanation": "כ-61% מהדרך לירח! כ-234 אלף ק״מ ברגל. עוד קצת מאמץ ואפשר היה להגיע – אבל אין שם בית קפה.",
+    "id": "everyday-056",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Water footprint — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Water_footprint",
+        "evidence": [
+          "liters per person per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה ליטר מים ״צורך״ אדם ממוצע ביום, אם סופרים גם את המים שהושקעו באוכל ובמוצרים שלו?",
+    "unit": "ליטר",
+    "answer": 3800,
+    "explanation": "כ-3,800 ליטר ביום – פי 1,900 ממה שאתם שותים. 92% מזה מסתתר במזון. אז הסלט הוא בעצם משקה.",
+    "manualCheck": "Source: \"an average amount per capita of 1.385 billion m3/yr, or 3.800 liters per person per day\" (European thousands separator = 3,800 L).",
+    "id": "everyday-057",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4 קמ״ק מים = 4,000,000,000,000 ק״ג",
+      "4,000,000,000,000 × 4,184 ג׳אול ≈ 16,700,000,000,000,000 ג׳אול",
+      "16,700,000,000,000,000 ÷ 1,000 ואט ≈ 16,700,000,000,000 שניות",
+      "16,700,000,000,000 ÷ 31,557,600 ≈ 530,000"
+    ],
+    "assumptions": [
+      "מיקרוגל ביתי בהספק 1,000 ואט, ואף טיפת חום לא הולכת לאיבוד",
+      "חימום של ליטר מים במעלה אחת דורש כ-4,184 ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "water volume 4 km 3"
+        ]
+      },
+      {
+        "title": "Microwave oven — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+        "evidence": [
+          "household microwave ovens usually come with a cooking power of between 600 and 1200 watts"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שנים ייקח למיקרוגל ביתי לחמם את כל הכנרת במעלה אחת?",
+    "unit": "שנים",
+    "answer": 530000,
+    "explanation": "כ-530 אלף שנה, בלי הפסקה. ואל תשכחו ללחוץ ״התחל״ שוב כל 30 שניות.",
+    "id": "everyday-058",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,000,000,000 ÷ 1,200,000 ≈ 1,670"
+    ],
+    "assumptions": [
+      "מיכל דלק של 61 ליטר בנזין: כ-2 מיליארד ג׳אול",
+      "חטיף סניקרס (280 קלוריות): כ-1.2 מיליון ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "combustion energy of 61 litres (16 us gal) of gasoline in a standard fuel tank of a car",
+          "approximate food energy of a snack such as a snickers bar (280 food calories)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה חטיפי סניקרס שווים באנרגיה למיכל דלק מלא של מכונית?",
+    "unit": "חטיפים",
+    "answer": 1670,
+    "explanation": "כ-1,670 סניקרס. אז תיאורטית, אפשר לנסוע מתל אביב לאילת על שוקולד. אבל הנהג כנראה לא יחזיק מעמד.",
+    "id": "everyday-059",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2.45 − 2.0 = 0.45 מטר = 45"
+    ],
+    "assumptions": [
+      "גובה דלת רגילה: 2 מטר",
+      "שיא העולם בקפיצה לגובה: 2.45 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "2.45 m – highest high jump by a human ( javier sotomayor )",
+          "2 m – typical height of an average door"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "בכמה סנטימטר גבוה שיא העולם בקפיצה לגובה מדלת רגילה בבית?",
+    "unit": "ס\"מ",
+    "answer": 45,
+    "explanation": "ב-45 ס״מ! חוויאר סוטומאיור קפץ 2.45 מטר. כלומר הוא יכול לעבור מעל הדלת שלכם – בלי לפתוח אותה.",
+    "id": "everyday-060",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "height of the falcon's flight , the tallest roller coaster as of october 2026"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2026,
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר גובהה של רכבת ההרים הגבוהה בעולם, נכון לסוף 2026?",
+    "unit": "מטרים",
+    "answer": 162,
+    "explanation": "162 מטר – גבוה יותר מהפירמידה הגדולה בגיזה (138.8 מטר). וחלק מהאנשים עולים עליה מרצון.",
+    "id": "everyday-061",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "fastest recorded ball (a golf ball ) in sports"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "באיזו מהירות, בקמ״ש, טס כדור הגולף המהיר ביותר שנמדד בספורט?",
+    "unit": "קמ\"ש",
+    "answer": 328,
+    "explanation": "328 קמ״ש – כדור הספורט המהיר ביותר שתועד, מהר יותר מרכבת מהירה. ועדיין, איכשהו, הוא תמיד נוחת בחול.",
+    "manualCheck": "Source table row: 91 m/s = 328 km/h, \"fastest recorded ball (a golf ball) in sports\".",
+    "id": "everyday-062",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "0.0000102 מטר בשנייה × 31,557,600 שניות ≈ 322"
+    ],
+    "assumptions": [
+      "קצה של מחוג שעות באורך 7 ס״מ נע ב-1.02×10⁻⁵ מטר בשנייה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "speed of the tip of a 7 cm (2.8 in) -long hour hand on a clock"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר עובר קצה מחוג השעות בשעון קיר (מחוג של 7 ס״מ) במשך שנה שלמה?",
+    "unit": "מטרים",
+    "answer": 322,
+    "explanation": "כ-322 מטר – יותר מגובה מגדל אייפל, בלי לזוז מהקיר. ואתם עוד מתלוננים שהזמן עובר לאט.",
+    "id": "everyday-063",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(100 + 125) ÷ 2 = 112.5 מילים בדקה",
+      "564,000 ÷ 112.5 ≈ 5,013 דקות",
+      "5,013 ÷ 60 ≈ 84"
+    ],
+    "assumptions": [
+      "״מלחמה ושלום״: 564 אלף מילים",
+      "קצב דיבור נוח: 112.5 מילים בדקה (אמצע הטווח 100–125)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "564000 words in war and peace by leo tolstoy"
+        ]
+      },
+      {
+        "title": "Words per minute — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Words_per_minute",
+        "evidence": [
+          "closer to 100–125 wpm for a comfortable pace"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה שעות ייקח לקרוא בקול את כל ״מלחמה ושלום״ של טולסטוי, בקצב דיבור נוח?",
+    "unit": "שעות",
+    "answer": 84,
+    "explanation": "כ-84 שעות – שלושה וחצי ימים בלי לישון. בערך כמו לראות שלוש עונות של סדרה. רק בלי פרסומות, ועם הרבה יותר נסיכים רוסים.",
+    "id": "everyday-064",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Lego — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lego",
+        "evidence": [
+          "which represents a stack 3591 metres (11781 ft) in height"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "לאיזה גובה, במטרים, אפשר לערום לבני לגו לפני שהלבנה התחתונה תתמוטט מהמשקל?",
+    "unit": "מטרים",
+    "answer": 3591,
+    "explanation": "3,591 מטר – גבוה יותר מהחרמון! אז הבעיה עם מגדל לגו עד השמיים היא לא הלבנים. זה הסבלנות.",
+    "id": "everyday-065",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4,000,000,000 × 4 ס״מ = 16,000,000,000 ס״מ = 160,000 ק״מ",
+      "160,000 ÷ 40,075 ≈ 4"
+    ],
+    "assumptions": [
+      "יותר מ-4 מיליארד דמויות לגו",
+      "דמות לגו בגובה 4 ס״מ"
+    ],
+    "sources": [
+      {
+        "title": "Lego minifigure — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lego_minifigure",
+        "evidence": [
+          "with over 4 billion produced worldwide as of 2020",
+          "the height of a typical minifigure is 4 centimetres"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "circumference 40075 .017 km equatorial"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם מסדרים בשורה, ראש לרגליים, את כל דמויות הלגו שיוצרו עד 2020, כמה פעמים השורה תקיף את כדור הארץ?",
+    "unit": "פעמים",
+    "answer": 4,
+    "explanation": "בערך 4 פעמים! 160 אלף ק״מ של אנשים קטנים מפלסטיק, עם חיוך מצויר ושיער שאפשר להוריד.",
+    "id": "everyday-066",
+    "origin": "editorial",
+    "year": 2020,
+    "retiredReason": "v1.1 audit: overused frame — around-the-Earth line-up template"
+  },
+  {
+    "calculation": [
+      "7,140 ÷ 0.06237 ≈ 114,500"
+    ],
+    "assumptions": [
+      "מגרש כדורגל טיפוסי: 7,140 מ״ר",
+      "דף A4: 0.06237 מ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "62370 mm 2 international a4 paper (210 × 297 mm)",
+          "7140 m 2 size of a typical football (soccer) field"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה דפי A4 צריך כדי לרצף מגרש כדורגל שלם?",
+    "unit": "דפים",
+    "answer": 114000,
+    "explanation": "כ-114 אלף דפים – בערך 230 חבילות של נייר למדפסת. והשופט עוד יבקש לא להחליק.",
+    "id": "everyday-067",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,000 ואט × 60 שניות = 60,000 ג׳אול",
+      "60,000 ÷ 9,000 ≈ 6.7"
+    ],
+    "assumptions": [
+      "מיקרוגל בהספק 1,000 ואט",
+      "סוללת AA אלקליין: כ-9,000 ג׳אול, בלי הפסדים"
+    ],
+    "sources": [
+      {
+        "title": "Microwave oven — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+        "evidence": [
+          "household microwave ovens usually come with a cooking power of between 600 and 1200 watts"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "energy in an alkaline aa battery"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה סוללות AA צריך, תיאורטית, כדי להפעיל מיקרוגל ביתי לדקה אחת?",
+    "unit": "סוללות",
+    "answer": 6.7,
+    "explanation": "כ-7 סוללות לדקה אחת! אז לחמם פיצה על סוללות – אפשרי, אבל זו כנראה הפיצה הכי יקרה שתאכלו.",
+    "id": "everyday-068",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "½ × 2,000 × 32² ≈ 1,020,000 ג׳אול",
+      "1,200,000 ÷ 1,020,000 ≈ 1.2"
+    ],
+    "assumptions": [
+      "מכונית של 2 טון ב-32 מטר לשנייה (115 קמ״ש)",
+      "סניקרס: כ-1.2 מיליון ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "kinetic energy of a 2- tonne vehicle at 32 metres per second (115 km/h or 72 mph)",
+          "approximate food energy of a snack such as a snickers bar (280 food calories)"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "לכמה מכוניות של 2 טון, בנסיעה של 115 קמ״ש, יש ביחד אנרגיית תנועה כמו האנרגיה שבחטיף סניקרס אחד?",
+    "unit": "מכוניות",
+    "answer": 1.2,
+    "explanation": "לכ-1.2 מכוניות! לחטיף שוקולד יש יותר אנרגיה ממכונית שדוהרת בכביש 6. אז כשאתם ״מתדלקים״ בתחנה – זה ממש מילולי.",
+    "id": "everyday-069",
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — Snickers energy (convoluted)"
+  },
+  {
+    "calculation": [
+      "10,000 צעדים = 8 ק״מ → 0.8 מטר לצעד",
+      "42,195 ÷ 0.8 ≈ 52,700"
+    ],
+    "assumptions": [
+      "צעד ממוצע: 0.8 מטר (בריצה הצעד ארוך יותר, אז בפועל קצת פחות צעדים)"
+    ],
+    "sources": [
+      {
+        "title": "Marathon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Marathon",
+        "evidence": [
+          "the modern 42.195 km (26.219 mi) standard distance"
+        ]
+      },
+      {
+        "title": "Pedometer — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pedometer",
+        "evidence": [
+          "a total of 10000 steps per day, equivalent to 8 kilometres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה צעדים יש במרתון שלם?",
+    "unit": "צעדים",
+    "answer": 53000,
+    "explanation": "כ-53 אלף צעדים – יותר מחמישה ימים של ״יעד הצעדים היומי״, ברצף אחד. והשעון החכם יבקש מכם לשתות.",
+    "id": "everyday-070",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "500,000,000 × 2.51 שניות ≈ 1,255,000,000 שניות",
+      "1,255,000,000 ÷ 31,557,600 ≈ 39.8"
+    ],
+    "assumptions": [
+      "כ-500 מיליון קוביות שנמכרו",
+      "שיא העולם בפתרון: 2.51 שניות, כל פעם מחדש"
+    ],
+    "sources": [
+      {
+        "title": "Rubik's Cube — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rubik's_Cube",
+        "evidence": [
+          "around 500 million cubes had been sold worldwide"
+        ]
+      },
+      {
+        "title": "Speedcubing — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Speedcubing",
+        "evidence": [
+          "the 3×3×3 rubik's cube is 2.51 seconds"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שנים ייקח לאלוף העולם לפתור את כל הקוביות ההונגריות שנמכרו אי פעם, בקצב השיא שלו?",
+    "unit": "שנים",
+    "answer": 40,
+    "explanation": "כ-40 שנה, בלי לישון ובלי לנגב את הזיעה. רוב הקוביות האלה, כאמור, לא נפתרו מאז שיצאו מהאריזה.",
+    "id": "everyday-071",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "384,399 ק״מ = 384,399,000,000 מ״מ",
+      "384,399,000,000 ÷ 0.1 ≈ 3,840,000,000,000 עוביים של דף",
+      "‏2⁴¹ ≈ 2,200,000,000,000 – עוד לא מספיק; ‏2⁴² ≈ 4,400,000,000,000 – כבר עבר",
+      "מספר הקיפולים: log₂ 3,840,000,000,000 ≈ 41.8 → 42"
+    ],
+    "assumptions": [
+      "דף בעובי 0.1 מ״מ (בתוך הטווח 70–180 מיקרון)",
+      "מתעלמים מהעובדה שאי אפשר באמת לקפל כל כך הרבה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "70 to 180 μm – thickness of paper"
+        ]
+      },
+      {
+        "title": "Moon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moon",
+        "evidence": [
+          "semi-major axis 384399 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים צריך לקפל דף נייר לחצי, שוב ושוב, כדי שהעובי שלו יגיע עד הירח?",
+    "unit": "קיפולים",
+    "answer": 42,
+    "explanation": "רק 42 קיפולים! כל קיפול מכפיל את העובי, והכפלות יוצאות משליטה מהר. בפועל, אגב, השיא הוא 12 קיפולים. אז הירח עוד מחכה.",
+    "id": "everyday-072",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "17 מצמוצים × 60 דקות = 1,020 מצמוצים בשעה",
+      "1,020 × 0.125 שניות ≈ 128 שניות",
+      "128 ÷ 3,600 × 100 ק״מ ≈ 3.5"
+    ],
+    "assumptions": [
+      "17 מצמוצים בדקה, כל אחד 125 אלפיות שנייה",
+      "נסיעה של שעה במהירות קבועה של 100 קמ״ש"
+    ],
+    "sources": [
+      {
+        "title": "Blinking — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blinking",
+        "evidence": [
+          "around 17 blinks per minute",
+          "the duration of a blink is on average 100–150 milliseconds"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "בנסיעה של שעה ב-100 קמ״ש, כמה קילומטרים אתם נוסעים עם עיניים עצומות – רק בגלל מצמוצים?",
+    "unit": "ק\"מ",
+    "answer": 3.5,
+    "explanation": "כ-3.5 ק״מ בעיניים עצומות! ועדיין, איכשהו, אתם מגיעים. המוח פשוט ״מדביק״ את התמונה ולא שם לב.",
+    "id": "everyday-073",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "תאוצה של 504g = פי 504 מכוח הכובד",
+      "1 ק״ג × 504 = 504"
+    ],
+    "assumptions": [
+      "תוף בקוטר 46 ס״מ שמסתובב 1,400 סיבובים בדקה בסחיטה: כ-504g"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (acceleration) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(acceleration)",
+        "evidence": [
+          "504 g clothes on washing machine, during dry spinning (46 cm drum at 1400 rpm)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בזמן סחיטה במכונת כביסה, כמה קילו ״שוקל״ בפועל זוג ג׳ינס שמשקלו קילו אחד?",
+    "unit": "ק\"ג",
+    "answer": 504,
+    "explanation": "כ-504 ק״ג! הבגדים חווים תאוצה של 504g – יותר מטייס קרב, יותר מפרעוש בקפיצה. ואחר כך אתם מתפלאים שהגרביים נעלמות.",
+    "id": "everyday-074",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (acceleration) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(acceleration)",
+        "evidence": [
+          "300 g soccer ball struck by foot"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "באיזו תאוצה, ביחידות g, נע כדור כדורגל ברגע הבעיטה?",
+    "unit": "g",
+    "answer": 300,
+    "explanation": "כ-300g! לשבריר שנייה, הכדור מאיץ חזק יותר מכל אדם שיכול לשרוד. אז אל תעמדו בחומה בלי סיבה טובה.",
+    "id": "everyday-075",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "היקף התוף: ‎π × 0.46 ≈ 1.445 מטר",
+      "1.445 × 1,400 סיבובים בדקה ≈ 2,023 מטר בדקה",
+      "2,023 × 10 ≈ 20,230 מטר ≈ 20"
+    ],
+    "assumptions": [
+      "תוף בקוטר 46 ס״מ, 1,400 סיבובים בדקה בסחיטה",
+      "10 דקות של סחיטה מלאה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (acceleration) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(acceleration)",
+        "evidence": [
+          "504 g clothes on washing machine, during dry spinning (46 cm drum at 1400 rpm)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים ״נוסעת״ גרב בתוך מכונת כביסה במהלך סחיטה של 10 דקות?",
+    "unit": "ק\"מ",
+    "answer": 20,
+    "explanation": "כ-20 ק״מ – כמעט חצי מרתון, בלי לצאת מהאמבטיה. אין פלא שחלק מהגרביים פשוט לא חוזרות.",
+    "id": "everyday-076",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8,000 מטר ÷ 10,000 צעדים = 0.8 מטר לצעד",
+      "1,000 ÷ 0.8 = 1,250"
+    ],
+    "assumptions": [
+      "10,000 צעדים הם כ-8 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Pedometer — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pedometer",
+        "evidence": [
+          "a total of 10000 steps per day, equivalent to 8 kilometres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה צעדים יש בקילומטר אחד, בהליכה רגילה?",
+    "unit": "צעדים",
+    "answer": 1250,
+    "explanation": "כ-1,250 צעדים. כלומר ״10,000 צעדים״ זה בערך 8 ק״מ – או הליכה מהבית לסופר והחוצה מהעיר.",
+    "id": "everyday-077",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (frequency) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(frequency)",
+        "evidence": [
+          "440 hz acoustic – concert pitch ( a above middle c; a 4 )"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים בשנייה רוטט צליל ה״לה״ שלפיו מכוונות תזמורות בכל העולם?",
+    "unit": "פעמים",
+    "answer": 440,
+    "explanation": "440 פעמים בשנייה! כשהתזמורת ״מתכוונת״ לפני הקונצרט, כולם מנסים להגיע בדיוק לזה. ומי שלא – כולם שומעים.",
+    "id": "everyday-078",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "24 תמונות בשנייה × 7,200 שניות = 172,800"
+    ],
+    "assumptions": [
+      "24 תמונות בשנייה",
+      "סרט של שעתיים"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (frequency) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(frequency)",
+        "evidence": [
+          "24 hz common frame rate of movies"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה תמונות נפרדות יש בסרט קולנוע באורך שעתיים?",
+    "unit": "תמונות",
+    "answer": 172800,
+    "explanation": "כ-172,800 תמונות! המוח שלכם מחבר אותן לתנועה רציפה. אז בעצם, כל סרט הוא ספר תמונות ענק שמדפדפים בו מהר מאוד.",
+    "id": "everyday-079",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3,600,000 ג׳אול ÷ 9,000 ג׳אול = 400"
+    ],
+    "assumptions": [
+      "קילוואט-שעה = 3.6 מיליון ג׳אול",
+      "סוללת AA אלקליין: כ-9,000 ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "1 kwh (kilowatt-hour)",
+          "energy in an alkaline aa battery"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה סוללות AA צריך כדי לאגור קילוואט-שעה אחד של חשמל מהשקע?",
+    "unit": "סוללות",
+    "answer": 400,
+    "explanation": "כ-400 סוללות! קילוואט-שעה עולה בחשבון החשמל פחות מכמה סוללות. אז לא, אל תחליפו את השקע בחבילות מהסופר.",
+    "id": "everyday-080",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,000,000 ÷ 7 ≈ 285,700"
+    ],
+    "assumptions": [
+      "טורבינת רוח סטנדרטית בשיא: 2 מגה-ואט",
+      "נורת LED ביתית: 7 ואט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "peak power output of ge 's standard wind turbine",
+          "the power consumption of a typical light-emitting diode (led) light bulb"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה נורות LED יכולה להדליק טורבינת רוח אחת, כשהיא מסתובבת בכל הכוח?",
+    "unit": "נורות",
+    "answer": 286000,
+    "explanation": "כ-286 אלף נורות – תאורה לעיר קטנה, מטורבינה אחת. בתנאי, כמובן, שהרוח משתפת פעולה.",
+    "id": "everyday-081",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,750 מ״מ ÷ 0.1 מ״מ = 17,500"
+    ],
+    "assumptions": [
+      "דף בעובי 0.1 מ״מ (בתוך הטווח 70–180 מיקרון)",
+      "גובה של 1.75 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "70 to 180 μm – thickness of paper",
+          "1.75 m – (5 feet 8 inches) – height of average us male human"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה דפי A4 צריך לערום כדי להגיע לגובה של אדם (1.75 מטר)?",
+    "unit": "דפים",
+    "answer": 17500,
+    "explanation": "כ-17,500 דפים – בערך 35 חבילות של נייר למדפסת. או, במונחי משרד: עבודה של שבוע לפני ביקורת.",
+    "id": "everyday-082",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1 ÷ 0.0000015 ≈ 667,000 ידיים",
+      "667,000 דקות ÷ 1,440 ≈ 463"
+    ],
+    "assumptions": [
+      "סיכוי לרויאל פלאש ביד אחת: 1.5×10⁻⁶",
+      "יד בכל דקה, 24/7"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (probability) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(probability)",
+        "evidence": [
+          "probability of being dealt a royal flush in poker"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם משחקים יד של פוקר בכל דקה בלי הפסקה, כמה ימים ייקח בממוצע עד שתקבלו רויאל פלאש?",
+    "unit": "ימים",
+    "answer": 460,
+    "explanation": "כ-460 ימים – יותר משנה וארבעה חודשים, בלי לישון ובלי לאכול. ואז, כמובן, כולם יקפלו.",
+    "id": "everyday-083",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1 ÷ 0.000000000000000274 ≈ 3,650,000,000,000,000 ניסיונות",
+      "3,650,000,000,000,000 ÷ 31,557,600 ≈ 116,000,000 שנים = 116"
+    ],
+    "assumptions": [
+      "סיכוי ל״אחד-אחד״ עשר פעמים ברצף: 2.74×10⁻¹⁶",
+      "ניסיון (סדרה של עשר זריקות) בכל שנייה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (probability) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(probability)",
+        "evidence": [
+          "probability of rolling snake eyes 10 times in a row on a pair of fair dice"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם זורקים זוג קוביות פעם בשנייה, כמה מיליוני שנים ייקח בממוצע לקבל ״אחד-אחד״ עשר פעמים ברצף?",
+    "unit": "מיליוני שנים",
+    "answer": 116,
+    "explanation": "כ-116 מיליון שנה! כשתצליחו, הדינוזאורים כבר יספיקו לחזור. וכולם יגידו שרימיתם.",
+    "id": "everyday-084",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1 ÷ 0.000000117 ≈ 8,550,000 טיסות",
+      "8,550,000 ÷ 365 ≈ 23,400"
+    ],
+    "assumptions": [
+      "סיכוי למוות לכל טיסה: 1.17×10⁻⁷",
+      "טיסה אחת בכל יום"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (probability) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(probability)",
+        "evidence": [
+          "death per aircraft journey"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "אם טסים כל יום, כמה שנים צפוי לעבור, לפי הסטטיסטיקה, עד טיסה קטלנית אחת?",
+    "unit": "שנים",
+    "answer": 23400,
+    "explanation": "כ-23 אלף שנה! הסיכוי למות בטיסה הוא בערך 1 ל-8.5 מיליון. הנסיעה לנתב״ג, כנראה, מסוכנת יותר.",
+    "id": "everyday-085",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "15,500 קילו-פסקל ÷ 101.325 ≈ 153 אטמוספרות",
+      "כל 10 מטר מים מוסיפים כאטמוספרה אחת → 153 × 10 ≈ 1,530"
+    ],
+    "assumptions": [
+      "עקב סטילטו של אישה במשקל 45 ק״ג: כ-15.5 מגה-פסקל ברגע הפגיעה ברצפה",
+      "כל 10 מטר מים מוסיפים כאטמוספרה אחת של לחץ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (pressure) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(pressure)",
+        "evidence": [
+          "pressure exerted by a 45 kg (100 lb) person wearing stiletto heels when a heel hits the floor",
+          "101.325 kpa 14.7 psi standard atmospheric press"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "לאיזה עומק מתחת לים צריך לצלול כדי להרגיש לחץ כמו זה שעקב סטילטו מפעיל על הרצפה?",
+    "unit": "מטרים",
+    "answer": 1530,
+    "explanation": "כ-1,500 מטר! עקב דק של אישה במשקל 45 ק״ג לוחץ על הרצפה כמו המים בעומק של קילומטר וחצי. לכן הפרקט בבית מתלונן.",
+    "id": "everyday-086",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4 × 4 × 2.5 = 40 מ״ק",
+      "40 × 1.2 = 48"
+    ],
+    "assumptions": [
+      "צפיפות האוויר בגובה פני הים: 1.2 ק״ג למ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (density) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(density)",
+        "evidence": [
+          "air 1.2 at sea level"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילו שוקל כל האוויר בחדר שינה בגודל 4 על 4 מטר, בגובה 2.5 מטר?",
+    "unit": "ק\"ג",
+    "answer": 48,
+    "explanation": "כ-48 ק״ג – בערך כמו עשרה חתולי בית! אתם פשוט לא מרגישים את זה, כי האוויר לוחץ מכל הכיוונים.",
+    "id": "everyday-087",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,000 ÷ 8 = 250 שניות",
+      "250 ÷ 60 ≈ 4.2"
+    ],
+    "assumptions": [
+      "טיפה בקוטר 3 מ״מ נופלת במהירות סופית של כ-8 מטר בשנייה",
+      "בסיס הענן בגובה 2 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Raindrop — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Raindrop",
+        "evidence": [
+          "a droplet with a diameter of 3 mm has a terminal velocity of approximately 8 m/s"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה דקות לוקח לטיפת גשם ליפול מענן בגובה שני קילומטרים?",
+    "unit": "דקות",
+    "answer": 4.2,
+    "explanation": "כ-4 דקות! טיפה גדולה נופלת בכ-8 מטר בשנייה – לא יותר, כי האוויר בולם אותה. אם לא היה אוויר, היא הייתה פוגעת בכם כמו כדור.",
+    "id": "everyday-088",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "100,000,000 ÷ 12 ≈ 8,330,000"
+    ],
+    "assumptions": [
+      "ההפרש במתח בין קצות ברק: כ-100 מיליון וולט",
+      "מצבר רכב: 12 וולט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (voltage) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(voltage)",
+        "evidence": [
+          "the potential difference between the ends of a typical lightning bolt",
+          "12 v typical car battery"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מצברים של מכונית צריך לחבר בטור כדי להגיע למתח של ברק?",
+    "unit": "מצברים",
+    "answer": 8300000,
+    "explanation": "כ-8.3 מיליון מצברים, אחד אחרי השני! ברק אחד שווה ערימת מצברים שלא נכנסת באף חניון. אל תנסו את זה בבית.",
+    "id": "everyday-089",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "0.07 ÷ 0.06 ≈ 1.2"
+    ],
+    "assumptions": [
+      "טיסה טרנס-אטלנטית: כ-0.07 מיליסיוורט",
+      "צילום חזה (שני כיוונים): כ-0.06 מיליסיוורט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (radiation) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(radiation)",
+        "evidence": [
+          "acute - transatlantic airplane flight",
+          "acute - chest x-ray (ap+lat)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "טיסה אחת מעבר לאוקיינוס האטלנטי חושפת אתכם לקרינה כמו כמה צילומי חזה ברנטגן?",
+    "unit": "צילומים",
+    "answer": 1.2,
+    "explanation": "כמו צילום חזה אחד ועוד קצת! בגובה של מטוס יש יותר קרינה קוסמית. אבל אל דאגה – זו עדיין כמות קטנה מאוד.",
+    "id": "everyday-090",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (temperature) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(temperature)",
+        "evidence": [
+          "average temperature of a sauna"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה מעלות צלזיוס חם, בממוצע, בתוך סאונה?",
+    "unit": "מעלות",
+    "answer": 80,
+    "explanation": "כ-80 מעלות – החום שבו אלכוהול כבר רותח! ובכל זאת יושבים שם בכיף, כי האוויר יבש. במים בחום כזה – לא הייתם מחזיקים שנייה.",
+    "id": "everyday-091",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1 ÷ 0.000000117 ≈ 8,550,000",
+      "16,273,488 ÷ 8,550,000 ≈ 1.9"
+    ],
+    "assumptions": [
+      "סיכוי למוות לכל טיסה: 1.17×10⁻⁷",
+      "לוטו ישראלי: סיכוי של 1 ל-16,273,488"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (probability) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(probability)",
+        "evidence": [
+          "death per aircraft journey"
+        ]
+      },
+      {
+        "title": "לוטו — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9C%D7%95%D7%98%D7%95",
+        "evidence": [
+          "בקירוב 1 ל-16 מיליון (16273488 ליתר דיוק)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה גדול הסיכוי למות בטיסה אחת מהסיכוי לזכות בלוטו עם טבלה אחת?",
+    "unit": "פי",
+    "answer": 1.9,
+    "explanation": "פי 1.9! ובכל זאת, אנשים מפחדים לטוס ומתלהבים מהלוטו. שני הסיכויים, בכל מקרה, זעירים מאוד.",
+    "id": "everyday-092",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8 ק״מ × 7 = 56"
+    ],
+    "assumptions": [
+      "10,000 צעדים הם כ-8 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Pedometer — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pedometer",
+        "evidence": [
+          "a total of 10000 steps per day, equivalent to 8 kilometres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים הולכים בשבוע, אם עושים 10,000 צעדים בכל יום?",
+    "unit": "ק\"מ",
+    "answer": 56,
+    "explanation": "כ-56 ק״מ בשבוע – יותר ממרתון! ובשנה – כמעט 3,000 ק״מ, בלי לשים לב.",
+    "id": "everyday-093",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "the time for a human walking at average speed of 1.4 m/s to walk 1 kilometre"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה דקות לוקח, בממוצע, ללכת קילומטר אחד ברגל?",
+    "unit": "דקות",
+    "answer": 11.8,
+    "explanation": "כ-12 דקות. אז אם וייז אומר ״הליכה של 5 דקות״ – בדרך כלל זה 400 מטר. ואם זה בעלייה בירושלים – תוסיפו.",
+    "manualCheck": "Source row: \"7.1 hs (11 min 50 s): the time for a human walking at average speed of 1.4 m/s to walk 1 kilometre\" = 11.8 minutes.",
+    "id": "everyday-094",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8.95 − 8.38 = 0.57 מטר = 57"
+    ],
+    "assumptions": [
+      "קפיצת השיא: 8.95 מטר",
+      "אוטובוס רוטמאסטר: 8.38 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "8.95 m – longest long jump by a human ( mike powell )",
+          "8.38 m – the length of a london bus ( aec routemaster )"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בכמה סנטימטרים ארוכה קפיצת השיא העולמי לרוחק מאוטובוס לונדוני אדום?",
+    "unit": "ס\"מ",
+    "answer": 57,
+    "explanation": "ב-57 ס״מ! מייק פאוול היה יכול לקפוץ מעל אוטובוס קומתיים לאורכו – ועוד לנחות בנוחות. הנהג בטח היה מבקש כרטיס.",
+    "id": "everyday-095",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "24 × 7,200 = 172,800 פריימים",
+      "172,800 × 157 מיליגרם ≈ 27,100,000 מיליגרם ≈ 27"
+    ],
+    "assumptions": [
+      "פריים של סרט 35 מ״מ: 157 מיליגרם",
+      "24 פריימים בשנייה, שעתיים"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "a frame of 35mm motion picture film (157 milligrams)"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (frequency) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(frequency)",
+        "evidence": [
+          "24 hz common frame rate of movies"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילו שוקל סרט צילום של 35 מ״מ, לסרט קולנוע באורך שעתיים?",
+    "unit": "ק\"ג",
+    "answer": 27,
+    "explanation": "כ-27 ק״ג של צלולואיד – כמו שישה חתולי בית. מקרין שהיה צריך להחליף סלילים באמצע הסרט ידע בדיוק כמה זה שוקל.",
+    "id": "everyday-096",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,500 מ״ל ÷ 5 מ״ל = 300"
+    ],
+    "assumptions": [
+      "כפית: 5 מ״ל"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "3.55–5 × 10 -6 one teaspoon"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה כפיות מים יש בבקבוק מים גדול של 1.5 ליטר?",
+    "unit": "כפיות",
+    "answer": 300,
+    "explanation": "300 כפיות! אז כשאומרים ״רק כפית סוכר״ לקפה – בבקבוק כזה זה היה 300 כפיות. בבקשה, לא.",
+    "id": "everyday-097",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "110,000,000 ÷ 1,200,000 ≈ 92"
+    ],
+    "assumptions": [
+      "כל הטור: כ-1.1×10⁸ ג׳אול (90 שעות ב-5 ואט לק״ג, רוכב של 65 ק״ג)",
+      "סניקרס: כ-1.2 מיליון ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "1 tour de france , or ~90 hours ridden at 5 w/kg by a 65 kg rider",
+          "approximate food energy of a snack such as a snickers bar (280 food calories)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "רוכב בטור דה פראנס משקיע בכל המרוץ אנרגיה מכנית כמו כמה חטיפי סניקרס?",
+    "unit": "חטיפים",
+    "answer": 92,
+    "explanation": "רק כ-92 סניקרס של עבודה ״נטו״ – 3,500 ק״מ על אופניים. הגוף כמובן שורף פי כמה, כי רוב האנרגיה הופכת לחום. אז בפועל – הרבה יותר שוקולד.",
+    "id": "everyday-098",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4,500,000,000 ÷ 1,000,000,000 = 4.5"
+    ],
+    "assumptions": [
+      "מקרר סטנדרטי: כ-4.5 מיליארד ג׳אול בשנה",
+      "ברק ממוצע: כמיליארד ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "average annual energy usage of a standard refrigerator",
+          "energy in an average lightning bolt (thunder)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "המקרר שלכם צורך בשנה אנרגיה כמו כמה ברקים?",
+    "unit": "ברקים",
+    "answer": 4.5,
+    "explanation": "כ-4.5 ברקים בשנה! מכשיר שקט בפינה של המטבח, שבולע אנרגיה של סופת ברקים קטנה. רק בלי הרעם.",
+    "id": "everyday-099",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "125 ג׳אול ÷ 0.04 ג׳אול בשנייה ≈ 3,125 שניות",
+      "3,125 ÷ 60 ≈ 52"
+    ],
+    "assumptions": [
+      "אנרגיית תנועה של כדור בייסבול בזריקה ממוצעת: 125 ג׳אול",
+      "נורית LED קטנה צורכת 0.04 ג׳אול בשנייה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "kinetic energy of a regulation (standard) baseball",
+          "use of a typical led for 1 second"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כדור בייסבול שנזרק במהירות רגילה – לכמה דקות האנרגיה שלו יכולה להדליק נורית LED קטנה?",
+    "unit": "דקות",
+    "answer": 52,
+    "explanation": "כ-52 דקות! זריקה אחת, כמעט שעה של אור. אז אולי כדאי לחבר את המגרשים בליגה לרשת החשמל.",
+    "id": "everyday-100",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "500,000,000 × 5.5 ס״מ = 2,750,000,000 ס״מ = 27,500 ק״מ"
+    ],
+    "assumptions": [
+      "כ-500 מיליון קוביות שנמכרו",
+      "קובייה בגובה 5.5 ס״מ"
+    ],
+    "sources": [
+      {
+        "title": "Rubik's Cube — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rubik's_Cube",
+        "evidence": [
+          "around 500 million cubes had been sold worldwide"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "5.5 × 5.5 × 5.5 cm – dimensions of a standard 3x3x3 rubik's cube"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם מערימים את כל הקוביות ההונגריות שנמכרו אי פעם, לאיזה גובה, בקילומטרים, תגיע הערימה?",
+    "unit": "ק\"מ",
+    "answer": 27500,
+    "explanation": "כ-27,500 ק״מ – פי 66 מגובה תחנת החלל! מגדל של צבעים שאף אחד, כמובן, לא פתר.",
+    "id": "everyday-101",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4,184 ג׳אול × 80 מעלות ≈ 335,000 ג׳אול",
+      "335,000 ÷ 2,000 ואט ≈ 167 שניות",
+      "167 ÷ 60 ≈ 2.8"
+    ],
+    "assumptions": [
+      "קומקום של 2,000 ואט (אמצע הטווח 1,000–3,000)",
+      "חימום ליטר מים במעלה: כ-4,184 ג׳אול; מ-20 ל-100 מעלות"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "heat output of a domestic electric kettle"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "4.184 j ≡ 1 thermochemical calorie (small calorie)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה דקות לוקח, תיאורטית, לקומקום של 2,000 ואט להרתיח ליטר מים שמתחיל ב-20 מעלות?",
+    "unit": "דקות",
+    "answer": 2.8,
+    "explanation": "כ-2.8 דקות, אם שום חום לא בורח. בפועל קצת יותר – אבל עדיין פחות מהזמן שלוקח להחליט איזה תה לשתות.",
+    "id": "everyday-102",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4,500,000,000 ג׳אול ÷ 3,600,000 = 1,250 קוט״ש בשנה",
+      "1,250 ÷ 365 ≈ 3.4"
+    ],
+    "assumptions": [
+      "מקרר סטנדרטי: כ-4.5 מיליארד ג׳אול בשנה",
+      "קילוואט-שעה = 3.6 מיליון ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "average annual energy usage of a standard refrigerator",
+          "1 kwh (kilowatt-hour)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילוואט-שעה צורך מקרר ביתי רגיל ביום, בממוצע?",
+    "unit": "קוט״ש",
+    "answer": 3.4,
+    "explanation": "כ-3.4 קוט״ש ביום – בערך כמו להשאיר קומקום רותח קצת יותר משעה וחצי. כל יום. רק בשביל שהחלב יישאר קר.",
+    "id": "everyday-103",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "7 ואט × 8,760 שעות ≈ 61,300 ואט-שעה ≈ 61"
+    ],
+    "assumptions": [
+      "נורת LED: 7 ואט",
+      "365 ימים × 24 שעות"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "the power consumption of a typical light-emitting diode (led) light bulb"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילוואט-שעה צורכת נורת LED ביתית שדולקת שנה שלמה בלי הפסקה?",
+    "unit": "קוט״ש",
+    "answer": 61,
+    "explanation": "כ-61 קוט״ש – פחות ממה שמקרר צורך בשלושה שבועות. אז ״כבו את האור!״ זה נחמד, אבל המקרר הוא החשוד האמיתי.",
+    "id": "everyday-104",
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — LED kWh (textbook)"
+  },
+  {
+    "calculation": [
+      "8,400,000 ג׳אול ÷ 7 ואט = 1,200,000 שניות",
+      "1,200,000 ÷ 86,400 ≈ 13.9"
+    ],
+    "assumptions": [
+      "צריכה יומית: 2,000 קלוריות (8.4 מיליון ג׳אול)",
+      "נורת LED: 7 ואט, בלי הפסדים"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "recommended food energy intake per day for a moderately active woman (2000 food calories)"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "the power consumption of a typical light-emitting diode (led) light bulb"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ימים הייתה יכולה האנרגיה של כל האוכל שאתם אוכלים ביום אחד להדליק נורת LED?",
+    "unit": "ימים",
+    "answer": 14,
+    "explanation": "כשבועיים! 2,000 קלוריות של אוכל – מספיק לנורה קטנה לשבועיים שלמים. אתם, לעומת זאת, צריכים להתחיל מחדש מחר בבוקר.",
+    "id": "everyday-105",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "14 קילוואט × 1 שעה = 14 קוט״ש",
+      "14 ÷ 3.4 ≈ 4.1"
+    ],
+    "assumptions": [
+      "רכב חשמלי בנסיעה בכביש מהיר: כ-14 קילוואט",
+      "מקרר: כ-3.4 קוט״ש ביום (1,250 בשנה)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "average power consumption of an electric car on epa 's highway test schedule"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "average annual energy usage of a standard refrigerator"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "נסיעה של שעה ברכב חשמלי בכביש מהיר צורכת חשמל כמו כמה ימים של מקרר ביתי?",
+    "unit": "ימים",
+    "answer": 4.1,
+    "explanation": "כארבעה ימים של מקרר! רכב חשמלי חסכוני מאוד – אבל שעה בכביש 6 עדיין שווה כמעט שבוע של חלב קר.",
+    "id": "everyday-106",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "9,000 ג׳אול ÷ 801 ג׳אול למטר ≈ 11.2"
+    ],
+    "assumptions": [
+      "סוללת AA אלקליין: כ-9,000 ג׳אול",
+      "הרמת אדם של 81.7 ק״ג במטר: 801 ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "energy in an alkaline aa battery",
+          "amount of work needed to lift a man with an average weight (81.7 kg) one meter above earth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "לאיזה גובה, תיאורטית, יכולה סוללת AA אחת להרים אדם של 82 ק״ג?",
+    "unit": "מטרים",
+    "answer": 11.2,
+    "explanation": "לכ-11 מטר – שלוש-ארבע קומות! סוללה קטנה מהמגירה הייתה מעלה אתכם לגג של בניין קטן. בתנאי שאין שום הפסדים, כמובן.",
+    "id": "everyday-107",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "30 × 100 ואט = 3,000 ואט",
+      "3,000 ÷ 2,000 = 1.5"
+    ],
+    "assumptions": [
+      "כל תלמיד במנוחה מפיק כ-100 ואט חום",
+      "קומקום: 2,000 ואט (אמצע הטווח)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "approximate basal metabolic rate of an adult human body",
+          "heat output of a domestic electric kettle"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כיתה של 30 תלמידים, ששקטים לגמרי, מחממת את החדר כמו כמה קומקומים רותחים?",
+    "unit": "קומקומים",
+    "answer": 1.5,
+    "explanation": "כמו קומקום וחצי! לכן בכיתה עם חלונות סגורים נהיה חם כל כך מהר. ועוד לא דיברנו על מה שקורה בהפסקה.",
+    "id": "everyday-108",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3,800 ליטר × 365 ≈ 1,387,000 ליטר",
+      "1,387,000 ÷ 2,500,000 ≈ 0.55 = 55%"
+    ],
+    "assumptions": [
+      "טביעת מים ממוצעת: כ-3,800 ליטר ביום"
+    ],
+    "sources": [
+      {
+        "title": "Water footprint — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Water_footprint",
+        "evidence": [
+          "liters per person per day"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "טביעת המים השנתית של אדם ממוצע – כל המים שהושקעו באוכל ובמוצרים שלו – ממלאת איזה אחוז מבריכה אולימפית?",
+    "unit": "אחוזים",
+    "answer": 55,
+    "explanation": "יותר מחצי בריכה אולימפית בשנה – לכל אחד! ורובה בכלל לא יוצאת מהברז, אלא מסתתרת בלחם, בבשר ובקפה.",
+    "id": "everyday-109",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "915,103,765 ÷ 525,960 דקות בשנה ≈ 1,740"
+    ],
+    "assumptions": [
+      "915,103,765 צירופים של שש לבנים 2×4",
+      "צירוף אחד בדקה, בלי הפסקות"
+    ],
+    "sources": [
+      {
+        "title": "Lego — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lego",
+        "evidence": [
+          "six bricks of 2 × 4 studs can be combined in 915103765 ways"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם בונים צירוף חדש של שש לבני לגו (2×4) בכל דקה, כמה שנים ייקח לנסות את כל הצירופים?",
+    "unit": "שנים",
+    "answer": 1740,
+    "explanation": "כ-1,740 שנה! שש לבנים פשוטות – ואפשרויות לכמעט שני אלף שנה של בנייה בלי הפסקה. ואז מגיע האח הקטן ומפרק הכול.",
+    "id": "everyday-110",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "the length of the julian year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה שניות יש בשנה אחת?",
+    "unit": "שניות",
+    "answer": 31557600,
+    "explanation": "כ-31.5 מיליון שניות! וכל אחת מהן הזדמנות לנחש מספר מטורף. (שנה ״ממוצעת״, כולל רבע יום של שנה מעוברת.)",
+    "manualCheck": "Source row: \"31.5576 Ms (365.25 d): the length of the Julian year\" = 31,557,600 seconds.",
+    "id": "everyday-111",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,500 מ״ק ÷ 7,140 מ״ר ≈ 0.35 מטר = 35"
+    ],
+    "assumptions": [
+      "בריכה אולימפית: 2,500 מ״ק",
+      "מגרש כדורגל: 7,140 מ״ר, אטום לגמרי"
+    ],
+    "sources": [
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "7140 m 2 size of a typical football (soccer) field"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "אם שופכים בריכה אולימפית שלמה על מגרש כדורגל, לאיזה גובה, בסנטימטרים, יגיעו המים?",
+    "unit": "ס\"מ",
+    "answer": 35,
+    "explanation": "כ-35 ס״מ – עד הברכיים בערך. משחק כזה היה נגמר בתיקו 0–0, וכל השחקנים היו חוזרים הביתה עם גרביים רטובות.",
+    "id": "everyday-112",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5 × 6 × 365 = 10,950"
+    ],
+    "assumptions": [
+      "הורדת מים מלאה: כ-6 ליטר",
+      "חמש פעמים ביום, כל יום"
+    ],
+    "sources": [
+      {
+        "title": "Flush toilet — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Flush_toilet",
+        "evidence": [
+          "compared to about six litres (1.6 us gal) the feces flush"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה ליטר מים יורדים באסלה בשנה, אם מורידים את המים חמש פעמים ביום במיכל של 6 ליטר?",
+    "unit": "ליטר",
+    "answer": 11000,
+    "explanation": "כ-11 אלף ליטר בשנה – בערך 70 אמבטיות, רק בשביל ללחוץ על הכפתור. לכן יש כפתור קטן וכפתור גדול. תשתמשו בקטן.",
+    "id": "everyday-113",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "60 ÷ 7 ≈ 8.6"
+    ],
+    "assumptions": [
+      "נורת להט ביתית: 60 ואט",
+      "נורת LED ביתית: 7 ואט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "the power consumption of a typical household incandescent light bulb",
+          "the power consumption of a typical light-emitting diode (led) light bulb"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה נורות LED צורכות ביחד חשמל כמו נורת להט ישנה אחת של 60 ואט?",
+    "unit": "נורות",
+    "answer": 8.6,
+    "explanation": "כמעט 9 נורות LED! אז ההחלפה לנורות חדשות היא לא רק טרנד – זה בערך תשע פעמים פחות חשמל לאותו חדר.",
+    "id": "everyday-114",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,200,000 ג׳אול ÷ 60 ואט = 20,000 שניות",
+      "20,000 ÷ 3,600 ≈ 5.6"
+    ],
+    "assumptions": [
+      "סניקרס: כ-1.2 מיליון ג׳אול, בלי הפסדים",
+      "נורת להט: 60 ואט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "approximate food energy of a snack such as a snickers bar (280 food calories)"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "the power consumption of a typical household incandescent light bulb"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שעות יכולה נורת להט ישנה של 60 ואט לדלוק על האנרגיה של חטיף סניקרס אחד?",
+    "unit": "שעות",
+    "answer": 5.6,
+    "explanation": "כ-5.6 שעות – ערב שלם של אור, מחטיף אחד! ונורת LED הייתה דולקת על אותו חטיף כמעט יומיים.",
+    "id": "everyday-115",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "60 ואט × 8 × 365 ≈ 175 קוט״ש",
+      "175 ÷ 3.4 ≈ 51"
+    ],
+    "assumptions": [
+      "נורת להט: 60 ואט, 8 שעות בלילה",
+      "מקרר: כ-3.4 קוט״ש ביום"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "the power consumption of a typical household incandescent light bulb"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "average annual energy usage of a standard refrigerator"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "נורת להט של 60 ואט שדולקת כל לילה שמונה שעות – לכמה ימים של מקרר שווה החשמל שלה בשנה?",
+    "unit": "ימים",
+    "answer": 51,
+    "explanation": "לכ-51 ימים של מקרר! נורה אחת ״שכוחה״ במרפסת צורכת בשנה כמו המקרר בחודש וחצי. החלפה ל-LED – וזה יורד לשישה ימים.",
+    "id": "everyday-116",
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — bulb vs fridge (convoluted)"
+  },
+  {
+    "calculation": [
+      "0.25 ליטר × 4,184 × 80 מעלות ≈ 83,700 ג׳אול לכוס",
+      "3,600,000 ÷ 83,700 ≈ 43"
+    ],
+    "assumptions": [
+      "כוס של 250 מ״ל, מ-20 ל-100 מעלות",
+      "קילוואט-שעה = 3.6 מיליון ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "1 kwh (kilowatt-hour)",
+          "4.184 j ≡ 1 thermochemical calorie (small calorie)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה כוסות תה אפשר להרתיח בקילוואט-שעה אחד של חשמל?",
+    "unit": "כוסות",
+    "answer": 43,
+    "explanation": "כ-43 כוסות, אם שום חום לא הולך לאיבוד. קילוואט-שעה – פחות משקל בחשבון החשמל – ואחר הצהריים של כל הכיתה מסודר.",
+    "id": "everyday-117",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "0.25 ליטר × 4,184 × 40 מעלות ≈ 41,800 ג׳אול",
+      "41,800 ÷ 1,100 ואט ≈ 38"
+    ],
+    "assumptions": [
+      "מיקרוגל: 1,100 ואט",
+      "חלב מתחמם בערך כמו מים"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "power of a microwave oven"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "4.184 j ≡ 1 thermochemical calorie (small calorie)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה שניות צריך, תיאורטית, כדי לחמם כוס חלב (250 מ״ל) במיקרוגל מ-20 ל-60 מעלות?",
+    "unit": "שניות",
+    "answer": 38,
+    "explanation": "כ-38 שניות – אם כל האנרגיה נכנסת לחלב. בפועל לוקח קצת יותר, כי חלק מהגלים מחממים את הכוס, את הצלחת ואת האוויר.",
+    "id": "everyday-118",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4,500,000,000 ÷ 9,000 = 500,000"
+    ],
+    "assumptions": [
+      "מקרר: כ-4.5 מיליארד ג׳אול בשנה",
+      "סוללת AA: כ-9,000 ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "average annual energy usage of a standard refrigerator",
+          "energy in an alkaline aa battery"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה סוללות AA היה צריך כדי להפעיל מקרר ביתי במשך שנה שלמה?",
+    "unit": "סוללות",
+    "answer": 500000,
+    "explanation": "כחצי מיליון סוללות! מגדל של סוללות בשביל חלב קר וגבינה צהובה. בגלל זה, כנראה, המקרר מחובר לקיר.",
+    "id": "everyday-119",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4,491,863 שניות ÷ 86,400 ≈ 52"
+    ],
+    "assumptions": [
+      "4,491,863 אבנים שהופלו ברצף אחד (2009)",
+      "אבן אחת בכל שנייה, 24/7"
+    ],
+    "sources": [
+      {
+        "title": "Domino toppling — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Domino_toppling",
+        "evidence": [
+          "the world record of most dominoes toppled in one chain reaction was set to be 4491863"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2009,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ימים ייקח לאדם אחד להעמיד את כל אבני הדומינו של שיא העולם, אבן אחת בשנייה ובלי הפסקה?",
+    "unit": "ימים",
+    "answer": 52,
+    "explanation": "כ-52 ימים בלי לישון! ואז מישהו מתעטש ליד האבן הראשונה. בשיא האמיתי, כמובן, עבדו צוותים שלמים במשך שבועות.",
+    "id": "everyday-120",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "36,000,000,000 ÷ 132,000,000 ≈ 273"
+    ],
+    "assumptions": [
+      "כ-36 מיליארד לבני לגו בשנה",
+      "כ-132 מיליון לידות בשנה (2024)"
+    ],
+    "sources": [
+      {
+        "title": "Lego — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lego",
+        "evidence": [
+          "annual production of the bricks averages approximately 36 billion"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "the total number of births globally, as of 2024, is approximately 132 million/year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2024,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה לבני לגו מייצרים בשנה על כל תינוק שנולד בעולם?",
+    "unit": "לבנים",
+    "answer": 270,
+    "explanation": "כ-270 לבנים לכל תינוק! מספיק כדי שכל ילד בעולם ידרוך על לבנה בחושך כמה מאות פעמים בחייו.",
+    "id": "everyday-121",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10,000 צעדים ≈ 8 ק״מ",
+      "8 × 11.8 דקות ≈ 94"
+    ],
+    "assumptions": [
+      "10,000 צעדים הם כ-8 ק״מ",
+      "קילומטר הליכה בקצב ממוצע: 11 דקות ו-50 שניות"
+    ],
+    "sources": [
+      {
+        "title": "Pedometer — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pedometer",
+        "evidence": [
+          "a total of 10000 steps per day, equivalent to 8 kilometres"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "the time for a human walking at average speed of 1.4 m/s to walk 1 kilometre"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה דקות של הליכה צריך כדי להגיע ל-10,000 צעדים ביום?",
+    "unit": "דקות",
+    "answer": 94,
+    "explanation": "כשעה וחצי של הליכה! זה הרבה פחות מפחיד כשמחלקים את זה: הליכה לעבודה, לסופר, ואולי עלייה אחת במדרגות במקום במעלית.",
+    "id": "everyday-122",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "930,000 ÷ 355 ≈ 2,620 דקות",
+      "2,620 ÷ 60 ≈ 43.7"
+    ],
+    "assumptions": [
+      "כ-930 אלף מילים",
+      "קריאה שקטה ממוצעת: 355 מילים בדקה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "930000 words in the king james version of the bible"
+        ]
+      },
+      {
+        "title": "Words per minute — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Words_per_minute",
+        "evidence": [
+          "average silent reading speed, using huey's standardized method is 5.91 words per second (355 wpm)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה שעות לוקח לקרוא בשקט את כל התרגום האנגלי של כתבי הקודש (קינג ג׳יימס), בקצב קריאה ממוצע?",
+    "unit": "שעות",
+    "answer": 44,
+    "explanation": "כ-44 שעות – בערך שבוע עבודה של קריאה, בלי הפסקות. אז מי שאומר ״קראתי את כל זה״ – כנראה השקיע.",
+    "id": "everyday-123",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "9,000 ג׳אול ÷ 8 ואט = 1,125 שניות",
+      "1,125 ÷ 60 ≈ 19"
+    ],
+    "assumptions": [
+      "מחולל ידני: כ-8 ואט",
+      "סוללת AA: כ-9,000 ג׳אול, בלי הפסדים"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "human-powered equipment using a hand crank"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "energy in an alkaline aa battery"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה דקות צריך לסובב מחולל ידני (8 ואט) כדי לייצר את האנרגיה של סוללת AA אחת?",
+    "unit": "דקות",
+    "answer": 19,
+    "explanation": "כ-19 דקות של סיבוב רצוף, בלי הפסקה! בפעם הבאה שהשלט נגמר – תעריכו את הסוללה. היא עבדה קשה.",
+    "id": "everyday-124",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5 ואט לק״ג × 65 ק״ג = 325 ואט",
+      "325 ÷ 7 ≈ 46"
+    ],
+    "assumptions": [
+      "רוכב של 65 ק״ג ב-5 ואט לכל ק״ג (קצב הטור)",
+      "נורת LED: 7 ואט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "1 tour de france , or ~90 hours ridden at 5 w/kg by a 65 kg rider"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "the power consumption of a typical light-emitting diode (led) light bulb"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "רוכב טור דה פראנס בקצב מרוץ יכול להדליק בהספק שלו כמה נורות LED?",
+    "unit": "נורות",
+    "answer": 46,
+    "explanation": "כ-46 נורות! אדם אחד על אופניים מאיר בית שלם. אבל רק כל עוד הוא מדווש – ואחרי חמש שעות הוא ירצה פסטה.",
+    "id": "everyday-125",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "22,570 ק״ג למ״ק × 0.0015 מ״ק ≈ 33.9"
+    ],
+    "assumptions": [
+      "צפיפות אוסמיום: 22,570 ק״ג למ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (density) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(density)",
+        "evidence": [
+          "osmium 22570 densest natural element on earth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילו היה שוקל בקבוק של 1.5 ליטר, אם היה מלא באוסמיום – היסוד הצפוף ביותר בטבע?",
+    "unit": "ק\"ג",
+    "answer": 34,
+    "explanation": "כ-34 ק״ג – כמו שבעה חתולי בית בתוך בקבוק אחד! שימו לב: לא להרים מהמדף העליון בסופר.",
+    "id": "everyday-126",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "100,000 ÷ 9.8 ≈ 10,200 ק״ג ≈ 10"
+    ],
+    "assumptions": [
+      "כוח ממוצע של חגורה וכרית בפגיעה במחסום ב-100 קמ״ש: 100 קילו-ניוטון"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (force) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(force)",
+        "evidence": [
+          "the average force applied by seatbelt and airbag to a restrained passenger in a car which hits a stationary barrier at 100 km/h",
+          "nominal weight of a 1 kg (2.2 lb) object at sea level on earth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בתאונה חזיתית ב-100 קמ״ש, החגורה והכרית מחזיקות את הנוסע בכוח השקול למשקל של כמה טונות?",
+    "unit": "טונות",
+    "answer": 10,
+    "explanation": "כ-10 טון – כמו שני פילים שנשענים עליכם לשבריר שנייה! ולמרות זאת, זה מה שמציל חיים. אז חגורה – תמיד, גם בנסיעה לסופר.",
+    "id": "everyday-127",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Rubik's Cube — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rubik's_Cube",
+        "evidence": [
+          "one could cover the earth's surface 275 times"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם הייתה לכם קובייה הונגרית אחת לכל סידור אפשרי שלה, כמה פעמים הן היו מכסות את כל פני כדור הארץ?",
+    "unit": "פעמים",
+    "answer": 275,
+    "explanation": "275 פעמים! לקובייה יש יותר מ-43 קווינטיליון סידורים. ובכל זאת, אפשר לפתור כל אחד מהם בעשרים מהלכים לכל היותר.",
+    "id": "everyday-128",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "365 ÷ 23.6 ≈ 15.5 → 15"
+    ],
+    "assumptions": [
+      "צריכה ממוצעת בארה״ב: 23.6 גלילים לאדם בשנה"
+    ],
+    "sources": [
+      {
+        "title": "Toilet paper — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Toilet_paper",
+        "evidence": [
+          "an average of 23.6 rolls per capita per year is used"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כל כמה ימים גומר אמריקאי ממוצע גליל נייר טואלט?",
+    "unit": "ימים",
+    "answer": 15,
+    "explanation": "כל 15 ימים בערך, כלומר כ-24 גלילים בשנה לאדם. בכל ארצות הברית נמכרים יותר משבעה מיליארד גלילים בשנה.",
+    "id": "everyday-129",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "שנה = 365 × 24 × 3,600 = 31,536,000 שניות",
+      "14,000,000,000 ÷ 31,536,000 ≈ 444"
+    ],
+    "assumptions": [
+      "כ-14 מיליארד עפרונות מיוצרים בשנה"
+    ],
+    "sources": [
+      {
+        "title": "Pencil — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pencil",
+        "evidence": [
+          "over 14 billion pencils are manufactured worldwide annually"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה עפרונות מייצרים בעולם בכל שנייה?",
+    "unit": "עפרונות",
+    "answer": 444,
+    "explanation": "כ-444 עפרונות בשנייה – יותר מ-14 מיליארד בשנה. גם בעידן המסכים, העיפרון עוד מחזיק מעמד.",
+    "id": "everyday-130",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "משקל זכר אסייתי ממוצע: (3.5 + 4.6) ÷ 2 ≈ 4.05 טון",
+      "20 ÷ 4.05 ≈ 4.9 → 5"
+    ],
+    "assumptions": [
+      "מתיחת מיתרים כוללת: יותר מ-20 טון; פיל אסייתי זכר: 3.5–4.6 טון"
+    ],
+    "sources": [
+      {
+        "title": "Piano — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Piano",
+        "evidence": [
+          "string tension that can exceed 20 tons ( 180 kilonewtons ) in total"
+        ]
+      },
+      {
+        "title": "Elephant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elephant",
+        "evidence": [
+          "asian elephant ( elephas maximus ) male : 261–289 cm (8 ft 7 in – 9 ft 6 in) (shoulder height), 3.5–4.6 t"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כל המיתרים בפסנתר מושכים יחד את המסגרת שלו. בכוח שקול למשקל של כמה פילים אסייתיים?",
+    "unit": "פילים",
+    "answer": 5,
+    "explanation": "בערך חמישה פילים! מתיחת המיתרים בפסנתר יכולה לעבור 20 טון. לכן יש בתוכו מסגרת ברזל כבדה – בלעדיה הוא היה מתקפל לתוך עצמו.",
+    "id": "everyday-131",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Rain — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rain",
+        "evidence": [
+          "large 5 mm (0.20 in) drops impact at around 9 m/s (30 ft/s) or 32 km/h"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "באיזו מהירות, בקמ״ש, פוגעת בקרקע טיפת גשם גדולה, בקוטר 5 מ״מ?",
+    "unit": "קמ\"ש",
+    "answer": 32,
+    "explanation": "כ-32 קמ״ש – בערך כמו אופניים בירידה. טיפה זעירה של טפטוף פוגעת רק ב-7 קמ״ש בערך.",
+    "id": "everyday-132",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "130,000,000 ÷ 52 = 2,500,000 שנים ≈ 2.5 מיליון"
+    ],
+    "assumptions": [
+      "כ-130 מיליון ספרים שונים; 52 שבועות בשנה"
+    ],
+    "sources": [
+      {
+        "title": "Book — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Book",
+        "evidence": [
+          "google books estimated in 2010 that roughly 130 million total unique books have been published"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם קוראים ספר אחד בשבוע, כמה מיליוני שנים ייקח לקרוא את כל הספרים השונים שיצאו לאור אי פעם (לפי הערכה מ-2010)?",
+    "unit": "מיליון שנים",
+    "answer": 2.5,
+    "explanation": "כ-2.5 מיליון שנים! לפי הערכה של גוגל, יצאו לאור כ-130 מיליון ספרים שונים. כדאי להתחיל היום.",
+    "id": "everyday-133",
+    "origin": "editorial",
+    "year": 2010
+  },
+  {
+    "calculation": [
+      "1,000,000,000 ÷ 31,536,000 ≈ 31.7 → 32"
+    ],
+    "assumptions": [
+      "יותר ממיליארד מברשות בשנה; בשנה יש 31,536,000 שניות"
+    ],
+    "sources": [
+      {
+        "title": "Toothbrush — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Toothbrush",
+        "evidence": [
+          "over 1 billion toothbrushes are discarded into landfills annually in the united states alone"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מברשות שיניים נזרקות לפח בארצות הברית בכל שנייה?",
+    "unit": "מברשות",
+    "answer": 32,
+    "explanation": "כ-32 בכל שנייה – יותר ממיליארד בשנה, רק בארה״ב! והן עשויות פלסטיק שלא מתפרק.",
+    "id": "everyday-134",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Washing machine — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Washing_machine",
+        "evidence": [
+          "many residential front-loading washing machines typically have a 25 kg (55 lb) concrete block to dampen vibration"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בתוך מכונת כביסה רגילה עם פתח מלפנים מוסתר גוש בטון. כמה קילו הוא שוקל?",
+    "unit": "ק\"ג",
+    "answer": 25,
+    "explanation": "כ-25 ק״ג של בטון! הוא שם כדי לייצב את המכונה ולהחליש את הרעידות בסחיטה. בלעדיו, המכונה הייתה ״הולכת״ במטבח.",
+    "id": "everyday-135",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Light bulb — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Light_bulb",
+        "evidence": [
+          "just 2–5% of the energy consumed is emitted as visible, usable light"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "נורת להט ישנה: כמה אחוזים, לכל היותר, מהחשמל שהיא צורכת יוצאים כאור שאפשר לראות?",
+    "unit": "אחוז",
+    "answer": 5,
+    "explanation": "רק 2–5%! כל השאר הופך בעיקר לחום. לכן נורת להט חמה כל כך, ולכן עברו לנורות לד.",
+    "id": "everyday-136",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "מגרש: 105 × 68 = 7,140 מ״ר",
+      "65,000 ÷ 7,140 ≈ 9.1"
+    ],
+    "assumptions": [
+      "החנות: 65,000 מ״ר; מגרש כדורגל: 105 × 68 מטר"
+    ],
+    "sources": [
+      {
+        "title": "IKEA — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/IKEA",
+        "evidence": [
+          "in november 2021, ikea opened its largest store in the world, measuring 65000 square metres"
+        ]
+      },
+      {
+        "title": "Association football pitch — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Association_football_pitch",
+        "evidence": [
+          "(105 by 68 metres)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2021,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "חנות איקאה הגדולה בעולם נפתחה ב-2021 בפיליפינים. כמה מגרשי כדורגל נכנסים בשטח שלה?",
+    "unit": "מגרשים",
+    "answer": 9.1,
+    "explanation": "כ-9 מגרשי כדורגל של רהיטים, חצים על הרצפה וכדורי בשר! 65,000 מ״ר – ובהצלחה למצוא את היציאה.",
+    "id": "everyday-137",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "24 × 0.95 = 22.8"
+    ],
+    "assumptions": [
+      "מכונית עומדת כ-95% מהזמן"
+    ],
+    "sources": [
+      {
+        "title": "Parking — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parking",
+        "evidence": [
+          "cars are typically stationary around 95 percent of the time"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "מכונית ממוצעת עומדת במקום רוב הזמן. כמה שעות ביממה, בממוצע, היא לא זזה?",
+    "unit": "שעות",
+    "answer": 22.8,
+    "explanation": "כ-22.8 שעות ביממה! מכוניות עומדות כ-95% מהזמן. אז בעצם קניתם רהיט יקר שיודע לנסוע.",
+    "id": "everyday-138",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Skydiving — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Skydiving",
+        "evidence": [
+          "its member survey also estimated 4777 reserve uses, about one per 726 jumps"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2025,
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "צנחנים ספורטיביים בארה״ב: בממוצע, אחת לכמה קפיצות צריך לפתוח את מצנח החירום?",
+    "unit": "קפיצות",
+    "answer": 726,
+    "explanation": "בערך פעם ב-726 קפיצות. לכן תמיד יש מצנח שני – ומי שקופץ הרבה, כנראה ישתמש בו מתישהו.",
+    "id": "everyday-139",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Skydiving — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Skydiving",
+        "evidence": [
+          "in a stable belly-to-earth position, a skydiver reaches a terminal velocity of about 200 km/h"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "באיזו מהירות, בקמ״ש, נופל צנחן חופשי שמונח על הבטן, אחרי שהגיע למהירות הסופית?",
+    "unit": "קמ\"ש",
+    "answer": 200,
+    "explanation": "כ-200 קמ״ש! במהירות הזאת התנגדות האוויר שווה לכוח המשיכה, ולכן הוא מפסיק להאיץ. עם הראש למטה אפשר להגיע להרבה יותר.",
+    "id": "everyday-140",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Water — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Water",
+        "evidence": [
+          "as it freezes and becomes ice, water expands by about 9%"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "בכמה אחוזים גדל הנפח של מים כשהם קופאים לקרח?",
+    "unit": "אחוז",
+    "answer": 9,
+    "explanation": "בכ-9%! לכן בקבוק מלא שנשכח במקפיא מתפוצץ, ולכן קרח צף על המים.",
+    "id": "everyday-141",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bubble gum — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bubble_gum",
+        "evidence": [
+          "which was 23 inches (58 cm) in diameter"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1994,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "מה היה הקוטר, בסנטימטרים, של בועת המסטיק הגדולה ביותר שנופחה, בשיא מ-1994?",
+    "unit": "ס\"מ",
+    "answer": 58,
+    "explanation": "58 ס״מ – בגודל של כדור פיטנס קטן! היא נעזרה בידיים כדי לעצב את הבועה. בלי ידיים, השיא ״רק״ 51 ס״מ.",
+    "id": "everyday-142",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Paper airplane — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paper_airplane",
+        "evidence": [
+          "kim kyu tae set a new record of 252 feet 7 inches (76.99 m) in 2022"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2022,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטרים טס מטוס הנייר שקבע שיא עולם ב-2022?",
+    "unit": "מטר",
+    "answer": 77,
+    "explanation": "76.99 מטר! השיא הקודם, מ-2012, היה 69 מטר – ומאז 2022 השיא כבר נשבר שוב. מתברר שקיפול מטוסי נייר הוא עסק תחרותי מאוד.",
+    "id": "everyday-143",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Yo-yo — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yo-yo",
+        "evidence": [
+          "the transaxle yo-yo sleep time record was broken by the c3yoyodesign bth, with a time of 30:28.30 minutes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2012,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה דקות הסתובב יו-יו ״במקום״ (בלי לעלות חזרה) בשיא העולם של 2012?",
+    "unit": "דקות",
+    "answer": 30,
+    "explanation": "יותר מ-30 דקות של סיבוב רצוף! יו-יו זול מסתובב 10–20 שניות, ויו-יו עם מיסב כדורי – כמה דקות. לשיא הזה כבר צריך הנדסה רצינית.",
+    "id": "everyday-144",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Trampoline — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Trampoline",
+        "evidence": [
+          "a skilled athlete can bounce to a height of up to 10 metres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "לאיזה גובה, במטרים, יכול ספורטאי מקצועי לקפוץ על טרמפולינה תחרותית?",
+    "unit": "מטר",
+    "answer": 10,
+    "explanation": "עד 10 מטר – כמו קומה שלישית בבניין! ובזמן הזה הם מספיקים כמה סלטות וסיבובים. על הטרמפולינה בחצר, עדיף להישאר בגובה נמוך.",
+    "id": "everyday-145",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8,000,000,000 ÷ 31,536,000 ≈ 254"
+    ],
+    "assumptions": [
+      "8 מיליארד זוגות בשנה; בשנה יש 31,536,000 שניות"
+    ],
+    "sources": [
+      {
+        "title": "Sock — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sock",
+        "evidence": [
+          "the town currently produces 8 billion pairs of socks each year, a third of the world's sock production"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בסין יש עיר שמכונה ״עיר הגרביים״: היא מייצרת שליש מכל הגרביים בעולם. כמה זוגות גרביים יוצאים ממנה בכל שנייה?",
+    "unit": "זוגות",
+    "answer": 254,
+    "explanation": "כ-254 זוגות בשנייה – 8 מיליארד זוגות בשנה! וזה עדיין לא מסביר לאן נעלמת תמיד הגרב השנייה מהמכונה.",
+    "id": "everyday-146",
+    "origin": "editorial"
+  }
+]

@@ -1,0 +1,172 @@
+@import "tailwindcss";
+@import "@fontsource-variable/rubik/wght.css";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+:root,
+[data-theme="dark"] {
+  --bg: #0b0e14;
+  --bg-2: #10141d;
+  --card: #151b26;
+  --card-2: #1b2230;
+  --line: #262f40;
+  --ink: #f2f5ec;
+  --ink-2: #a3acbd;
+  --ink-3: #8b94a7;
+  --lime: #c8ff2e;
+  --lime-ink: #0b0e14;
+  --lime-soft: rgba(200, 255, 46, 0.12);
+  --t-bul: #c8ff2e;
+  --t-direct: #74f0a0;
+  --t-close: #4cc9f0;
+  --t-alive: #ffb547;
+  --t-out: #ff5470;
+  --shadow: 0 20px 60px -20px rgba(0, 0, 0, 0.6);
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  --bg: #f4f5ee;
+  --bg-2: #ecede4;
+  --card: #ffffff;
+  --card-2: #f6f7f1;
+  --line: #dfe2d6;
+  --ink: #0e1219;
+  --ink-2: #4f5867;
+  --ink-3: #626a78;
+  --lime: #c8ff2e;
+  --lime-ink: #0e1219;
+  --lime-soft: rgba(110, 160, 0, 0.12);
+  --t-bul: #4d7c0f;
+  --t-direct: #15803d;
+  --t-close: #0369a1;
+  --t-alive: #b45309;
+  --t-out: #be123c;
+  --shadow: 0 18px 50px -24px rgba(20, 30, 10, 0.25);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) {
+    --bg: #f4f5ee;
+    --bg-2: #ecede4;
+    --card: #ffffff;
+    --card-2: #f6f7f1;
+    --line: #dfe2d6;
+    --ink: #0e1219;
+    --ink-2: #4f5867;
+    --ink-3: #626a78;
+    --lime-ink: #0e1219;
+    --lime-soft: rgba(110, 160, 0, 0.12);
+    --t-bul: #4d7c0f;
+    --t-direct: #15803d;
+    --t-close: #0369a1;
+    --t-alive: #b45309;
+    --t-out: #be123c;
+    color-scheme: light;
+  }
+}
+
+@theme inline {
+  --font-sans: "Rubik Variable", "Rubik", system-ui, "Segoe UI", Arial, sans-serif;
+  --color-bg: var(--bg);
+  --color-bg-2: var(--bg-2);
+  --color-card: var(--card);
+  --color-card-2: var(--card-2);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-lime: var(--lime);
+  --color-lime-ink: var(--lime-ink);
+  --color-lime-soft: var(--lime-soft);
+  --color-t-bul: var(--t-bul);
+  --color-t-direct: var(--t-direct);
+  --color-t-close: var(--t-close);
+  --color-t-alive: var(--t-alive);
+  --color-t-out: var(--t-out);
+}
+
+html {
+  background: var(--bg);
+  color: var(--ink);
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  min-height: 100dvh;
+  background:
+    radial-gradient(1200px 500px at 50% -200px, var(--lime-soft), transparent 70%),
+    var(--bg);
+  font-family: var(--font-sans);
+  font-feature-settings: "tnum" 0;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+::selection {
+  background: var(--lime);
+  color: var(--lime-ink);
+}
+
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--lime);
+    outline-offset: 2px;
+  }
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes pop-in {
+  0% { transform: scale(0.85); opacity: 0; }
+  60% { transform: scale(1.04); opacity: 1; }
+  100% { transform: scale(1); }
+}
+@keyframes rise-in {
+  from { transform: translateY(10px); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(3px); }
+}
+@keyframes pulse-ring {
+  0% { transform: scale(0.6); opacity: 0.8; }
+  100% { transform: scale(2.4); opacity: 0; }
+}
+@keyframes toast-in {
+  from { transform: translateY(-12px); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+
+.anim-pop { animation: pop-in 420ms cubic-bezier(0.2, 0.9, 0.3, 1.2) both; }
+.anim-rise { animation: rise-in 360ms ease-out both; }
+.anim-shake { animation: shake 360ms ease-in-out; }
+.anim-toast { animation: toast-in 260ms ease-out both; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 1ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: 1ms !important;
+  }
+}
+
+@keyframes burst {
+  0% { transform: scale(0.4); opacity: 0; }
+  35% { opacity: 1; }
+  100% { transform: scale(1.5); opacity: 0; }
+}
+.anim-burst { animation: burst 900ms ease-out 2; }

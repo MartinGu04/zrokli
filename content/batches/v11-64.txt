@@ -1,0 +1,49 @@
+# v1.1 batch 64 — airships vs towers, flagpoles, metro envy, tiny cars
+
+@ israel 2 estimate
+s absurd
+? בכמה מטרים הייתה ספינת האוויר הינדנבורג ארוכה יותר מגובה מגדל עזריאלי העגול?
+u מטרים
+a 58
+e ב-58 מטר! אם היו מעמידים אותה על הקצה ליד עזריאלי, היא הייתה מסתירה את כל שלושת המגדלים. ונראית כמו נקניקייה ענקית מעל איילון.
+c 245 − 187 = 58
+h אורך ההינדנבורג: 245 מטר
+h המגדל העגול: 187 מטר
+w Orders_of_magnitude_(length) | 245 metres – length of the lz 129 hindenburg
+w Azrieli_Center | height roof circular: 187 m
+
+@ israel 2 estimate 2026
+s absurd
+? בכמה מטרים גבוה תורן הדגל הגבוה בעולם, בקהיר, ממגדל עזריאלי העגול?
+u מטרים
+a 15
+e ב-15 מטר! מוט אחד עם דגל, גבוה יותר מגורד שחקים של 49 קומות. ומי שמחליף את הדגל – כנראה צריך הרבה אומץ.
+c 202 − 187 = 15
+h תורן הדגל בקהיר: 202 מטר (התורן הגבוה בעולם, אוקטובר 2026)
+h המגדל העגול: 187 מטר
+w Orders_of_magnitude_(length) | 202 metres – height of the cairo flagpole , the tallest flagpole as of october 2026
+w Azrieli_Center | height roof circular: 187 m
+
+@ israel 2 estimate
+s everyday
+? פי כמה ארוכה רשת המטרו של פריז מהקו האדום של הרכבת הקלה בגוש דן?
+u פי
+a 8.9
+e פי 8.9! לפריז לקח יותר ממאה שנה להגיע לשם. אז יש תקווה – אולי ב-2140 גם לנו יהיה מטרו כזה.
+c 213 ÷ 24 ≈ 8.9
+h מטרו פריז: 213 ק״מ
+h הקו האדום: 24 ק״מ
+w Orders_of_magnitude_(length) | 213 km – length of paris metro
+w Red_Line_(Tel_Aviv_Light_Rail) | line length 24 km (15 mi)
+
+@ tech 1 estimate
+s absurd
+? כמה פיתות גדולות, אחת ליד השנייה, שוות לאורך של המכונית הקטנה בעולם?
+u פיתות
+a 7
+e רק 7 פיתות! מכונית שלמה באורך של שבע פיתות. ונו, חניה היא כבר לא בעיה – מרימים אותה ומכניסים לסלון.
+c 1.4 מטר ÷ 0.2 מטר = 7
+h מכונית ״פיל P50״: 1.4 מטר
+h פיתה גדולה: כ-20 ס״מ (8 אינץ׳)
+w Orders_of_magnitude_(length) | 1.4 m – length of a peel p50 , the world's smallest car
+w Pita | large (eight or more inches in diameter)

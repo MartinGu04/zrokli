@@ -1,0 +1,27 @@
+# v1.1 batch 87 — human-powered electricity
+
+@ everyday 2 estimate
+s everyday
+? כמה דקות צריך לסובב מחולל ידני (8 ואט) כדי לייצר את האנרגיה של סוללת AA אחת?
+u דקות
+a 19
+e כ-19 דקות של סיבוב רצוף, בלי הפסקה! בפעם הבאה שהשלט נגמר – תעריכו את הסוללה. היא עבדה קשה.
+c 9,000 ג׳אול ÷ 8 ואט = 1,125 שניות
+c 1,125 ÷ 60 ≈ 19
+h מחולל ידני: כ-8 ואט
+h סוללת AA: כ-9,000 ג׳אול, בלי הפסדים
+w Orders_of_magnitude_(power) | human-powered equipment using a hand crank
+w Orders_of_magnitude_(energy) | energy in an alkaline aa battery
+
+@ everyday 3 estimate
+s absurd
+? רוכב טור דה פראנס בקצב מרוץ יכול להדליק בהספק שלו כמה נורות LED?
+u נורות
+a 46
+e כ-46 נורות! אדם אחד על אופניים מאיר בית שלם. אבל רק כל עוד הוא מדווש – ואחרי חמש שעות הוא ירצה פסטה.
+c 5 ואט לק״ג × 65 ק״ג = 325 ואט
+c 325 ÷ 7 ≈ 46
+h רוכב של 65 ק״ג ב-5 ואט לכל ק״ג (קצב הטור)
+h נורת LED: 7 ואט
+w Orders_of_magnitude_(energy) | 1 tour de france , or ~90 hours ridden at 5 w/kg by a 65 kg rider
+w Orders_of_magnitude_(power) | the power consumption of a typical light-emitting diode (led) light bulb

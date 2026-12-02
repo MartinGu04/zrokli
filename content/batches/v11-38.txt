@@ -1,0 +1,77 @@
+# v1.1 batch 38 — saunas, extremes, the solar system as a basketball
+
+@ everyday 1 fact
+s everyday
+? כמה מעלות צלזיוס חם, בממוצע, בתוך סאונה?
+u מעלות
+a 80
+e כ-80 מעלות – החום שבו אלכוהול כבר רותח! ובכל זאת יושבים שם בכיף, כי האוויר יבש. במים בחום כזה – לא הייתם מחזיקים שנייה.
+w Orders_of_magnitude_(temperature) | average temperature of a sauna
+
+@ israel 2 estimate
+s absurd
+? בכמה מעלות גבוה שיא החום שנמדד בטירת צבי מהטמפרטורה הקרה ביותר שנמדדה אי פעם על כדור הארץ?
+u מעלות
+a 143.6
+e ב-143.6 מעלות! מ-89.2 מינוס בתחנת ווסטוק באנטארקטיקה ועד 54.4 פלוס בעמק בית שאן. כדור הארץ יודע לעשות קיצוניות.
+c 54.4 − (−89.2) = 143.6
+h השיא בטירת צבי: 54.4 מעלות (1942)
+h הקור הקיצוני ביותר שנמדד: מינוס 89.2 מעלות, תחנת ווסטוק, 1983
+w Tirat_Zvi | the highest daytime temperature in asia (54.4 °c
+w Orders_of_magnitude_(temperature) | coldest officially recorded air temperature on earth, at vostok station
+
+@ space 2 estimate
+s absurd
+? אם כדור הארץ היה בגודל של כדור כדורסל, כמה מטר מאיתנו היה הירח?
+u מטרים
+a 7.2
+e רק כ-7 מטר – בערך שני צדדים של סלון. וכל אנשי אפולו טסו בסך הכול את המרחק הזה, בקנה מידה. ועדיין, זה הדבר הכי רחוק שבני אדם הגיעו אליו.
+c 384,399 ÷ 12,756 ≈ 30.1 קטרים של כדור הארץ
+c 30.1 × 0.24 מטר ≈ 7.2
+h כדור כדורסל בקוטר 24 ס״מ
+h קוטר כדור הארץ: 12,756 ק״מ
+w Moon | semi-major axis 384399 km
+w Earth | equatorial diameter of 12756 km
+w Orders_of_magnitude_(area) | basketball (diameter 24 cm)
+
+@ space 3 estimate
+s absurd
+? אם כדור הארץ היה בגודל של כדור כדורסל, כמה קילומטרים מאיתנו הייתה השמש?
+u ק"מ
+a 2.8
+e כ-2.8 ק״מ – הליכה של חצי שעה! ובקצה השני מחכה כדור אש ענק בקוטר של 26 מטר. מבחינת קנה מידה, החלל בעיקר… ריק.
+c 8.3 דקות × 60 × 299,792 ק״מ בשנייה ≈ 149,000,000 ק״מ
+c 149,000,000 ÷ 12,756 ≈ 11,700 קטרים של כדור הארץ
+c 11,700 × 0.24 מטר ≈ 2,800 מטר ≈ 2.8
+h המרחק לשמש מחושב מזמן ההגעה של האור (8.3 דקות)
+h כדור כדורסל בקוטר 24 ס״מ
+w Sunlight | sunlight takes about 8.3 minutes to reach earth
+w Speed_of_light | 299792458 metres per second
+w Earth | equatorial diameter of 12756 km
+w Orders_of_magnitude_(area) | basketball (diameter 24 cm)
+
+@ space 2 estimate
+s absurd
+? אם השמש הייתה בגודל של כדור כדורסל, מה היה הקוטר של כדור הארץ, במילימטרים?
+u מ"מ
+a 2.2
+e כ-2.2 מ״מ – בערך גרגר פלפל שחור! כל מה שאתם מכירים, כל ההיסטוריה – על גרגר פלפל ליד כדור כדורסל.
+c 240 מ״מ ÷ 109 ≈ 2.2
+h קוטר השמש גדול פי 109 מזה של כדור הארץ
+h כדור כדורסל בקוטר 24 ס״מ
+w Sun | around 109 times that of earth
+w Orders_of_magnitude_(area) | basketball (diameter 24 cm)
+
+@ israel 3 estimate
+s absurd
+? אם כל מדינת ישראל הייתה מתכווצת לגודל של מגרש כדורגל, כמה מטר אורך הייתה הכנרת?
+u מטרים
+a 12
+e כ-12 מטר – בגודל של רחבת הפנדל, פחות או יותר. וים המלח? שלולית קטנה ליד הקורנר.
+c ‏22,072 קמ״ר ÷ 7,140 מ״ר ≈ 3,090,000 → יחס האורכים ≈ ‏√3,090,000 ≈ 1,760
+c 21,000 מטר ÷ 1,760 ≈ 11.9
+h כיווץ אחיד של כל המדינה לשטח של 7,140 מ״ר
+h אורך הכנרת: 21 ק״מ
+w Geography_of_Israel | ( syrians ) 1154 22072
+w Orders_of_magnitude_(area) | 7140 m 2 size of a typical football (soccer) field
+w Sea_of_Galilee | max. length 21 km

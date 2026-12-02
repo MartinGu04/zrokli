@@ -1,0 +1,36 @@
+# v1.1 batch 131 — kitchen numbers
+
+@ food 2 fact
+s everyday
+? באיזו טמפרטורה, במעלות צלזיוס, מתפוצץ גרעין של פופקורן?
+u מעלות
+a 180
+e בערך 180 מעלות. המים שבתוך הגרעין הופכים לאדים, הלחץ עולה עד שהקליפה נקרעת – והגרעין מתנפח פי 20 עד 50.
+w Popcorn | a pressure of approximately 930 kpa (135 psi) and a temperature of 180 °c
+
+@ world 3 fact 1790
+s absurd
+? כמה דולר הוציא ג׳ורג׳ וושינגטון על גלידה בקיץ אחד, ב-1790?
+u דולר
+a 200
+e כ-200 דולר בקיץ אחד – כך לפי פנקסי החשבונות של סוחר מניו יורק. הנשיא הראשון של ארה״ב, מסתבר, אהב גלידה.
+w Ice_cream | records, kept by a merchant from chatham street, new york, show george washington spending approximately $200 on ice cream in the summer of 1790
+
+@ food 2 estimate
+s everyday
+? כמה גרם סוכר אוכל בממוצע אדם בעולם בכל יום?
+u גרם
+a 66
+e כ-66 גרם ביום – 24 ק״ג בשנה. ביבשת אמריקה אוכלים עד 50 ק״ג בשנה לאדם, ובאפריקה פחות מ-20.
+c 24 ק״ג = 24,000 גרם
+c 24,000 ÷ 365 ≈ 65.8 → 66
+h צריכה עולמית ממוצעת: כ-24 ק״ג לאדם בשנה
+w Sugar | globally, on average, a person consumes about 24 kilograms (53 pounds) of sugar each year
+
+@ food 3 fact
+s surprising
+? איזה אחוז מהאקרילאמיד – חומר שנוצר באפייה – נמצא בקרום של הלחם, ולא בתוכו?
+u אחוז
+a 99
+e יותר מ-99%! האקרילאמיד נוצר במאכלים עמילניים שמתחממים מעל 120 מעלות, ואת החום הזה מקבל בעיקר הקרום.
+w Bread | more than 99 percent of the acrylamide in bread is found in the crust

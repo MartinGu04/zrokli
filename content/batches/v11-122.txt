@@ -1,0 +1,35 @@
+# v1.1 batch 122 — books, typewriters, pyramids of money
+
+@ everyday 3 estimate 2010
+s absurd
+? אם קוראים ספר אחד בשבוע, כמה מיליוני שנים ייקח לקרוא את כל הספרים השונים שיצאו לאור אי פעם (לפי הערכה מ-2010)?
+u מיליון שנים
+a 2.5
+e כ-2.5 מיליון שנים! לפי הערכה של גוגל, יצאו לאור כ-130 מיליון ספרים שונים. כדאי להתחיל היום.
+c 130,000,000 ÷ 52 = 2,500,000 שנים ≈ 2.5 מיליון
+h כ-130 מיליון ספרים שונים; 52 שבועות בשנה
+w Book | google books estimated in 2010 that roughly 130 million total unique books have been published
+
+@ tech 2 fact
+s absurd
+? לפי הערכת היסטוריונים, כמה פעמים ״הומצאה״ מכונת הכתיבה, בגרסה כזאת או אחרת?
+u פעמים
+a 52
+e 52 פעמים! ממציאים שונים ניסו שוב ושוב לבנות מכונה שעובדת, לפעמים בלי לדעת זה על זה. המסחרית הראשונה נמכרה רק ב-1870.
+w Typewriter | historians have estimated that some form of the typewriter was invented 52 times
+
+@ world 3 fact 1500
+s surprising
+? כמה עותקים הספיקו בתי הדפוס במערב אירופה להדפיס עד שנת 1500, כחמישים שנה אחרי גוטנברג?
+u עותקים
+a 20000000
+e יותר מ-20 מיליון! ועד שנת 1600 כבר 150–200 מיליון. מכונת הדפוס של גוטנברג הומצאה בסביבות 1440.
+w Printing_press | by 1500, printing presses throughout western europe had produced over 20 million copies
+
+@ money 3 fact
+s absurd
+? בשיטת פירמידה שבה כל משתתף מגייס שישה חדשים: באיזו ״שכבה״ כבר אין מספיק בני אדם בעולם כדי להמשיך?
+u שכבה
+a 13
+e בשכבה ה-13! בשכבה ה-12 יש כבר 2.2 מיליארד איש, והם צריכים לגייס עוד 13.1 מיליארד – יותר מכל האנושות. לכן שיטות פירמידה תמיד קורסות.
+w Pyramid_scheme | the 2.2 billion people in the 12th layer would be required to recruit 13.1 billion more people for the 13th layer

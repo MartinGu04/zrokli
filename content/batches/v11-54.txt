@@ -1,0 +1,37 @@
+# v1.1 batch 54 — towers of cubes and ID cards
+
+@ everyday 3 estimate
+s absurd
+? אם מערימים את כל הקוביות ההונגריות שנמכרו אי פעם, לאיזה גובה, בקילומטרים, תגיע הערימה?
+u ק"מ
+a 27500
+e כ-27,500 ק״מ – פי 66 מגובה תחנת החלל! מגדל של צבעים שאף אחד, כמובן, לא פתר.
+c 500,000,000 × 5.5 ס״מ = 2,750,000,000 ס״מ = 27,500 ק״מ
+h כ-500 מיליון קוביות שנמכרו
+h קובייה בגובה 5.5 ס״מ
+w Rubik's_Cube | around 500 million cubes had been sold worldwide
+w Orders_of_magnitude_(length) | 5.5 × 5.5 × 5.5 cm – dimensions of a standard 3x3x3 rubik's cube
+
+@ israel 2 estimate
+s absurd
+? אם מערימים את תעודות הזהות של כל תושבי ישראל, כמה קילומטרים גובה תהיה הערימה?
+u ק"מ
+a 7.6
+e כ-7.6 ק״מ – כמעט בגובה האוורסט! ובראש הערימה, כמובן, מישהו מחכה כבר שלוש שעות בתור במשרד הפנים.
+c 10,000,000 × 0.76 מ״מ = 7,600,000 מ״מ = 7.6 ק״מ
+h תעודה בעובי 760 מיקרון (כרטיס זיהוי סטנדרטי)
+h 10 מיליון תושבים, כל אחד עם תעודה
+w Orders_of_magnitude_(length) | 760 μm – thickness of an identification card
+hw ישראל | מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים
+
+@ israel 3 estimate
+s absurd
+? כמה שערות אדם צריך להניח זו לצד זו כדי לחצות את הכנרת לאורכה?
+u שערות
+a 210000000
+e כ-210 מיליון שערות – כל השיער מהראש של בערך 2,100 אנשים. בלי ספרים, בלי מספריים.
+c 21,000 מטר ÷ 0.0001 מטר = 210,000,000
+h קוטר שערה ממוצעת: 100 מיקרון
+h אורך הכנרת: 21 ק״מ
+w Orders_of_magnitude_(length) | 100 μm – average diameter of a strand of human hair
+w Sea_of_Galilee | max. length 21 km

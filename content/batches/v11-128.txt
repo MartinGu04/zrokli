@@ -1,0 +1,30 @@
+# v1.1 batch 128 — music by the stack
+
+@ tech 3 estimate 2007
+s absurd
+? אם עורמים בערימה אחת את כל הדיסקים שנמכרו בעולם עד 2007, כמה אחוזים מהדרך לירח היא תעבור?
+u אחוז
+a 62
+e כ-62% מהדרך לירח – ערימה של 240,000 ק״מ! נמכרו יותר מ-200 מיליארד דיסקים, וכל אחד בעובי 1.2 מ״מ. עוד קצת מוזיקה, והיינו מגיעים.
+c 200,000,000,000 × 1.2 מ״מ = 240,000,000,000 מ״מ = 240,000 ק״מ
+c 240,000 ÷ 384,399 ≈ 0.62 = 62 אחוז
+h יותר מ-200 מיליארד דיסקים; עובי דיסק: 1.2 מ״מ; מרחק ממוצע לירח: 384,399 ק״מ
+w Compact_disc | by 2007, over 200 billion cds (including audio cds, cd-roms, and cd-rs ) had been sold worldwide
+w Compact_disc | thickness: 1.2 mm (0.047 in)
+w Moon | semi-major axis 384399 km
+
+@ world 2 fact
+s other
+? כמה יחידות (תקליטים, דיסקים ושירים) מכרו הביטלס, לפי ההערכה?
+u יחידות
+a 600000000
+e יותר מ-600 מיליון – הלהקה הנמכרת ביותר בכל הזמנים. ובבריטניה לבד הם מכרו 21.9 מיליון סינגלים.
+w The_Beatles | the beatles are the best-selling music act of all time , with estimated sales of over 600 million units worldwide
+
+@ world 2 fact 1975
+s surprising
+? כשהקליטו את ״בוהמיאן רפסודי״ ב-1975, כמה שעות ביום, לכל היותר, שרו חברי הלהקה את הקולות שלהם?
+u שעות
+a 12
+e 10–12 שעות ביום! באולפן היו רק 24 ערוצי הקלטה, אז הם הקליטו את עצמם שוב ושוב, שכבה על שכבה, כדי ליצור את ״המקהלה״.
+w Bohemian_Rhapsody | may, mercury, and taylor reportedly sang their vocal parts continually for 10 to 12 hours a day

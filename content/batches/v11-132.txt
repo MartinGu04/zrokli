@@ -1,0 +1,42 @@
+# v1.1 batch 132 — towers, horns, records
+
+@ world 2 estimate
+s absurd
+? רק הצינור שבקצה הצריח של בורג׳ ח׳ליפה – בכמה מטרים הוא גבוה ממגדל עזריאלי העגול כולו?
+u מטר
+a 13
+e בכ-13 מטר! הצינור המרכזי בראש הצריח לבדו גבוה 200 מטר ושוקל 350 טון. וזה רק ״הקישוט״ בקצה.
+c 200 − 187 = 13
+h צינור הצריח: 200 מטר; מגדל עזריאלי העגול: 187 מטר
+w Burj_Khalifa | the central pinnacle pipe weighs 350 tonnes (390 short tons; 340 long tons) and has a height of 200 m
+w Azrieli_Center | height roof circular: 187 m
+
+@ world 2 estimate
+s absurd
+? בלילה ערפילי, כמה פעמים בשעה צופרת צופרי הערפל שמתחת לגשר שער הזהב?
+u פעמים
+a 200
+e כ-200 פעמים בשעה – צפירה של שתי שניות כל 18 שניות. ב-2013 אחד הצופרים נתקע וצפר בלי הפסקה כמעט שעה, באמצע הלילה.
+c 3,600 ÷ 18 = 200
+h צפירה כל 18 שניות
+w Golden_Gate_Bridge | producing a 2-second blast every 18 seconds
+
+@ world 3 estimate
+s surprising
+? הפירמידה הגדולה בגיזה הייתה המבנה הגבוה בעולם עד שקתדרלת לינקולן עקפה אותה, ב-1311. כמה שנים בערך היא החזיקה בשיא?
+u שנים
+a 3860
+e כ-3,860 שנה! הפירמידה (146 מטר) נבנתה במאה ה-26 לפני הספירה. ובסוף, גם הצריח של הקתדרלה התמוטט.
+c אמצע המאה ה-26 לפנה״ס ≈ 2550 לפנה״ס
+c 2,550 + 1,311 − 1 = 3,860
+h נבנתה במאה ה-26 לפנה״ס; נעקפה ב-1311
+w Skyscraper | the tallest structure in ancient times was the 146 m (479 ft) great pyramid of giza in ancient egypt , built in the 26th century bc
+w Skyscraper | the 160 m (520 ft) lincoln cathedral having exceeded it in 1311
+
+@ world 2 fact
+s absurd
+? חוק בפירנצה של המאה ה-13 הורה לקצר מיד את כל הבניינים בעיר. מתחת לאיזה גובה, במטרים?
+u מטר
+a 26
+e 26 מטר – בערך בניין של שמונה קומות! כל מגדל גבוה יותר היה צריך ״להתקצר״ מיד.
+w Skyscraper | a florentine law of 1251 decreed that all urban buildings be immediately reduced to less than 26 m

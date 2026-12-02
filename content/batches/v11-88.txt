@@ -1,0 +1,11 @@
+# v1.1 batch 88 — a thirsty camel
+
+@ animals 1 estimate
+s absurd
+? כמה בקבוקי מים של 1.5 ליטר יכול גמל צמא לשתות בבת אחת?
+u בקבוקים
+a 93
+e כ-93 בקבוקים בבת אחת! והמים לא נשמרים בדבשת (שם יש שומן) – הם נכנסים ישר לדם. מסיבת מים, גרסת המדבר.
+c 140 ÷ 1.5 ≈ 93
+h גמל יכול לשתות עד 140 ליטר בפעם אחת
+w Camel | they can drink as much as 30 imperial gallons (140 litres) at a time

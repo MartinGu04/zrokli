@@ -1,0 +1,25 @@
+# v1.1 batch 124 — record-holding pets and lab mice
+
+@ space 2 fact 1972
+s absurd
+? חמישה עכברים טסו לירח ב-1972, במשימת אפולו 17. כמה פעמים הם הקיפו אותו?
+u הקפות
+a 75
+e 75 פעמים – שיא של יצורים חיים! לעכברים קראו פי, פיי, פו, פאם ופוּאי, והם בילו יותר משישה ימים במסלול סביב הירח.
+w Fe,_Fi,_Fo,_Fum,_and_Phooey | were five mice who orbited the moon a record 75 times on the 1972 apollo 17 mission
+
+@ animals 2 fact 2007
+s absurd
+? בגיל כמה מת הפוני הזקן בעולם לפי ספר השיאים של גינס, ב-2007?
+u שנים
+a 56
+e בגיל 56! סוס בית חי בדרך כלל 25–30 שנה, אז שוגר פאף חי כמעט פי שניים.
+w Horse | sugar puff , who had been listed in guinness world records as the world's oldest living pony, died in 2007 at age 56
+
+@ animals 2 fact
+s surprising
+? כמה שנים חייתה התרנגולת הזקנה ביותר שידוע עליה?
+u שנים
+a 16
+e 16 שנה! תרנגולת חיה בדרך כלל 5–10 שנים, תלוי בגזע. רוב התרנגולות בעולם, כמובן, לא מגיעות לזה.
+w Chicken | the world's oldest known chicken lived for 16 years

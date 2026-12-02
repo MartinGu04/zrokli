@@ -1,0 +1,49 @@
+# v1.1 batch 56 — your food as electricity, sweat as chocolate, stairs
+
+@ everyday 1 estimate
+s everyday
+? כמה קילוואט-שעה צורכת נורת LED ביתית שדולקת שנה שלמה בלי הפסקה?
+u קוט״ש
+a 61
+e כ-61 קוט״ש – פחות ממה שמקרר צורך בשלושה שבועות. אז ״כבו את האור!״ זה נחמד, אבל המקרר הוא החשוד האמיתי.
+c 7 ואט × 8,760 שעות ≈ 61,300 ואט-שעה ≈ 61
+h נורת LED: 7 ואט
+h 365 ימים × 24 שעות
+w Orders_of_magnitude_(power) | the power consumption of a typical light-emitting diode (led) light bulb
+
+@ everyday 2 estimate
+s absurd
+? כמה ימים הייתה יכולה האנרגיה של כל האוכל שאתם אוכלים ביום אחד להדליק נורת LED?
+u ימים
+a 14
+e כשבועיים! 2,000 קלוריות של אוכל – מספיק לנורה קטנה לשבועיים שלמים. אתם, לעומת זאת, צריכים להתחיל מחדש מחר בבוקר.
+c 8,400,000 ג׳אול ÷ 7 ואט = 1,200,000 שניות
+c 1,200,000 ÷ 86,400 ≈ 13.9
+h צריכה יומית: 2,000 קלוריות (8.4 מיליון ג׳אול)
+h נורת LED: 7 ואט, בלי הפסדים
+w Orders_of_magnitude_(energy) | recommended food energy intake per day for a moderately active woman (2000 food calories)
+w Orders_of_magnitude_(power) | the power consumption of a typical light-emitting diode (led) light bulb
+
+@ body 2 estimate
+s surprising
+? הזעה של ליטר אחד מוציאה מהגוף חום כמו האנרגיה של כמה חטיפי סניקרס?
+u חטיפים
+a 1.9
+e כמעט שני סניקרס! זו הסיבה שהזעה מקררת כל כך טוב: כל טיפה שמתאדה לוקחת איתה המון חום. בקיץ הישראלי זה פשוט קומקום הפוך.
+c 1,000 גרם × 2,300 ג׳אול = 2,300,000 ג׳אול
+c 2,300,000 ÷ 1,200,000 ≈ 1.9
+h כל גרם מים שמתאדה לוקח כ-2,300 ג׳אול
+h ליטר זיעה שמתאדה כולו
+w Orders_of_magnitude_(energy) | energy to vaporize 1 g of water into steam | approximate food energy of a snack such as a snickers bar (280 food calories)
+
+@ body 2 estimate
+s everyday
+? כמה פעמים צריך לעלות ברגל עשר קומות (30 מטר) כדי ״לשרוף״ באנרגיה נטו חטיף סניקרס אחד?
+u פעמים
+a 50
+e כ-50 פעמים עשר קומות – וזה בלי לחשב את החום שהגוף מבזבז. בפועל פחות, אבל עדיין: המעלית לא כל כך רעה.
+c 801 ג׳אול למטר × 30 מטר ≈ 24,000 ג׳אול לעלייה
+c 1,200,000 ÷ 24,000 ≈ 50
+h הרמת אדם של 81.7 ק״ג במטר אחד: 801 ג׳אול
+h עשר קומות = 30 מטר
+w Orders_of_magnitude_(energy) | amount of work needed to lift a man with an average weight (81.7 kg) one meter above earth | approximate food energy of a snack such as a snickers bar (280 food calories)

@@ -1,0 +1,41 @@
+# v1.1 batch 110 — pizza, bananas, eggs
+
+@ food 2 fact
+s everyday
+? בכל יום נתון, כמה אחוז מתושבי ארצות הברית אוכלים פיצה?
+u אחוז
+a 11
+e כ-11% – יותר מאחד מכל עשרה אמריקאים, בכל יום מחדש. בארצות הברית לבד היו 76,000 פיצריות.
+w Pizza | about 11% of the us population consumed pizza on any given day
+
+@ food 3 fact
+s surprising
+? כמה סנטימטרים ביום יכול לגדול עלה של צמח בננה?
+u ס"מ
+a 160
+e עד 1.6 מטר ביום! כמעט אפשר לראות אותו גדל. ובסוף העלה יכול להגיע לאורך של 2.7 מטר.
+m Source gives "1.6 metres (5.2 ft) per day" = 160 cm.
+w Banana | with a growth rate of the sheathing leaves of up to 1.6 metres (5.2 ft) per day
+
+@ food 2 estimate
+s everyday
+? מפעל הביצים הגדול בקולומביה הבריטית שבקנדה שולח 12 מיליון ביצים בשבוע. כמה ביצים זה בכל שנייה?
+u ביצים
+a 20
+e כ-20 ביצים בכל שנייה, יום ולילה. בזמן שקראתם את השאלה, יצאו משם בערך מאה.
+c שבוע = 7 × 24 × 3,600 = 604,800 שניות
+c 12,000,000 ÷ 604,800 ≈ 19.8 → 20
+h 12 מיליון ביצים בשבוע
+w Egg_as_food | the largest egg factory in british columbia, for example, ships 12 million eggs per week
+
+@ food 2 estimate
+s everyday
+? כמה גרם בננה צריך לאכול כדי לקבל אנרגיה כמו מטבלה של 100 גרם שוקולד חלב?
+u גרם
+a 607
+e כ-600 גרם בננה! ב-100 גרם שוקולד חלב יש 540 קלוריות, ובאותה כמות בננה רק 89. מצד שני, קשה מאוד לאכול חצי קילו בננות בטעות.
+c 540 ÷ 89 ≈ 6.07
+c 6.07 × 100 ≈ 607
+h 100 גרם שוקולד חלב: 540 קלוריות; 100 גרם בננה: 89 קלוריות
+w Chocolate | one hundred grams of milk chocolate supplies 540 calories
+w Banana | a reference amount of 100 grams (3.5 oz) supplies 89 calories

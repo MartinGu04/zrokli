@@ -1,0 +1,48 @@
+# v1.1 batch 49 — carats, film reels, bamboo, dogs
+
+@ animals 2 estimate
+s absurd
+? כמה קראט ״שוקל״ חתול בית ממוצע?
+u קראט
+a 22500
+e כ-22,500 קראט! פי שבעה מהיהלום הגולמי הגדול בעולם. ובשונה מיהלום – החתול לא מסכים שישבצו אותו בטבעת.
+c 4,500 גרם ÷ 0.2 גרם = 22,500
+h חתול: 4.5 ק״ג
+h קראט: 200 מיליגרם
+w Orders_of_magnitude_(mass) | metric carat (200 milligrams) | 4–5 kg housecat
+
+@ everyday 3 estimate
+s absurd
+? כמה קילו שוקל סרט צילום של 35 מ״מ, לסרט קולנוע באורך שעתיים?
+u ק"ג
+a 27
+e כ-27 ק״ג של צלולואיד – כמו שישה חתולי בית. מקרין שהיה צריך להחליף סלילים באמצע הסרט ידע בדיוק כמה זה שוקל.
+c 24 × 7,200 = 172,800 פריימים
+c 172,800 × 157 מיליגרם ≈ 27,100,000 מיליגרם ≈ 27
+h פריים של סרט 35 מ״מ: 157 מיליגרם
+h 24 פריימים בשנייה, שעתיים
+w Orders_of_magnitude_(mass) | a frame of 35mm motion picture film (157 milligrams)
+w Orders_of_magnitude_(frequency) | 24 hz common frame rate of movies
+
+@ animals 2 estimate
+s absurd
+? בכמה סנטימטרים גדל במבוק במהלך משחק כדורגל אחד של 90 דקות?
+u ס"מ
+a 7.6
+e כ-7.6 ס״מ! אם תשבו ליד במבוק בזמן משחק, ממש אפשר לראות את ההבדל במחצית. ומהר יותר מהמשחק של כמה קבוצות בליגה.
+c 0.000014 מטר בשנייה × 5,400 שניות ≈ 0.076 מטר = 7.6
+h קצב צמיחה של במבוק: 1.4×10⁻⁵ מטר בשנייה (ממוצע של 24 שעות)
+h 90 דקות בדיוק
+w Orders_of_magnitude_(speed) | growth rate of bamboo , the fastest-growing woody plant, over 24 hours
+
+@ animals 1 estimate
+s absurd
+? כמה כלבי צ׳יוואווה שוקלים ביחד כמו כלב גרייט דיין אחד?
+u כלבים
+a 25
+e כ-25 צ׳יוואווה! ובשכונה – כולם, כמובן, ינבחו עליו כאילו הם הגדולים.
+c (1 + 3) ÷ 2 = 2 ק״ג לצ׳יוואווה
+c 50 ÷ 2 = 25
+h צ׳יוואווה: 2 ק״ג (אמצע הטווח 1–3)
+h גרייט דיין: 50 ק״ג
+w Orders_of_magnitude_(mass) | smallest breed of dog ( chihuahua ) | 50 kg large dog breed ( great dane )

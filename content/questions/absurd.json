@@ -1,0 +1,2680 @@
+[
+  {
+    "calculation": [
+      "טווח תקין: 8–20 פעמים ביום, ממוצע של כ-14",
+      "14 × 365 ≈ 5,100 בשנה"
+    ],
+    "assumptions": [
+      "ממוצע של 14 פעמים ביום לאורך כל השנה"
+    ],
+    "sources": [
+      {
+        "title": "Flatulence — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Flatulence",
+        "evidence": [
+          "the normal range is given as 8–20 per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה פעמים בשנה מפליץ אדם ממוצע?",
+    "unit": "פעמים",
+    "answer": 5000,
+    "explanation": "בערך 14 פעמים ביום – כ-5,000 בשנה, וזה לגמרי תקין מבחינה רפואית. אז לא, זה לא היה הכלב.",
+    "id": "absurd-001",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Ant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ant",
+        "evidence": [
+          "a conservative estimate of the ants at about 20 × 10 15 (20 quadrillion)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2022,
+    "question": "כמה נמלים יש בעולם?",
+    "unit": "נמלים",
+    "answer": 20000000000000000,
+    "explanation": "כ-20 קוודריליון – 2 ואחריו 16 אפסים. ביחד הן שוקלות יותר מכל ציפורי הבר והיונקים הבריים גם יחד.",
+    "id": "absurd-002",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "כ-20 קוודריליון נמלים ÷ כ-8 מיליארד בני אדם ≈ 2.5 מיליון"
+    ],
+    "assumptions": [
+      "הערכת 20 קוודריליון נמלים (2022) ואוכלוסייה של כ-8 מיליארד"
+    ],
+    "sources": [
+      {
+        "title": "Ant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ant",
+        "evidence": [
+          "20 quadrillion"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "exceeded 8 billion"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2022,
+    "question": "כמה נמלים יש בעולם על כל בן אדם?",
+    "unit": "נמלים",
+    "answer": 2500000,
+    "explanation": "בערך 2.5 מיליון נמלים לכל אחד מאיתנו. אם כל אחד יקבל את החלק שלו – המטבח שלכם בבעיה.",
+    "id": "absurd-003",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "נפח בריכה אולימפית: 2,500 מ״ק (50 × 25 × 2 מ')",
+      "קוטר כדור: 40 מ״מ, נפח ≈ 33.5 סמ״ק",
+      "2,500 מ״ק × 64% ÷ 33.5 סמ״ק ≈ 48 מיליון"
+    ],
+    "assumptions": [
+      "עומק נומינלי של 2 מטר",
+      "אריזה אקראית צפופה: כ-64% מהנפח"
+    ],
+    "sources": [
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      },
+      {
+        "title": "Table tennis — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Table_tennis",
+        "evidence": [
+          "indoor equipment poly, 40 mm"
+        ]
+      },
+      {
+        "title": "Random close pack — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Random_close_pack",
+        "evidence": [
+          "approximately 64% of the volume of a container is occupied by the spheres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "estimate",
+    "question": "כמה כדורי פינג-פונג נכנסים לבריכה אולימפית?",
+    "unit": "כדורים",
+    "answer": 48000000,
+    "explanation": "בערך 48 מיליון. כדורים לא ממלאים את כל הנפח – רק כ-64% ממנו, והשאר אוויר. כן, מישהו חישב גם את זה.",
+    "id": "absurd-004",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "כ-8.3 מיליארד אנשים × 0.25 מ״ר לאדם ≈ 2.1 מיליארד מ״ר",
+      "2.1 מיליארד מ״ר ≈ 2,100 קמ״ר"
+    ],
+    "assumptions": [
+      "כל אדם תופס 0.25 מ״ר (חצי מטר על חצי מטר) בעמידה צפופה"
+    ],
+    "sources": [
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "the world population is approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "אם כל בני האדם בעולם יעמדו צמודים זה לזה, כמה קמ\"ר הם יתפסו?",
+    "unit": "קמ\"ר",
+    "answer": 2000,
+    "explanation": "בערך 2,000 קמ״ר – פחות מעשירית משטח ישראל. צפוף, אבל כל האנושות הייתה נכנסת.",
+    "id": "absurd-005",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "מיליארד שניות = 11,574 ימים",
+      "11,574 ÷ 365.25 ≈ 31.7 שנים"
+    ],
+    "assumptions": [
+      "שנייה אחת לכל מספר, ללא הפסקות"
+    ],
+    "sources": [
+      {
+        "title": "1,000,000,000 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1,000,000,000",
+        "evidence": [
+          "10 9 seconds (1 gigasecond) equal 11574 days"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה שנים ייקח לספור עד מיליארד, מספר אחד בשנייה, בלי הפסקה?",
+    "unit": "שנים",
+    "answer": 32,
+    "explanation": "כמעט 32 שנה, בלי לישון ובלי ללכת לשירותים. ובפועל, להגיד 'שבע מאות שמונים ושבעה מיליון…' לוקח הרבה יותר משנייה.",
+    "id": "absurd-006",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "גובה מסלול: כ-413–422 ק״מ, נניח 420",
+      "גובה מגדל אייפל: 330 מ'",
+      "420,000 ÷ 330 ≈ 1,270"
+    ],
+    "assumptions": [
+      "גובה מסלול ממוצע של כ-420 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "International Space Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+        "evidence": [
+          "perigee altitude 413 km",
+          "apogee altitude 422 km"
+        ]
+      },
+      {
+        "title": "Eiffel Tower — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+        "evidence": [
+          "the tower is 330 metres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה מגדלי אייפל צריך לערום זה על זה כדי להגיע לתחנת החלל?",
+    "unit": "מגדלי אייפל",
+    "answer": 1300,
+    "explanation": "בערך 1,300. תחנת החלל נמצאת רק כ-420 ק״מ מעלינו – קרוב הרבה יותר ממה שנדמה.",
+    "id": "absurd-007",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "מרחק ממוצע לירח: 384,399 ק״מ",
+      "384,399 ÷ 5 קמ״ש ≈ 76,900 שעות",
+      "76,900 ÷ 24 ÷ 365 ≈ 8.8 שנים"
+    ],
+    "assumptions": [
+      "מהירות הליכה של 5 קמ״ש (טווח מקובל: 4–5.9 קמ״ש)",
+      "קיים כביש לירח"
+    ],
+    "sources": [
+      {
+        "title": "Lunar distance — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lunar_distance",
+        "evidence": [
+          "384399 km (238854 mi), is the moon's average distance to earth"
+        ]
+      },
+      {
+        "title": "Preferred walking speed — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Preferred_walking_speed",
+        "evidence": [
+          "1.10 metres per second (4.0 km/h",
+          "1.65 metres per second (5.9 km/h"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שנים ייקח ללכת ברגל לירח, בלי לעצור אף פעם?",
+    "unit": "שנים",
+    "answer": 8.8,
+    "explanation": "כמעט 9 שנים של הליכה רצופה. ועדיין, זה מהיר יותר מכמה פרויקטי תשתית שאנחנו מכירים.",
+    "id": "absurd-008",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "500 שעות וידאו לדקה",
+      "500 ÷ 24 ≈ 21 ימים"
+    ],
+    "assumptions": [
+      "צפייה רצופה במהירות רגילה, בלי שינה"
+    ],
+    "sources": [
+      {
+        "title": "YouTube — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/YouTube",
+        "evidence": [
+          "more than 500 hours of video per minute"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2019,
+    "question": "כמה ימים ייקח לראות את כל מה שעולה ליוטיוב בדקה אחת?",
+    "unit": "ימים",
+    "answer": 21,
+    "explanation": "בכל דקה עולות ליוטיוב יותר מ-500 שעות וידאו. כדי לראות דקה אחת של העלאות תצטרכו שלושה שבועות רצופים.",
+    "id": "absurd-009",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hiccup — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hiccup",
+        "evidence": [
+          "had hiccups for 68 years, from 1922 to 1990"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שנים ברצף סבל האיש עם השיהוק הארוך בהיסטוריה?",
+    "unit": "שנים",
+    "answer": 68,
+    "explanation": "68 שנה, מ-1922 עד 1990! בדרך הוא הספיק להתחתן פעמיים ולהביא לעולם שמונה ילדים.",
+    "id": "absurd-010",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "כ-26.5 מיליארד תרנגולות ÷ כ-8.3 מיליארד בני אדם ≈ 3.2"
+    ],
+    "assumptions": [
+      "נתוני 2023 לתרנגולות ואוכלוסייה עדכנית של כ-8.3 מיליארד"
+    ],
+    "sources": [
+      {
+        "title": "Chicken — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chicken",
+        "evidence": [
+          "the global live population of chicken exceeded 26.5 billion"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2023,
+    "question": "כמה תרנגולות חיות בעולם על כל בן אדם?",
+    "unit": "תרנגולות",
+    "answer": 3.2,
+    "explanation": "בערך 3 תרנגולות לכל אדם – יש בעולם יותר מ-26.5 מיליארד. בהרבה מקומות הן כנראה כבר הרוב.",
+    "id": "absurd-011",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "יותר מ-50 מיליארד בשנה",
+      "שנה = כ-31.5 מיליון שניות",
+      "50 מיליארד ÷ 31.5 מיליון ≈ 1,600"
+    ],
+    "assumptions": [
+      "קצב שחיטה אחיד לאורך השנה"
+    ],
+    "sources": [
+      {
+        "title": "Chicken — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chicken",
+        "evidence": [
+          "more than 50 billion birds slaughtered annually"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2023,
+    "question": "כמה תרנגולות נשחטות בעולם בכל שנייה?",
+    "unit": "תרנגולות",
+    "answer": 1600,
+    "explanation": "בערך 1,600 בכל שנייה – יותר מ-50 מיליארד בשנה. עד שסיימתם לקרוא את המשפט הזה, עוד כמה אלפים בדרך לשניצל.",
+    "id": "absurd-012",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mathematics of paper folding — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mathematics_of_paper_folding",
+        "evidence": [
+          "folded a 4000-foot-long (1200 m) piece of toilet paper twelve times in the same direction"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2002,
+    "question": "כמה פעמים הצליח מישהו לקפל נייר לחצי, לפי השיא העולמי?",
+    "unit": "קיפולים",
+    "answer": 12,
+    "explanation": "12 פעמים! תלמידת תיכון השתמשה בגליל נייר טואלט באורך 1.2 ק״מ ושברה את המיתוס שאי אפשר יותר מ-7.",
+    "id": "absurd-013",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Rubik's Cube — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rubik's_Cube",
+        "evidence": [
+          "43252003274489856000 or about 43 quintillion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה מצבים שונים יש לקובייה הונגרית?",
+    "unit": "מצבים",
+    "answer": 43000000000000000000,
+    "explanation": "בערך 43 קווינטיליון. אם תנסו מצב חדש כל שנייה, תסיימו בעוד יותר מטריליון שנה.",
+    "id": "absurd-014",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Shannon number — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shannon_number",
+        "evidence": [
+          "conservative lower bound of the game-tree complexity of chess of 10120"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה משחקי שחמט שונים אפשריים, לפחות?",
+    "unit": "משחקים",
+    "answer": 1e+120,
+    "explanation": "לפחות 10 בחזקת 120 – הרבה יותר ממספר האטומים ביקום. כנראה שאף אחד עוד לא שיחק בדיוק את המשחק שלכם.",
+    "id": "absurd-015",
+    "origin": "editorial",
+    "manualCheck": "Source gives the Shannon number as 10^120 (rendered \"10 120\" with a superscript).",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Shuffling — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shuffling",
+        "evidence": [
+          "approximately 8.0658 × 10 67"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "בכמה סדרים שונים אפשר לסדר חפיסת קלפים?",
+    "unit": "סידורים",
+    "answer": 8.07e+67,
+    "explanation": "בערך 8×10⁶⁷. כמעט בוודאות, כל טריפה טובה יוצרת סדר שמעולם לא היה בהיסטוריה. כולל עכשיו.",
+    "id": "absurd-016",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "כ-8.3 מיליארד אנשים ÷ 365.25 ימים ≈ 22.7 מיליון"
+    ],
+    "assumptions": [
+      "ימי הולדת מתפלגים בערך באופן אחיד לאורך השנה"
+    ],
+    "sources": [
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה אנשים בעולם חוגגים יום הולדת באותו יום כמוך?",
+    "unit": "אנשים",
+    "answer": 23000000,
+    "explanation": "בערך 23 מיליון – יותר מפעמיים כל תושבי ישראל. אז 'היום שלי' זה קצת מוגזם.",
+    "id": "absurd-017",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "8.3 מיליארד × 1.7 מ' ≈ 14.1 מיליון ק״מ",
+      "היקף כדור הארץ בקו המשווה: 40,075 ק״מ",
+      "14.1 מיליון ÷ 40,075 ≈ 350"
+    ],
+    "assumptions": [
+      "גובה ממוצע של 1.7 מטר לאדם (כולל ילדים זה פחות, אז זו הערכה נדיבה)"
+    ],
+    "sources": [
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "circumference 40075 .017 km equatorial"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "אם נשכיב את כל בני האדם בשורה אחת, כמה פעמים השורה תקיף את כדור הארץ?",
+    "unit": "פעמים",
+    "answer": 350,
+    "explanation": "בערך 350 פעמים מסביב לקו המשווה. ומישהו בשורה עדיין יתלונן שדוחפים אותו.",
+    "id": "absurd-018",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "נפח הכנרת: כ-4 קמ״ק = 4 טריליון ליטר",
+      "4 טריליון ÷ 1.5 ≈ 2.7 טריליון בקבוקים"
+    ],
+    "assumptions": [
+      "נפח ממוצע של 4 קמ״ק (הנפח משתנה עם המפלס)"
+    ],
+    "sources": [
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "water volume 4 km 3"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "estimate",
+    "question": "כמה בקבוקים של 1.5 ליטר צריך כדי למלא את הכנרת?",
+    "unit": "בקבוקים",
+    "answer": 2700000000000,
+    "explanation": "בערך 2.7 טריליון. בבקבוק לשנייה, תסיימו בעוד כ-85 אלף שנה – ואז אפשר להפסיק לדאוג לקו האדום.",
+    "id": "absurd-019",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "retiredReason": "v1.1 audit: overused frame — kinneret (fill with bottles)"
+  },
+  {
+    "calculation": [
+      "שטח ישראל: כ-22,072 קמ״ר",
+      "מגרש 105 × 68 מ' ≈ 0.00714 קמ״ר",
+      "22,072 ÷ 0.00714 ≈ 3.1 מיליון"
+    ],
+    "assumptions": [
+      "מגרש בגודל המקובל במקצוענים: 105 על 68 מטר",
+      "שטח ישראל לפי הנתון של 22,072 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Israel",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"22072"
+        ]
+      },
+      {
+        "title": "Association football pitch — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Association_football_pitch",
+        "evidence": [
+          "(105 by 68 metres)"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה מגרשי כדורגל נכנסים בשטח של מדינת ישראל?",
+    "unit": "מגרשים",
+    "answer": 3100000,
+    "explanation": "בערך 3.1 מיליון מגרשים – מגרש לכל שלושה ישראלים. ועדיין יתווכחו מי עומד בשער.",
+    "id": "absurd-020",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "מרחק ממוצע לשמש: כ-149.6 מיליון ק״מ",
+      "149.6 מיליון ÷ 100 = 1.496 מיליון שעות",
+      "1.496 מיליון ÷ 24 ÷ 365 ≈ 171 שנים"
+    ],
+    "assumptions": [
+      "מהירות קבועה של 100 קמ״ש"
+    ],
+    "sources": [
+      {
+        "title": "Astronomical unit — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Astronomical_unit",
+        "evidence": [
+          "149597870.700 kilometres (exactly)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שנים ייקח לנסוע במכונית לשמש, ב-100 קמ\"ש?",
+    "unit": "שנים",
+    "answer": 171,
+    "explanation": "בערך 171 שנה, בלי עצירות לדלק. תביאו מזגן חזק מאוד.",
+    "id": "absurd-021",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Nathan's Hot Dog Eating Contest — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nathan's_Hot_Dog_Eating_Contest",
+        "evidence": [
+          "joey chestnut breaks the world record with 76 hdb"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2021,
+    "question": "כמה נקניקיות אכל בעל השיא העולמי בעשר דקות?",
+    "unit": "נקניקיות",
+    "answer": 76,
+    "explanation": "76 נקניקיות, כולל הלחמניות – בערך אחת כל 8 שניות. אל תנסו את זה בבית. או בכלל.",
+    "id": "absurd-022",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "מיליארד שניות = 11,574 ימים ≈ 31.7 שנים",
+      "30 ÷ 31.7 × מיליארד ≈ 946 מיליון שניות"
+    ],
+    "assumptions": [
+      "שנה ממוצעת של 365.25 ימים"
+    ],
+    "sources": [
+      {
+        "title": "1,000,000,000 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1,000,000,000",
+        "evidence": [
+          "equal 11574 days"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה שניות חי אדם עד יום ההולדת ה-30 שלו?",
+    "unit": "שניות",
+    "answer": 950000000,
+    "explanation": "כמעט מיליארד. מי שמגיע לגיל 31 ושמונה חודשים חוצה את המיליארד – תירוץ מצוין למסיבה נוספת.",
+    "id": "absurd-023",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "גיל כדור הארץ: כ-4.54 מיליארד שנה = 86,400 שניות ביממה המדומה",
+      "הומו ספיינס: כ-300 אלף שנה",
+      "‏300,000 ÷ 4,540,000,000 × 86,400 ≈ 5.7 שניות"
+    ],
+    "assumptions": [
+      "גיל המין האנושי לפי הערכה של כ-300 אלף שנה"
+    ],
+    "sources": [
+      {
+        "title": "Age of Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Age_of_Earth",
+        "evidence": [
+          "estimated to be 4.54 ± 0.05 billion years"
+        ]
+      },
+      {
+        "title": "Homo sapiens — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Homo_sapiens",
+        "evidence": [
+          "homo sapiens emerged around 300000 years ago"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "אם כל ההיסטוריה של כדור הארץ הייתה נדחסת ליממה אחת, כמה שניות לפני חצות היה מופיע האדם?",
+    "unit": "שניות",
+    "answer": 5.7,
+    "explanation": "פחות מ-6 שניות. הפירמידות, הפלאפל וטיקטוק – כולם קרו בשבריר מהשנייה האחרונה.",
+    "id": "absurd-024",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "אורך ישראל מצפון לדרום: כ-424 ק״מ",
+      "מהירות התחנה: 7.67 ק״מ בשנייה",
+      "‏424 ÷ 7.67 ≈ 55 שניות"
+    ],
+    "assumptions": [
+      "מסלול שעובר בדיוק לאורך המדינה (בפועל המסלול אלכסוני)"
+    ],
+    "sources": [
+      {
+        "title": "Geography of Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Israel",
+        "evidence": [
+          "israel stretches 424 km (263 mi) from north to south"
+        ]
+      },
+      {
+        "title": "International Space Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+        "evidence": [
+          "orbital speed 7.67 km/s"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שניות לוקח לתחנת החלל הבינלאומית לחלוף מעל ישראל מצפון לדרום?",
+    "unit": "שניות",
+    "answer": 55,
+    "explanation": "פחות מדקה! עד שמצאתם חניה, התחנה כבר חצתה את המדינה – ובעוד שעה וחצי היא חוזרת.",
+    "id": "absurd-025",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "מרחק: 4.25 שנות אור × 9.46 טריליון ק״מ ≈ 40 טריליון ק״מ",
+      "‏40 טריליון ÷ 100 קמ״ש = 400 מיליארד שעות",
+      "‏400 מיליארד ÷ 8,766 שעות בשנה ≈ 46 מיליון שנה"
+    ],
+    "assumptions": [
+      "מהירות קבועה של 100 קמ״ש, בלי עצירות"
+    ],
+    "sources": [
+      {
+        "title": "Proxima Centauri — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Proxima_Centauri",
+        "evidence": [
+          "located 4.25 light-years"
+        ]
+      },
+      {
+        "title": "Light-year — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Light-year",
+        "evidence": [
+          "approximately 9.46 trillion kilometres"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "estimate",
+    "question": "כמה מיליוני שנים ייקח לנסוע במכונית לכוכב הקרוב ביותר אחרי השמש?",
+    "unit": "מיליוני שנים",
+    "answer": 46,
+    "explanation": "בערך 46 מיליון שנה. כשהדינוזאורים נכחדו, הייתם רק באמצע הדרך. תביאו חטיפים.",
+    "id": "absurd-026",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "יונק דבש: עד 1,260 פעימות בדקה",
+      "אדם במנוחה: כ-70 פעימות בדקה (טווח 60–100)",
+      "‏1,260 ÷ 70 = 18"
+    ],
+    "assumptions": [
+      "דופק אנושי של 70 במנוחה, דופק מקסימלי של יונק הדבש"
+    ],
+    "sources": [
+      {
+        "title": "Hummingbird — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hummingbird",
+        "evidence": [
+          "can reach as high as 1260 beats per minute"
+        ]
+      },
+      {
+        "title": "Heart rate — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Heart_rate",
+        "evidence": [
+          "normal resting adult human heart rate is 60–100 bpm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה פעימות לב של יונק דבש נכנסות בפעימת לב אחת שלכם?",
+    "unit": "פעימות",
+    "answer": 18,
+    "explanation": "כ-18. בזמן שהלב שלכם פעם פעם אחת, הלב של יונק הדבש כבר רץ מרתון קטן.",
+    "id": "absurd-027",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "שטח ישראל: 22,072 קמ״ר",
+      "שטח הוותיקן: 0.49 קמ״ר",
+      "‏22,072 ÷ 0.49 ≈ 45,000"
+    ],
+    "assumptions": [
+      "שטח ישראל לפי הנתון של 22,072 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Israel",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"22072"
+        ]
+      },
+      {
+        "title": "Vatican City — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vatican_City",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"0.49"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה מדינות בגודל הוותיקן נכנסות בישראל?",
+    "unit": "ותיקנים",
+    "answer": 45000,
+    "explanation": "בערך 45 אלף. אם כל שכונה הייתה מכריזה על עצמאות, עדיין היה נשאר מקום.",
+    "id": "absurd-028",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "כ-20 קוודריליון נמלים",
+      "שנה ≈ 31.56 מיליון שניות",
+      "‏20 קוודריליון ÷ 31.56 מיליון ≈ 634 מיליון שנה"
+    ],
+    "assumptions": [
+      "נמלה אחת בשנייה, ללא הפסקות, ומספר נמלים קבוע"
+    ],
+    "sources": [
+      {
+        "title": "Ant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ant",
+        "evidence": [
+          "20 quadrillion"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "estimate",
+    "question": "כמה מיליוני שנים ייקח לספור את כל הנמלים בעולם, נמלה בשנייה?",
+    "unit": "מיליוני שנים",
+    "answer": 634,
+    "explanation": "כ-634 מיליון שנה – בהנחה שהן עומדות בשקט בתור. הן לא.",
+    "id": "absurd-029",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "מהירות האור: כ-299,792 ק״מ בשנייה",
+      "היקף כדור הארץ בקו המשווה: 40,075 ק״מ",
+      "‏299,792 ÷ 40,075 ≈ 7.5"
+    ],
+    "assumptions": [
+      "האור מתעקם מסביב לכדור (בפועל הוא נע בקו ישר)"
+    ],
+    "sources": [
+      {
+        "title": "Speed of light — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+        "evidence": [
+          "exactly 299792"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "circumference 40075 .017 km equatorial"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה פעמים בשנייה אור יכול להקיף את כדור הארץ?",
+    "unit": "פעמים",
+    "answer": 7.5,
+    "explanation": "כ-7.5 פעמים בשנייה. ובכל זאת ההודעה בוואטסאפ לוקחת שתי שניות להגיע. זה לא האשמה של האור.",
+    "id": "absurd-030",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "שטח: 0.49 קמ״ר = 490,000 מ״ר",
+      "‏490,000 ÷ 0.25 מ״ר לאדם ≈ 2 מיליון"
+    ],
+    "assumptions": [
+      "כל אדם תופס 0.25 מ״ר בעמידה צפופה"
+    ],
+    "sources": [
+      {
+        "title": "Vatican City — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vatican_City",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"0.49"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה אנשים נכנסים לוותיקן אם עומדים צפוף?",
+    "unit": "אנשים",
+    "answer": 2000000,
+    "explanation": "כ-2 מיליון – יותר מכל תושבי ירושלים ותל אביב ביחד. האפיפיור היה מבקש קצת מרחב אישי.",
+    "id": "absurd-031",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏1,000,000,000 ÷ 1,000 = מיליון ימים",
+      "מיליון ימים ÷ 365 ≈ 2,740 שנה"
+    ],
+    "assumptions": [
+      "הוצאה קבועה של 1,000 דולר ביום, בלי ריבית"
+    ],
+    "sources": [
+      {
+        "title": "1,000,000,000 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1,000,000,000",
+        "evidence": [
+          "indicates 1000000000 times the base unit"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה שנים ייקח לבזבז מיליארד דולר, אלף דולר ביום?",
+    "unit": "שנים",
+    "answer": 2740,
+    "explanation": "כ-2,740 שנה. אם הייתם מתחילים בימי בית ראשון, הייתם מסיימים בערך עכשיו.",
+    "id": "absurd-032",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "41,800 סניפים ÷ 365 ימים ≈ 115 שנה"
+    ],
+    "assumptions": [
+      "מספר סניפים קבוע (2023) וסניף חדש בכל יום"
+    ],
+    "sources": [
+      {
+        "title": "McDonald's — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/McDonald's",
+        "evidence": [
+          "there are 41800 mcdonald's locations as of 2023"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2023,
+    "question": "כמה שנים ייקח לאכול פעם אחת בכל סניף מקדונלד'ס בעולם, סניף ביום?",
+    "unit": "שנים",
+    "answer": 115,
+    "explanation": "כ-115 שנה. גם אם מתחילים בגיל אפס – לא מספיקים. ובינתיים פותחים עוד סניפים.",
+    "id": "absurd-033",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "פחית אחת: 39 גרם סוכר",
+      "‏39 × 365 × 70 ≈ 996,000 גרם ≈ 1,000 ק״ג"
+    ],
+    "assumptions": [
+      "פחית אחת (355 מ״ל) בכל יום, במשך 70 שנה"
+    ],
+    "sources": [
+      {
+        "title": "Coca-Cola — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+        "evidence": [
+          "contains 39 grams of sugar"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה קילו סוכר תאכלו אם תשתו פחית קולה ביום במשך 70 שנה?",
+    "unit": "ק\"ג",
+    "answer": 1000,
+    "explanation": "כטון סוכר – כמו מכונית קטנה. רופא השיניים כבר שמר לכם תור.",
+    "id": "absurd-034",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "יותר מ-500 שעות בכל דקה",
+      "‏500 × 1,440 דקות = 720,000 שעות ביום",
+      "‏720,000 ÷ 8,766 שעות בשנה ≈ 82 שנה"
+    ],
+    "assumptions": [
+      "קצב העלאה של 500 שעות לדקה (2019)"
+    ],
+    "sources": [
+      {
+        "title": "YouTube — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/YouTube",
+        "evidence": [
+          "more than 500 hours of video per minute"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2019,
+    "question": "כמה שנים של וידאו עולות ליוטיוב בכל יום?",
+    "unit": "שנים",
+    "answer": 82,
+    "explanation": "בערך 82 שנים של וידאו בכל יום – חיים שלמים של צפייה, כל 24 שעות. אף אחד לא יראה את רובם, כולל מי שהעלה.",
+    "id": "absurd-035",
+    "origin": "editorial",
+    "style": "surprising",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏20 × 365 = 7,300 שעות"
+    ],
+    "assumptions": [
+      "שינה של 20 שעות בכל יום בשנה"
+    ],
+    "sources": [
+      {
+        "title": "Koala — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Koala",
+        "evidence": [
+          "sleep up to twenty hours a day"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שעות בשנה ישנה קואלה שישנה 20 שעות ביממה?",
+    "unit": "שעות",
+    "answer": 7300,
+    "explanation": "7,300 שעות – כ-83% מהשנה. כלומר, קואלה בת 10 בילתה בערך שנתיים בלבד ערה. וגם אז, בעיקר אכלה.",
+    "id": "absurd-036",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏365.25 × 24 × 60 × 60 ≈ 31.6 מיליון שניות"
+    ],
+    "assumptions": [
+      "קריאה אחת בכל שנייה"
+    ],
+    "sources": [
+      {
+        "title": "1,000,000,000 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1,000,000,000",
+        "evidence": [
+          "equal 11574 days"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה פעמים אפשר לקרוא את המילה 'זרוקלי' בשנה אחת, אם קוראים אותו פעם בשנייה בלי הפסקה?",
+    "unit": "פעמים",
+    "answer": 31600000,
+    "explanation": "כ-31.6 מיליון פעמים – מספר השניות בשנה. בערך 11,574 ימים הם מיליארד שניות, אז שנה היא בערך 31.6 מיליון. כן, זו הייתה שאלה טריקית על מספר השניות בשנה.",
+    "id": "absurd-037",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Randy Gardner sleep deprivation experiment — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Randy_Gardner_sleep_deprivation_experiment",
+        "evidence": [
+          "stayed awake for 11 days and 25 minutes (264.4 hours)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1964,
+    "question": "כמה שעות ברצף נשאר נער אמריקאי ער, בניסוי המפורסם מ-1964?",
+    "unit": "שעות",
+    "answer": 264.4,
+    "explanation": "264.4 שעות – 11 ימים בלי שינה, בשביל פרויקט לתערוכת מדע. לקראת הסוף הוא כבר הזה.",
+    "id": "absurd-038",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "הכנרת: כ-4 קמ״ק = 4,000 מיליארד ליטר, כך שכל הדם הוא כ-1% ממנה",
+      "כ-8.3 מיליארד בני אדם × 5 ליטר ≈ 41.5 מיליארד ליטר"
+    ],
+    "assumptions": [
+      "5 ליטר דם לאדם בממוצע (בפועל ילדים פחות, אז זו הערכת יתר)"
+    ],
+    "sources": [
+      {
+        "title": "Blood — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blood",
+        "evidence": [
+          "blood volume of roughly 5 litres"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "water volume 4 km 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2024,
+    "question": "כמה ליטר דם יש בכל בני האדם בעולם ביחד?",
+    "unit": "ליטר",
+    "answer": 41500000000,
+    "explanation": "כ-41.5 מיליארד ליטר – רק כ-1% מהכנרת. ערפדים, זה כל התקציב שלכם.",
+    "id": "absurd-039",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "10,000 צעדים ≈ 8 ק״מ ביום",
+      "היקף כדור הארץ: 40,075 ק״מ",
+      "‏40,075 ÷ 8 ≈ 5,000 ימים ≈ 13.7 שנים"
+    ],
+    "assumptions": [
+      "הליכה בקו המשווה, כולל מעל המים (גשרים דמיוניים)"
+    ],
+    "sources": [
+      {
+        "title": "Pedometer — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pedometer",
+        "evidence": [
+          "a total of 10000 steps per day, equivalent to 8 kilometres"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "circumference 40075 .017 km equatorial"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שנים ייקח להקיף את כדור הארץ ברגל, ב-10,000 צעדים ביום?",
+    "unit": "שנים",
+    "answer": 13.7,
+    "explanation": "כמעט 14 שנה בלי יום חופש. האפליקציה תשלח לכם כמה הודעות עידוד בדרך.",
+    "id": "absurd-040",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "יותר ממיליארד שעות צפייה ביום",
+      "‏1,000,000,000 ÷ 8,766 שעות בשנה ≈ 114,000 שנה"
+    ],
+    "assumptions": [
+      "נתוני צפייה של כמיליארד שעות ביום"
+    ],
+    "sources": [
+      {
+        "title": "YouTube — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/YouTube",
+        "evidence": [
+          "watched more than one billion hours of video every day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2019,
+    "question": "כמה שנים של צפייה ביוטיוב מצטברות בעולם בכל יום?",
+    "unit": "שנים",
+    "answer": 114000,
+    "explanation": "כ-114 אלף שנה – בכל יום. יותר מכל ההיסטוריה של האדם המודרני. בעיקר חתולים, כנראה.",
+    "id": "absurd-041",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "כ-730 מיליון טונות חלב ≈ 710 מיליון מ״ק (צפיפות חלב ≈ 1.03)",
+      "בריכה אולימפית: 2,500 מ״ק",
+      "‏710 מיליון ÷ 2,500 ≈ 284,000"
+    ],
+    "assumptions": [
+      "צפיפות חלב של כ-1.03 ק״ג לליטר"
+    ],
+    "sources": [
+      {
+        "title": "Milk — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Milk",
+        "evidence": [
+          "dairy farms produced around 730 million tonnes"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 2011,
+    "question": "כמה בריכות אולימפיות ימלא כל החלב שמייצרות פרות העולם בשנה?",
+    "unit": "בריכות",
+    "answer": 290000,
+    "explanation": "כ-290 אלף בריכות של חלב. אם הייתה כזאת בריכה בכל עיר, עדיין היה נשאר לקורנפלקס.",
+    "id": "absurd-042",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "גובה האוורסט: 8,848.86 מ'",
+      "גובה מגדל אייפל: 330 מ'",
+      "‏8,849 ÷ 330 ≈ 26.8"
+    ],
+    "assumptions": [
+      "מגדלים ערומים מגובה פני הים"
+    ],
+    "sources": [
+      {
+        "title": "Mount Everest — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+        "evidence": [
+          "elevation 8848.86 m"
+        ]
+      },
+      {
+        "title": "Eiffel Tower — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+        "evidence": [
+          "the tower is 330 metres"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה מגדלי אייפל צריך לערום כדי להגיע לפסגת האוורסט?",
+    "unit": "מגדלי אייפל",
+    "answer": 27,
+    "explanation": "27 מגדלי אייפל – ואז עוד צריך להיזהר לא לשבור את הקצה. לטפס בצורה הזאת לא יותר קל, אבל לפחות יש מעלית בחלק התחתון.",
+    "id": "absurd-043",
+    "origin": "editorial",
+    "style": "absurd",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "מרחק ממוצע לירח: 384,399 ק״מ",
+      "קוטר כדור הארץ בקו המשווה: 12,756 ק״מ",
+      "‏384,399 ÷ 12,756 ≈ 30"
+    ],
+    "assumptions": [
+      "קוטר בקו המשווה ומרחק ממוצע"
+    ],
+    "sources": [
+      {
+        "title": "Lunar distance — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lunar_distance",
+        "evidence": [
+          "384399 km (238854 mi), is the moon's average distance to earth"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "equatorial diameter of 12756 km"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה כדורי ארץ אפשר לסדר בשורה בינינו לבין הירח?",
+    "unit": "כדורי ארץ",
+    "answer": 30,
+    "explanation": "בערך 30. ובאותו רווח נכנסים גם כל כוכבי הלכת האחרים. החלל פשוט ריק.",
+    "id": "absurd-044",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "retiredReason": "v1.1 audit: overused frame — moon"
+  },
+  {
+    "calculation": [
+      "3 בובות בשנייה × 31.5 מיליון שניות בשנה ≈ 95 מיליון"
+    ],
+    "assumptions": [
+      "קצב מכירות קבוע של 3 בשנייה לאורך כל השנה"
+    ],
+    "sources": [
+      {
+        "title": "Barbie — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Barbie",
+        "evidence": [
+          "three barbie dolls are sold every second"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה בובות ברבי נמכרות בשנה, לפי הקצב שמאטל מצהירה עליו?",
+    "unit": "בובות",
+    "answer": 95000000,
+    "explanation": "כ-95 מיליון בובות בשנה. ואם תשאלו את הילדים – זה עדיין לא מספיק.",
+    "id": "absurd-045",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "China National Highway 110 traffic jam — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/China_National_Highway_110_traffic_jam",
+        "evidence": [
+          "for more than 100 kilometers (60 mi) and lasted for 12 days"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2010,
+    "question": "באורך של כמה קילומטרים היה פקק התנועה הארוך בהיסטוריה?",
+    "unit": "ק\"מ",
+    "answer": 100,
+    "explanation": "יותר מ-100 ק״מ, בסין, והוא נמשך 12 ימים. חלק מהנהגים התקדמו קילומטר ביום. אז גלילות בשש בערב? חופשה.",
+    "id": "absurd-046",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "China National Highway 110 traffic jam — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/China_National_Highway_110_traffic_jam",
+        "evidence": [
+          "lasted for 12 days"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2010,
+    "question": "כמה ימים נמשך פקק התנועה הארוך בהיסטוריה, בכביש 110 בסין?",
+    "unit": "ימים",
+    "answer": 12,
+    "explanation": "12 ימים! תושבים מקומיים התחילו למכור לנהגים אוכל ומים במחירים מופקעים. יזמות במיטבה.",
+    "id": "absurd-047",
+    "origin": "editorial",
+    "style": "surprising",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Oleg Kononenko — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oleg_Kononenko",
+        "evidence": [
+          "time in space 1110 days"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה ימים בסך הכול בילה בחלל האדם שמחזיק בשיא העולמי?",
+    "unit": "ימים",
+    "answer": 1110,
+    "explanation": "יותר מ-1,110 ימים – יותר משלוש שנים מחוץ לכדור הארץ. בדרך הוא הקיף אותו כ-17 אלף פעם.",
+    "id": "absurd-048",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Red Bull Stratos — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Red_Bull_Stratos",
+        "evidence": [
+          "with a final altitude of 38969 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2012,
+    "question": "מאיזה גובה, במטרים, קפץ אדם בצניחה מהסטרטוספרה?",
+    "unit": "מטרים",
+    "answer": 38969,
+    "explanation": "כמעט 39 ק״מ! בדרך למטה הוא שבר את מחסום הקול – בלי מטוס. ונחת על הרגליים.",
+    "id": "absurd-049",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "ThrustSSC — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/ThrustSSC",
+        "evidence": [
+          "achieved a speed of 1228 km/h"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1997,
+    "question": "באיזו מהירות, בקמ\"ש, נסעה המכונית המהירה בהיסטוריה?",
+    "unit": "קמ\"ש",
+    "answer": 1228,
+    "explanation": "1,228 קמ״ש – המכונית היחידה ששברה את מחסום הקול. דוח מהירות? כנראה שהמצלמה לא הספיקה.",
+    "id": "absurd-050",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Message in a bottle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Message_in_a_bottle",
+        "evidence": [
+          "eclipsed the previous corroborated record duration of 108 years"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה שנים היה בים הבקבוק שעקף את השיא הקודם (108 שנים) של מכתב בבקבוק?",
+    "unit": "שנים",
+    "answer": 108,
+    "explanation": "השיא הקודם היה 108 שנים, וכבר שובר. מסתבר שזכוכית עבה ופתח צר שומרים על הודעות לאורך עשרות שנים. נסו את זה עם וואטסאפ.",
+    "id": "absurd-051",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏8,849 ÷ 828 ≈ 10.7"
+    ],
+    "assumptions": [
+      "ערימה מגובה פני הים"
+    ],
+    "sources": [
+      {
+        "title": "Mount Everest — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+        "evidence": [
+          "elevation 8848.86 m"
+        ]
+      },
+      {
+        "title": "Burj Khalifa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+        "evidence": [
+          "{{convert|828|m|ft|0|abbr=on}}"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה מגדלי בורג' ח'ליפה צריך לערום כדי להגיע לגובה האוורסט?",
+    "unit": "בניינים",
+    "answer": 10.7,
+    "explanation": "כמעט 11 בורג' ח'ליפות. והמעליות שם מהירות, אבל לא עד כדי כך.",
+    "id": "absurd-052",
+    "origin": "editorial",
+    "style": "absurd",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏166 ÷ 0.49 ≈ 339"
+    ],
+    "assumptions": [
+      "שטח הכנרת 166 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "surface area 166 km 2"
+        ]
+      },
+      {
+        "title": "Vatican City — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vatican_City",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"0.49"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה מדינות בגודל הוותיקן נכנסות בשטח הכנרת?",
+    "unit": "ותיקנים",
+    "answer": 339,
+    "explanation": "כ-339 ותיקנים. אז אם האפיפיור ירצה לעבור לכנרת, יש מספיק מקום – רק שיביא גלגל ים.",
+    "id": "absurd-053",
+    "origin": "editorial",
+    "style": "absurd",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏200 מיליארד ÷ 31.56 מיליון שניות בשנה ≈ 6,340"
+    ],
+    "assumptions": [
+      "200 מיליארד כוכבים, ספירה רציפה"
+    ],
+    "sources": [
+      {
+        "title": "Milky Way — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Milky_Way",
+        "evidence": [
+          "estimated to contain 100–400 billion stars"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "estimate",
+    "question": "כמה שנים ייקח לספור את כל הכוכבים בשביל החלב, כוכב בשנייה?",
+    "unit": "שנים",
+    "answer": 6300,
+    "explanation": "כ-6,300 שנה. אם הייתם מתחילים כשהמציאו את הכתב – עדיין הייתם באמצע.",
+    "id": "absurd-054",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏0.49 קמ״ר ÷ 0.00714 קמ״ר למגרש ≈ 69"
+    ],
+    "assumptions": [
+      "מגרש בגודל 105 על 68 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Vatican City — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vatican_City",
+        "evidence": [
+          "\"area_km2\":{\"wt\":\"0.49"
+        ]
+      },
+      {
+        "title": "Association football pitch — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Association_football_pitch",
+        "evidence": [
+          "(105 by 68 metres)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה מגרשי כדורגל נכנסים בשטח מדינת הוותיקן?",
+    "unit": "מגרשים",
+    "answer": 69,
+    "explanation": "כ-69 מגרשים. מדינה שלמה, עם צבא, דואר וכספומט בלטינית – בגודל של ליגה שכונתית.",
+    "id": "absurd-055",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏500 שעות בדקה × 525,600 דקות בשנה ≈ 262.8 מיליון שעות",
+      "‏262.8 מיליון ÷ 8,766 שעות בשנה ≈ 30,000 שנה"
+    ],
+    "assumptions": [
+      "קצב העלאה קבוע של 500 שעות בדקה"
+    ],
+    "sources": [
+      {
+        "title": "YouTube — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/YouTube",
+        "evidence": [
+          "more than 500 hours of video per minute"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2019,
+    "question": "כמה שנים ייקח לצפות בכל הווידאו שעולה ליוטיוב במשך שנה אחת?",
+    "unit": "שנים",
+    "answer": 30000,
+    "explanation": "כ-30 אלף שנה. תתחילו עכשיו, ותסיימו בערך כשהקרחונים יחזרו. וגם אז, תצטרכו להתחיל את השנה הבאה.",
+    "id": "absurd-056",
+    "origin": "editorial",
+    "style": "surprising",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mathematics of Sudoku — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mathematics_of_Sudoku",
+        "evidence": [
+          "the number of filled grids is 6670903752021072936960"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה לוחות סודוקו מלאים ותקינים יש בסך הכול?",
+    "unit": "לוחות",
+    "answer": 6.67e+21,
+    "explanation": "כ-6.67×10²¹. גם אם תפתרו לוח בשנייה, לא תסיימו עד סוף היקום. העיתון לא ייגמר לכם.",
+    "id": "absurd-057",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Lego — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lego",
+        "evidence": [
+          "six bricks of 2 × 4 studs can be combined in 915103765 ways"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "בכמה דרכים שונות אפשר לחבר שש לבני לגו רגילות?",
+    "unit": "דרכים",
+    "answer": 915103765,
+    "explanation": "יותר מ-915 מיליון! צירוף חדש בכל שנייה – ותסיימו בעוד 29 שנה.",
+    "id": "absurd-058",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "ג'ירפה גבוהה: 5.7 מטר",
+      "‏330 ÷ 5.7 ≈ 58"
+    ],
+    "assumptions": [
+      "ג'ירפות בגובה המרבי, בלי מרווחים"
+    ],
+    "sources": [
+      {
+        "title": "Giraffe — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Giraffe",
+        "evidence": [
+          "fully grown giraffes stand 4.3–5.7 m"
+        ]
+      },
+      {
+        "title": "Eiffel Tower — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+        "evidence": [
+          "the tower is 330 metres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה ג'ירפות צריך לערום זו על זו כדי להגיע לראש מגדל אייפל?",
+    "unit": "ג'ירפות",
+    "answer": 58,
+    "explanation": "58 ג'ירפות. הג'ירפה התחתונה כבר הגישה תלונה.",
+    "id": "absurd-059",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏8,849 ÷ 5.7 ≈ 1,552"
+    ],
+    "assumptions": [
+      "ג'ירפות בגובה 5.7 מטר, מגובה פני הים"
+    ],
+    "sources": [
+      {
+        "title": "Giraffe — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Giraffe",
+        "evidence": [
+          "fully grown giraffes stand 4.3–5.7 m"
+        ]
+      },
+      {
+        "title": "Mount Everest — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+        "evidence": [
+          "elevation 8848.86 m"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה ג'ירפות צריך לערום כדי להגיע לפסגת האוורסט?",
+    "unit": "ג'ירפות",
+    "answer": 1552,
+    "explanation": "כ-1,552 ג'ירפות. כנראה הדרך היחידה להגיע לפסגה בלי שרפה – אבל בעלי החיים מתנגדים.",
+    "id": "absurd-060",
+    "origin": "editorial",
+    "style": "absurd",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "לווייתן כחול: 199,000 ק״ג",
+      "יען גדול: 154 ק״ג",
+      "‏199,000 ÷ 154 ≈ 1,292"
+    ],
+    "assumptions": [
+      "הלווייתן הכבד ביותר מול היענים הכבדים ביותר"
+    ],
+    "sources": [
+      {
+        "title": "Blue whale — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blue_whale",
+        "evidence": [
+          "with estimates of up to 199 t"
+        ]
+      },
+      {
+        "title": "Common ostrich — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Common_ostrich",
+        "evidence": [
+          "up to 154 kg (340 lb) in weight"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה יענים שוקלים ביחד כמו לווייתן כחול אחד?",
+    "unit": "יענים",
+    "answer": 1292,
+    "explanation": "כ-1,292 יענים. נשמע כמו התחלה של בדיחה, אבל זה רק חשבון.",
+    "id": "absurd-061",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏384,399 ÷ 1,228 קמ״ש ≈ 313 שעות",
+      "‏313 ÷ 24 ≈ 13 ימים"
+    ],
+    "assumptions": [
+      "מהירות שיא קבועה וכביש דמיוני לירח"
+    ],
+    "sources": [
+      {
+        "title": "ThrustSSC — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/ThrustSSC",
+        "evidence": [
+          "achieved a speed of 1228 km/h"
+        ]
+      },
+      {
+        "title": "Lunar distance — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lunar_distance",
+        "evidence": [
+          "384399 km (238854 mi), is the moon's average distance to earth"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה ימים ייקח לנסוע לירח במהירות השיא של המכונית המהירה בהיסטוריה (ThrustSSC)?",
+    "unit": "ימים",
+    "answer": 13,
+    "explanation": "כ-13 ימים, בלי עצירות. מהר יותר מטיסה עם שתי קונקשנים, אם יש כביש.",
+    "id": "absurd-062",
+    "origin": "editorial",
+    "style": "absurd",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "גרם זהב ← מ״ר אחד של דף זהב",
+      "‏201,296 טון = 201.3 מיליארד גרם = 201.3 מיליארד מ״ר",
+      "‏201.3 מיליארד מ״ר ≈ 201,000 קמ״ר"
+    ],
+    "assumptions": [
+      "כל הזהב שמעל פני האדמה, מרודד לעובי המינימלי"
+    ],
+    "sources": [
+      {
+        "title": "Gold — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gold",
+        "evidence": [
+          "a single gram of gold can be beaten into a sheet of 1 square meter"
+        ]
+      },
+      {
+        "title": "Gold — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gold",
+        "evidence": [
+          "a total of around 201296 tonnes of gold exist above ground"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 2020,
+    "question": "כמה קמ\"ר אפשר לצפות בכל הזהב שיש בעולם, אם מרדדים אותו לדף דק?",
+    "unit": "קמ\"ר",
+    "answer": 201000,
+    "explanation": "כ-201 אלף קמ״ר – בערך פי 9 מישראל, מצופה זהב. ההצעה בדרך לוועדת התכנון.",
+    "id": "absurd-063",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "נפח הכנרת: כ-4 קמ״ק = 4 מיליארד מ״ק",
+      "‏4,000,000,000 ÷ 2,400 מ״ק בשנייה ≈ 1.67 מיליון שניות",
+      "‏1.67 מיליון ÷ 86,400 ≈ 19 ימים"
+    ],
+    "assumptions": [
+      "זרימה ממוצעת וקבועה, כנרת ריקה בהתחלה"
+    ],
+    "sources": [
+      {
+        "title": "Niagara Falls — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Niagara_Falls",
+        "evidence": [
+          "average flow rate 85000 cu ft/s (2400 m 3 /s)"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "water volume 4 km 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה ימים ייקח למפלי הניאגרה למלא את הכנרת?",
+    "unit": "ימים",
+    "answer": 19,
+    "explanation": "כ-19 ימים בלבד. שלושה שבועות של ניאגרה – וכל הוויכוח על המפלס נגמר.",
+    "id": "absurd-064",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏2,400 מ״ק × 60 שניות = 144,000 מ״ק בדקה",
+      "‏144,000 ÷ 2,500 ≈ 58"
+    ],
+    "assumptions": [
+      "זרימה ממוצעת"
+    ],
+    "sources": [
+      {
+        "title": "Niagara Falls — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Niagara_Falls",
+        "evidence": [
+          "average flow rate 85000 cu ft/s (2400 m 3 /s)"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה בריכות אולימפיות נשפכות במפלי הניאגרה בכל דקה?",
+    "unit": "בריכות",
+    "answer": 58,
+    "explanation": "כ-58 בריכות אולימפיות בכל דקה. מציל אחד לא יספיק, וגם לא עשרה.",
+    "id": "absurd-065",
+    "origin": "editorial",
+    "style": "absurd",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "פיל: 6,000 ק״ג = 6,000,000 גרם",
+      "‏6,000,000 ÷ 220 ≈ 27,000"
+    ],
+    "assumptions": [
+      "ביג מק של 220 גרם, פיל ממוצע"
+    ],
+    "sources": [
+      {
+        "title": "Big Mac — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Big_Mac",
+        "evidence": [
+          "per 1 sandwich 7.6 oz (220 g)"
+        ]
+      },
+      {
+        "title": "African bush elephant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/African_bush_elephant",
+        "evidence": [
+          "weigh 6.0 t (6.6 short tons) on average"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה ביג מקים שוקלים ביחד כמו פיל אפריקני זכר?",
+    "unit": "ביג מקים",
+    "answer": 27000,
+    "explanation": "כ-27 אלף ביג מקים. מקדונלד'ס מוכרת כמות כזאת בפחות משנייה – כלומר בערך פיל בשנייה.",
+    "id": "absurd-066",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "לווייתן: 199,000,000 גרם",
+      "‏199,000,000 ÷ 220 ≈ 905,000"
+    ],
+    "assumptions": [
+      "הלווייתן הכבד ביותר שהוערך"
+    ],
+    "sources": [
+      {
+        "title": "Big Mac — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Big_Mac",
+        "evidence": [
+          "per 1 sandwich 7.6 oz (220 g)"
+        ]
+      },
+      {
+        "title": "Blue whale — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blue_whale",
+        "evidence": [
+          "with estimates of up to 199 t"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "estimate",
+    "question": "כמה ביג מקים שוקלים ביחד כמו לווייתן כחול גדול במיוחד?",
+    "unit": "ביג מקים",
+    "answer": 905000,
+    "explanation": "כ-905 אלף ביג מקים. כולל רוטב סודי, זה כבר אוקיינוס בפני עצמו.",
+    "id": "absurd-067",
+    "origin": "editorial",
+    "style": "absurd",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "גובה מסלול: כ-420 ק״מ = 420,000 מטר",
+      "‏420,000 ÷ 828 ≈ 507"
+    ],
+    "assumptions": [
+      "גובה מסלול ממוצע של כ-420 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "International Space Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+        "evidence": [
+          "perigee altitude 413 km",
+          "apogee altitude 422 km"
+        ]
+      },
+      {
+        "title": "Burj Khalifa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+        "evidence": [
+          "{{convert|828|m|ft|0|abbr=on}}"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה בורג' ח'ליפות צריך לערום כדי להגיע לגובה המסלול של תחנת החלל?",
+    "unit": "בניינים",
+    "answer": 507,
+    "explanation": "כ-507 בורג' ח'ליפות. או, בקיצור, טיל אחד. זה יוצא זול יותר.",
+    "id": "absurd-068",
+    "origin": "editorial",
+    "style": "absurd",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Roy Sullivan — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Roy_Sullivan",
+        "evidence": [
+          "getting struck by lightning seven times"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה פעמים נפגע מברק האיש הכי חסר מזל בעולם – ושרד?",
+    "unit": "פעמים",
+    "answer": 7,
+    "explanation": "שבע פעמים, ושרד את כולן! בשלב מסוים אנשים פשוט פחדו לעמוד לידו בסופה. ובצדק.",
+    "id": "absurd-069",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Vesna Vulović — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vesna_Vulovi%C4%87",
+        "evidence": [
+          "survived the highest fall without a parachute : 10160 metres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מאיזה גובה, במטרים, נפלה דיילת בלי מצנח – ושרדה?",
+    "unit": "מטרים",
+    "answer": 10160,
+    "explanation": "10,160 מטר! היא הייתה הניצולה היחידה מהתרסקות ב-1972, ובכלל לא זכרה את הנפילה.",
+    "id": "absurd-070",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Valentina Vassilyeva — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Valentina_Vassilyeva",
+        "evidence": [
+          "children 69"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה ילדים ילדה האישה עם שיא הלידות המתועד?",
+    "unit": "ילדים",
+    "answer": 69,
+    "explanation": "69 ילדים, ברוסיה של המאה ה-18 – כולל 16 זוגות תאומים, 7 שלישיות ו-4 רביעיות. ארוחות שישי שם היו מבצע לוגיסטי.",
+    "id": "absurd-071",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Pac-Man — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pac-Man",
+        "evidence": [
+          "causes the 256th level to load improperly"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "באיזה שלב קורס משחק הפקמן המקורי בגלל באג?",
+    "unit": "שלב",
+    "answer": 256,
+    "explanation": "שלב 256 – חצי מסך הופך לג'יבריש ואי אפשר לסיים אותו. 255 שלבים מושלמים, ואז קיר.",
+    "id": "absurd-072",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Xie Qiuping — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Xie_Qiuping",
+        "evidence": [
+          "her hair was measured to be 5.627 met"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה אורך השיער הארוך בעולם, במטרים?",
+    "unit": "מטרים",
+    "answer": 5.627,
+    "explanation": "5.627 מטר – יותר מג'ירפה. היא גידלה אותו מגיל 13. ייבוש בפן? יום שלם.",
+    "id": "absurd-073",
+    "origin": "editorial",
+    "year": 2004,
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Juliane Koepcke — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Juliane_Koepcke",
+        "evidence": [
+          "she fell 3000 m (10000 ft) while strapped to her seat"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מאיזה גובה נפלה נערה כשהיא קשורה למושב המטוס – ושרדה?",
+    "unit": "מטרים",
+    "answer": 3000,
+    "explanation": "3,000 מטר, אחרי שברק פגע במטוס. היא הלכה 11 ימים ביער האמזונס, ובגרה להיות ביולוגית שחוקרת בדיוק את היער הזה.",
+    "id": "absurd-074",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏10,160 ÷ 828 ≈ 12.3"
+    ],
+    "assumptions": [
+      "גובה הבניין עד הגג הארכיטקטוני"
+    ],
+    "sources": [
+      {
+        "title": "Vesna Vulović — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vesna_Vulovi%C4%87",
+        "evidence": [
+          "survived the highest fall without a parachute : 10160 metres"
+        ]
+      },
+      {
+        "title": "Burj Khalifa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+        "evidence": [
+          "{{convert|828|m|ft|0|abbr=on}}"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "פי כמה גבוה הגובה שממנו נפלה וסנה וולוביץ' – ושרדה – מבורג' ח'ליפה?",
+    "unit": "פי",
+    "answer": 12.3,
+    "explanation": "פי 12 בערך. היא נפלה מגובה של יותר מ-12 בורג' ח'ליפות, בלי מצנח, ושרדה. אם יש מזל, זה נראה ככה.",
+    "id": "absurd-075",
+    "origin": "editorial",
+    "style": "absurd",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏562.7 ס״מ ÷ 1 ס״מ לחודש ≈ 563 חודשים",
+      "‏563 ÷ 12 ≈ 47 שנה"
+    ],
+    "assumptions": [
+      "קצב גדילה ממוצע וקבוע של 1 ס״מ לחודש, בלי שבירה"
+    ],
+    "sources": [
+      {
+        "title": "Xie Qiuping — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Xie_Qiuping",
+        "evidence": [
+          "her hair was measured to be 5.627 met"
+        ]
+      },
+      {
+        "title": "Hair — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hair",
+        "evidence": [
+          "hair grows about 1 cm per month on average"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שנים צריך לא להסתפר כדי לשבור את שיא העולם בשיער ארוך?",
+    "unit": "שנים",
+    "answer": 47,
+    "explanation": "כ-47 שנה. מצד שני, חוסכים המון על מספרה.",
+    "id": "absurd-076",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Comedian (artwork) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Comedian_(artwork)",
+        "evidence": [
+          "acquired by cryptocurrency entrepreneur justin sun for us$6.2 million"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2024,
+    "question": "כמה דולר שילמו ב-2024 על בננה שהודבקה לקיר בנייר דבק?",
+    "unit": "דולר",
+    "answer": 6200000,
+    "explanation": "6.2 מיליון דולר! והקונה, יזם קריפטו, פשוט קילף ואכל אותה כמה ימים אחר כך.",
+    "id": "absurd-077",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Everydays: the First 5000 Days — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Everydays:_the_First_5000_Days",
+        "evidence": [
+          "was sold for $69.3 million at christie's in 2021"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2021,
+    "question": "כמה דולר שילם מישהו ב-2021 על קובץ JPG אחד?",
+    "unit": "דולר",
+    "answer": 69300000,
+    "explanation": "69.3 מיליון דולר, על יצירת NFT. אפשר לשמור עותק בטלפון בחינם – אבל זה כמובן לא אותו דבר. כנראה.",
+    "id": "absurd-078",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Love Is in the Bin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Love_Is_in_the_Bin",
+        "evidence": [
+          "it sold at auction for £18582000"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2021,
+    "question": "בכמה ליש\"ט נמכר ב-2021 ציור של בנקסי שגרס את עצמו?",
+    "unit": "ליש\"ט",
+    "answer": 18582000,
+    "explanation": "כ-18.6 מיליון ליש״ט – פי 18 ממה שנמכר כשהיה עדיין שלם. הגריסה הייתה השקעה מצוינת.",
+    "id": "absurd-079",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Fabergé egg — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Faberg%C3%A9_egg",
+        "evidence": [
+          "he had spent just over us$100 million purchasing the nine fabergé eggs"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה דולר שילם אוליגרך רוסי על תשע ביצים מקושטות?",
+    "unit": "דולר",
+    "answer": 100000000,
+    "explanation": "קצת יותר מ-100 מיליון דולר – ביצי פברז'ה. יותר מ-11 מיליון לביצה. חביתה לא תהיה פה.",
+    "id": "absurd-080",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Romanée-Conti — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Roman%C3%A9e-Conti",
+        "evidence": [
+          "77 bottles sold for a total of us$750609 (about us$9748 each)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2010,
+    "question": "כמה דולר עלה בממוצע בקבוק יין אחד במכירה פומבית ב-2010, מהיקב היקר בעולם?",
+    "unit": "דולר",
+    "answer": 9748,
+    "explanation": "כ-9,748 דולר לבקבוק. כוס אחת עולה בערך כמו שבוע באילת. לחיים.",
+    "id": "absurd-081",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏6.2 מיליון דולר ≈ 22.6 מיליון ש״ח (שער של כ-3.65)",
+      "‏22.6 מיליון ש״ח ÷ 0.5 ש״ח לבננה ≈ 45 מיליון"
+    ],
+    "assumptions": [
+      "שער של 3.65 ש״ח לדולר ומחיר של חצי שקל לבננה (הנחות לצורך החישוב)"
+    ],
+    "sources": [
+      {
+        "title": "Comedian (artwork) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Comedian_(artwork)",
+        "evidence": [
+          "acquired by cryptocurrency entrepreneur justin sun for us$6.2 million"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 2024,
+    "question": "כמה בננות רגילות אפשר לקנות בכסף ששולם על 'הבננה המודבקת לקיר'?",
+    "unit": "בננות",
+    "answer": 45000000,
+    "explanation": "כ-45 מיליון בננות – יותר מ-4 לכל ישראלי. אמנות מודרנית, עכשיו בגרסה מזינה.",
+    "id": "absurd-082",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Birthday problem — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Birthday_problem",
+        "evidence": [
+          "only 23 people are needed for that probability to exceed 50%"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה אנשים צריכים להיות בחדר כדי שיהיה סיכוי של יותר מ-50% ששניים חוגגים יום הולדת באותו יום?",
+    "unit": "אנשים",
+    "answer": 23,
+    "explanation": "23 בלבד! רוב האנשים מנחשים 180. הטריק: סופרים זוגות, לא אנשים.",
+    "id": "absurd-083",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Monty Hall problem — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Monty_Hall_problem",
+        "evidence": [
+          "the switching strategy has a 2/3 probability of winning the car"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "בחידת מונטי הול, מה הסיכוי באחוזים לזכות במכונית אם מחליפים דלת?",
+    "unit": "אחוזים",
+    "answer": 67,
+    "explanation": "כ-67% – שני שליש. החלפת דלת מכפילה את הסיכוי. גם מתמטיקאים גדולים טעו בזה.",
+    "id": "absurd-084",
+    "origin": "editorial",
+    "manualCheck": "Source: switching has a 2/3 probability of winning, i.e. 66.7% (percent unit is the conversion of 2/3).",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏8 מיליארד צפיות × 4.5 דקות = 36 מיליארד דקות",
+      "‏36 מיליארד ÷ 60 = 600 מיליון שעות"
+    ],
+    "assumptions": [
+      "אורך קליפ של כ-4.5 דקות (הנחה לצורך החישוב)"
+    ],
+    "sources": [
+      {
+        "title": "Despacito — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Despacito",
+        "evidence": [
+          "three, four, five, six, seven, and eight billion views"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שעות צפתה האנושות ב'דספסיטו', אם כל הצפיות היו ברצף אחד?",
+    "unit": "שעות",
+    "answer": 600000000,
+    "explanation": "כ-600 מיליון שעות – כ-68 אלף שנה. השקעה ראויה לציון.",
+    "id": "absurd-085",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "(22 + 65) ÷ 2 = 43.5 ק״ג לאשכול",
+      "575,000 ÷ 43.5 ≈ 13,200"
+    ],
+    "assumptions": [
+      "משקל המראה מרבי של A380: 575 טון",
+      "אשכול ממוצע: 43.5 ק״ג (אמצע הטווח)"
+    ],
+    "sources": [
+      {
+        "title": "Airbus A380 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Airbus_A380",
+        "evidence": [
+          "maximum take-off weight to 575 t"
+        ]
+      },
+      {
+        "title": "Banana — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Banana",
+        "evidence": [
+          "a bunch can weigh 22–65 kilograms"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "absurd",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה אשכולות בננות שוקלים כמו מטוס איירבוס A380 מלא, ברגע ההמראה?",
+    "unit": "אשכולות",
+    "answer": 13000,
+    "explanation": "כ-13 אלף אשכולות – כל אחד שוקל בין 22 ל-65 ק״ג. מטוס שלם של בננות. הקופים כבר עומדים בתור לצ׳ק-אין.",
+    "id": "absurd-086",
+    "origin": "editorial"
+  }
+]

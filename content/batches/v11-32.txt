@@ -1,0 +1,101 @@
+# v1.1 batch 32 — bats, batteries, floppies for the Library of Congress
+
+@ animals 2 estimate
+s absurd
+? כמה ימים בשנה, בסך הכול, עטלף נמצא ער?
+u ימים
+a 76
+e כ-76 ימים בשנה – כל השאר שינה! עטלף ישן 18–20 שעות ביממה. חופשה ארוכה במיוחד, עם הפסקות קצרות לארוחת ערב.
+c 24 − 19 = 5 שעות ערות ביום
+c 5 ÷ 24 × 365 ≈ 76
+h עטלף ישן 19 שעות ביום (אמצע הטווח 18–20)
+w Sleep_in_non-human_animals | bats , sleep 18–20 hours per day
+
+@ everyday 2 estimate
+s everyday
+? כמה סוללות AA צריך כדי לאגור קילוואט-שעה אחד של חשמל מהשקע?
+u סוללות
+a 400
+e כ-400 סוללות! קילוואט-שעה עולה בחשבון החשמל פחות מכמה סוללות. אז לא, אל תחליפו את השקע בחבילות מהסופר.
+c 3,600,000 ג׳אול ÷ 9,000 ג׳אול = 400
+h קילוואט-שעה = 3.6 מיליון ג׳אול
+h סוללת AA אלקליין: כ-9,000 ג׳אול
+w Orders_of_magnitude_(energy) | 1 kwh (kilowatt-hour) | energy in an alkaline aa battery
+
+@ everyday 2 estimate
+s absurd
+? כמה נורות LED יכולה להדליק טורבינת רוח אחת, כשהיא מסתובבת בכל הכוח?
+u נורות
+a 286000
+e כ-286 אלף נורות – תאורה לעיר קטנה, מטורבינה אחת. בתנאי, כמובן, שהרוח משתפת פעולה.
+c 2,000,000 ÷ 7 ≈ 285,700
+h טורבינת רוח סטנדרטית בשיא: 2 מגה-ואט
+h נורת LED ביתית: 7 ואט
+w Orders_of_magnitude_(power) | peak power output of ge 's standard wind turbine | the power consumption of a typical light-emitting diode (led) light bulb
+
+@ tech 1 estimate
+s everyday
+? כמה שירי MP3 נכנסים בדיסק CD אחד?
+u שירים
+a 176
+e כ-176 שירים, במקום 15–20 של דיסק רגיל. בשנות ה-2000 זה היה ״דיסק צרוב של אחי״ – והוא החזיק את כל הקיץ.
+c 5,890,000,000 ÷ 33,554,432 ≈ 176
+h דיסק CD גדול: 5.89 מיליארד ביט
+h שיר MP3 ממוצע: 4 מביבייט
+w Orders_of_magnitude_(data) | capacity of a large regular compact disc | average size of a music track in mp3 format
+
+@ tech 3 estimate 2005
+s absurd
+? כמה דיסקטים צריך כדי לשמור את כל האוסף של ספריית הקונגרס האמריקאית (2005)?
+u דיסקטים
+a 6800000000
+e כ-6.8 מיליארד דיסקטים – כמעט אחד לכל אדם על כדור הארץ. ואחד מהם, כמובן, יתקלקל.
+c 10 פטה-בייט = 80,000,000,000,000,000 ביט
+c 80,000,000,000,000,000 ÷ 11,796,480 ≈ 6,780,000,000
+h אוסף הספרייה (כולל לא-ספרים): כ-10 פטה-בייט, 2005
+h דיסקט 3.5 אינץ׳: 11,796,480 ביט
+w Orders_of_magnitude_(data) | estimated approximate size of the library of congress 's collection, including non-book materials, as of 2005 | capacity of a 3.5 in floppy disk
+
+@ tech 2 estimate
+s absurd
+? כמה מגרשי טניס נכנסים על הכנפיים של מטוס איירבוס A380?
+u מגרשים
+a 3.2
+e יותר משלושה מגרשי טניס! אם יציעו לכם ״מקום בכנף״ – תביאו מחבט.
+c 845 ÷ 261 ≈ 3.2
+h שטח הכנפיים של A380: 845 מ״ר
+h מגרש טניס: 261 מ״ר
+w Orders_of_magnitude_(area) | 845 m 2 wing area of airbus a380 | 261 m 2 size of a tennis court
+
+@ israel 2 estimate
+s absurd
+? כמה איים כמו מנהטן נכנסים בשטח של הכנרת?
+u איים
+a 2.8
+e כ-2.8 מנהטנים! כל גורדי השחקים של ניו יורק, פעמיים וחצי, בתוך הכנרת. והמפלס עדיין היה הנושא הראשון בחדשות.
+c 166 ÷ 59.5 ≈ 2.8
+h הכנרת: 166 קמ״ר
+h מנהטן (יבשה): 59.5 קמ״ר
+w Orders_of_magnitude_(area) | 59.5 km 2 manhattan island (land area)
+w Sea_of_Galilee | surface area 166 km 2
+
+@ world 3 estimate
+s absurd
+? פי כמה יותר סימנים צריך להכיר כדי לקרוא סינית, לעומת עברית?
+u פי
+a 1360
+e פי 1,360 בערך! 20 עד 40 אלף סימנים בשימוש, מול 22 אותיות. אז כשאתם מתלוננים על ניקוד – תחשבו על ילד בבייג׳ינג.
+c (20,000 + 40,000) ÷ 2 = 30,000 סימנים
+c 30,000 ÷ 22 ≈ 1,360
+h סינית: 20–40 אלף סימנים בשימוש שאינו נדיר (אמצע הטווח)
+h עברית: 22 אותיות
+w Orders_of_magnitude_(numbers) | there are 20000–40000 distinct chinese characters in more than occasional use
+w Hebrew_alphabet | the hebrew alphabet has 22 letters
+
+@ world 2 fact
+s other
+? כמה בתים יש באפוס ההודי ״מהבהרטה״, מהיצירות הספרותיות הארוכות בעולם?
+u בתים
+a 100000
+e כ-100 אלף בתים! פי עשרה בערך מהאיליאדה והאודיסיאה ביחד. ספר שאי אפשר לסיים בטיסה אחת להודו.
+w Orders_of_magnitude_(numbers) | approximately 100000 verses ( shlokas ) in the mahabharata

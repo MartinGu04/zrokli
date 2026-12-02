@@ -1,0 +1,129 @@
+# v1.1 batch 16 — chessboards, the Sun, clocks, glaciers, gum
+
+@ food 3 estimate
+s absurd
+? גרגיר חיטה על המשבצת הראשונה בלוח שחמט, שניים על השנייה, ארבעה על השלישית… כמה שנים של כל יבול החיטה בעולם צריך כדי למלא את הלוח?
+u שנים
+a 1400
+e יותר מ-1,400 שנה של כל החיטה בעולם! על המשבצת האחרונה לבד יש יותר מ-9 קווינטיליון גרגירים. לכן אומרים שאסור לזלזל בהכפלות.
+c ‏2⁶⁴ − 1 ≈ 18,400,000,000,000,000,000 גרגירים ≈ 1,199,000,000,000 טון
+c 1,199,000,000,000 ÷ 842,000,000 ≈ 1,420
+h יבול חיטה עולמי: כ-842 מיליון טון בשנה (2025/2026)
+w Wheat_and_chessboard_problem | weighing about 1199000000000 metric tons | this is over 1400 times the global production of wheat
+
+@ world 2 estimate
+s surprising
+? כמה קילו פחמן דו-חמצני פולטת האנושות ביום, על כל אדם?
+u ק"ג
+a 13
+e כ-13 ק״ג ביום לכל אחד מאיתנו – יותר משקית קניות מלאה, כל יום, מאוורר החוצה לשמיים.
+c 40,000,000,000,000 ÷ 8,300,000,000 ≈ 4,820 ק״ג לאדם בשנה
+c 4,820 ÷ 365 ≈ 13.2
+h פליטה עולמית שנתית: כ-4×10¹³ ק״ג
+h כ-8.3 מיליארד בני אדם
+w Orders_of_magnitude_(mass) | global annual human carbon dioxide emission
+w World_population | approximately 8.3 billion
+
+@ food 2 estimate
+s everyday
+? כמה קילו אוכל מייצרת האנושות ביום על כל אדם?
+u ק"ג
+a 1.3
+e כ-1.3 ק״ג לאדם ביום. כלומר יש מספיק בשביל כולם – הבעיה היא בעיקר מי מקבל מה.
+c 4,000,000,000,000 ÷ 8,300,000,000 ≈ 482 ק״ג לאדם בשנה
+c 482 ÷ 365 ≈ 1.32
+h ייצור מזון עולמי שנתי: כ-4×10¹² ק״ג
+h כ-8.3 מיליארד בני אדם
+w Orders_of_magnitude_(mass) | global annual human food production
+w World_population | approximately 8.3 billion
+
+@ space 3 estimate
+s absurd
+? כמה פילים של מסה השמש הופכת לאנרגיה בכל שנייה?
+u פילים
+a 990000
+e כמיליון פילים בשנייה! השמש ״שורפת״ 4.3 מיליון טון בכל שנייה, וזה מה שמחמם לכם את הים בחוף. ויש לה דלק לעוד מיליארדי שנים.
+c (2,700 + 6,000) ÷ 2 = 4,350 ק״ג לפיל
+c 4,300,000,000 ÷ 4,350 ≈ 988,000
+h השמש הופכת כ-4.3 מיליארד ק״ג חומר לאנרגיה בכל שנייה
+h פיל ממוצע: 4.35 טון
+w Orders_of_magnitude_(mass) | amount of matter converted into energy by the sun each second | 2700–6000 kg adult elephant
+
+@ space 2 estimate
+s absurd
+? כמה שנים ייקח לירח להתרחק מאיתנו בעוד גובה של מגדל אייפל?
+u שנים
+a 8700
+e כ-8,700 שנה. הירח בורח בכ-3.8 ס״מ בשנה – לאט, אבל בעקביות. כשהוא יסיים את המגדל הראשון, אף אחד מאיתנו כבר לא יבדוק.
+c 330 מטר = 330,000 מ״מ
+c 330,000 ÷ 38 ≈ 8,680
+h הירח מתרחק בכ-38 מ״מ בשנה
+h מגדל אייפל: 330 מטר
+w Orders_of_magnitude_(speed) | average rate of the moon receding from the earth (approx. 38 mm/yr)
+w Eiffel_Tower | the tower is 330 metres
+
+@ everyday 2 estimate
+s everyday
+? כמה מטר עובר קצה מחוג השעות בשעון קיר (מחוג של 7 ס״מ) במשך שנה שלמה?
+u מטרים
+a 322
+e כ-322 מטר – יותר מגובה מגדל אייפל, בלי לזוז מהקיר. ואתם עוד מתלוננים שהזמן עובר לאט.
+c 0.0000102 מטר בשנייה × 31,557,600 שניות ≈ 322
+h קצה של מחוג שעות באורך 7 ס״מ נע ב-1.02×10⁻⁵ מטר בשנייה
+w Orders_of_magnitude_(speed) | speed of the tip of a 7 cm (2.8 in) -long hour hand on a clock
+
+@ world 3 estimate 2003
+s surprising
+? כמה מטר ביום זחל ב-2003 אחד הקרחונים המהירים בעולם, בגרינלנד?
+u מטרים
+a 35
+e כ-35 מטר ביום! ״קרחון זוחל״ זה לא תמיד לאט – זה מהיר יותר מכמה תורים בקופת חולים.
+c 0.0004 מטר בשנייה × 86,400 ≈ 34.6
+h מהירות הקרחון יאקובסהאבן ב-2003: כ-4×10⁻⁴ מטר בשנייה
+w Orders_of_magnitude_(speed) | speed of jakobshavn isbræ , one of the fastest glaciers , in 2003
+
+@ tech 2 estimate 2019
+s everyday
+? כמה סמארטפונים נמכרו בעולם בכל שנייה, בממוצע, בשנת 2019?
+u סמארטפונים
+a 49
+e כ-49 בכל שנייה. בזמן שקראתם את השאלה, עוד מאה ומשהו אנשים קיבלו טלפון חדש – ושכחו אותו בשירותים.
+c 1,540,000,000 ÷ 31,536,000 ≈ 48.8
+h 1.54 מיליארד סמארטפונים שנשלחו ב-2019
+w Smartphone | in 2019 alone, 1.54 billion smartphone units were shipped worldwide
+
+@ world 2 fact 2000
+s surprising
+? כמה כתמי מסטיק נספרו ב-2000 על המדרכות של רחוב אוקספורד בלונדון?
+u כתמים
+a 250000
+e רבע מיליון כתמי מסטיק, ברחוב אחד! ניקוי מסטיק מהמדרכה עולה לעיריות יותר מהמסטיק עצמו. אז בפעם הבאה – לפח.
+m Source: "a quarter of a million black or white blobs of chewing gum were stuck to its pavement" (Oxford Street study, 2000) = 250,000.
+w Chewing_gum | a quarter of a million black or white blobs of chewing gum were stuck to its pavement
+
+@ israel 2 estimate
+s absurd
+? אם כל בני האדם בעולם ינסו לעמוד בשטח של הכנרת, כמה סנטימטר רבוע יקבל כל אחד?
+u סמ"ר
+a 200
+e רק כ-200 סמ״ר – בערך גודל של גלויה. אפילו בתור לסופר לפני חג יש יותר מקום.
+c 166 קמ״ר = 166,000,000 מ״ר
+c 166,000,000 ÷ 8,300,000,000 = 0.02 מ״ר = 200
+h שטח הכנרת: 166 קמ״ר
+h כ-8.3 מיליארד בני אדם
+w Sea_of_Galilee | surface area 166 km 2
+w World_population | approximately 8.3 billion
+
+@ animals 1 estimate
+s surprising
+? פי כמה כבד המוח של פיל מהמוח שלכם?
+u פי
+a 3.8
+e פי 3.8 בערך – 5 ק״ג מול כ-1.3 ק״ג. ובכל זאת, אתם אלה שקוראים את השאלה. (טוב, הפיל זוכר יותר טוב.)
+c (4.5 + 5.5) ÷ 2 = 5 ק״ג
+c (1.2 + 1.4) ÷ 2 = 1.3 ק״ג
+c 5 ÷ 1.3 ≈ 3.8
+h מוח של פיל: 5 ק״ג (אמצע הטווח 4.5–5.5)
+h מוח אנושי: 1.3 ק״ג (אמצע הטווח 1.2–1.4)
+w Elephant | the brain of an elephant weighs 4.5–5.5 kg
+w Human_brain | weighs on average about 1.2–1.4 kg

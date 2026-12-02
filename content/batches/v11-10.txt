@@ -1,0 +1,136 @@
+# v1.1 batch 10 — speeds, distances, slow things
+
+@ animals 2 estimate
+s absurd
+? כמה ימים ייקח לעצלן להקיף את כל הכנרת, במהירות המרבית שלו ובלי לעצור?
+u ימים
+a 7.7
+e כמעט 8 ימים, וזה כשהוא ממש ממהר. עצלן אמיתי יעצור באמצע לנמנם, ויגיע לטבריה בשנה הבאה.
+c 53 ק״מ = 53,000 מטר
+c 53,000 ÷ 0.08 = 662,500 שניות
+c 662,500 ÷ 86,400 ≈ 7.7
+h מהירות מרבית של עצלן: 0.08 מטר בשנייה, כל הזמן
+h קו החוף של הכנרת: כ-53 ק״מ
+w Orders_of_magnitude_(speed) | the top speed of a sloth
+w Sea_of_Galilee | shore length 1 53 km
+
+@ everyday 2 estimate
+s surprising
+? כמה מטר סרט מגנטי יש בצד אחד של קלטת של 90 דקות?
+u מטרים
+a 130
+e כ-130 מטר – יותר ממגרש כדורגל של סרט חום. ומי שגדל בשנות ה-90 זוכר בדיוק כמה זמן לוקח לגלגל אותו חזרה עם עיפרון.
+c 45 דקות = 2,700 שניות
+c 0.0476 × 2,700 ≈ 128.5
+h מהירות סרט בקלטת: 4.76 ס״מ בשנייה
+h 45 דקות לכל צד
+w Orders_of_magnitude_(speed) | compact cassette tape speed
+
+@ space 2 estimate
+s surprising
+? בכמה מטר מתרחק הירח מכדור הארץ במשך חיים שלמים של 80 שנה?
+u מטרים
+a 3
+e כ-3 מטר. הירח בורח מאיתנו בקצב של כ-3.8 ס״מ בשנה – בערך כמו שציפורניים צומחות. לאט, אבל בטוח.
+c 38 מ״מ × 80 = 3,040 מ״מ ≈ 3.04
+h הירח מתרחק בכ-38 מ״מ בשנה
+w Orders_of_magnitude_(speed) | average rate of the moon receding from the earth (approx. 38 mm/yr)
+
+@ israel 2 estimate
+s absurd
+? כמה שעות ייקח לשיאן העולם במרתון לרוץ את כל כביש 90, בקצב השיא שלו?
+u שעות
+a 23
+e כ-23 שעות – יממה כמעט שלמה, בלי שתייה ובלי לעצור בצומת ערבה. ובאילת מחכה לו מקלחת.
+c 478.7 ק״מ = 478,700 מטר
+c 478,700 ÷ 5.78 ≈ 82,800 שניות
+c 82,800 ÷ 3,600 ≈ 23
+h קצב שיא העולם במרתון: 5.78 מטר בשנייה, כל הדרך
+h אורך כביש 90: 478.7 ק״מ
+w Orders_of_magnitude_(speed) | world record time marathon
+hw כביש_90 | הכביש הארוך במדינה – 478.7 קילומטר
+
+@ everyday 2 fact
+s surprising
+? באיזו מהירות, בקמ״ש, נמדד כדור הנוצה המהיר ביותר בבדמינטון?
+u קמ"ש
+a 565
+e 565 קמ״ש! מהר יותר ממכונית פורמולה 1 בשיא (כ-373 קמ״ש). והכול – עם 16 נוצות של אווז.
+m Source table row: 156.9 m/s = 565 km/h = 351.1 mph, "speed of the fastest badminton shuttlecock"; F1 record row 372.6 km/h.
+w Orders_of_magnitude_(speed) | speed of the fastest badminton shuttlecock | maximum speed recorded by a formula one car
+
+@ israel 3 estimate
+s absurd
+? כמה שנים יוכל כל העולם להשתמש רק במלח שיש בים המלח?
+u שנים
+a 160
+e כ-160 שנה! ים המלח מחזיק כ-48 מיליארד טון מלח, והעולם מפיק כ-300 מיליון טון בשנה. פלפל, לעומת זאת, תצטרכו להביא מהבית.
+c 114 קמ״ק = 114,000,000,000,000 ליטר
+c כל ליטר שוקל 1.24 ק״ג, ומתוכו 34.2% מלח → כ-0.424 ק״ג מלח לליטר
+c 114,000,000,000,000 × 0.424 ≈ 48,300,000,000,000 ק״ג = 48.3 מיליארד טון
+c 48,300,000,000 ÷ 300,000,000 ≈ 161
+h כל המלח המומס בים המלח, בלי להתחשב באגן הדרומי ובבריכות האידוי
+h ייצור מלח עולמי: כ-300 מיליון טון בשנה
+w Dead_Sea | with a salinity of 342 g/kg, or 34.2% | has a density of 1.24 kg/l | water volume 114 km 3
+w Salt | in 2018, total world production of salt was 300 million tonnes
+
+@ everyday 2 estimate
+s everyday
+? אם הולכים 10,000 צעדים כל יום במשך 80 שנה, איזה אחוז מהדרך לירח עוברים?
+u אחוזים
+a 61
+e כ-61% מהדרך לירח! כ-234 אלף ק״מ ברגל. עוד קצת מאמץ ואפשר היה להגיע – אבל אין שם בית קפה.
+c 8 ק״מ × 365 × 80 = 233,600 ק״מ
+c 233,600 ÷ 384,399 ≈ 0.61 = 61%
+h 10,000 צעדים ביום הם כ-8 ק״מ
+h כל יום במשך 80 שנה, בלי חופש
+w Pedometer | a total of 10000 steps per day, equivalent to 8 kilometres
+w Moon | semi-major axis 384399 km
+
+@ world 2 estimate
+s absurd
+? כמה פעמים אפשר לנסוע ממטולה לאילת במרחק שעובר המנצח במרוץ 24 השעות של לה-מאן?
+u פעמים
+a 10.9
+e כמעט 11 פעמים – 5,200 ק״מ ביממה אחת. באותו זמן, בכביש 1 בשעת עומס, מגיעים בקושי למחלף גנות.
+c 5,200 ÷ 478.7 ≈ 10.9
+h המנצח בלה-מאן עובר כ-5,200 ק״מ ב-24 שעות
+h מטולה–אילת: 478.7 ק״מ לאורך כביש 90
+w Orders_of_magnitude_(length) | typical distance covered by the winner of the 24 hours of le mans automobile endurance race
+hw כביש_90 | הכביש הארוך במדינה – 478.7 קילומטר
+
+@ food 3 estimate
+s absurd
+? כמה גרגירי אורז נכנסים במכולת משלוח רגילה, של 20 רגל?
+u גרגירים
+a 1060000000
+e כמיליארד גרגירים. מספיק למנת סושי לכל אחד בסין. ועוד כמה לאורז של סבתא.
+c 33.1 מ״ק × 0.64 ≈ 21.2 מ״ק של אורז
+c 21.2 ÷ 0.00000002 ≈ 1,060,000,000
+h גרגיר אורז קטן: כ-0.02 סמ״ק (2 מ״מ על 5 מ״מ)
+h גרגירים שנשפכים באקראי ממלאים כ-64% מהנפח
+w Orders_of_magnitude_(volume) | volume of a small grain of rice 2 mm wide by 5 mm long | which has a capacity of 33.1 cubic metres
+w Random_close_packing | approximately 64% of the volume of a container is occupied by the spheres
+
+@ space 1 estimate
+s absurd
+? כמה פילים שוקלת תחנת החלל הבינלאומית?
+u פילים
+a 96
+e כ-96 פילים, שטסים מעל הראש שלכם במהירות של 27 אלף קמ״ש. ואף אחד מהם לא שילם על הכרטיס.
+c (2,700 + 6,000) ÷ 2 = 4,350 ק״ג לפיל
+c 417,000 ÷ 4,350 ≈ 96
+h תחנת החלל: 417 טון
+h פיל בוגר ממוצע: 4.35 טון
+w Orders_of_magnitude_(mass) | international space station (417 tonnes) | 2700–6000 kg adult elephant
+
+@ tech 2 estimate 1946
+s absurd
+? כמה מחשבים ניידים שוקלים ביחד כמו מחשב ENIAC מ-1946?
+u מחשבים
+a 15000
+e כ-15 אלף מחשבים ניידים. ולכל אחד מהם יש פי מיליונים יותר כוח מחשוב מכל המפלצת של 30 טון.
+c 30,000 ÷ 2 = 15,000
+h ENIAC שקל כ-30 טון
+h מחשב נייד: 2 ק״ג (אמצע הטווח 1–3)
+w Orders_of_magnitude_(mass) | eniac computer, 1946 (30 tonnes) | 1–3 kg typical laptop computer, 2010

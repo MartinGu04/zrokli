@@ -1,0 +1,38 @@
+# v1.1 batch 126 — thirsty cacti and ancient trees
+
+@ animals 2 estimate
+s absurd
+? קקטוס סגוארו בוגר יכול לספוג כמות מים עצומה אחרי גשם. כמה בקבוקים של ליטר וחצי זה?
+u בקבוקים
+a 507
+e כ-507 בקבוקים – עד 760 ליטר מים! אצל קקטוסים, עד 90% מהמשקל יכולים להיות מים. זו כל התוכנית שלהם לשרוד את המדבר.
+c 760 ÷ 1.5 ≈ 507
+h סגוארו בוגר יכול לספוג עד 760 ליטר
+w Cactus | a mature saguaro ( carnegiea gigantea ) is said to be able to absorb as much as 760 liters
+
+@ animals 3 estimate
+s absurd
+? פי כמה גבוה הקקטוס הגבוה בעולם מהקקטוס הקטן בעולם?
+u פי
+a 1920
+e פי 1,920 בערך! הגבוה הגיע ל-19.2 מטר – בניין של שש קומות – והקטן הוא בגובה של סנטימטר אחד בלבד.
+c 19.2 מטר = 1,920 ס״מ
+c 1,920 ÷ 1 = 1,920
+h הגבוה: 19.2 מטר; הקטן: כ-1 ס״מ
+w Cactus | with a maximum recorded height of 19.2 m (63 ft) , and the smallest is blossfeldia liliputiana , only about 1 cm
+
+@ animals 2 fact
+s surprising
+? בת כמה שנים הסקוויה הענקית הזקנה ביותר שידוע עליה?
+u שנים
+a 3200
+e יותר מ-3,200 שנה! וסקוויות הן לא רק זקנות: הן מגיעות בממוצע לגובה של 50–85 מטר, עם גזע בקוטר של 6–8 מטר.
+w Sequoiadendron_giganteum | the oldest known giant sequoia is 3200–3266 years old
+
+@ world 2 fact
+s surprising
+? בן כמה שנים, לפי ההערכה, עץ האלון הזקן ביותר באירופה?
+u שנים
+a 1637
+e כ-1,637 שנה! הוא נבט בערך במאה הרביעית לספירה, כשהאימפריה הרומית עוד הייתה קיימת.
+w Oak | has an estimated age of 1637 years, making it the oldest oak in europe

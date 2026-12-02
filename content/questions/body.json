@@ -1,0 +1,4109 @@
+[
+  {
+    "id": "body-001",
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 1,
+    "question": "כמה עצמות יש בשלד של אדם בוגר?",
+    "unit": "עצמות",
+    "answer": 206,
+    "kind": "fact",
+    "explanation": "תינוקות נולדים עם כ-270 עצמות, ועם הזמן חלק מהן מתאחות. כלומר, כולנו איבדנו בערך 64 עצמות בדרך לבגרות ואף אחד לא הודיע לנו.",
+    "sources": [
+      {
+        "title": "Human skeleton — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_skeleton",
+        "evidence": [
+          "around 270 bones at birth",
+          "around 206 bones by adulthood"
+        ]
+      }
+    ],
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "id": "body-002",
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "question": "עם כמה עצמות תינוק נולד?",
+    "unit": "עצמות",
+    "answer": 270,
+    "kind": "fact",
+    "explanation": "כ-270 – יותר ממבוגר! עם השנים חלק מהן מתאחות ל-206. כולנו איבדנו בדרך 64 עצמות, ואף אחד לא סיפר לנו.",
+    "sources": [
+      {
+        "title": "Human skeleton — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_skeleton",
+        "evidence": [
+          "around 270 bones at birth"
+        ]
+      }
+    ],
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "id": "body-003",
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 1,
+    "question": "כמה ליטרים של דם יש בגוף של אדם בוגר ממוצע?",
+    "unit": "ליטר",
+    "answer": 5,
+    "kind": "fact",
+    "explanation": "בערך 5 ליטר – כמו שני בקבוקי קולה גדולים וחצי. כמחצית מזה היא פלזמה, נוזל צהבהב שרוב האנשים לא יודעים שהוא קיים.",
+    "sources": [
+      {
+        "title": "Blood — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blood",
+        "evidence": [
+          "blood volume of roughly 5 litres"
+        ]
+      }
+    ],
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "id": "body-004",
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "question": "כמה תאי עצב יש במוח שלכם?",
+    "unit": "נוירונים",
+    "answer": 86000000000,
+    "kind": "fact",
+    "explanation": "בערך 86 מיליארד – פי עשרה ממספר בני האדם בעולם. ובכל זאת שכחתם איפה שמתם את המפתחות.",
+    "sources": [
+      {
+        "title": "Human brain — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_brain",
+        "evidence": [
+          "more than 86 billion neurons"
+        ]
+      }
+    ],
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "id": "body-005",
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 1,
+    "question": "כמה שוקל בממוצע מוח של אדם בוגר, בגרמים?",
+    "unit": "גרם",
+    "answer": 1300,
+    "kind": "fact",
+    "explanation": "בין 1.2 ל-1.4 ק\"ג – בערך 2% ממשקל הגוף, אבל הוא שורף כ-20% מהאנרגיה. האיבר הכי יקר לתחזוקה שיש לך.",
+    "sources": [
+      {
+        "title": "Human brain — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_brain",
+        "evidence": [
+          "weighs on average about 1.2–1.4 kg"
+        ]
+      }
+    ],
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "id": "body-006",
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "question": "כמה שערות יש על הראש של אדם עם שיער שחור?",
+    "unit": "שערות",
+    "answer": 100000,
+    "kind": "fact",
+    "explanation": "בערך 100 אלף. לבלונדינים יש יותר, לג'ינג'ים פחות – אבל עבות יותר.",
+    "sources": [
+      {
+        "title": "Hair — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hair",
+        "evidence": [
+          "a black-haired person has 100000",
+          "a redhead has 90000"
+        ]
+      }
+    ],
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "id": "body-007",
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 2,
+    "question": "כמה סנטימטרים גדל שיער הראש בשנה, בממוצע?",
+    "unit": "ס\"מ בשנה",
+    "answer": 12,
+    "kind": "estimate",
+    "explanation": "בערך סנטימטר לחודש, כלומר כ-12 ס\"מ בשנה. מי שמחכה שהשיער יגיע לכתפיים אחרי תספורת קצרה – שיתכונן לשנתיים.",
+    "calculation": [
+      "קצב גדילה מקובל: כ-1 ס\"מ לחודש",
+      "1 × 12 חודשים ≈ 12 ס\"מ בשנה"
+    ],
+    "assumptions": [
+      "קצב גדילה ממוצע; בפועל נמדדו בין 0.6 ל-3.36 ס\"מ לחודש"
+    ],
+    "sources": [
+      {
+        "title": "Hair — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hair",
+        "evidence": [
+          "hair grows about 1 cm per month on average",
+          "between 0.6 cm and 3.36 cm per month"
+        ]
+      }
+    ],
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "id": "body-008",
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 2,
+    "question": "כמה ימים חי בממוצע תא דם אדום?",
+    "unit": "ימים",
+    "answer": 115,
+    "kind": "fact",
+    "explanation": "בין 100 ל-120 יום. אחר כך הוא מפורק ומרכיביו ממוחזרים. כלומר, כל הדם האדום שלך מתחלף בערך שלוש פעמים בשנה.",
+    "sources": [
+      {
+        "title": "Red blood cell — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Red_blood_cell",
+        "evidence": [
+          "circulate for about 100–120 days"
+        ]
+      }
+    ],
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "id": "body-009",
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "question": "כמה מטרים אורך המעי הדק?",
+    "unit": "מטרים",
+    "answer": 6.5,
+    "kind": "fact",
+    "explanation": "כ-6.5 מטר של צינור מקופל בבטן – גבוה משתי קומות. ועדיין קוראים לו 'דק'.",
+    "sources": [
+      {
+        "title": "Small intestine — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Small_intestine",
+        "evidence": [
+          "the small intestine is about 6.5 metres"
+        ]
+      }
+    ],
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "id": "body-010",
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 2,
+    "question": "כמה פעמים אדם ממוצע ממצמץ בשעה ערה אחת?",
+    "unit": "מצמוצים",
+    "answer": 1000,
+    "kind": "estimate",
+    "explanation": "בערך 17 מצמוצים בדקה, כלומר כאלף בשעה. כשמרוכזים במסך הקצב צונח לכ-4–5 בדקה – ולכן העיניים מתייבשות מול הטלפון.",
+    "calculation": [
+      "כ-17 מצמוצים בדקה",
+      "17 × 60 ≈ 1,000 בשעה"
+    ],
+    "assumptions": [
+      "קצב מנוחה ממוצע כפי שנמדד במעבדה"
+    ],
+    "sources": [
+      {
+        "title": "Blinking — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blinking",
+        "evidence": [
+          "around 17 blinks per minute"
+        ]
+      }
+    ],
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "id": "body-011",
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "question": "כמה פעמים הלב פועם במשך 80 שנה?",
+    "unit": "פעימות",
+    "answer": 3000000000,
+    "kind": "estimate",
+    "explanation": "בערך 3 מיליארד פעמים, בלי הפסקת קפה. כולל כל הפעמים שהוא דפק בגלל הודעה ממספר לא מוכר.",
+    "calculation": [
+      "דופק מנוחה ממוצע: כ-70 פעימות בדקה",
+      "70 × 60 × 24 × 365 ≈ 36.8 מיליון פעימות בשנה",
+      "36.8 מיליון × 80 שנה ≈ 2.9 מיליארד"
+    ],
+    "assumptions": [
+      "דופק ממוצע של 70 לאורך כל החיים (טווח תקין: 60–100)",
+      "חיים של 80 שנה"
+    ],
+    "sources": [
+      {
+        "title": "Heart rate — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Heart_rate",
+        "evidence": [
+          "normal resting adult human heart rate is 60–100 bpm"
+        ]
+      }
+    ],
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "id": "body-012",
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "question": "כמה נשימות אתם לוקחים ביום?",
+    "unit": "נשימות",
+    "answer": 20000,
+    "kind": "estimate",
+    "explanation": "בערך 20 אלף. ועכשיו, כשקראתם את זה, אתם נושמים ידנית. סליחה.",
+    "calculation": [
+      "קצב נשימה במנוחה: 12–15 בדקה",
+      "כ-14 × 60 × 24 ≈ 20,000 ביממה"
+    ],
+    "assumptions": [
+      "קצב נשימה במנוחה לאורך כל היממה; פעילות גופנית מעלה את המספר"
+    ],
+    "sources": [
+      {
+        "title": "Respiratory rate — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Respiratory_rate",
+        "evidence": [
+          "at rest is 12–15 breaths per minute"
+        ]
+      }
+    ],
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "id": "body-013",
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 2,
+    "question": "כמה ליטר רוק מייצר אדם ביממה?",
+    "unit": "ליטר",
+    "answer": 1.5,
+    "kind": "fact",
+    "explanation": "כ-1.5 ליטר ביום – בקבוק מים גדול של רוק. רובו נבלע בלי שנשים לב, וזה כנראה לטובה.",
+    "sources": [
+      {
+        "title": "Saliva — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Saliva",
+        "evidence": [
+          "production is estimated at 1500 ml per day"
+        ]
+      }
+    ],
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "id": "body-014",
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "question": "כמה ליטר רוק אדם מייצר במשך כל החיים?",
+    "unit": "ליטר",
+    "answer": 44000,
+    "kind": "estimate",
+    "explanation": "בערך 44 אלף ליטר – בריכה ביתית קטנה. אל תדמיינו את זה. מאוחר מדי.",
+    "calculation": [
+      "ייצור יומי: כ-1.5 ליטר",
+      "1.5 × 365 ≈ 550 ליטר בשנה",
+      "550 × 80 ≈ 44,000 ליטר"
+    ],
+    "assumptions": [
+      "ייצור יומי קבוע של 1.5 ליטר לאורך החיים",
+      "חיים של 80 שנה"
+    ],
+    "sources": [
+      {
+        "title": "Saliva — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Saliva",
+        "evidence": [
+          "production is estimated at 1500 ml per day"
+        ]
+      }
+    ],
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Kidney — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kidney",
+        "evidence": [
+          "approximately 180 liters of filtrate a day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה ליטר נוזל הכליות שלכם מסננות ביום?",
+    "unit": "ליטר",
+    "answer": 180,
+    "explanation": "כ-180 ליטר! כמעט הכול נספג בחזרה, ורק ליטר או שניים הופכים לשתן. מפעל המיחזור הכי יעיל שיש.",
+    "id": "body-015",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Liver — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Liver",
+        "evidence": [
+          "a human liver normally weighs approximately 1.5 kilograms"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שוקל כבד של אדם בוגר, בקילוגרמים?",
+    "unit": "ק\"ג",
+    "answer": 1.5,
+    "explanation": "כ-1.5 ק״ג – האיבר הפנימי הכבד ביותר, והיחיד שמסוגל להתחדש: אפשר להסיר חלק גדול ממנו והוא יגדל בחזרה.",
+    "id": "body-016",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Human skin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_skin",
+        "evidence": [
+          "the skin has a surface area of 1.5–2.0 square metres"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה שטח הפנים של העור של אדם בוגר ממוצע, במ\"ר?",
+    "unit": "מ\"ר",
+    "answer": 1.75,
+    "explanation": "בין 1.5 ל-2 מ״ר – בערך כמו מזרן זוגי. העור הוא האיבר הגדול ביותר בגוף, וגם זה שהכי מתלונן בקיץ.",
+    "id": "body-017",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Human microbiome — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_microbiome",
+        "evidence": [
+          "estimated to be around 38 trillion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה חיידקים חיים בגוף שלכם?",
+    "unit": "חיידקים",
+    "answer": 38000000000000,
+    "explanation": "כ-38 טריליון – בערך כמו מספר התאים שלכם. אז כשאתם אומרים 'אני', זה קצת עניין של רוב.",
+    "id": "body-018",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Human microbiome — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_microbiome",
+        "evidence": [
+          "the estimate for human cells is around 30 to 40 trillion"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה תאים אנושיים יש בגוף האדם, לפי הערכה מקובלת (באמצע הטווח)?",
+    "unit": "תאים",
+    "answer": 35000000000000,
+    "explanation": "בין 30 ל-40 טריליון תאים – פי אלפי מונים ממספר בני האדם בעולם. וכולם, איכשהו, מסכימים ללכת לעבודה בבוקר.",
+    "id": "body-019",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hair loss — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hair_loss",
+        "evidence": [
+          "when more than 100 hairs fall out per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שערות נושרות ביום בלי שזה נחשב חריג?",
+    "unit": "שערות",
+    "answer": 100,
+    "explanation": "עד כ-100 – נורמלי לגמרי. רובן במברשת, בכרית, ואחת תמיד על הסוודר השחור.",
+    "id": "body-020",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Human brain — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_brain",
+        "evidence": [
+          "the brain consumes a fifth of the body's total energy needs"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה אחוז מהאנרגיה של הגוף המוח צורך?",
+    "unit": "אחוזים",
+    "answer": 20,
+    "explanation": "בערך 20% – למרות שהוא רק כ-2% מהמשקל. לחשוב זה יקר.",
+    "id": "body-021",
+    "origin": "editorial",
+    "manualCheck": "Source: the awake brain \"consumes a fifth of the body's total energy needs\" = 20%.",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Body water — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Body_water",
+        "evidence": [
+          "the average adult human is proximately 65% water"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה אחוז ממשקל הגוף שלכם הוא מים?",
+    "unit": "אחוזים",
+    "answer": 65,
+    "explanation": "כ-65%. אדם של 70 קילו הוא בעצם כ-45 ליטר מים עם אישיות.",
+    "id": "body-022",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Nerve conduction velocity — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nerve_conduction_velocity",
+        "evidence": [
+          "conducting at speeds up to 120 m/s"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "באיזו מהירות מקסימלית עוברים אותות בחלק מתאי העצב, במטרים לשנייה?",
+    "unit": "מטר לשנייה",
+    "answer": 120,
+    "explanation": "עד 120 מטר בשנייה – כ-430 קמ״ש. ובכל זאת, לוקח לכם רבע שנייה להבין שהדלת שלפניכם נפתחת החוצה ולא פנימה.",
+    "id": "body-023",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Eyelash — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eyelash",
+        "evidence": [
+          "typically have 150 lash hairs on the upper lids"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה ריסים יש בדרך כלל בעפעף העליון אצל אסייתים?",
+    "unit": "ריסים",
+    "answer": 150,
+    "explanation": "כ-150 ריסים בעפעף העליון. כל ריס מחזיק כמה חודשים ואז נושר – ולכן יש מנהג להביע משאלה כשמוצאים אחד על הלחי.",
+    "id": "body-024",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Robert Wadlow — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Robert_Wadlow",
+        "evidence": [
+          "wadlow's height was 8 ft 11.1 in (2.72 m)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה היה הגובה של האדם הגבוה ביותר שתועד אי פעם, במטרים?",
+    "unit": "מטרים",
+    "answer": 2.72,
+    "explanation": "2.72 מטר! משקופים היו בשבילו עניין של התכופפות קבועה.",
+    "id": "body-025",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Jeanne Calment — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jeanne_Calment",
+        "evidence": [
+          "(aged 122 years, 164 days)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "לאיזה גיל הגיע האדם המבוגר ביותר שתועד?",
+    "unit": "שנים",
+    "answer": 122,
+    "explanation": "122 שנים ו-164 ימים. בגיל 100 היא עוד רכבה על אופניים.",
+    "id": "body-026",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hand — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hand",
+        "evidence": [
+          "each human hand has 27 bones"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה עצמות יש בכף יד אחת של אדם?",
+    "unit": "עצמות",
+    "answer": 27,
+    "explanation": "27 עצמות בכל יד (לא כולל עצמות ססמואידיות). ביחד עם הרגליים, כמעט מחצית מכל העצמות בגוף נמצאות בכפות הידיים והרגליים.",
+    "id": "body-027",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Skull — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Skull",
+        "evidence": [
+          "consist of 22 bones—eight cranial bones and fourteen facial skeleton bones"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מכמה עצמות מורכבת גולגולת האדם?",
+    "unit": "עצמות",
+    "answer": 22,
+    "explanation": "22 עצמות: 8 של הגולגולת עצמה ו-14 של הפנים. רובן מחוברות בתפרים שלא זזים – חוץ מהלסת, שעובדת שעות נוספות.",
+    "id": "body-028",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Jon Brower Minnoch — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jon_Brower_Minnoch",
+        "evidence": [
+          "(1400 lb or 635 kg or 100 st )"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה קילוגרמים שקל ג'ון ברואר מינוק, האדם הכבד ביותר שתועד?",
+    "unit": "ק\"ג",
+    "answer": 635,
+    "explanation": "כ-635 ק״ג בשיאו. מרביתם היו נוזלים שהצטברו בגוף בגלל מחלה.",
+    "id": "body-029",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Usain Bolt — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Usain_Bolt",
+        "evidence": [
+          "'''[[100 metres|100 m]]''': 9.58 (2009"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2009,
+    "question": "בכמה שניות רץ אוסיין בולט 100 מטר בשיא העולם?",
+    "unit": "שניות",
+    "answer": 9.58,
+    "explanation": "9.58 שניות, בברלין ב-2009 – בערך 37.6 קמ״ש בממוצע. השיא הזה עומד כבר יותר מ-17 שנה.",
+    "id": "body-030",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Red blood cell — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Red_blood_cell",
+        "evidence": [
+          "the 20–30 trillion red blood cells"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה תאי דם אדומים יש בגוף שלכם?",
+    "unit": "תאים",
+    "answer": 25000000000000,
+    "explanation": "20–30 טריליון – כ-84% מכל התאים בגוף. רובכם, בעצם, שליחי חמצן.",
+    "id": "body-031",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Stomach — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stomach",
+        "evidence": [
+          "can normally expand to hold about one litre of food"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה ליטרים של אוכל יכולה הקיבה להכיל כשהיא מתרחבת?",
+    "unit": "ליטר",
+    "answer": 1,
+    "explanation": "בערך ליטר. הקיבה גמישה מאוד ומתמתחת לפי הצורך. מה שמסביר כיצד מישהו תמיד מוצא מקום לקינוח.",
+    "id": "body-032",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Rod cell — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rod_cell",
+        "evidence": [
+          "approximately 92 million rod cells (vs ~4.6 million cones)"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה תאי מוט (רגישים לאור חלש) יש ברשתית של אדם, בממוצע?",
+    "unit": "תאים",
+    "answer": 92000000,
+    "explanation": "כ-92 מיליון תאי מוט, לעומת כ-4.6 מיליון מדוכים שרואים צבע. לכן בלילה העולם נראה אפור – תאי הצבע פשוט לא עובדים בחושך.",
+    "id": "body-033",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Rod cell — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rod_cell",
+        "evidence": [
+          "(vs ~4.6 million cones)"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה מדוכים (תאים שרואים צבע) יש ברשתית של אדם, בממוצע?",
+    "unit": "תאים",
+    "answer": 4600000,
+    "explanation": "כ-4.6 מיליון בלבד – פי 20 פחות מתאי המוט. ובכל זאת הם אחראים לכל הצבעים שאתם רואים. עבודה של צוות קטן ויעיל.",
+    "id": "body-034",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hearing range — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hearing_range",
+        "evidence": [
+          "20 to 20000 hz"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה התדר הגבוה ביותר (בהרץ) שאוזן אנושית צעירה שומעת, לפי הטווח המקובל?",
+    "unit": "הרץ",
+    "answer": 20000,
+    "explanation": "כ-20,000 הרץ, ועם הגיל הגבול יורד. לכן יש צלילים בתדר גבוה שרק צעירים שומעים – וחלק מהמבוגרים מגלים את זה בדרך הקשה.",
+    "id": "body-035",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "תפוקת לב במנוחה: כ-5 ליטר לדקה",
+      "‏5 × 1,440 דקות ≈ 7,200 ליטר"
+    ],
+    "assumptions": [
+      "מנוחה לאורך כל היממה (במאמץ התפוקה גבוהה בהרבה)"
+    ],
+    "sources": [
+      {
+        "title": "Cardiac output — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cardiac_output",
+        "evidence": [
+          "the cardiac output at rest averages about 5 l/min"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה ליטר דם הלב שלכם שואב ביום?",
+    "unit": "ליטר",
+    "answer": 7200,
+    "explanation": "כ-7,200 ליטר – מיכלית קטנה. משאבה בגודל אגרוף שעובדת 80 שנה בלי טיפול שנתי.",
+    "id": "body-036",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏72 פעימות × 1,440 דקות ≈ 104,000"
+    ],
+    "assumptions": [
+      "דופק מנוחה של כ-72 לאורך כל היממה"
+    ],
+    "sources": [
+      {
+        "title": "Heart — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Heart",
+        "evidence": [
+          "close to 72 beats per minute"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה פעמים פועם לב של אדם בוגר במנוחה ביממה אחת?",
+    "unit": "פעימות",
+    "answer": 104000,
+    "explanation": "כ-104 אלף פעימות ביום, בקצב מנוחה של 72 בדקה. ועוד כמה אלפים בכל פעם שמישהו כותב 'צריך לדבר'.",
+    "id": "body-037",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Human genome — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_genome",
+        "evidence": [
+          "it contains approximately 3.1 billion base pairs"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה זוגות בסיסים יש בגנום האנושי?",
+    "unit": "זוגות בסיסים",
+    "answer": 3100000000,
+    "explanation": "כ-3.1 מיליארד. אם הייתם מדפיסים את הגנום שלכם, זה היה ממלא בערך 100 כרכים עבים. והוראות ההרכבה עדיין לא כוללות סעיף על החזרת מוצרים.",
+    "id": "body-038",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Human genome — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_genome",
+        "evidence": [
+          "between 19000 and 20000 protein-coding genes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה גנים יש לבני אדם (הגבול העליון)?",
+    "unit": "גנים",
+    "answer": 20000,
+    "explanation": "רק כ-20 אלף – בערך כמו לתולעת קטנה. מתברר שזה לא כמה גנים יש, אלא מה עושים איתם.",
+    "id": "body-039",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Vertebral column — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vertebral_column",
+        "evidence": [
+          "there are normally 33 vertebrae"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה חוליות יש בעמוד השדרה של אדם?",
+    "unit": "חוליות",
+    "answer": 33,
+    "explanation": "33 חוליות, כשהתחתונות מתאחות לעצה ולעצם הזנב. אבל אם תשאלו את הגב שלכם אחרי יום עבודה – הוא ירגיש כל אחת בנפרד.",
+    "id": "body-040",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Pregnancy — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pregnancy",
+        "evidence": [
+          "duration ~40 weeks from the last menstrual period"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שבועות נמשך היריון ממוצע (מהווסת האחרונה)?",
+    "unit": "שבועות",
+    "answer": 40,
+    "explanation": "כ-40 שבועות, כלומר כ-280 ימים. ה'תשעה חודשים' המפורסמים הם בעצם קצת יותר מתשעה. כל הורה ישמח לספר לכם כמה זה מרגיש.",
+    "id": "body-041",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Handedness — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Handedness",
+        "evidence": [
+          "approximately 10% of people are left-handed"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה אחוזים מבני האדם הם שמאליים?",
+    "unit": "אחוזים",
+    "answer": 10,
+    "explanation": "כ-10%. בעבר ניסו 'לתקן' ילדים שמאליים ולהכריח אותם לכתוב ביד ימין. היום הם בעיקר נאבקים במספריים ובפותחני קופסאות.",
+    "id": "body-042",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏2 × 2 דקות = 4 דקות ביום",
+      "‏4 × 365 × 80 = 116,800 דקות ≈ 81 ימים"
+    ],
+    "assumptions": [
+      "צחצוח פעמיים ביום, שתי דקות בכל פעם, במשך 80 שנה"
+    ],
+    "sources": [
+      {
+        "title": "Tooth brushing — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tooth_brushing",
+        "evidence": [
+          "recommends brushing twice a day for two minutes each time"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה ימים שלמים תבלו בצחצוח שיניים במשך 80 שנה?",
+    "unit": "ימים",
+    "answer": 81,
+    "explanation": "כ-81 ימים – כמעט שלושה חודשים עם מברשת בפה.",
+    "id": "body-043",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏17 מצמוצים בדקה × 60 × 16 ≈ 16,300"
+    ],
+    "assumptions": [
+      "קצב מנוחה של 17 בדקה לאורך כל שעות הערות"
+    ],
+    "sources": [
+      {
+        "title": "Blinking — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blinking",
+        "evidence": [
+          "around 17 blinks per minute"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה פעמים ממצמץ אדם ביום שבו הוא ער 16 שעות?",
+    "unit": "מצמוצים",
+    "answer": 16000,
+    "explanation": "כ-16 אלף מצמוצים ביום. כל מצמוץ נמשך שבריר שנייה – ביחד, אתם מבלים כמה דקות ביום עם עיניים עצומות בזמן שאתם 'ערים'.",
+    "id": "body-044",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏180 ליטר ביום × 365 × 80 ≈ 5.26 מיליון ליטר"
+    ],
+    "assumptions": [
+      "קצב סינון קבוע של 180 ליטר ביום לאורך 80 שנה"
+    ],
+    "sources": [
+      {
+        "title": "Kidney — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kidney",
+        "evidence": [
+          "approximately 180 liters of filtrate a day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "question": "כמה ליטר הכליות שלכם יסננו במשך כל החיים?",
+    "unit": "ליטר",
+    "answer": 5300000,
+    "explanation": "כ-5.3 מיליון ליטר – שתי בריכות אולימפיות. בלי שביקשתם.",
+    "id": "body-045",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Foot — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Foot",
+        "evidence": [
+          "containing 26 bones , 33 joints"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מכמה עצמות בנויה כף הרגל האנושית?",
+    "unit": "עצמות",
+    "answer": 26,
+    "explanation": "26 עצמות, 33 מפרקים ויותר ממאה שרירים, גידים ורצועות. כל זה – כדי שתוכלו לדרוך על לגו באמצע הלילה.",
+    "id": "body-046",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Red blood cell — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Red_blood_cell",
+        "evidence": [
+          "approximately 2.4 million new erythrocytes are produced per second"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה תאי דם אדומים חדשים הגוף שלכם מייצר בכל שנייה?",
+    "unit": "תאים",
+    "answer": 2400000,
+    "explanation": "כ-2.4 מיליון! עד שסיימתם לקרוא, נוצרו עוד עשרה מיליון.",
+    "id": "body-047",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "תפוקת לב במנוחה: כ-5 ליטר בדקה; נפח הדם: כ-5 ליטר",
+      "‏5 ÷ 5 = 1 מחזור בדקה",
+      "‏1 × 1,440 דקות = 1,440"
+    ],
+    "assumptions": [
+      "מנוחה מלאה; במאמץ הקצב גבוה בהרבה"
+    ],
+    "sources": [
+      {
+        "title": "Cardiac output — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cardiac_output",
+        "evidence": [
+          "the cardiac output at rest averages about 5 l/min"
+        ]
+      },
+      {
+        "title": "Blood — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blood",
+        "evidence": [
+          "blood volume of roughly 5 litres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה פעמים ביום כל הדם שלכם עושה סיבוב מלא בגוף?",
+    "unit": "פעמים",
+    "answer": 1440,
+    "explanation": "כ-1,440 – בערך פעם בדקה. רכבת קלה שבאמת עובדת בזמנים.",
+    "id": "body-048",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏86 מיליארד ÷ 8.3 מיליארד ≈ 10.4"
+    ],
+    "assumptions": [
+      "אוכלוסייה עולמית של 8.3 מיליארד"
+    ],
+    "sources": [
+      {
+        "title": "Human brain — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_brain",
+        "evidence": [
+          "more than 86 billion neurons"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה תאי עצב יש לכם במוח על כל אדם בעולם?",
+    "unit": "נוירונים",
+    "answer": 10.4,
+    "explanation": "כ-10. בראש שלכם יש פי עשרה 'אנשים' מאשר על כדור הארץ. חלקם עדיין מתלבטים מה לאכול.",
+    "id": "body-049",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "קצב גדילה: כ-1 ס״מ לחודש",
+      "‏100 ס״מ ÷ 1 = 100 חודשים ≈ 8.3 שנים"
+    ],
+    "assumptions": [
+      "קצב גדילה ממוצע וקבוע, בלי שבירה או קיצוץ"
+    ],
+    "sources": [
+      {
+        "title": "Hair — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hair",
+        "evidence": [
+          "hair grows about 1 cm per month on average"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה שנים צריך לא להסתפר כדי שהשיער יגיע למטר?",
+    "unit": "שנים",
+    "answer": 8.3,
+    "explanation": "כ-8 שנים. רפונזל הייתה כנראה בת 30 לפחות.",
+    "id": "body-050",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏17 מצמוצים בדקה × 60 × 16 שעות ערות ≈ 16,300 ביום",
+      "‏16,000 × 365 ≈ 5.8 מיליון"
+    ],
+    "assumptions": [
+      "16 שעות ערות ביום בקצב מנוחה"
+    ],
+    "sources": [
+      {
+        "title": "Blinking — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blinking",
+        "evidence": [
+          "around 17 blinks per minute"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "כמה פעמים אתם ממצמצים בשנה?",
+    "unit": "מצמוצים",
+    "answer": 5800000,
+    "explanation": "כ-5.8 מיליון. ביחד זה כמה ימים בשנה עם עיניים עצומות – ערים לגמרי.",
+    "id": "body-051",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏5 ליטר בדקה × 1,440 = 7,200 ליטר ביום",
+      "‏7,200 × 365 ≈ 2.6 מיליון ליטר"
+    ],
+    "assumptions": [
+      "תפוקת לב במנוחה לאורך כל השנה"
+    ],
+    "sources": [
+      {
+        "title": "Cardiac output — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cardiac_output",
+        "evidence": [
+          "the cardiac output at rest averages about 5 l/min"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה ליטרים של דם שואב הלב במשך שנה שלמה?",
+    "unit": "ליטר",
+    "answer": 2600000,
+    "explanation": "כ-2.6 מיליון ליטר – בערך בריכה אולימפית אחת של דם בכל שנה. משאבה בגודל אגרוף.",
+    "id": "body-052",
+    "origin": "editorial",
+    "style": "everyday",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏2.63 מיליון ליטר בשנה × 80 ≈ 210 מיליון ליטר",
+      "‏210 מיליון ÷ 2.5 מיליון ליטר לבריכה ≈ 84"
+    ],
+    "assumptions": [
+      "תפוקת מנוחה קבועה לאורך החיים"
+    ],
+    "sources": [
+      {
+        "title": "Cardiac output — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cardiac_output",
+        "evidence": [
+          "the cardiac output at rest averages about 5 l/min"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "question": "כמה בריכות אולימפיות של דם הלב שלכם ישאב במשך 80 שנה?",
+    "unit": "בריכות",
+    "answer": 84,
+    "explanation": "כ-84 בריכות. בדליים, הייתם מתעייפים הרבה לפני הלב.",
+    "id": "body-053",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏2.4 מיליון בשנייה × 86,400 שניות ≈ 207 מיליארד"
+    ],
+    "assumptions": [
+      "קצב ייצור קבוע לאורך היממה"
+    ],
+    "sources": [
+      {
+        "title": "Red blood cell — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Red_blood_cell",
+        "evidence": [
+          "approximately 2.4 million new erythrocytes are produced per second"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה תאי דם אדומים חדשים מייצר הגוף ביממה אחת?",
+    "unit": "תאים",
+    "answer": 207000000000,
+    "explanation": "כ-207 מיליארד ביום – יותר מפי 25 ממספר בני האדם על כדור הארץ. כל יום, בלי חופשה.",
+    "id": "body-054",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sultan Kösen — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sultan_K%C3%B6sen",
+        "evidence": [
+          "height 251 cm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "מה הגובה של הגבר הגבוה ביותר שחי היום, בסנטימטרים?",
+    "unit": "ס\"מ",
+    "answer": 251,
+    "explanation": "251 ס״מ. כל דלת היא בשבילו תרגיל התכופפות.",
+    "id": "body-055",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Jyoti Amge — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jyoti_Amge",
+        "evidence": [
+          "jyoti measures 54 cm (2 ft) tall"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה הגובה של האישה הנמוכה ביותר בעולם, בסנטימטרים?",
+    "unit": "ס\"מ",
+    "answer": 54,
+    "explanation": "כ-54 ס״מ – קצת יותר מחמישית מהגבר הגבוה בעולם. השניים אפילו הצטלמו יחד.",
+    "id": "body-056",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏251 ÷ 54 ≈ 4.6"
+    ],
+    "assumptions": [
+      "גבהים לפי הערכים"
+    ],
+    "sources": [
+      {
+        "title": "Sultan Kösen — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sultan_K%C3%B6sen",
+        "evidence": [
+          "height 251 cm"
+        ]
+      },
+      {
+        "title": "Jyoti Amge — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jyoti_Amge",
+        "evidence": [
+          "jyoti measures 54 cm (2 ft) tall"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "question": "פי כמה גבוה סולטן קוסן מג'יוטי אמגה?",
+    "unit": "פי",
+    "answer": 4.6,
+    "explanation": "פי 4.6. כשהם הצטלמו יחד, הראש שלה הגיע בערך לברך שלו. האנושות היא טווח רחב.",
+    "id": "body-057",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Dream — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dream",
+        "evidence": [
+          "humans generally spend more than two hours dreaming per night"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה שעות בלילה אתם חולמים, לפחות?",
+    "unit": "שעות",
+    "answer": 2,
+    "explanation": "יותר משעתיים, בחלומות של 5–20 דקות. רובם נשכחים תוך דקות – כולל זה עם המבחן.",
+    "id": "body-058",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏2 שעות ללילה × 365 × 80 = 58,400 שעות",
+      "‏58,400 ÷ 8,766 שעות בשנה ≈ 6.7 שנים"
+    ],
+    "assumptions": [
+      "שעתיים של חלומות בכל לילה לאורך כל החיים"
+    ],
+    "sources": [
+      {
+        "title": "Dream — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dream",
+        "evidence": [
+          "humans generally spend more than two hours dreaming per night"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שנים תבלו בחלומות במשך 80 שנות חיים?",
+    "unit": "שנים",
+    "answer": 6.7,
+    "explanation": "כ-6.7 שנים של עלילות מוזרות, טיסות בלי מטוס ושיניים שנופלות.",
+    "id": "body-059",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "2,500,000 ליטר ÷ 1.5 ליטר ביום ≈ 1,670,000 ימים",
+      "1,670,000 ÷ 365 ≈ 4,570"
+    ],
+    "assumptions": [
+      "אדם מייצר כ-1.5 ליטר רוק ביום"
+    ],
+    "sources": [
+      {
+        "title": "Saliva — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Saliva",
+        "evidence": [
+          "production is estimated at 1500 ml per day"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שנים ייקח לכם למלא בריכה אולימפית ברוק?",
+    "unit": "שנים",
+    "answer": 4570,
+    "explanation": "כ-4,570 שנה. אם הייתם מתחילים בתקופת הברונזה, עכשיו בדיוק הייתם מסיימים. ואף אחד לא היה נכנס למים.",
+    "id": "body-060",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "100 ÷ 9.58 ≈ 10.4 מטר בשנייה",
+      "10.44 ÷ 0.00275 ≈ 3,800"
+    ],
+    "assumptions": [
+      "מהירות ממוצעת של בולט בשיא העולם ב-100 מטר",
+      "שיא העולם של חלזונות: 2.75 מ״מ בשנייה"
+    ],
+    "sources": [
+      {
+        "title": "Usain Bolt — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Usain_Bolt",
+        "evidence": [
+          "with 9.58 seconds in 2009"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "world record speed of the fastest snail"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה אוסיין בולט מהיר מהחילזון הכי מהיר בעולם?",
+    "unit": "פי",
+    "answer": 3800,
+    "explanation": "פי 3,800 בערך. בזמן שבולט רץ 100 מטר, החילזון מתקדם כ-2.6 ס״מ. וחושב שהוא בכושר.",
+    "id": "body-061",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "17 מצמוצים בדקה × 960 דקות ערות ≈ 16,300 מצמוצים",
+      "16,300 × 0.125 שניות ≈ 2,040 שניות",
+      "2,040 ÷ 60 ≈ 34"
+    ],
+    "assumptions": [
+      "16 שעות ערות ביום",
+      "מצמוץ נמשך בממוצע 125 אלפיות שנייה (אמצע הטווח 100–150)"
+    ],
+    "sources": [
+      {
+        "title": "Blinking — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blinking",
+        "evidence": [
+          "around 17 blinks per minute",
+          "the duration of a blink is on average 100–150 milliseconds"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה דקות ביום העיניים שלכם סגורות רק בגלל מצמוצים?",
+    "unit": "דקות",
+    "answer": 34,
+    "explanation": "כ-34 דקות ביום! 16 אלף מצמוצים, כל אחד כשמינית שנייה. בשנה זה יותר משמונה ימים של עיניים עצומות – באמצע היום.",
+    "id": "body-062",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "100,000 שערות × 1 ס״מ = 100,000 ס״מ",
+      "100,000 ס״מ = 1,000 מטר"
+    ],
+    "assumptions": [
+      "ראש עם כ-100 אלף שערות (שיער שחור)",
+      "כל שערה מתארכת בכ-1 ס״מ בחודש"
+    ],
+    "sources": [
+      {
+        "title": "Hair — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hair",
+        "evidence": [
+          "a black-haired person has 100000",
+          "hair grows about 1 cm per month on average"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר שיער מגדל הראש שלכם בחודש – כל השערות ביחד?",
+    "unit": "מטרים",
+    "answer": 1000,
+    "explanation": "כקילומטר שלם בחודש! 100 אלף שערות, וכל אחת מתארכת בכסנטימטר. בשנה זה כבר 12 קילומטר של שיער.",
+    "id": "body-063",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8,300,000,000 × 1.75 מ״ר ≈ 14,500,000,000 מ״ר = 14,500 קמ״ר",
+      "14,500 ÷ 22,072 ≈ 0.66",
+      "0.66 = 66%"
+    ],
+    "assumptions": [
+      "כ-1.75 מ״ר עור לאדם (אמצע הטווח 1.5–2)",
+      "שטח ישראל כ-22,072 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Human skin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_skin",
+        "evidence": [
+          "the skin has a surface area of 1.5–2.0 square metres"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      },
+      {
+        "title": "Geography of Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Israel",
+        "evidence": [
+          "( syrians ) 1154 22072"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם פורשים את העור של כל בני האדם בעולם, איזה אחוז משטח ישראל הוא יכסה?",
+    "unit": "אחוזים",
+    "answer": 66,
+    "explanation": "כ-66% – שני שלישים מהמדינה, מהגולן ועד אילת בערך. וזה כנראה הדימוי הכי מוזר שתקבלו היום.",
+    "id": "body-064",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,500 ÷ 0.071 ≈ 35,200"
+    ],
+    "assumptions": [
+      "נפח של אדם בוגר: כ-71 ליטר",
+      "אפס רווחים – כאילו האנשים היו נוזל"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "average volume of an adult human"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה בני אדם ״נכנסים״ בבריכה אולימפית, אם דוחסים אותם בלי שום רווח בכלל?",
+    "unit": "אנשים",
+    "answer": 35000,
+    "explanation": "כ-35 אלף אנשים – בערך אצטדיון כדורגל מלא, בבריכה אחת. מציל? אין סיכוי.",
+    "id": "body-065",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "70 ק״ג × 9.81 × 8,849 מטר ≈ 6,080,000 ג׳אול",
+      "6,080,000 ÷ 4,184 ≈ 1,450 קילו-קלוריות",
+      "1,450 ÷ 580 ≈ 2.5"
+    ],
+    "assumptions": [
+      "אדם במשקל 70 ק״ג, בלי ציוד",
+      "רק אנרגיית ההרמה (mgh), בלי חום, בלי נשימה ובלי ירידה",
+      "ביג מק: 580 קילו-קלוריות"
+    ],
+    "sources": [
+      {
+        "title": "Mount Everest — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+        "evidence": [
+          "elevation 8848.86 m"
+        ]
+      },
+      {
+        "title": "Big Mac — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Big_Mac",
+        "evidence": [
+          "energy 580 kcal"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "70 kg adult human"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ביג מקים של אנרגיה צריך, תיאורטית, כדי להרים אדם מגובה הים לפסגת האוורסט?",
+    "unit": "ביג מקים",
+    "answer": 2.5,
+    "explanation": "רק כ-2.5 ביג מקים – אם הגוף היה מכונה מושלמת. בפועל השרירים מבזבזים את רוב האנרגיה על חום, אז תארזו לפחות עשרה. ושוקולד.",
+    "id": "body-066",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "there are roughly 10 10 bacteria in the human mouth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה חיידקים חיים אצלכם בפה, בערך?",
+    "unit": "חיידקים",
+    "answer": 10000000000,
+    "explanation": "כ-10 מיליארד – יותר מכל בני האדם על כדור הארץ. בפה אחד. אז כשאתם מדברים, אתם אף פעם לא לבד.",
+    "manualCheck": "Source lists \"roughly 10^10 bacteria in the human mouth\" (rendered as \"10 10\") = 10 billion.",
+    "id": "body-067",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "the longest period in which a person has not taken a breath"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה דקות הצליח אדם להחזיק את הנשימה, בשיא העולם?",
+    "unit": "דקות",
+    "answer": 24.6,
+    "explanation": "כמעט 25 דקות! (אחרי נשימה של חמצן טהור.) רוב האנשים מתחילים להיכנס ללחץ אחרי דקה.",
+    "manualCheck": "Source row \"1.477 ks: the longest period in which a person has not taken a breath\"; 1,477 s = 24.6 minutes.",
+    "id": "body-068",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "72 פעימות בדקה × 120 דקות = 8,640"
+    ],
+    "assumptions": [
+      "דופק במנוחה: 72 בדקה",
+      "סרט באורך שעתיים"
+    ],
+    "sources": [
+      {
+        "title": "Heart — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Heart",
+        "evidence": [
+          "close to 72 beats per minute"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "7.2 ks (2 h): the typical length of feature films"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים הלב שלכם פועם במהלך סרט באורך שעתיים?",
+    "unit": "פעימות",
+    "answer": 8600,
+    "explanation": "כ-8,600 פעימות. ובסרט אימה – הרבה יותר. אולי בגלל זה הפופקורן נגמר כל כך מהר.",
+    "id": "body-069",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "caloric energy consumed by olympian michael phelps on a daily basis during olympic training"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה קלוריות ביום אכל מייקל פלפס בתקופת האימונים לאולימפיאדה?",
+    "unit": "קלוריות",
+    "answer": 10000,
+    "explanation": "כ-10,000 קלוריות ביום – פי חמישה מאדם רגיל. ובכל זאת, הוא כנראה לא היה צריך לחשוב פעמיים על קינוח.",
+    "manualCheck": "Source row: \"4.2×10^7 J caloric energy consumed by olympian michael phelps on a daily basis during olympic training\"; 4.2×10^7 J ÷ 4,184 J/kcal ≈ 10,000 kcal.",
+    "id": "body-070",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3,300,000,000 ÷ 2,000,000,000 ≈ 1.65"
+    ],
+    "assumptions": [
+      "אנרגיה שמשקיע שריר הלב במשך 80 שנה: 3.3 מיליארד ג׳אול",
+      "מיכל של 61 ליטר בנזין: כ-2 מיליארד ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "approximate average amount of energy expended by a human heart muscle over an 80-year lifetime",
+          "combustion energy of 61 litres (16 us gal) of gasoline in a standard fuel tank of a car"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "הלב שלכם משקיע במשך 80 שנה אנרגיה כמו כמה מיכלי דלק של מכונית?",
+    "unit": "מיכלים",
+    "answer": 1.65,
+    "explanation": "רק כמיכל וחצי! 80 שנה של פעימות, בלי חופש, על פחות משני מילויים בתחנת דלק. הלב שלכם הוא הרכב החסכוני בעולם.",
+    "id": "body-071",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10,000,000 × 7.5 מטר = 75,000,000 מטר = 75,000 ק״מ",
+      "75,000 ÷ 40,075 ≈ 1.87"
+    ],
+    "assumptions": [
+      "מערכת עיכול באורך של כ-7.5 מטר לאדם",
+      "10 מיליון תושבים"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "7.5 m – approximate length of the human gastrointestinal tract"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "circumference 40075 .017 km equatorial"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם פורשים לאורך את מערכות העיכול של כל תושבי ישראל, כמה פעמים הן יקיפו את כדור הארץ?",
+    "unit": "פעמים",
+    "answer": 1.9,
+    "explanation": "כמעט פעמיים! 75 אלף קילומטר של מעיים, רק מישראל. תחשבו על זה בפעם הבאה שמישהו אומר ״יש לי תחושת בטן״.",
+    "id": "body-072",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3.05 − 2.72 = 0.33 מטר = 33"
+    ],
+    "assumptions": [
+      "גובה הסל: 3.05 מטר",
+      "רוברט וודלו: 2.72 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "2.72 m – (8 feet 11 inches) – tallest-known human ( robert wadlow )",
+          "3.05 m – (10 feet) height of the basket in basketball"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה סנטימטר היו חסרים לאדם הגבוה בהיסטוריה כדי שראשו יגיע לגובה של סל כדורסל?",
+    "unit": "ס\"מ",
+    "answer": 33,
+    "explanation": "רק 33 ס״מ! רוברט וודלו התנשא ל-2.72 מטר. עם קפיצה קטנה, הוא היה מטביע בלי מאמץ.",
+    "id": "body-073",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5 ליטר ÷ 0.75 ליטר ≈ 6.7"
+    ],
+    "assumptions": [
+      "כ-5 ליטר דם באדם בוגר",
+      "בקבוק יין סטנדרטי: 750 מ״ל"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "approximate volume of the blood in one adult human",
+          "the most common volume for wine and liquor bottles"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה בקבוקי יין אפשר למלא מכל הדם שיש בגוף שלכם?",
+    "unit": "בקבוקים",
+    "answer": 6.7,
+    "explanation": "כ-6.7 בקבוקים. וזה גם בערך מה שהלב שלכם שואב בכל דקה במנוחה – בלי לעשות מזה עניין.",
+    "id": "body-074",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1.4 ליטר = 1,400 מ״ל",
+      "1,400 ÷ 5 = 280"
+    ],
+    "assumptions": [
+      "חלל המוח: כ-1.4 ליטר",
+      "כפית: 5 מ״ל"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "human brain cavity",
+          "3.55–5 × 10 -6 one teaspoon"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה כפיות צריך כדי למלא חלל בגודל של המוח שלכם?",
+    "unit": "כפיות",
+    "answer": 280,
+    "explanation": "כ-280 כפיות. כל המחשבות, הזיכרונות והשירים שנתקעים בראש – בפחות מ-300 כפיות.",
+    "id": "body-075",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5 ליטר בדקה × 90 = 450"
+    ],
+    "assumptions": [
+      "תפוקת לב במנוחה: כ-5 ליטר בדקה"
+    ],
+    "sources": [
+      {
+        "title": "Cardiac output — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cardiac_output",
+        "evidence": [
+          "the cardiac output at rest averages about 5 l/min"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה ליטר דם הלב שלכם שואב במהלך משחק כדורגל של 90 דקות, כשאתם יושבים מול הטלוויזיה?",
+    "unit": "ליטר",
+    "answer": 450,
+    "explanation": "כ-450 ליטר – שלוש אמבטיות של דם, רק בשביל לצפות. ואם יש פנדל בדקה ה-90, הרבה יותר.",
+    "id": "body-076",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "the human eye can only distinguish between about an estimated 1000000 different colors"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה צבעים שונים יכולה העין האנושית להבחין, לפי ההערכה?",
+    "unit": "צבעים",
+    "answer": 1000000,
+    "explanation": "כמיליון צבעים! ובכל זאת, חצי מהוויכוחים בבית הם על ״זה כחול או ירוק?״.",
+    "manualCheck": "Source: \"the trichromatic color vision of the human eye can only distinguish between about an estimated 1000000 different colors\".",
+    "id": "body-077",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "each neuron in the human brain is estimated to connect to 10000 others"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "לכמה תאי עצב אחרים מחובר, בממוצע, כל תא עצב במוח שלכם?",
+    "unit": "תאים",
+    "answer": 10000,
+    "explanation": "לכ-10,000! כל תא הוא כמו מישהו עם 10,000 חברים בקבוצת וואטסאפ. ויש לכם כ-86 מיליארד כאלה.",
+    "id": "body-078",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "the surface of the human body houses roughly 10 12 bacteria"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה חיידקים חיים על פני העור של כל אחד מאיתנו?",
+    "unit": "חיידקים",
+    "answer": 1000000000000,
+    "explanation": "כטריליון! יותר מכל הכוכבים בשביל החלב. אז אתם אף פעם לא באמת לבד במקלחת.",
+    "manualCheck": "Source: \"the surface of the human body houses roughly 10^12 bacteria\" (rendered \"10 12\") = one trillion.",
+    "id": "body-079",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5 ליטר בדקה = 5 ליטר ב-60 שניות",
+      "1.5 ÷ 5 × 60 = 18"
+    ],
+    "assumptions": [
+      "תפוקת לב במנוחה: כ-5 ליטר בדקה"
+    ],
+    "sources": [
+      {
+        "title": "Cardiac output — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cardiac_output",
+        "evidence": [
+          "the cardiac output at rest averages about 5 l/min"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה שניות לוקח ללב שלכם, במנוחה, לשאוב כמות דם של בקבוק מים גדול (1.5 ליטר)?",
+    "unit": "שניות",
+    "answer": 18,
+    "explanation": "כ-18 שניות! הלב שלכם מעביר בקבוק וחצי כל חצי דקה – גם עכשיו, גם כשאתם ישנים.",
+    "id": "body-080",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "70 m 2 approximate surface area of a human lung"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר רבוע שטח הפנים של הריאות שלכם, אם פורשים אותן?",
+    "unit": "מ\"ר",
+    "answer": 70,
+    "explanation": "כ-70 מ״ר – בערך כמו דירת שלושה חדרים! מיליוני שקיקי אוויר זעירים, מקופלים בתוך החזה שלכם.",
+    "id": "body-081",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "6,400,000,000 ÷ 5,890,000,000 ≈ 1.09"
+    ],
+    "assumptions": [
+      "הגנום האנושי: 6.4 מיליארד ביט (2 ביט לכל זוג בסיסים)",
+      "דיסק CD גדול: 5.89 מיליארד ביט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (data) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)",
+        "evidence": [
+          "capacity of the human genome (assuming 2 bits for each base pair )",
+          "capacity of a large regular compact disc"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה דיסקים צריך כדי לשמור את כל הגנום האנושי שלכם?",
+    "unit": "דיסקים",
+    "answer": 1.1,
+    "explanation": "דיסק אחד וקצת! כל ההוראות לבנות אתכם נכנסות בפחות מ-800 מגה-בייט. אלבום משפחתי בטלפון תופס יותר.",
+    "id": "body-082",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3.5 מ״מ × 12 חודשים × 80 שנה = 3,360 מ״מ לציפורן",
+      "3,360 × 10 ציפורניים = 33,600 מ״מ ≈ 34 מטר"
+    ],
+    "assumptions": [
+      "ציפורן יד גדלה כ-3.5 מ״מ בחודש",
+      "עשר ציפורני ידיים, 80 שנה, בלי לשבור אף אחת"
+    ],
+    "sources": [
+      {
+        "title": "Nail (anatomy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nail_(anatomy)",
+        "evidence": [
+          "fingernails grow at an average rate of approx. 3.5 mm (0.14 in) a month"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר ציפורני ידיים תגדלו במשך 80 שנה, אם לא תגזרו אותן אף פעם?",
+    "unit": "מטרים",
+    "answer": 34,
+    "explanation": "כ-34 מטר של ציפורניים – בערך גובה של בניין בן 11 קומות. נסו לפתוח עם זה פחית.",
+    "id": "body-083",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2 ÷ 4.5 ≈ 0.44"
+    ],
+    "assumptions": [
+      "מהירות האוויר בעיטוש: עד 4.5 מטר לשנייה, בלי האטה"
+    ],
+    "sources": [
+      {
+        "title": "Sneeze — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sneeze",
+        "evidence": [
+          "the maximum sneeze velocity derived was 4.5m/s"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה שניות לוקח לעיטוש חזק לחצות מרחק של שני מטרים?",
+    "unit": "שניות",
+    "answer": 0.44,
+    "explanation": "פחות מחצי שנייה! אז ״לשמור מרחק״ זה נחמד – אבל עדיף פשוט להתעטש לתוך המרפק.",
+    "id": "body-084",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "25,000,000,000,000 × 0.000007 מטר = 175,000,000 מטר = 175,000 ק״מ",
+      "175,000 ÷ 40,075 ≈ 4.4"
+    ],
+    "assumptions": [
+      "כ-25 טריליון תאי דם אדומים",
+      "קוטר תא: כ-7 מיקרון"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "the average human body is estimated to have (2.5 ± .5) × 10 13 red blood cells"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "about 7 μm – diameter of human red blood cells"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "circumference 40075 .017 km equatorial"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם מסדרים בשורה את כל תאי הדם האדומים שבגוף שלכם, כמה פעמים השורה תקיף את כדור הארץ?",
+    "unit": "פעמים",
+    "answer": 4.4,
+    "explanation": "כ-4.4 פעמים! 25 טריליון תאים זעירים, כל אחד בקוטר של 7 מיקרון – ו-175 אלף ק״מ של שורה. כולם בתוככם, עכשיו.",
+    "id": "body-085",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Blood vessel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blood_vessel",
+        "evidence": [
+          "the total length of capillaries in human muscles could reach approximately 100000 kilometres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים אורכם של כל כלי הדם הנימיים בשרירים של מפתח גוף, לפי ההערכה?",
+    "unit": "ק\"מ",
+    "answer": 100000,
+    "explanation": "כ-100 אלף ק״מ – פעמיים וחצי מסביב לכדור הארץ! צינורות דקים כל כך שתאי דם עוברים בהם בטור, אחד-אחד.",
+    "id": "body-086",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8,300,000,000 × 0.128 ק״ג ≈ 1,060,000,000 ק״ג ביום",
+      "1,060,000,000 ק״ג ≈ 1,060,000 מ״ק",
+      "1,060,000 ÷ 2,500 ≈ 425"
+    ],
+    "assumptions": [
+      "אדם ממוצע: 128 גרם ביום",
+      "צפיפות קרובה לזו של מים (טון למטר מעוקב)"
+    ],
+    "sources": [
+      {
+        "title": "Human feces — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_feces",
+        "evidence": [
+          "healthy humans eliminate 128 g of fresh feces per person per day"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה בריכות אולימפיות של קקי מייצרת האנושות בכל יום?",
+    "unit": "בריכות",
+    "answer": 425,
+    "explanation": "כ-425 בריכות אולימפיות – בכל יום. אז בפעם הבאה שמישהו אומר שאין לו מה לתרום לעולם… יש.",
+    "id": "body-087",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "7 × 365 × 80 ≈ 204,400"
+    ],
+    "assumptions": [
+      "7 פעמים ביום (אמצע הטווח 6–8)"
+    ],
+    "sources": [
+      {
+        "title": "Urine — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Urine",
+        "evidence": [
+          "produced in around 6 to 8 urinations per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים תלכו לעשות פיפי במשך 80 שנות חיים?",
+    "unit": "פעמים",
+    "answer": 204000,
+    "explanation": "כ-204 אלף פעמים! אם כל ביקור לוקח דקה, זה יותר מ-140 ימים שלמים בשירותים. שווה להשקיע בספר טוב.",
+    "id": "body-088",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Taste bud — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Taste_bud",
+        "evidence": [
+          "on average, the human tongue has 2000–8000 taste buds"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה בלוטות טעם יש על הלשון שלכם, לכל היותר?",
+    "unit": "בלוטות",
+    "answer": 8000,
+    "explanation": "עד כ-8,000 (ולפעמים רק 2,000). וכל אחת מהן מתחלפת בערך כל 10 ימים – אז אם נכוויתם מקפה, יש תקווה.",
+    "id": "body-089",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Olfaction — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olfaction",
+        "evidence": [
+          "the average individual is capable of distinguishing over one trillion unique odors"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה ריחות שונים יכול אדם להבחין, לפי מחקר מ-2014?",
+    "unit": "ריחות",
+    "answer": 1000000000000,
+    "explanation": "יותר מטריליון ריחות! פי מיליון בערך מכמות הצבעים שהעין מבחינה. אז כשמישהו אומר ״זה מריח מוזר״ – יש לו המון אפשרויות.",
+    "manualCheck": "Source: \"the average individual is capable of distinguishing over one trillion unique odors\" (2014 study).",
+    "id": "body-090",
+    "origin": "editorial",
+    "year": 2014
+  },
+  {
+    "calculation": [
+      "1.73 ÷ 0.06237 ≈ 27.7"
+    ],
+    "assumptions": [
+      "שטח פני הגוף הממוצע: 1.73 מ״ר",
+      "דף A4: 0.06237 מ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "a number commonly used as the average body surface area of a human",
+          "62370 mm 2 international a4 paper (210 × 297 mm)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה דפי A4 צריך כדי לכסות את כל העור שלכם?",
+    "unit": "דפים",
+    "answer": 28,
+    "explanation": "כ-28 דפים בלבד! כל העור שלכם – פחות מחצי חבילה של נייר מדפסת. (תלבושת לפורים, מישהו?)",
+    "id": "body-091",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3,100,000,000 ÷ 304,805 ≈ 10,170"
+    ],
+    "assumptions": [
+      "כ-3.1 מיליארד זוגות בסיסים בגנום",
+      "כל זוג בסיסים = ״אות״ אחת",
+      "בספר תורה יש 304,805 אותיות"
+    ],
+    "sources": [
+      {
+        "title": "Human genome — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_genome",
+        "evidence": [
+          "it contains approximately 3.1 billion base pairs"
+        ]
+      },
+      {
+        "title": "Torah — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Torah",
+        "evidence": [
+          "the 304805 stylized letters"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כותבים את כל הגנום שלכם באותיות, כמה ספרי תורה הוא ימלא?",
+    "unit": "ספרי תורה",
+    "answer": 10000,
+    "explanation": "כ-10,000 ספרי תורה! 3.1 מיליארד ״אותיות״ (זוגות בסיסים) בכל תא בגוף. סופר סת״ם היה צריך כמה אלפי שנים.",
+    "id": "body-092",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "150 × 2 = 300"
+    ],
+    "assumptions": [
+      "כ-150 ריסים בכל עפעף עליון"
+    ],
+    "sources": [
+      {
+        "title": "Eyelash — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eyelash",
+        "evidence": [
+          "typically have 150 lash hairs on the upper lids"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה ריסים יש לכם בעפעפיים העליונים של שתי העיניים ביחד?",
+    "unit": "ריסים",
+    "answer": 300,
+    "explanation": "בערך 300 – כ-150 בכל עפעף עליון. ובכל פעם שאחד נושר, מישהו מבקש ממכם משאלה.",
+    "id": "body-093",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "100,000 ÷ 100 = 1,000 ימים",
+      "1,000 ÷ 365 ≈ 2.7"
+    ],
+    "assumptions": [
+      "כ-100 אלף שערות על הראש",
+      "עד 100 שערות ביום נחשב נשירה רגילה"
+    ],
+    "sources": [
+      {
+        "title": "Hair — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hair",
+        "evidence": [
+          "a black-haired person has 100000"
+        ]
+      },
+      {
+        "title": "Hair loss — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hair_loss",
+        "evidence": [
+          "when more than 100 hairs fall out per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "אם נושרות לכם 100 שערות ביום, תוך כמה שנים נושר מספר שערות כמו כל מה שיש לכם על הראש?",
+    "unit": "שנים",
+    "answer": 2.7,
+    "explanation": "כ-2.7 שנים! השיער שלכם מתחדש כל הזמן, בשקט. הבעיה מתחילה רק כשהחדשות מפסיקות לצמוח.",
+    "id": "body-094",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(20 + 40) ÷ 2 = 30 ואט",
+      "30 ÷ 7 ≈ 4.3"
+    ],
+    "assumptions": [
+      "המוח: 30 ואט (אמצע הטווח)",
+      "נורת LED ביתית: 7 ואט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "approximate power consumption of the human brain",
+          "the power consumption of a typical light-emitting diode (led) light bulb"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה נורות LED אפשר להדליק בהספק שהמוח שלכם צורך?",
+    "unit": "נורות",
+    "answer": 4.3,
+    "explanation": "כ-4 נורות! המוח צורך 20–40 ואט – כמו מנורת לילה – ובכל זאת מחשב, זוכר, ומתווכח איתכם על מה להזמין לאכול.",
+    "id": "body-095",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (frequency) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(frequency)",
+        "evidence": [
+          "a frequency known as the mosquito , which is generally only audible to those under the age of 2"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "עד בערך איזה גיל אפשר לשמוע את ״צליל היתוש״ – צפצוף בתדר של 17.4 קילו-הרץ?",
+    "unit": "גיל",
+    "answer": 25,
+    "explanation": "עד גיל 25 בערך! אחרי זה רוב האנשים פשוט לא שומעים אותו. בני נוער משתמשים בזה לצלצולים שהמורה לא שומעת.",
+    "id": "body-096",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(100 + 400) ÷ 2 = 250 מיליארד כוכבים",
+      "250,000,000,000 ÷ 86,000,000,000 ≈ 2.9"
+    ],
+    "assumptions": [
+      "שביל החלב: 100–400 מיליארד כוכבים (אמצע הטווח)",
+      "כ-86 מיליארד תאי עצב במוח"
+    ],
+    "sources": [
+      {
+        "title": "Milky Way — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Milky_Way",
+        "evidence": [
+          "estimated to contain 100–400 billion stars"
+        ]
+      },
+      {
+        "title": "Human brain — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_brain",
+        "evidence": [
+          "more than 86 billion neurons"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה יש יותר כוכבים בשביל החלב מתאי עצב במוח שלכם?",
+    "unit": "פי",
+    "answer": 2.9,
+    "explanation": "פי 2.9 בערך. כלומר המוח שלכם הוא ״גלקסיה״ קטנה – רק עם שליש מהכוכבים. מצד שני, הכוכבים לא יודעים לעשות שיעורי בית.",
+    "id": "body-097",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5 ליטר × 1,440 דקות = 7,200 ליטר",
+      "7,200 ÷ 0.25 = 28,800"
+    ],
+    "assumptions": [
+      "תפוקת לב במנוחה: כ-5 ליטר בדקה",
+      "כוס: 250 מ״ל"
+    ],
+    "sources": [
+      {
+        "title": "Cardiac output — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cardiac_output",
+        "evidence": [
+          "the cardiac output at rest averages about 5 l/min"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה כוסות של דם (250 מ״ל) הלב שלכם שואב ביום אחד?",
+    "unit": "כוסות",
+    "answer": 28800,
+    "explanation": "כ-28,800 כוסות ביום! כ-7,200 ליטר – והלב לא לוקח הפסקת קפה אף פעם.",
+    "id": "body-098",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "9,000 ג׳אול ÷ 30 ואט = 300 שניות",
+      "300 ÷ 60 = 5"
+    ],
+    "assumptions": [
+      "המוח צורך כ-30 ואט (אמצע הטווח 20–40)",
+      "סוללת AA אלקליין: כ-9,000 ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "approximate power consumption of the human brain"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "energy in an alkaline aa battery"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה דקות היה מחזיק המוח שלכם על סוללת AA אחת?",
+    "unit": "דקות",
+    "answer": 5,
+    "explanation": "רק כ-5 דקות! המוח צורך כ-30 ואט – יותר מנורת LED. אז אם אתם מרגישים שחשבתם קשה היום, אתם צודקים: שרפתם מאות סוללות.",
+    "id": "body-099",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,100 ÷ 500 = 2.2"
+    ],
+    "assumptions": [
+      "רשתית: כ-1,100 מ״מ²",
+      "בול דואר טיפוסי: 500 מ״מ²"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "1100 mm 2 area of a human retina",
+          "500 mm 2 area of a typical postage stamp"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "שטח הרשתית בעין שלכם שווה לכמה בולי דואר?",
+    "unit": "בולים",
+    "answer": 2.2,
+    "explanation": "רק כ-2.2 בולים! על משטח כזה קטן נוחתת כל התמונה של העולם – השקיעה, הים והמסך שאתם מסתכלים עליו עכשיו.",
+    "id": "body-100",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "7.5 ÷ 1.75 ≈ 4.3"
+    ],
+    "assumptions": [
+      "מערכת עיכול: כ-7.5 מטר",
+      "גובה: 1.75 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "7.5 m – approximate length of the human gastrointestinal tract",
+          "1.75 m – (5 feet 8 inches) – height of average us male human"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה מהגובה שלכם ארוכה מערכת העיכול שלכם?",
+    "unit": "פי",
+    "answer": 4.3,
+    "explanation": "פי 4.3 בערך! כ-7.5 מטר של צינור, מקופל בתוך הבטן. בגלל זה ארוחת שישי לוקחת כל כך הרבה זמן ״לעבור״.",
+    "id": "body-101",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5 ÷ 71 ≈ 0.07 = 7%"
+    ],
+    "assumptions": [
+      "כ-5 ליטר דם",
+      "נפח גוף ממוצע: כ-71 ליטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "approximate volume of the blood in one adult human",
+          "average volume of an adult human"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "איזה אחוז מהנפח של הגוף שלכם הוא דם?",
+    "unit": "אחוזים",
+    "answer": 7,
+    "explanation": "רק כ-7%! חמישה ליטר דם מתוך גוף של כ-71 ליטר. ובכל זאת, הם מגיעים לכל תא – כל דקה מחדש.",
+    "id": "body-102",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5 ÷ 1.5 ≈ 3.3"
+    ],
+    "assumptions": [
+      "ייצור רוק: כ-1.5 ליטר ביום",
+      "כ-5 ליטר דם בגוף"
+    ],
+    "sources": [
+      {
+        "title": "Saliva — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Saliva",
+        "evidence": [
+          "production is estimated at 1500 ml per day"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "approximate volume of the blood in one adult human"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "תוך כמה ימים הפה שלכם מייצר רוק בכמות של כל הדם שבגוף?",
+    "unit": "ימים",
+    "answer": 3.3,
+    "explanation": "תוך כ-3.3 ימים בלבד! עד יום רביעי בבוקר, ייצרתם ״גוף שלם״ של רוק. אל תספרו את זה בארוחת ערב.",
+    "id": "body-103",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "180 ÷ 5 = 36"
+    ],
+    "assumptions": [
+      "הכליות מסננות כ-180 ליטר ביום",
+      "כ-5 ליטר דם בגוף"
+    ],
+    "sources": [
+      {
+        "title": "Kidney — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kidney",
+        "evidence": [
+          "approximately 180 liters of filtrate a day"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "approximate volume of the blood in one adult human"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים ביום הכליות שלכם מסננות כמות נוזל כמו כל הדם שבגוף?",
+    "unit": "פעמים",
+    "answer": 36,
+    "explanation": "כ-36 פעמים ביום! 180 ליטר עוברים סינון, ורובם חוזרים לגוף. הכליות הן מכון טיהור קטן שעובד בלי חופש.",
+    "id": "body-104",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "72 × 2 דקות = 144"
+    ],
+    "assumptions": [
+      "דופק של 72 בדקה",
+      "צחצוח של שתי דקות, כמו שממליצים"
+    ],
+    "sources": [
+      {
+        "title": "Heart — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Heart",
+        "evidence": [
+          "close to 72 beats per minute"
+        ]
+      },
+      {
+        "title": "Tooth brushing — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tooth_brushing",
+        "evidence": [
+          "brushing twice a day for two minutes each time"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים הלב שלכם פועם בזמן שאתם מצחצחים שיניים כמו שצריך?",
+    "unit": "פעימות",
+    "answer": 144,
+    "explanation": "כ-144 פעימות. אם יצא לכם פחות – כנראה צחצחתם מהר מדי. (או שאתם בכושר מטורף.)",
+    "id": "body-105",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "128 גרם × 365 ≈ 46,700 גרם ≈ 47"
+    ],
+    "assumptions": [
+      "128 גרם ביום"
+    ],
+    "sources": [
+      {
+        "title": "Human feces — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_feces",
+        "evidence": [
+          "healthy humans eliminate 128 g of fresh feces per person per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילו קקי מייצר אדם ממוצע בשנה?",
+    "unit": "ק\"ג",
+    "answer": 47,
+    "explanation": "כ-47 ק״ג בשנה – בערך כמו משקל של אדם קטן. כל שנה מחדש. תודו שלא חשבתם על זה אף פעם.",
+    "id": "body-106",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,200,000 ÷ 300 = 4,000"
+    ],
+    "assumptions": [
+      "סניקרס: כ-1.2 מיליון ג׳אול",
+      "קפיצה מרבית של אדם ממוצע: כ-300 ג׳אול של אנרגיית תנועה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "kinetic energy of an average person jumping as high as they can",
+          "approximate food energy of a snack such as a snickers bar (280 food calories)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קפיצות לגובה, בכל הכוח, צריך כדי ״להשתמש״ באנרגיה של חטיף סניקרס אחד?",
+    "unit": "קפיצות",
+    "answer": 4000,
+    "explanation": "כ-4,000 קפיצות – וזה רק האנרגיה של התנועה עצמה. בפועל הגוף מבזבז הרבה יותר על חום, אז תצטרכו פחות. אבל עדיין: הרבה.",
+    "id": "body-107",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,000 × 38,000 ג׳אול = 38,000,000 ג׳אול",
+      "38,000,000 ÷ 9,000 ≈ 4,200"
+    ],
+    "assumptions": [
+      "גרם שומן משחרר כ-38,000 ג׳אול",
+      "סוללת AA אלקליין: כ-9,000 ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "energy released by the metabolism of 1 gram of fat",
+          "energy in an alkaline aa battery"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "קילו אחד של שומן בגוף מכיל אנרגיה כמו כמה סוללות AA?",
+    "unit": "סוללות",
+    "answer": 4200,
+    "explanation": "כ-4,200 סוללות! הגוף שלכם הוא מצבר מצוין. הבעיה היא רק שאי אפשר לחבר אותו לשלט של הטלוויזיה.",
+    "id": "body-108",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,000 גרם × 2,300 ג׳אול = 2,300,000 ג׳אול",
+      "2,300,000 ÷ 1,200,000 ≈ 1.9"
+    ],
+    "assumptions": [
+      "כל גרם מים שמתאדה לוקח כ-2,300 ג׳אול",
+      "ליטר זיעה שמתאדה כולו"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "energy to vaporize 1 g of water into steam",
+          "approximate food energy of a snack such as a snickers bar (280 food calories)"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "הזעה של ליטר אחד מוציאה מהגוף חום כמו האנרגיה של כמה חטיפי סניקרס?",
+    "unit": "חטיפים",
+    "answer": 1.9,
+    "explanation": "כמעט שני סניקרס! זו הסיבה שהזעה מקררת כל כך טוב: כל טיפה שמתאדה לוקחת איתה המון חום. בקיץ הישראלי זה פשוט קומקום הפוך.",
+    "id": "body-109",
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — Snickers energy (variant)"
+  },
+  {
+    "calculation": [
+      "801 ג׳אול למטר × 30 מטר ≈ 24,000 ג׳אול לעלייה",
+      "1,200,000 ÷ 24,000 ≈ 50"
+    ],
+    "assumptions": [
+      "הרמת אדם של 81.7 ק״ג במטר אחד: 801 ג׳אול",
+      "עשר קומות = 30 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "amount of work needed to lift a man with an average weight (81.7 kg) one meter above earth",
+          "approximate food energy of a snack such as a snickers bar (280 food calories)"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים צריך לעלות ברגל עשר קומות (30 מטר) כדי ״לשרוף״ באנרגיה נטו חטיף סניקרס אחד?",
+    "unit": "פעמים",
+    "answer": 50,
+    "explanation": "כ-50 פעמים עשר קומות – וזה בלי לחשב את החום שהגוף מבזבז. בפועל פחות, אבל עדיין: המעלית לא כל כך רעה.",
+    "id": "body-110",
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — Snickers energy (same as body-107)"
+  },
+  {
+    "calculation": [
+      "72 × 60 × 24 ≈ 103,700"
+    ],
+    "assumptions": [
+      "דופק ממוצע של 72 בדקה, כל היום"
+    ],
+    "sources": [
+      {
+        "title": "Heart — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Heart",
+        "evidence": [
+          "close to 72 beats per minute"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים הלב שלכם פועם ביום אחד?",
+    "unit": "פעימות",
+    "answer": 104000,
+    "explanation": "כ-104 אלף פעימות ביום – בלי שביקשתם, בלי שהודיתם. גם עכשיו, בזמן שקראתם את השאלה, עוד כמה.",
+    "id": "body-111",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "42 ÷ 1.5 = 28"
+    ],
+    "assumptions": [
+      "גבר בוגר: כ-42 ליטר מים בגוף"
+    ],
+    "sources": [
+      {
+        "title": "Human body — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_body",
+        "evidence": [
+          "total body water content of some 42 litres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה בקבוקי מים של 1.5 ליטר יש בגוף של גבר בוגר?",
+    "unit": "בקבוקים",
+    "answer": 28,
+    "explanation": "כ-28 בקבוקים! כ-42 ליטר מים בגוף אחד – כמעט חמש שישיות. אז כשאומרים ״תשתו מים״, זה בעצם ״תמלאו את עצמכם מחדש״.",
+    "id": "body-112",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "אדם: 1.3 ÷ 70 ≈ 1.86%",
+      "פיל: 5 ÷ 4,350 ≈ 0.115%",
+      "1.86 ÷ 0.115 ≈ 16"
+    ],
+    "assumptions": [
+      "מוח אדם: 1.3 ק״ג, גוף 70 ק״ג",
+      "מוח פיל: 5 ק״ג, גוף 4,350 ק״ג (ממוצעים)"
+    ],
+    "sources": [
+      {
+        "title": "Human brain — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_brain",
+        "evidence": [
+          "weighs on average about 1.2–1.4 kg"
+        ]
+      },
+      {
+        "title": "Elephant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elephant",
+        "evidence": [
+          "the brain of an elephant weighs 4.5–5.5 kg"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "2700–6000 kg adult elephant",
+          "70 kg adult human"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "ביחס למשקל הגוף, פי כמה המוח שלכם גדול מהמוח של פיל?",
+    "unit": "פי",
+    "answer": 16,
+    "explanation": "פי 16 בערך! המוח של פיל כבד פי ארבעה משלכם – אבל הוא רק כעשירית אחוז מהגוף שלו. אצלכם המוח הוא כמעט 2% מהגוף. מכאן גם החשבון של חשמל.",
+    "id": "body-113",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Lee Redmond — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lee_Redmond",
+        "evidence": [
+          "total length 751.3 cm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה סנטימטרים היה האורך הכולל של כל הציפורניים של לי רדמונד, בעלת שיא הציפורניים הארוכות?",
+    "unit": "ס\"מ",
+    "answer": 751.3,
+    "explanation": "כ-7.5 מטר של ציפורניים – יותר מגובה של ג׳ירפה! היא גידלה אותן כמעט 30 שנה. ולא, לא היה לה קל לפתוח קופסת שימורים.",
+    "id": "body-114",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "0.071 מ״ק × 19,320 ק״ג למ״ק ≈ 1,372 ק״ג ≈ 1.37"
+    ],
+    "assumptions": [
+      "נפח גוף ממוצע: 71 ליטר",
+      "צפיפות זהב: 19,320 ק״ג למ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "average volume of an adult human"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (density) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(density)",
+        "evidence": [
+          "gold 19320"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם הייתם עשויים מזהב טהור – באותו נפח בדיוק – כמה טון הייתם שוקלים?",
+    "unit": "טונות",
+    "answer": 1.37,
+    "explanation": "כ-1.37 טון – כמו מכונית קטנה! ובשווי שלא נעים להגיד. מצד שני, קשה מאוד לרקוד ככה בחתונות.",
+    "id": "body-115",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "0.033 × 1,000 = 33"
+    ],
+    "assumptions": [
+      "ההסתברות ללידת תאומים: 3.3×10⁻²"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (probability) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(probability)",
+        "evidence": [
+          "probability of a human giving birth to twins"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "מתוך 1,000 לידות, בכמה בערך נולדים תאומים?",
+    "unit": "לידות",
+    "answer": 33,
+    "explanation": "בכ-33 לידות מכל אלף – בערך פעם בשלושים. אז בשכבה של 150 ילדים בבית הספר, סביר שיהיו כמה זוגות שהמורים מתבלבלים ביניהם.",
+    "id": "body-116",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1.75 × 50 = 87.5"
+    ],
+    "assumptions": [
+      "עכביש קופץ מזנק עד פי 50 מאורכו",
+      "גובה אדם: 1.75 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Spider — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Spider",
+        "evidence": [
+          "jumping spiders can jump up to 50 times their own length"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "1.75 m – (5 feet 8 inches) – height of average us male human"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם הייתם קופצים כמו עכביש קופץ, ביחס לגובה שלכם, כמה מטר הייתם מגיעים בקפיצה אחת?",
+    "unit": "מטרים",
+    "answer": 87.5,
+    "explanation": "כ-87.5 מטר – כמעט חצי מגדל עזריאלי בקפיצה אחת! עכביש קופץ מזנק עד פי 50 מאורך גופו, בעזרת לחץ דם בלבד. בלי נעלי ספורט.",
+    "id": "body-117",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(10 + 14) ÷ 2 = 12 ליטר ביום",
+      "12 ÷ 1.5 = 8"
+    ],
+    "assumptions": [
+      "קצב הזעה מרבי של מבוגר: 10–14 ליטר ביום"
+    ],
+    "sources": [
+      {
+        "title": "Perspiration — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Perspiration",
+        "evidence": [
+          "10–14 litres (2.5–3.5 us gal) per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה בקבוקים של 1.5 ליטר יכול אדם להזיע, בשיא, ביום חם ומאומץ במיוחד?",
+    "unit": "בקבוקים",
+    "answer": 8,
+    "explanation": "עד כ-8 בקבוקים ביום! לכן בקיץ הישראלי ״תשתו מים״ זה לא סתם משפט של אמא. במצב רגיל, כמובן, מזיעים הרבה פחות.",
+    "id": "body-118",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bone — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bone",
+        "evidence": [
+          "bone has a high compressive strength of about 170 mpa (1700 kgf/cm 2 )"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילו יכול לשאת סנטימטר רבוע אחד של עצם בלחיצה, לפני שהוא נשבר?",
+    "unit": "ק\"ג",
+    "answer": 1700,
+    "explanation": "כ-1,700 ק״ג – יותר ממכונית משפחתית על שטח של ציפורן! העצמות שלכם חזקות מאוד במעיכה. בכיפוף ובסיבוב? הרבה פחות. לכן נזהרים בסקי.",
+    "manualCheck": "Source: \"bone has a high compressive strength of about 170 MPa (1700 kgf/cm²)\" = 1,700 kg-force per cm².",
+    "id": "body-119",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sneeze — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sneeze",
+        "evidence": [
+          "a sneeze can produce 40000 droplets"
+        ]
+      },
+      {
+        "title": "Sneeze — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sneeze",
+        "evidence": [
+          "sneezes were recorded generating plumes of up to 8 meters"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה טיפות זעירות יכולות לצאת מהפה והאף בעיטוש אחד?",
+    "unit": "טיפות",
+    "answer": 40000,
+    "explanation": "עד 40,000 טיפות! רובן קטנטנות, ובניסויים ב-2020 ענן העיטוש הגיע עד שמונה מטרים. אז כן, למרפק.",
+    "id": "body-120",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(4 + 5) ÷ 2 = 4.5",
+      "17 ÷ 4.5 ≈ 3.8"
+    ],
+    "assumptions": [
+      "במעבדה: כ-17 מצמוצים בדקה; בקריאה: 4–5 בדקה"
+    ],
+    "sources": [
+      {
+        "title": "Blinking — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blinking",
+        "evidence": [
+          "averaging around 17 blinks per minute in a laboratory setting"
+        ]
+      },
+      {
+        "title": "Blinking — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blinking",
+        "evidence": [
+          "the rate of blinking decreases to about 4 to 5 times per minute"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה פחות אתם ממצמצים כשאתם מרוכזים בקריאה, לעומת מצב רגיל?",
+    "unit": "פי",
+    "answer": 3.8,
+    "explanation": "בערך פי 4 פחות: כ-17 מצמוצים בדקה במצב רגיל, ורק 4–5 בזמן קריאה. לכן אחרי שעה מול מסך העיניים מרגישות יבשות.",
+    "id": "body-121",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sleep — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sleep",
+        "evidence": [
+          "humans seem to reach maximum sleepiness 30 hours after waking"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "אם לא הולכים לישון בכלל, כמה שעות אחרי ההתעוררות מגיעים לשיא העייפות?",
+    "unit": "שעות",
+    "answer": 30,
+    "explanation": "כ-30 שעות – לפחות לפי התחושה של הנבדקים. אם קמתם בשבע בבוקר, השיא מגיע בערך באחת בצהריים של היום שאחרי. בזמן הזה מצטבר במוח החומר אדנוזין, שמכבה בהדרגה את הערנות.",
+    "id": "body-122",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Stomach — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stomach",
+        "evidence": [
+          "volumes of up to 15 litres have been observed in extreme circumstances"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "הקיבה הגדולה ביותר שנצפתה החזיקה כמות עצומה. כמה ליטרים?",
+    "unit": "ליטר",
+    "answer": 15,
+    "explanation": "עד 15 ליטר, במקרים קיצוניים – עשרה בקבוקים של ליטר וחצי! קיבה רגילה של מבוגר מחזיקה 2–4 ליטר לכל היותר.",
+    "id": "body-123",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "קיבה בוגרת: (2 + 4) ÷ 2 = 3 ליטר = 3,000 מ״ל",
+      "3,000 ÷ 30 = 100"
+    ],
+    "assumptions": [
+      "תינוק: כ-30 מ״ל; מבוגר: 2–4 ליטר"
+    ],
+    "sources": [
+      {
+        "title": "Stomach — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stomach",
+        "evidence": [
+          "in a newborn human baby the stomach will only be able to hold about 30 millilitres"
+        ]
+      },
+      {
+        "title": "Stomach — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stomach",
+        "evidence": [
+          "the maximum stomach volume in adults is between 2 and 4 litres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה גדלה הקיבה, מתינוק שרק נולד ועד אדם בוגר?",
+    "unit": "פי",
+    "answer": 100,
+    "explanation": "בערך פי 100! לתינוק שנולד יש קיבה של כ-30 מ״ל – בערך שתי כפות – ולמבוגר 2–4 ליטר. לכן תינוקות אוכלים מעט וכל הזמן.",
+    "id": "body-124",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Human skin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_skin",
+        "evidence": [
+          "one average square inch (6.5 cm 2 ) of skin holds 650 sweat glands, 20 blood vessels, 60000 melanocytes, and more than 1000 nerve endings"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה קצות עצבים יש בממוצע בחתיכת עור בגודל של 6.5 סמ״ר (אינץ׳ רבוע)?",
+    "unit": "קצות עצבים",
+    "answer": 1000,
+    "explanation": "יותר מאלף! ובאותו שטח קטן יש גם כ-650 בלוטות זיעה ו-60,000 תאי פיגמנט. העור שלכם עמוס יותר ממה שנדמה.",
+    "id": "body-125",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(5 + 6) ÷ 2 = 5.5 שעות",
+      "24 ÷ 5.5 ≈ 4.4"
+    ],
+    "assumptions": [
+      "נוזל המוח מתחלף פעם ב-5–6 שעות"
+    ],
+    "sources": [
+      {
+        "title": "Human brain — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_brain",
+        "evidence": [
+          "it is constantly being regenerated and absorbed, and is replaced about once every 5–6 hours"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים ביממה מתחלף כל הנוזל שעוטף את המוח שלכם?",
+    "unit": "פעמים",
+    "answer": 4.4,
+    "explanation": "בערך ארבע פעמים ביום! הנוזל נוצר ונספג כל הזמן, ומתחלף כולו פעם ב-5–6 שעות. כמו מערכת סינון של בריכה, רק בתוך הראש.",
+    "id": "body-126",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Human heart — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_heart",
+        "evidence": [
+          "the embryonic heart begins beating at around 22 days after conception"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה ימים אחרי ההפריה מתחיל הלב של העובר לפעום?",
+    "unit": "ימים",
+    "answer": 22,
+    "explanation": "כ-22 יום בלבד – כלומר בערך בשבוע החמישי להריון, לפי הספירה המקובלת אצל רופאים. ומאז הוא לא מפסיק לעבוד.",
+    "id": "body-127",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Toothbrush — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Toothbrush",
+        "evidence": [
+          "lay people clean at most 40% of their tooth margins at the gum line"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כשאנשים מצחצחים שיניים בבית, כמה אחוזים לכל היותר מקו החניכיים הם מנקים באמת?",
+    "unit": "אחוז",
+    "answer": 40,
+    "explanation": "לכל היותר 40%! לכן מחלות חניכיים נפוצות כל כך, גם אצל מי שמצחצח כל יום. כדאי לא למהר.",
+    "id": "body-128",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sumo — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sumo",
+        "evidence": [
+          "to have four separate cosmetic surgeries over a period of 12 months to add an extra 15 cm (6 in) of silicone to his scalp"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 1994,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ב-1994 נקבע גובה מינימום למתאבקי סומו. נער יפני, שנכשל שש פעמים במבחן הקבלה, השתיל סיליקון בקרקפת. כמה סנטימטרים הוא ״הוסיף״ לגובה?",
+    "unit": "ס\"מ",
+    "answer": 15,
+    "explanation": "15 ס״מ של סיליקון, בארבעה ניתוחים במשך שנה! הגובה המינימלי היה 173 ס״מ. התוצאה: בליטה גדולה על הראש – וגובה של מתאבק.",
+    "id": "body-129",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sumo — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sumo",
+        "evidence": [
+          "reaching a record 166 kilograms (366 lb) as of january 2019"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2019,
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה שקל בממוצע מתאבק סומו בליגה הבכירה, בשיא של ינואר 2019?",
+    "unit": "ק\"ג",
+    "answer": 166,
+    "explanation": "166 ק״ג בממוצע – שיא של כל הזמנים! ב-1969 הממוצע היה ״רק״ 125 ק״ג.",
+    "id": "body-130",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Laughter — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Laughter",
+        "evidence": [
+          "found they laughed an average of 18 times per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1999,
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "לפי מחקר מ-1999, כמה פעמים ביום צוחק אדם בממוצע?",
+    "unit": "פעמים",
+    "answer": 18,
+    "explanation": "כ-18 פעמים ביום! אבל הטווח היה עצום: היו משתתפים שצחקו 89 פעמים ביום, והיו כאלה שלא צחקו בכלל. אתם כבר צחקתם היום?",
+    "id": "body-131",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "נשים: (30 + 64) ÷ 2 = 47",
+      "גברים: (6 + 17) ÷ 2 = 11.5",
+      "47 ÷ 11.5 ≈ 4.1"
+    ],
+    "assumptions": [
+      "נשים: 30–64 פעמים בשנה; גברים: 6–17"
+    ],
+    "sources": [
+      {
+        "title": "Crying — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Crying",
+        "evidence": [
+          "the average woman cries between 30 and 64 times a year, and the average man cries between 6 and 17 times a year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה יותר פעמים בשנה בוכה אישה ממוצעת לעומת גבר ממוצע, לפי האגודה הגרמנית לרפואת עיניים?",
+    "unit": "פי",
+    "answer": 4.1,
+    "explanation": "בערך פי 4: אישה בוכה 30–64 פעמים בשנה, וגבר 6–17 פעמים. וגם המשך שונה: גברים בוכים 2–4 דקות, נשים כשש דקות.",
+    "id": "body-132",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "קצב ממוצע: 1.5 מיקרוליטר בדקה × 1,440 דקות = 2,160 מיקרוליטר ≈ 2.16 מ״ל ביום",
+      "30 ÷ 2.16 ≈ 13.9 → 14"
+    ],
+    "assumptions": [
+      "דמעות בסיסיות: 1–2 מיקרוליטר בדקה; ביממה יש 1,440 דקות"
+    ],
+    "sources": [
+      {
+        "title": "Crying — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Crying",
+        "evidence": [
+          "basal tears are produced at a rate of about 1 to 2 microliters a minute"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "העיניים מייצרות דמעות ״שגרתיות״ כל הזמן, גם בלי לבכות. כמה ימים ייקח להן למלא כוסית של 30 מ״ל?",
+    "unit": "ימים",
+    "answer": 14,
+    "explanation": "כשבועיים! הדמעות הקבועות נוצרות בקצב של 1–2 מיקרוליטר בדקה, רק כדי לשמור על העין לחה וחלקה.",
+    "id": "body-133",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,440 × 0.025 = 36"
+    ],
+    "assumptions": [
+      "פגים משהקים כ-2.5% מהזמן; ביממה יש 1,440 דקות"
+    ],
+    "sources": [
+      {
+        "title": "Hiccup — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hiccup",
+        "evidence": [
+          "premature infants spend 2.5% of their time hiccuping"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פגים מבלים חלק מהזמן שלהם בשיהוקים. כמה דקות ביום, בממוצע?",
+    "unit": "דקות",
+    "answer": 36,
+    "explanation": "כ-36 דקות ביום! פגים משהקים כ-2.5% מהזמן. לפי אחת ההשערות, זה שריד מה״גמיעה״ של דו-חיים, כי הריאות שלהם עוד לא התפתחו לגמרי.",
+    "id": "body-134",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Randy Gardner sleep deprivation experiment — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Randy_Gardner_sleep_deprivation_experiment",
+        "evidence": [
+          "gardner stayed awake for 11 days and 25 minutes (264.4 hours)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בניסוי מפורסם בשנות ה-60, נער בן 17 נשאר ער ברצף, בלי לישון בכלל. כמה שעות?",
+    "unit": "שעות",
+    "answer": 264,
+    "explanation": "264.4 שעות – 11 ימים ו-25 דקות! השיא שלו נשבר מאז כמה פעמים, אבל אל תנסו את זה בבית: זה מסוכן.",
+    "id": "body-135",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Chandra Bahadur Dangi — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandra_Bahadur_Dangi",
+        "evidence": [
+          "world's shortest adult human height 54.6 cm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה סנטימטרים היה גובהו של האדם הנמוך ביותר שנמדד אי פעם?",
+    "unit": "ס\"מ",
+    "answer": 54.6,
+    "explanation": "54.6 ס״מ בלבד – פחות משני סרגלים של 30 ס״מ! הוא היה חקלאי ובעל מלאכה מנפאל, וחי עד גיל 75.",
+    "id": "body-136",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1.6 × 7 = 11.2"
+    ],
+    "assumptions": [
+      "עלה בננה גדל עד 1.6 מטר ביום"
+    ],
+    "sources": [
+      {
+        "title": "Banana — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Banana",
+        "evidence": [
+          "with a growth rate of the sheathing leaves of up to 1.6 metres (5.2 ft) per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם השיער שלכם היה צומח בקצב של עלה בננה, כמה מטרים הוא היה מתארך בשבוע אחד?",
+    "unit": "מטר",
+    "answer": 11.2,
+    "explanation": "11.2 מטר בשבוע – בערך גובה של בניין בן ארבע קומות! עלה בננה יכול לגדול עד 1.6 מטר ביום. התור למספרה היה ארוך מאוד.",
+    "id": "body-137",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "ממוצע יומי: (476 + 1,491) ÷ 2 ≈ 983.5 מ״ל",
+      "983.5 × 365 ≈ 359,000 מ״ל ≈ 359 ליטר"
+    ],
+    "assumptions": [
+      "נפח תקין: 476–1,491 מ״ל ביממה"
+    ],
+    "sources": [
+      {
+        "title": "Flatulence — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Flatulence",
+        "evidence": [
+          "normal flatus volume is 476 to 1491 ml per 24 hours"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ליטרים של גזים ״מפליץ״ אדם ממוצע במשך שנה שלמה?",
+    "unit": "ליטר",
+    "answer": 359,
+    "explanation": "כ-359 ליטר בשנה – יותר ממאתיים בקבוקים של ליטר וחצי! אדם רגיל משחרר 476 עד 1,491 מ״ל ביום. ואל דאגה: יותר מ-99% מהנפח הזה חסר ריח בכלל.",
+    "id": "body-138",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Burping — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Burping",
+        "evidence": [
+          "the guinness world record for the loudest burp was 112.4 db , set by neville sharp from darwin, australia in 2021"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2021,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "מה עוצמת הגיהוק החזק ביותר שנמדד, בשיא גינס מ-2021, בדציבלים?",
+    "unit": "דציבל",
+    "answer": 112.4,
+    "explanation": "112.4 דציבל – בערך כמו מנוע סילון ממרחק של 100 מטר! את השיא קבע אוסטרלי מדרווין. השיא הקודם החזיק 12 שנה.",
+    "id": "body-139",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Snoring — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Snoring",
+        "evidence": [
+          "this obstruction and reopening occurs at approximately 50 times per second"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בזמן נחירה, הרקמות בגרון נסגרות ונפתחות שוב ושוב. בערך כמה פעמים בשנייה?",
+    "unit": "פעמים",
+    "answer": 50,
+    "explanation": "כ-50 פעמים בשנייה! הרטט המהיר הזה הוא בדיוק הרעש שמעיר את מי שישן לידכם. בכל המקרים שנבדקו, החיך הרך רטט.",
+    "id": "body-140",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(60 + 80) ÷ 2 = 70"
+    ],
+    "assumptions": [
+      "ההערכה: 60–80% מהתקלות"
+    ],
+    "sources": [
+      {
+        "title": "Earwax — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earwax",
+        "evidence": [
+          "earwax is estimated to be the cause of 60–80% of hearing aid faults"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "איזה אחוז מהתקלות במכשירי שמיעה נגרם, לפי ההערכה, משעוות אוזניים?",
+    "unit": "אחוז",
+    "answer": 70,
+    "explanation": "בין 60% ל-80%! שעוות האוזניים שלנו היא בעיקר תאי עור ישנים, שומנים ועוד – והיא מגינה מפני חיידקים. מכשירי שמיעה פחות אוהבים אותה.",
+    "id": "body-141",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tickling — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tickling",
+        "evidence": [
+          "only 32% of respondents enjoy being tickled"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בסקר של 84 סטודנטים, כמה אחוזים אמרו שהם נהנים כשמדגדגים אותם?",
+    "unit": "אחוז",
+    "answer": 32,
+    "explanation": "רק 32%! עוד 32% היו אדישים, ו-36% לא נהנו. אז בפעם הבאה – כדאי לשאול לפני.",
+    "id": "body-142",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hans Langseth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hans_Langseth",
+        "evidence": [
+          "when he died, his beard measured 5.33 meters (17.5 ft)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1927,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "מה היה אורך הזקן הארוך בהיסטוריה, במטרים, כשבעליו מת ב-1927?",
+    "unit": "מטר",
+    "answer": 5.33,
+    "explanation": "5.33 מטר – כמעט כמו שתי קומות! הוא התחיל לגדל אותו בגיל 19 ולא התגלח יותר אף פעם, 62 שנה. היום הזקן שמור במוזיאון סמית׳סוניאן בוושינגטון.",
+    "id": "body-143",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "ממוצע: (31 + 44) ÷ 2 = 37.5%",
+      "70 × 0.375 ≈ 26"
+    ],
+    "assumptions": [
+      "שרירי הכנפיים של יונה: 31%–44% ממשקל הגוף; אדם של 70 ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Pigeon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pigeon",
+        "evidence": [
+          "wing muscles comprise 31–44% of their body weight"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "שרירי הכנפיים של יונה הם 31%–44% ממשקל הגוף שלה. אם לאדם של 70 ק״ג היו ״שרירי כנפיים״ באותו יחס, כמה קילו הם היו שוקלים?",
+    "unit": "ק\"ג",
+    "answer": 26,
+    "explanation": "כ-26 ק״ג של שרירי כנפיים! זה מה שצריך כדי להמריא. ועדיין לא היה מספיק: לבני אדם פשוט אין את המבנה הנכון.",
+    "id": "body-144",
+    "origin": "editorial"
+  }
+]

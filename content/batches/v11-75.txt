@@ -1,0 +1,26 @@
+# v1.1 batch 75 — fingers, glass and lifting ships
+
+@ world 2 fact
+s other
+? כמה מטר אורכה של האצבע המורה של פסל החירות?
+u מטרים
+a 2.44
+e 2.44 מטר – כמעט בדיוק שיא העולם בקפיצה לגובה (2.45)! אצבע אחת גבוהה יותר מכל שחקן כדורסל שאי פעם שיחק.
+w Statue_of_Liberty | index finger 8 ft 1 in 2.44 m
+w Orders_of_magnitude_(length) | 2.45 m – highest high jump by a human ( javier sotomayor )
+
+@ world 2 fact
+s other
+? כמה לוחות זכוכית מבריקים מכסים את בורג׳ ח׳ליפה?
+u לוחות
+a 26000
+e יותר מ-26,000 לוחות! ניקוי החלונות לוקח חודשים – וכשמסיימים, מתחילים שוב מלמעלה. העבודה הכי עם נוף בעולם.
+w Burj_Khalifa | more than 26000 reflective glass panels
+
+@ world 2 fact
+s other
+? לאיזה גובה מעל פני הים מרימים התאים של תעלת פנמה את האוניות?
+u מטרים
+a 26
+e 26 מטר – בניין של תשע קומות, עם אונייה של עשרות אלפי טונות בפנים! הכול כדי לעבור דרך אגם מלאכותי באמצע היבשה.
+w Panama_Canal | gatun lake , an artificial fresh water lake 26 meters (85 ft) above sea l

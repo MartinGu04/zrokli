@@ -1,0 +1,2820 @@
+[
+  {
+    "sources": [
+      {
+        "title": "Internet — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Internet",
+        "evidence": [
+          "estimated that 6 billion people, or 74% of the world's population, used the internet"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2025,
+    "question": "כמה בני אדם השתמשו באינטרנט ב-2025, לפי איגוד התקשורת הבינלאומי?",
+    "unit": "אנשים",
+    "answer": 6000000000,
+    "explanation": "כ-6 מיליארד – 74% מאוכלוסיית העולם. וזה אומר שעדיין יש כ-2.2 מיליארד אנשים שמעולם לא ראו סרטון של חתול. מסכנים? או שאולי ברי מזל.",
+    "id": "tech-001",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Google Search — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Google_Search",
+        "evidence": [
+          "by 2012, it handled more than 3.5 billion searches per day"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2012,
+    "question": "כמה חיפושים ביום טיפל גוגל כבר ב-2012?",
+    "unit": "חיפושים",
+    "answer": 3500000000,
+    "explanation": "יותר מ-3.5 מיליארד חיפושים ביום כבר ב-2012 – ומאז זה רק גדל. חלק מכובד מהם, אפשר להניח, היה 'איך מקפלים סדין עם גומי'.",
+    "id": "tech-002",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "IPhone — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/IPhone",
+        "evidence": [
+          "units sold >3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2025,
+    "question": "כמה אייפונים נמכרו מאז 2007 ועד יולי 2025?",
+    "unit": "מכשירים",
+    "answer": 3000000000,
+    "explanation": "יותר מ-3 מיליארד. בערימה אחת הם היו מגיעים לגובה של יותר מ-20 אלף ק״מ. וכולם עם סדק קטן בפינה.",
+    "id": "tech-003",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Transistor count — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Transistor_count",
+        "evidence": [
+          "184 billion transistors, in apple 's arm -based dual-die m3 ultra soc"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2025,
+    "question": "כמה טרנזיסטורים יש בשבב Apple M3 Ultra אחד?",
+    "unit": "טרנזיסטורים",
+    "answer": 184000000000,
+    "explanation": "184 מיליארד – יותר מפי 20 ממספר בני האדם בעולם. ובשבב בגודל של בול דואר.",
+    "id": "tech-004",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "ENIAC — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/ENIAC",
+        "evidence": [
+          "it weighed more than 30 short tons (27 t)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה טונות שקל ENIAC, מהמחשבים האלקטרוניים הראשונים?",
+    "unit": "טונות",
+    "answer": 27,
+    "explanation": "כ-27 טון, עם כ-5 מיליון הלחמות שנעשו ביד. בשעון חכם של היום יש פי מיליונים יותר כוח חישוב.",
+    "id": "tech-005",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "IBM 350 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/IBM_350",
+        "evidence": [
+          "the 350 stores 5 million 6-bit characters (3.75 mb)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1956,
+    "question": "כמה מגה-בייט החזיק הכונן הקשיח הראשון, של IBM מ-1956?",
+    "unit": "מגה-בייט",
+    "answer": 3.75,
+    "explanation": "3.75 מגה-בייט, על 50 דיסקים ענקיים בארון בגודל של שני מקררים. היום זו תמונה אחת מהטלפון.",
+    "id": "tech-006",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Apollo Guidance Computer — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Apollo_Guidance_Computer",
+        "evidence": [
+          "2048 words ram"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה ״מילים״ של זיכרון RAM היו במחשב שהנחית את אפולו על הירח?",
+    "unit": "מילים",
+    "answer": 2048,
+    "explanation": "2,048 מילים בלבד – בערך 4 קילובייט. מחשבון כיס של היום חזק ממנו. ובכל זאת – ירח.",
+    "id": "tech-007",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "English Wikipedia — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/English_Wikipedia",
+        "evidence": [
+          "the english wikipedia surpassed seven million articles on 28 may 2025"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2025,
+    "question": "כמה ערכים היו בוויקיפדיה האנגלית במאי 2025?",
+    "unit": "ערכים",
+    "answer": 7000000,
+    "explanation": "שבעה מיליון ערכים – אבן דרך שהושגה ב-28 במאי 2025. ועדיין לא נמצא ערך אחד שמסביר למה תמיד נשאר בורג אחד אחרי הרכבה של רהיט.",
+    "id": "tech-008",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "List of most-viewed YouTube videos — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_most-viewed_YouTube_videos",
+        "evidence": [
+          "became the first video to hit 10000000000 views"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2022,
+    "question": "כמה צפיות היו ל״בייבי שארק״ כשהפך לסרטון הראשון שחצה רף עגול ענק ביוטיוב?",
+    "unit": "צפיות",
+    "answer": 10000000000,
+    "explanation": "10 מיליארד צפיות – יותר מכל בני האדם בעולם. כל הורה לפעוטות תרם לפחות אלף. דו דו דו דו דו דו.",
+    "id": "tech-009",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tetris — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tetris",
+        "evidence": [
+          "having sold 520 million copies as of 2022"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2022,
+    "question": "כמה עותקים של טטריס נמכרו?",
+    "unit": "עותקים",
+    "answer": 520000000,
+    "explanation": "520 מיליון (נכון ל-2022), כולל בטלפונים. המשחק נולד ב-1984 בברית המועצות, והקוביות עדיין לא נופלות איפה שרציתם.",
+    "id": "tech-010",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Minecraft — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Minecraft",
+        "evidence": [
+          "having sold over 425 million copies worldwide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה עותקים של מיינקראפט נמכרו?",
+    "unit": "עותקים",
+    "answer": 425000000,
+    "explanation": "יותר מ-425 מיליון – משחק המחשב הנמכר בכל הזמנים. עם גרפיקה של קוביות. רעיון טוב מנצח פיקסלים.",
+    "id": "tech-011",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "List of Pokémon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Pok%C3%A9mon",
+        "evidence": [
+          "the 1025 pokémon are organized by their number in the national pokédex"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה פוקימונים יש היום בפוקדקס?",
+    "unit": "פוקימונים",
+    "answer": 1025,
+    "explanation": "1,025! בהתחלה, ב-1996, היו 151. ״תפוס את כולם״ זו כבר עבודה במשרה מלאה.",
+    "id": "tech-012",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Unicode — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Unicode",
+        "evidence": [
+          "version 18.0 defines 172808 characters and 175 scripts"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה תווים מוגדרים בתקן יוניקוד (גרסה 18.0)?",
+    "unit": "תווים",
+    "answer": 172808,
+    "explanation": "172,808 תווים מ-175 מערכות כתב – כולל עברית, הירוגליפים מצריים, ואלפי אימוג'ים. ועדיין אין אימוג'י של חומוס. עוול.",
+    "id": "tech-013",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bitcoin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bitcoin",
+        "evidence": [
+          "until ₿21 million have been issued in total"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה ביטקוינים יונפקו לכל היותר, אי פעם?",
+    "unit": "ביטקוינים",
+    "answer": 21000000,
+    "explanation": "21 מיליון, לא אחד יותר. הקוד מבטיח את זה. ההערכות הן שמיליונים מהם כבר אבדו לנצח בארנקים שסיסמתם נשכחה.",
+    "id": "tech-014",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Email — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Email",
+        "evidence": [
+          "there were approximately 1.4 billion email users worldwide"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2011,
+    "question": "כמה משתמשי דוא\"ל היו בעולם ב-2011?",
+    "unit": "משתמשים",
+    "answer": 1400000000,
+    "explanation": "כ-1.4 מיליארד משתמשי מייל, ששלחו כ-50 מיליארד מיילים שאינם ספאם ביום. ואם תוסיפו ספאם, המספרים הופכים לבדיחה.",
+    "id": "tech-015",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Facebook — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Facebook",
+        "evidence": [
+          "3.07&nbsp;billion monthly active users"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2026,
+    "question": "כמה משתמשים פעילים בחודש היו לפייסבוק במרץ 2026?",
+    "unit": "משתמשים",
+    "answer": 3070000000,
+    "explanation": "כ-3.07 מיליארד – יותר משליש מהאנושות. והרבה מהם נכנסים בעיקר כדי לראות מי חוגג יום הולדת.",
+    "id": "tech-016",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Spotify — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Spotify",
+        "evidence": [
+          "over 788 million monthly active users comprising 306 million paying subscribers"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה משתמשים פעילים בחודש יש לספוטיפיי?",
+    "unit": "משתמשים",
+    "answer": 788000000,
+    "explanation": "יותר מ-788 מיליון משתמשים, מתוכם כ-306 מיליון מנויים משלמים. וכולם, כמובן, בטוחים שיש להם את הטעם המוזיקלי הכי טוב.",
+    "id": "tech-017",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Netflix — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Netflix",
+        "evidence": [
+          "with 325 million paid memberships in more than 190 countries as of 2026"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2026,
+    "question": "כמה מנויים משלמים היו לנטפליקס ב-2026?",
+    "unit": "מנויים",
+    "answer": 325000000,
+    "explanation": "כ-325 מיליון מנויים ביותר מ-190 מדינות. ובכל בית יש לפחות שלושה אנשים שמשתמשים באותה סיסמה.",
+    "id": "tech-018",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Wikipedia — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wikipedia",
+        "evidence": [
+          "15 million edits per month (about five edits per second on average)"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה עריכות בחודש מתבצעות בוויקיפדיה?",
+    "unit": "עריכות",
+    "answer": 15000000,
+    "explanation": "כ-15 מיליון עריכות בחודש – בערך חמש בכל שנייה. רובן תיקוני פסיקים, וחלקן ויכוחים של שנים על נושאים שאיש לא שמע עליהם.",
+    "id": "tech-019",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Twitter — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Twitter",
+        "evidence": [
+          "340 million daily tweets"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2012,
+    "question": "כמה ציוצים ביום נכתבו בטוויטר כבר ב-2012?",
+    "unit": "ציוצים",
+    "answer": 340000000,
+    "explanation": "340 מיליון ציוצים ביום מ-100 מיליון משתמשים. בממוצע 3.4 ציוצים לאדם ביום. רובם, כנראה, תלונות על מזג האוויר.",
+    "id": "tech-020",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Smartphone — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Smartphone",
+        "evidence": [
+          "in 2019 alone, 1.54 billion s"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2019,
+    "question": "כמה סמארטפונים נמכרו בעולם ב-2019?",
+    "unit": "סמארטפונים",
+    "answer": 1540000000,
+    "explanation": "1.54 מיליארד בשנה אחת – כ-4 מיליון ביום. וכמעט כולם יגיעו למגירת 'הטלפונים הישנים שאולי נצטרך'.",
+    "id": "tech-021",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "QR code — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/QR_code",
+        "evidence": [
+          "numeric only 7089"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה ספרות אפשר להכניס בקוד QR אחד, בגודל הכי גדול?",
+    "unit": "ספרות",
+    "answer": 7089,
+    "explanation": "עד 7,089 ספרות! מספיק בשביל להדביק על המקרר את כל מספרי הטלפון של המשפחה המורחבת. ועוד הרבה.",
+    "id": "tech-022",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Compact disc — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Compact_disc",
+        "evidence": [
+          "typically hold up to 74 minutes of audio"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה דקות של מוזיקה נכנסות בדיסק CD רגיל?",
+    "unit": "דקות",
+    "answer": 74,
+    "explanation": "עד 74 דקות – לפי האגדה, כדי שתיכנס הסימפוניה התשיעית של בטהובן. כ-650 מגה-בייט, פחות מסרט אחד באיכות HD.",
+    "id": "tech-023",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Super Mario Bros. — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+        "evidence": [
+          "with more than 58 million copies sold worldwide"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה עותקים של 'סופר מריו ברוס' המקורי נמכרו?",
+    "unit": "עותקים",
+    "answer": 58000000,
+    "explanation": "יותר מ-58 מיליון עותקים. השרברב האיטלקי הציל את תעשיית משחקי הווידאו אחרי המשבר של 1983. והנסיכה עדיין בטירה אחרת.",
+    "id": "tech-024",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Grand Theft Auto V — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V",
+        "evidence": [
+          "us$1 billion in its first three days"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה דולר הכניס המשחק GTA V בשלושת הימים הראשונים שלו?",
+    "unit": "דולר",
+    "answer": 1000000000,
+    "explanation": "מיליארד דולר בשלושה ימים – מוצר הבידור שנמכר הכי מהר בהיסטוריה עד אז. 800 מיליון מזה כבר ביום הראשון.",
+    "id": "tech-025",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Nokia 3310 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nokia_3310",
+        "evidence": [
+          "with 126 million units sold worldwide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה טלפונים מדגם נוקיה 3310 נמכרו?",
+    "unit": "מכשירים",
+    "answer": 126000000,
+    "explanation": "126 מיליון! הטלפון שאי אפשר לשבור, עם סוללה לשבוע ומשחק סנייק. יש אנשים שעוד מחפשים את המטען שלו.",
+    "id": "tech-026",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "PlayStation 2 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/PlayStation_2",
+        "evidence": [
+          "having sold 160 million units worldwide"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה יחידות של פלייסטיישן 2 נמכרו – הקונסולה הנמכרת בכל הזמנים?",
+    "unit": "יחידות",
+    "answer": 160000000,
+    "explanation": "160 מיליון יחידות – כמעט פי שלושה מכל המתחרות של אותו דור ביחד. והרבה מהן עדיין עובדות במחסנים של הורים.",
+    "id": "tech-027",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Rubik's Cube — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rubik's_Cube",
+        "evidence": [
+          "around 500 million cubes had been sold worldwide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2024,
+    "question": "כמה קוביות הונגריות נמכרו בעולם?",
+    "unit": "קוביות",
+    "answer": 500000000,
+    "explanation": "כ-500 מיליון (נכון ל-2024) – הפאזל הנמכר בעולם. רובן נפתרו בדיוק פעם אחת: כשהוציאו אותן מהאריזה.",
+    "id": "tech-028",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Moore's law — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moore's_law",
+        "evidence": [
+          "nearly doubling every two years"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כל כמה שנים מכפיל את עצמו מספר הטרנזיסטורים בשבב, לפי חוק מור?",
+    "unit": "שנים",
+    "answer": 2,
+    "explanation": "בערך כל שנתיים – תחזית מ-1965 שמחזיקה מעמד עשרות שנים. לכן הטלפון שלכם חזק יותר מכל המחשבים של נאס״א בזמן הנחיתה על הירח.",
+    "id": "tech-029",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Game Boy — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Game_Boy",
+        "evidence": [
+          "over 59.89 million units of the various monochrome game boy models"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה יחידות של מכשירי גיים בוי בשחור-לבן נמכרו?",
+    "unit": "יחידות",
+    "answer": 59890000,
+    "explanation": "כמעט 60 מיליון. עם מסך ירקרק, ארבע סוללות AA, וטטריס – זה היה הטלפון החכם של שנות ה-90.",
+    "id": "tech-030",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Wikipedia — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wikipedia",
+        "evidence": [
+          "wikipedia 321 languages"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "בכמה שפות קיימת ויקיפדיה?",
+    "unit": "שפות",
+    "answer": 321,
+    "explanation": "ב-321 שפות! כולל עברית, יידיש, לטינית ואפילו אספרנטו. וכל אחת נכתבת ונערכת בידי מתנדבים.",
+    "id": "tech-031",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "SCMaglev — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/SCMaglev",
+        "evidence": [
+          "with a record speed of 603 km/h"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "מה מהירות השיא של הרכבת המגנטית היפנית, בקמ״ש?",
+    "unit": "קמ\"ש",
+    "answer": 603,
+    "explanation": "603 קמ״ש – הרכבת המאוישת המהירה בעולם. היא מרחפת מעל המסילה בעזרת מגנטים. רכבת ישראל, רק לידיעתך.",
+    "id": "tech-032",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Concorde — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Concorde",
+        "evidence": [
+          "its regular service speed was limited to mach 2.02"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "באיזה מספר מאך (פי כמה ממהירות הקול) טסה הקונקורד בשירות רגיל?",
+    "unit": "מאך",
+    "answer": 2.02,
+    "explanation": "מאך 2.02 – יותר מפי שניים ממהירות הקול. הטיסה מלונדון לניו יורק לקחה כשלוש וחצי שעות, ולפי השעון המקומי נחתתם לפני שהמראתם.",
+    "id": "tech-033",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bugatti Chiron — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bugatti_Chiron",
+        "evidence": [
+          "the chiron's top speed is electronically limited to 420 km/h"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "למה מוגבלת אלקטרונית המהירות המרבית של בוגאטי שירון, בקמ\"ש?",
+    "unit": "קמ\"ש",
+    "answer": 420,
+    "explanation": "420 קמ״ש – מוגבלת אלקטרונית, כי הצמיגים לא בטוחים מעבר לזה. מ-0 ל-100 בכ-2.4 שניות. ובכביש 1 בשעת עומס – בערך 7 קמ״ש.",
+    "id": "tech-034",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Telegram (software) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Telegram_(software)",
+        "evidence": [
+          "telegram has more than 1 billion monthly active users"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2025,
+    "question": "כמה משתמשים פעילים בחודש יש לטלגרם?",
+    "unit": "משתמשים",
+    "answer": 1000000000,
+    "explanation": "יותר ממיליארד משתמשים פעילים בחודש, נכון למרץ 2025. ורבים מהם בעשרות ערוצים שהם לא זוכרים שהצטרפו אליהם.",
+    "id": "tech-035",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Zoom (software) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Zoom_(software)",
+        "evidence": [
+          "zoom had more than 300 million daily meeting participants"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2020,
+    "question": "כמה אנשים השתתפו בפגישות זום בכל יום, באפריל 2020?",
+    "unit": "משתתפים",
+    "answer": 300000000,
+    "explanation": "יותר מ-300 מיליון ביום. ובכל אחת מהן לפחות פעם אחת: ״אתה על מיוט!״",
+    "id": "tech-036",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "ChatGPT — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/ChatGPT",
+        "evidence": [
+          "900 million weekly active users in february 2026"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2026,
+    "question": "כמה משתמשים בשבוע היו ל-ChatGPT בפברואר 2026?",
+    "unit": "משתמשים",
+    "answer": 900000000,
+    "explanation": "כ-900 מיליון בשבוע. חלקם, כנראה, ניסו לנחש בעזרתו תשובות לשאלות כמו זו. אנחנו לא שופטים.",
+    "id": "tech-037",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Starlink — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Starlink",
+        "evidence": [
+          "approximately 11150 satellites in orbit"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2026,
+    "question": "כמה לוויינים של סטארלינק היו במסלול ב-2026?",
+    "unit": "לוויינים",
+    "answer": 11150,
+    "explanation": "כ-11,150 – רשת הלוויינים הגדולה בהיסטוריה. בלילה חשוך אפשר לראות ״רכבת״ שלהם חוצה את השמיים.",
+    "id": "tech-038",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Global Positioning System — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Global_Positioning_System",
+        "evidence": [
+          "\"satellites_current\":{\"wt\":\"31"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה לווייני GPS פעילים מקיפים את כדור הארץ?",
+    "unit": "לוויינים",
+    "answer": 31,
+    "explanation": "31 לוויינים פעילים (המערכת צריכה לפחות 24). כדי לדעת איפה אתם, הטלפון צריך לשמוע לפחות ארבעה מהם בו בזמן.",
+    "id": "tech-039",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mobile phone — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mobile_phone",
+        "evidence": [
+          "in 2014, there were more than seven billion mobile phone subscribers worldwide"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2014,
+    "question": "כמה מנויי טלפונים ניידים היו בעולם ב-2014?",
+    "unit": "מנויים",
+    "answer": 7000000000,
+    "explanation": "יותר משבעה מיליארד – כמעט כמו מספר בני האדם בעולם אז. כי לחלק מאיתנו יש שני מכשירים. ולחלק – אף אחד.",
+    "id": "tech-040",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tamagotchi — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tamagotchi",
+        "evidence": [
+          "over 98 million units have been sold worldwide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2025,
+    "question": "כמה טמגוצ׳י נמכרו בעולם?",
+    "unit": "יחידות",
+    "answer": 98000000,
+    "explanation": "יותר מ-98 מיליון. דור שלם למד מה זו אחריות – ואז שכח להאכיל אותו בשיעור מתמטיקה.",
+    "id": "tech-041",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Angry Birds — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Angry_Birds",
+        "evidence": [
+          "the angry birds series had reached 4 billion downloads"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2014,
+    "question": "כמה הורדות היו למשחקי ״אנגרי בירדס״ עד 2014?",
+    "unit": "הורדות",
+    "answer": 4000000000,
+    "explanation": "4 מיליארד! בערך הורדה לכל שני אנשים בעולם. והחזירים עדיין לא למדו לבנות יציב.",
+    "id": "tech-042",
+    "origin": "editorial",
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏40,075 ÷ 603 ≈ 66.5 שעות"
+    ],
+    "assumptions": [
+      "מסילה דמיונית סביב קו המשווה"
+    ],
+    "sources": [
+      {
+        "title": "SCMaglev — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/SCMaglev",
+        "evidence": [
+          "with a record speed of 603 km/h"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "circumference 40075 .017 km equatorial"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה שעות ייקח לרכבת המגנטית היפנית להקיף את כדור הארץ, במהירות השיא?",
+    "unit": "שעות",
+    "answer": 66.5,
+    "explanation": "כ-66.5 שעות – פחות משלושה ימים. ברכבת ישראל זה לוקח… עזבו.",
+    "id": "tech-043",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏3 ימים = 259,200 שניות",
+      "‏1,000,000,000 ÷ 259,200 ≈ 3,860"
+    ],
+    "assumptions": [
+      "הכנסות אחידות לאורך שלושת הימים"
+    ],
+    "sources": [
+      {
+        "title": "Grand Theft Auto V — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V",
+        "evidence": [
+          "us$1 billion in its first three days"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה דולר הכניס GTA V בממוצע בכל שנייה בשלושת הימים הראשונים?",
+    "unit": "דולר",
+    "answer": 3860,
+    "explanation": "כ-3,860 דולר בשנייה, במשך שלושה ימים רצופים. בזמן שקראתם את התשובה, הוא כבר הכניס שכר חודשי.",
+    "id": "tech-044",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏184 מיליארד ÷ 86 מיליארד ≈ 2.1"
+    ],
+    "assumptions": [
+      "השוואה מספרית בלבד (נוירון מורכב בהרבה מטרנזיסטור)"
+    ],
+    "sources": [
+      {
+        "title": "Transistor count — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Transistor_count",
+        "evidence": [
+          "184 billion transistors"
+        ]
+      },
+      {
+        "title": "Human brain — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_brain",
+        "evidence": [
+          "more than 86 billion neurons"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2025,
+    "question": "כמה טרנזיסטורים יש בשבב M3 Ultra על כל תא עצב במוח שלכם?",
+    "unit": "טרנזיסטורים",
+    "answer": 2.1,
+    "explanation": "כ-2 לכל תא עצב. במספרים השבב מנצח. בכתיבת שירים – עדיין לא.",
+    "id": "tech-045",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏500 שעות בדקה = 30,000 דקות בדקה",
+      "‏30,000 ÷ 60 = 500"
+    ],
+    "assumptions": [
+      "קצב העלאה של 500 שעות בדקה"
+    ],
+    "sources": [
+      {
+        "title": "YouTube — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/YouTube",
+        "evidence": [
+          "more than 500 hours of video per minute"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2019,
+    "question": "כמה דקות של וידאו עולות ליוטיוב בכל שנייה?",
+    "unit": "דקות",
+    "answer": 500,
+    "explanation": "500 דקות בכל שנייה – יותר משמונה שעות וידאו בכל תקתוק של השעון. בהצלחה עם ״לראות הכול״.",
+    "id": "tech-046",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "‏10 מיליארד צפיות ÷ 8 מיליארד בני אדם = 1.25"
+    ],
+    "assumptions": [
+      "אוכלוסייה של כ-8 מיליארד ב-2022"
+    ],
+    "sources": [
+      {
+        "title": "List of most-viewed YouTube videos — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_most-viewed_YouTube_videos",
+        "evidence": [
+          "became the first video to hit 10000000000 views"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "exceeded 8 billion"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "estimate",
+    "year": 2022,
+    "question": "כמה צפיות בממוצע היו לסרטון 'Baby Shark' על כל אדם בעולם כשחצה את רף 10 המיליארד?",
+    "unit": "צפיות",
+    "answer": 1.25,
+    "explanation": "יותר מצפייה אחת לכל אדם על כדור הארץ. ובבתים עם פעוטות, כנראה כמה מאות.",
+    "id": "tech-047",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Spotify — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Spotify",
+        "evidence": [
+          "comprising 306 million paying subscribers"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מנויים משלמים יש לספוטיפיי?",
+    "unit": "מנויים",
+    "answer": 306000000,
+    "explanation": "כ-306 מיליון מנויים משלמים מתוך כ-788 מיליון משתמשים. השאר מקשיבים לפרסומות בין שיר לשיר. אוי.",
+    "id": "tech-048",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Wikipedia — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wikipedia",
+        "evidence": [
+          "attract more than 2 billion unique device visits"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה מכשירים ייחודיים נכנסים לוויקיפדיה בחודש?",
+    "unit": "מכשירים",
+    "answer": 2000000000,
+    "explanation": "יותר מ-2 מיליארד מכשירים בחודש. ובכל רגע, מישהו בעולם קורא ערך שהתחיל ממשהו אחר לגמרי.",
+    "id": "tech-049",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "תקליטור: כ-650 מגה-בייט",
+      "‏650 ÷ 3.75 ≈ 173"
+    ],
+    "assumptions": [
+      "קיבולת סטנדרטית של תקליטור נתונים"
+    ],
+    "sources": [
+      {
+        "title": "IBM 350 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/IBM_350",
+        "evidence": [
+          "the 350 stores 5 million 6-bit characters (3.75 mb)"
+        ]
+      },
+      {
+        "title": "Compact disc — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Compact_disc",
+        "evidence": [
+          "approximately 650 mib"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "question": "כמה כוננים כמו הכונן הקשיח הראשון בעולם נכנסים בדיסק CD אחד?",
+    "unit": "פעמים",
+    "answer": 173,
+    "explanation": "כ-173. כונן במשקל של כטון, מול דיסק פלסטיק בכף היד. ארבעים שנות התקדמות במספר אחד.",
+    "id": "tech-050",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "כמיליארד שעות צפייה ביום = 60 מיליארד דקות",
+      "‏60 מיליארד ÷ 8.3 מיליארד ≈ 7 דקות"
+    ],
+    "assumptions": [
+      "כל הצפייה מחולקת בין כל תושבי העולם"
+    ],
+    "sources": [
+      {
+        "title": "YouTube — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/YouTube",
+        "evidence": [
+          "watched more than one billion hours of video every day"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "estimate",
+    "year": 2019,
+    "question": "אם מחלקים את כל הצפייה ביוטיוב שווה בין כל בני האדם, כמה דקות ביום יוצא לכל אחד?",
+    "unit": "דקות",
+    "answer": 7,
+    "explanation": "כ-7 דקות ביום. כלומר מישהו צופה בחלק שלכם – או שאתם צופים בחלק של עשרה אחרים.",
+    "id": "tech-051",
+    "origin": "editorial",
+    "style": "everyday",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "El Capitan (supercomputer) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/El_Capitan_(supercomputer)",
+        "evidence": [
+          "exaflops]] (rmax)"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה אקסה-פלופס (מיליארד מיליארד חישובים בשנייה) מגיע מחשב-העל El Capitan במבחן הרשמי?",
+    "unit": "אקסה-פלופס",
+    "answer": 1.809,
+    "explanation": "כ-1.8 אקסה-פלופס – כ-1.8 מיליארד מיליארד פעולות בשנייה. אם כל בני האדם היו מחשבים פעולה בשנייה, היה לוקח להם כשבע שנים לעשות את מה שהוא עושה בשנייה אחת.",
+    "id": "tech-052",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Android (operating system) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Android_(operating_system)",
+        "evidence": [
+          "with over three billion monthly active users"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "כמה משתמשים פעילים בחודש יש לאנדרואיד?",
+    "unit": "משתמשים",
+    "answer": 3000000000,
+    "explanation": "יותר משלושה מיליארד – מערכת ההפעלה הנפוצה בעולם, בכל המכשירים. iPhone? פופולרי, אבל במיעוט עולמי.",
+    "id": "tech-053",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Steam (service) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Steam_(service)",
+        "evidence": [
+          "a peak of 14 million concurrent players"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2017,
+    "question": "כמה שחקנים היו מחוברים בו-זמנית ל-Steam בשיא של אוגוסט 2017?",
+    "unit": "שחקנים",
+    "answer": 14000000,
+    "explanation": "14 מיליון בו זמנית – כמעט כמו ישראל ופורטוגל ביחד, כולם מול המסך באותו רגע. ההורים קראו לארוחת ערב כמה פעמים.",
+    "id": "tech-054",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Roblox — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Roblox",
+        "evidence": [
+          "an average of 85.3 million daily active users"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה משתמשים פעילים ביום יש לרובלוקס, בממוצע?",
+    "unit": "משתמשים",
+    "answer": 85300000,
+    "explanation": "כ-85.3 מיליון ביום. רובם, ככל הנראה, צעירים ממשלם המיסים הממוצע. ואחראים לחלק מכובד מהכסף בכרטיסי האשראי של ההורים.",
+    "id": "tech-055",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Nintendo Switch — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+        "evidence": [
+          "{{nowrap|157.20 million}}"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "question": "כמה יחידות של נינטנדו סוויץ' שווקו בעולם?",
+    "unit": "יחידות",
+    "answer": 157200000,
+    "explanation": "כ-157 מיליון – מהקונסולות הנמכרות בהיסטוריה. כמעט כמו הפלייסטיישן 2, שעד היום מחזיק בכתר בקושי.",
+    "id": "tech-056",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "calculation": [
+      "‏1.809 × 10¹⁸ פעולות ÷ 8.3 מיליארד אנשים ≈ 218 מיליון שניות",
+      "‏218 מיליון ÷ 31.56 מיליון ≈ 6.9 שנים"
+    ],
+    "assumptions": [
+      "חישוב אחד בשנייה לאדם, ללא הפסקה"
+    ],
+    "sources": [
+      {
+        "title": "El Capitan (supercomputer) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/El_Capitan_(supercomputer)",
+        "evidence": [
+          "exaflops]] (rmax)"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "estimate",
+    "question": "כמה שנים ייקח לכל האנושות, חישוב אחד לשנייה כל אחד, לעשות מה שמחשב-העל El Capitan עושה בשנייה אחת?",
+    "unit": "שנים",
+    "answer": 6.9,
+    "explanation": "כ-7 שנים, בלי לישון ובלי טעויות. והמחשב? כבר סיים ומחכה לשאלה הבאה.",
+    "id": "tech-057",
+    "origin": "editorial",
+    "style": "absurd",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Never Gonna Give You Up — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Never_Gonna_Give_You_Up",
+        "evidence": [
+          "the video has received over 1.7 billion views"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2009,
+    "question": "כמה צפיות יש ביוטיוב לשיר Never Gonna Give You Up של ריק אסטלי?",
+    "unit": "צפיות",
+    "answer": 1700000000,
+    "explanation": "יותר מ-1.7 מיליארד – רובן של אנשים שלחצו על קישור שהבטיח משהו אחר לגמרי.",
+    "id": "tech-058",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Despacito — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Despacito",
+        "evidence": [
+          "three, four, five, six, seven, and eight billion views"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "question": "לאיזה מספר צפיות הגיע 'דספסיטו' כשקבע את אבן הדרך האחרונה שמוזכרת בערך שלו?",
+    "unit": "צפיות",
+    "answer": 8000000000,
+    "explanation": "8 מיליארד צפיות – יותר מצפייה לכל אדם על כדור הארץ. ואם השיר עכשיו תקוע לכם בראש: סליחה.",
+    "id": "tech-059",
+    "origin": "editorial",
+    "style": "other",
+    "retiredReason": "v1.1 editorial: textbook/boring or repetitive"
+  },
+  {
+    "sources": [
+      {
+        "title": "Doge (meme) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Doge_(meme)",
+        "evidence": [
+          "depicting the meme for us$4 million"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2021,
+    "question": "בכמה דולר נמכר ב-2021 ה-NFT של המם ״דוג׳״ – הכלב המבולבל?",
+    "unit": "דולר",
+    "answer": 4000000,
+    "explanation": "4 מיליון דולר על תמונה של כלב שמסתכל הצידה. wow. very money.",
+    "id": "tech-060",
+    "origin": "editorial",
+    "style": "surprising",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "sources": [
+      {
+        "title": "Year 2000 problem — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Year_2000_problem",
+        "evidence": [
+          "anything between $400 billion and $600 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "fact",
+    "question": "כמה דולר, לפי ההערכה הגבוהה, עלה לעולם לתקן את ״באג 2000״?",
+    "unit": "דולר",
+    "answer": 600000000000,
+    "explanation": "עד 600 מיליארד דולר. ב-1 בינואר 2000 כמעט שום דבר לא קרה – בדיוק בגלל העבודה הזאת.",
+    "id": "tech-061",
+    "origin": "editorial",
+    "year": 2000,
+    "style": "other",
+    "reviewed": "v1.1-he"
+  },
+  {
+    "calculation": [
+      "30,000 ÷ 2 = 15,000"
+    ],
+    "assumptions": [
+      "ENIAC שקל כ-30 טון",
+      "מחשב נייד: 2 ק״ג (אמצע הטווח 1–3)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "eniac computer, 1946 (30 tonnes)",
+          "1–3 kg typical laptop computer, 2010"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מחשבים ניידים שוקלים ביחד כמו מחשב ENIAC מ-1946?",
+    "unit": "מחשבים",
+    "answer": 15000,
+    "explanation": "כ-15 אלף מחשבים ניידים. ולכל אחד מהם יש פי מיליונים יותר כוח מחשוב מכל המפלצת של 30 טון.",
+    "id": "tech-062",
+    "origin": "editorial",
+    "year": 1946
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "the english wikipedia has been edited approximately 1.4 billion times"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2026,
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים נערכה ויקיפדיה האנגלית מאז שהוקמה, נכון לדצמבר 2026?",
+    "unit": "עריכות",
+    "answer": 1400000000,
+    "explanation": "כ-1.4 מיליארד עריכות. ובכל רגע, מישהו מתווכח שם על פסיק.",
+    "manualCheck": "Source: \"as of december 1, 2026, the english wikipedia has been edited approximately 1.4 billion times\".",
+    "id": "tech-063",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Microwave oven — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Microwave_oven",
+        "evidence": [
+          "weighed 340 kilograms (750 lb)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילו שקל אחד מתנורי המיקרוגל המסחריים הראשונים?",
+    "unit": "ק\"ג",
+    "answer": 340,
+    "explanation": "340 ק״ג, בגובה של כמעט 1.8 מטר, עם קירור במים! אז לא בדיוק חיממו בו פיתה במשרד.",
+    "id": "tech-064",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,200,000 ÷ 9,000 ≈ 133"
+    ],
+    "assumptions": [
+      "סוללת AA אלקליין: כ-9,000 ג׳אול",
+      "סניקרס: כ-1.2 מיליון ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "energy in an alkaline aa battery",
+          "approximate food energy of a snack such as a snickers bar (280 food calories)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה סוללות AA צריך כדי לאגור את האנרגיה של חטיף סניקרס אחד?",
+    "unit": "סוללות",
+    "answer": 133,
+    "explanation": "כ-133 סוללות! השלט של הטלוויזיה היה עובד עליהן עשורים. ואתם שורפים את זה בחצי שעה של ריצה.",
+    "id": "tech-065",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,540,000,000 ÷ 31,536,000 ≈ 48.8"
+    ],
+    "assumptions": [
+      "1.54 מיליארד סמארטפונים שנשלחו ב-2019"
+    ],
+    "sources": [
+      {
+        "title": "Smartphone — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Smartphone",
+        "evidence": [
+          "in 2019 alone, 1.54 billion smartphone units were shipped worldwide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2019,
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה סמארטפונים נמכרו בעולם בכל שנייה, בממוצע, בשנת 2019?",
+    "unit": "סמארטפונים",
+    "answer": 49,
+    "explanation": "כ-49 בכל שנייה. בזמן שקראתם את השאלה, עוד מאה ומשהו אנשים קיבלו טלפון חדש – ושכחו אותו בשירותים.",
+    "id": "tech-066",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "video games have been created as of 2019"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2019,
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה משחקי וידאו נוצרו בעולם עד 2019, לפי ההערכה?",
+    "unit": "משחקים",
+    "answer": 1180000,
+    "explanation": "כ-1.18 מיליון משחקים. אם תשחקו שעה בכל אחד, תצטרכו יותר מ-130 שנה. ואמא עדיין תקרא לכם לארוחת ערב.",
+    "manualCheck": "Source: \"approximately 1181019 video games have been created as of 2019\".",
+    "id": "tech-067",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "the number of youtube channels is estimated to be 113.9 million"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה ערוצים יש ביוטיוב, לפי ההערכה?",
+    "unit": "ערוצים",
+    "answer": 113900000,
+    "explanation": "כ-114 מיליון ערוצים. ורובם, סטטיסטית, העלו סרטון אחד של חתול ונעלמו.",
+    "id": "tech-068",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "0.0476 מטר בשנייה × 2,700 שניות ≈ 128.5 מטר סרט בקלטת",
+      "384,399,000 ÷ 128.5 ≈ 2,990,000"
+    ],
+    "assumptions": [
+      "סרט מגנטי זז ב-4.76 ס״מ בשנייה, 45 דקות לכל צד (שני הצדדים על אותו סרט)",
+      "המרחק הממוצע לירח"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "compact cassette tape speed"
+        ]
+      },
+      {
+        "title": "Moon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moon",
+        "evidence": [
+          "semi-major axis 384399 km"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קלטות של 90 דקות צריך כדי למתוח סרט מגנטי מכאן ועד הירח?",
+    "unit": "קלטות",
+    "answer": 3000000,
+    "explanation": "כ-3 מיליון קלטות. ומישהו יצטרך לגלגל את כולן חזרה עם עיפרון.",
+    "id": "tech-069",
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — moon (line-up template)"
+  },
+  {
+    "calculation": [
+      "6,710,886,400 ÷ 11,796,480 ≈ 569"
+    ],
+    "assumptions": [
+      "סרט ממוצע: כ-6.7 מיליארד ביט",
+      "דיסקט 3.5 אינץ׳: 1.44 מגה-בייט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (data) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)",
+        "evidence": [
+          "average size of a movie in",
+          "capacity of a 3.5 in floppy disk"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה דיסקטים צריך כדי לשמור סרט קולנוע ממוצע?",
+    "unit": "דיסקטים",
+    "answer": 570,
+    "explanation": "כ-570 דיסקטים! ואם אחד מהם נפגם באמצע – תראו רק את ההתחלה ואת הסוף.",
+    "id": "tech-070",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "wikipedia contains a total of around 68 million articles in 364"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "year": 2026,
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה ערכים יש בכל מהדורות ויקיפדיה ביחד, בכל השפות (דצמבר 2026)?",
+    "unit": "ערכים",
+    "answer": 68000000,
+    "explanation": "כ-68 מיליון ערכים ב-364 שפות. ועדיין, הערך שחיפשתם תמיד בשפה שאתם לא מבינים.",
+    "manualCheck": "Source: \"wikipedia contains a total of around 68 million articles in 364 languages as of december 2026\".",
+    "id": "tech-071",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,030,000 ÷ 100 = 10,300"
+    ],
+    "assumptions": [
+      "מנוע פורמולה 1 (BMW, 1,400 כ״ס): כ-1.03 מגה-ואט",
+      "קצב חילוף חומרים בסיסי של אדם: כ-100 ואט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "approximate maximum power output of bmw m12/13/1 formula one engine in qualifying trim (1400 hp )",
+          "approximate basal metabolic rate of an adult human body"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה בני אדם במנוחה מפיקים ביחד חום כמו מנוע פורמולה 1 בשיא ההספק?",
+    "unit": "אנשים",
+    "answer": 10300,
+    "explanation": "כ-10,300 איש – אולם כנסים מלא, רק בשביל מנוע אחד. כנראה בגלל זה בקהל באירועי פורמולה 1 כל כך חם.",
+    "id": "tech-072",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(1,000 + 3,000) ÷ 2 = 2,000 ואט לקומקום",
+      "3,400,000,000 ÷ 2,000 = 1,700,000"
+    ],
+    "assumptions": [
+      "רשת הביטקוין ב-2017: כ-3.4 ג׳יגה-ואט",
+      "קומקום ביתי: 2,000 ואט (אמצע הטווח)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "estimated power consumption of the bitcoin network in 2017",
+          "heat output of a domestic electric kettle"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 2017,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "רשת הביטקוין ב-2017 צרכה חשמל כמו כמה קומקומים חשמליים שרותחים בלי הפסקה?",
+    "unit": "קומקומים",
+    "answer": 1700000,
+    "explanation": "כ-1.7 מיליון קומקומים, 24 שעות ביום! מספיק לתה לכל העולם. במקום זה – כרו מטבעות דיגיטליים.",
+    "id": "tech-073",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5,890,000,000 ÷ 33,554,432 ≈ 176"
+    ],
+    "assumptions": [
+      "דיסק CD גדול: 5.89 מיליארד ביט",
+      "שיר MP3 ממוצע: 4 מביבייט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (data) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)",
+        "evidence": [
+          "capacity of a large regular compact disc",
+          "average size of a music track in mp3 format"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה שירי MP3 נכנסים בדיסק CD אחד?",
+    "unit": "שירים",
+    "answer": 176,
+    "explanation": "כ-176 שירים, במקום 15–20 של דיסק רגיל. בשנות ה-2000 זה היה ״דיסק צרוב של אחי״ – והוא החזיק את כל הקיץ.",
+    "id": "tech-074",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10 פטה-בייט = 80,000,000,000,000,000 ביט",
+      "80,000,000,000,000,000 ÷ 11,796,480 ≈ 6,780,000,000"
+    ],
+    "assumptions": [
+      "אוסף הספרייה (כולל לא-ספרים): כ-10 פטה-בייט, 2005",
+      "דיסקט 3.5 אינץ׳: 11,796,480 ביט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (data) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)",
+        "evidence": [
+          "estimated approximate size of the library of congress 's collection, including non-book materials, as of 2005",
+          "capacity of a 3.5 in floppy disk"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 2005,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה דיסקטים צריך כדי לשמור את כל האוסף של ספריית הקונגרס האמריקאית (2005)?",
+    "unit": "דיסקטים",
+    "answer": 6800000000,
+    "explanation": "כ-6.8 מיליארד דיסקטים – כמעט אחד לכל אדם על כדור הארץ. ואחד מהם, כמובן, יתקלקל.",
+    "id": "tech-075",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "845 ÷ 261 ≈ 3.2"
+    ],
+    "assumptions": [
+      "שטח הכנפיים של A380: 845 מ״ר",
+      "מגרש טניס: 261 מ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "845 m 2 wing area of airbus a380",
+          "261 m 2 size of a tennis court"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מגרשי טניס נכנסים על הכנפיים של מטוס איירבוס A380?",
+    "unit": "מגרשים",
+    "answer": 3.2,
+    "explanation": "יותר משלושה מגרשי טניס! אם יציעו לכם ״מקום בכנף״ – תביאו מחבט.",
+    "id": "tech-076",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,170.8 ÷ 1,200 ≈ 1.8"
+    ],
+    "assumptions": [
+      "קונקורד: 2,170.8 קמ״ש",
+      "קליע 22 טיפוסי: כ-1,200 קמ״ש"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "speed of the concorde airliner",
+          "the speed of a typical .22 lr bullet"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה טס הקונקורד מהר יותר מכדור של רובה 22?",
+    "unit": "פי",
+    "answer": 1.8,
+    "explanation": "פי 1.8! מטוס נוסעים עם שמפניה ומפות לבנות – מהיר יותר מקליע. הנוסעים, כנראה, לא שמו לב.",
+    "id": "tech-077",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "11,796,480 ÷ 8,343,400 ≈ 1.4"
+    ],
+    "assumptions": [
+      "דיסקט 3.5 אינץ׳: 11,796,480 ביט",
+      "תמונה ״טיפוסית״ באיכות סבירה: 8,343,400 ביט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (data) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)",
+        "evidence": [
+          "capacity of a 3.5 in floppy disk",
+          "one \"typical\" sized photograph with reasonably good quality"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה תמונות ״רגילות״ באיכות טובה (1024×768) נכנסות בדיסקט אחד?",
+    "unit": "תמונות",
+    "answer": 1.4,
+    "explanation": "תמונה אחת וקצת! בשנות ה-90 העברתם עבודה שלמה על דיסקט. היום הטלפון מצלם תמונה אחת שלא נכנסת בעשרה.",
+    "id": "tech-078",
+    "origin": "editorial",
+    "retiredReason": "v1.1 editorial: template clone of a newer question"
+  },
+  {
+    "calculation": [
+      "5,890,000,000 ÷ 11,796,480 ≈ 499"
+    ],
+    "assumptions": [
+      "דיסק CD גדול: 5.89 מיליארד ביט",
+      "דיסקט 3.5 אינץ׳: 11,796,480 ביט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (data) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)",
+        "evidence": [
+          "capacity of a large regular compact disc",
+          "capacity of a 3.5 in floppy disk"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה דיסקטים צריך כדי להעתיק דיסק CD אחד?",
+    "unit": "דיסקטים",
+    "answer": 500,
+    "explanation": "כ-500 דיסקטים! וכל אחד נכנס לכונן עם הרעש המוכר. רק להחליף 500 דיסקטים – זה כבר אימון כושר.",
+    "id": "tech-079",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "128,000,000,000 בייט × 8 = 1,024,000,000,000 ביט",
+      "1,024,000,000,000 ÷ 8,343,400 ≈ 122,700"
+    ],
+    "assumptions": [
+      "זיכרון של 128 ג׳יגה-בייט, כולו פנוי לתמונות",
+      "תמונה ״טיפוסית״: 8,343,400 ביט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (data) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)",
+        "evidence": [
+          "one \"typical\" sized photograph with reasonably good quality"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה תמונות ״רגילות״ באיכות טובה (1024×768) נכנסות בטלפון עם 128 ג׳יגה-בייט?",
+    "unit": "תמונות",
+    "answer": 123000,
+    "explanation": "כ-123 אלף תמונות – מספיק כדי לצלם 33 תמונות ביום, כל יום, עשר שנים. ועדיין הטלפון יגיד ״אין מקום״.",
+    "id": "tech-080",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "1.4 m – length of a peel p50 , the world's smallest car"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר אורכה של המכונית הקטנה בעולם שיוצרה בייצור סדרתי?",
+    "unit": "מטרים",
+    "answer": 1.4,
+    "explanation": "1.4 מטר – פחות מאורך של אופניים! ל״פיל P50״ אין בכלל הילוך אחורי. רוצים לחנות? מרימים אותה ביד ומסובבים.",
+    "id": "tech-081",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "there are 4981760 processor cores in the final configuration of the tianhe-2 supercomputer"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה ליבות מעבד היו במחשב-העל הסיני טיאנהה-2 בתצורה הסופית שלו?",
+    "unit": "ליבות",
+    "answer": 4981760,
+    "explanation": "כמעט 5 מיליון ליבות! למחשב נייד רגיל יש כמה בודדות. ועדיין, גם לטיאנהה היה לוקח זמן להבין מה רציתם לחפש בגוגל.",
+    "id": "tech-082",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "the netcraft web survey estimates that there are 525998433 (526 million) distinct websites"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2011,
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה אתרי אינטרנט שונים היו בעולם בנובמבר 2011, לפי ההערכה?",
+    "unit": "אתרים",
+    "answer": 526000000,
+    "explanation": "כ-526 מיליון אתרים – רובם, כנראה, עם עמוד ״בבנייה״ שמעולם לא הושלם.",
+    "id": "tech-083",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4,294,967,296 ÷ 8,300,000,000 ≈ 0.52"
+    ],
+    "assumptions": [
+      "‏2³² כתובות IPv4 אפשריות",
+      "כ-8.3 מיליארד בני אדם"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "4294967296 (2 32 ) possible unique ip addresses"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה כתובות אינטרנט מהסוג הוותיק (IPv4) יש בעולם על כל בן אדם?",
+    "unit": "כתובות",
+    "answer": 0.52,
+    "explanation": "רק כחצי כתובת לאדם! לכן נגמרו הכתובות כבר לפני שנים, ולכן הומצא IPv6 – שבו יש מספיק כתובות לכל גרגר חול על כדור הארץ, ועוד הרבה.",
+    "id": "tech-084",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "16,777,216 ÷ 1,000,000 ≈ 16.8"
+    ],
+    "assumptions": [
+      "‏16,777,216 צבעים אפשריים בקוד HEX",
+      "העין מבחינה בכמיליון צבעים"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "16777216 different colors can be generated using the hex code system in html",
+          "the human eye can only distinguish between about an estimated 1000000 different colors"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה יותר צבעים אפשר לכתוב בקוד צבע של אתר אינטרנט מאשר העין שלנו מסוגלת להבחין?",
+    "unit": "פי",
+    "answer": 16.8,
+    "explanation": "פי 16.8 בערך! 16.7 מיליון קודי צבע, מול כמיליון גוונים שהעין מבדילה. אז מעצבים שמתווכחים על #FF0000 מול #FE0000 – אתם לא רואים את ההבדל. וגם הם לא.",
+    "id": "tech-085",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "2147483647 is equal to 2 31 -1, and as such is the largest number which can fit into a signed ( two's complement ) 32-bit integer"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "מה המספר הגדול ביותר שנכנס במשתנה של 32 ביט במחשב – המספר ש״גנגנם סטייל״ עבר ושבר את מונה הצפיות של יוטיוב?",
+    "unit": "מספר",
+    "answer": 2147483647,
+    "explanation": "כ-2.15 מיליארד (2,147,483,647 בדיוק)! כשהקליפ עבר את המספר הזה ב-2014, יוטיוב היה צריך לשדרג את המונה. מי חשב שמישהו יצפה ככה בריקוד סוסים.",
+    "id": "tech-086",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "length of the sea-me-we 3 optical submarine telecommunications cable"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים אורכו של כבל האינטרנט התת-ימי SEA-ME-WE 3, שמחבר בין גרמניה ליפן?",
+    "unit": "ק\"מ",
+    "answer": 39000,
+    "explanation": "כ-39,000 ק״מ – כמעט הקפה שלמה של כדור הארץ, על קרקעית הים! כשאתם שולחים הודעה לחו״ל, היא כנראה שוחה.",
+    "manualCheck": "Source row: \"39.000 Mm – length of the SEA-ME-WE 3 optical submarine telecommunications cable\" = 39,000 km.",
+    "id": "tech-087",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "30,000,000,000 ÷ 700,000,000 ≈ 43"
+    ],
+    "assumptions": [
+      "30 מיליארד הודעות ביום, 700 מיליון משתמשים חודשיים"
+    ],
+    "sources": [
+      {
+        "title": "WhatsApp — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/WhatsApp",
+        "evidence": [
+          "by early january 2015, whatsapp had 700 million monthly users and over 30 billion messages every day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2015,
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "בינואר 2015, כמה הודעות וואטסאפ שלח בממוצע כל משתמש ביום?",
+    "unit": "הודעות",
+    "answer": 43,
+    "explanation": "כ-43 הודעות ביום לכל משתמש! 30 מיליארד הודעות ביום מ-700 מיליון משתמשים. ובישראל, עם קבוצת ההורים של הגן, כנראה פי שלושה.",
+    "id": "tech-088",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1.4 מטר ÷ 0.2 מטר = 7"
+    ],
+    "assumptions": [
+      "מכונית ״פיל P50״: 1.4 מטר",
+      "פיתה גדולה: כ-20 ס״מ (8 אינץ׳)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "1.4 m – length of a peel p50 , the world's smallest car"
+        ]
+      },
+      {
+        "title": "Pita — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pita",
+        "evidence": [
+          "large (eight or more inches in diameter)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה פיתות גדולות, אחת ליד השנייה, שוות לאורך של המכונית הקטנה בעולם?",
+    "unit": "פיתות",
+    "answer": 7,
+    "explanation": "רק 7 פיתות! מכונית שלמה באורך של שבע פיתות. ונו, חניה היא כבר לא בעיה – מרימים אותה ומכניסים לסלון.",
+    "id": "tech-089",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "68,000,000 שעות ÷ 8,766 ≈ 7,760"
+    ],
+    "assumptions": [
+      "כ-68 מיליון ערכים (דצמבר 2026)",
+      "ערך אחד בשעה, 24/7"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "wikipedia contains a total of around 68 million articles in 364"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2026,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם קוראים ערך אחד בוויקיפדיה בכל שעה, בלי הפסקה, כמה שנים ייקח לקרוא את כל הערכים בכל השפות?",
+    "unit": "שנים",
+    "answer": 7760,
+    "explanation": "כ-7,760 שנה! כשתסיימו, כנראה שיהיו כבר כמה מיליוני ערכים חדשים – וחצי מהישנים ישתנו. אז אין טעם להתחיל.",
+    "id": "tech-090",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "113,900,000 × 200 שניות ≈ 22,780,000,000 שניות",
+      "22,780,000,000 ÷ 31,557,600 ≈ 722"
+    ],
+    "assumptions": [
+      "כ-113.9 מיליון ערוצים",
+      "סרטון פופולרי ממוצע: 3 דקות ו-20 שניות (2017)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "the number of youtube channels is estimated to be 113.9 million"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "the average length of the most popular youtube videos as of january 2017"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם צופים בסרטון אחד מכל ערוץ ביוטיוב, באורך של סרטון פופולרי ממוצע, כמה שנים זה ייקח?",
+    "unit": "שנים",
+    "answer": 720,
+    "explanation": "כ-720 שנה של צפייה רצופה – ורק סרטון אחד מכל ערוץ! אם התחלתם בימי הביניים, הייתם מסיימים בערך עכשיו.",
+    "id": "tech-091",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,025 ÷ 365 ≈ 2.8"
+    ],
+    "assumptions": [
+      "1,025 פוקימונים בפוקדקס הלאומי"
+    ],
+    "sources": [
+      {
+        "title": "List of Pokémon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Pok%C3%A9mon",
+        "evidence": [
+          "the 1025 pokémon are organized by their number in the national pokédex"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "אם תופסים פוקימון חדש בכל יום, כמה שנים לוקח להשלים את כל הפוקדקס?",
+    "unit": "שנים",
+    "answer": 2.8,
+    "explanation": "כ-2.8 שנים, בלי לפספס יום. ועד שתסיימו – כנראה כבר יצא דור חדש עם עוד מאה.",
+    "id": "tech-092",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1.0 ק״ג למ״ק × 1 מ״ק = 1"
+    ],
+    "assumptions": [
+      "צפיפות אירוג׳ל: כ-1 ק״ג למ״ק (בלי האוויר שבתוכו)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (density) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(density)",
+        "evidence": [
+          "aerogel 1.0",
+          "air 1.2 at sea level"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה שוקל ״בלוק״ של אירוג׳ל – מהמוצקים הקלים בעולם – בגודל של מטר מעוקב (כמו מקרר גדול)?",
+    "unit": "ק\"ג",
+    "answer": 1,
+    "explanation": "רק כקילו אחד! פחות מהאוויר שבתוך אותו נפח (1.2 ק״ג). חומר מוצק שנראה כמו ״עשן קפוא״ – ואפשר להחזיק מקרר שלם ממנו ביד אחת.",
+    "id": "tech-093",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (density) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(density)",
+        "evidence": [
+          "lithium 535 least dense metal"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה גרם שוקל ליטר של ליתיום – המתכת הקלה ביותר?",
+    "unit": "גרם",
+    "answer": 535,
+    "explanation": "רק 535 גרם – כמעט חצי ממשקל ליטר מים! ליתיום צף על מים (ואז מגיב איתם בהתלהבות). והוא נמצא בסוללה של הטלפון שבידכם.",
+    "id": "tech-094",
+    "origin": "editorial",
+    "manualCheck": "Source density table: lithium 535 kg/m3 = 535 grams per litre."
+  },
+  {
+    "calculation": [
+      "569,000 ÷ 9.8 ≈ 58,000 ק״ג",
+      "58,000 ÷ 4,350 ≈ 13"
+    ],
+    "assumptions": [
+      "דחף מרבי של GE90: 569 קילו-ניוטון",
+      "פיל ממוצע: 4,350 ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (force) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(force)",
+        "evidence": [
+          "maximum thrust of a large turbofan engine ( general electric ge90 )",
+          "nominal weight of a 1 kg (2.2 lb) object at sea level on earth"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "2700–6000 kg adult elephant"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "מנוע סילון אחד מהגדולים בעולם (GE90) דוחף בכוח שהיה מרים כמה פילים?",
+    "unit": "פילים",
+    "answer": 13,
+    "explanation": "כ-13 פילים – ממנוע אחד! למטוס יש שניים כאלה. ולמזלנו, כל מה שהם צריכים להרים זה אנשים, מזוודות ועוף או פסטה.",
+    "id": "tech-095",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "שנה = 365 × 24 × 3,600 = 31,536,000 שניות",
+      "1,540,000,000 ÷ 31,536,000 ≈ 48.8 → 49"
+    ],
+    "assumptions": [
+      "1.54 מיליארד סמארטפונים נשלחו ב-2019"
+    ],
+    "sources": [
+      {
+        "title": "Smartphone — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Smartphone",
+        "evidence": [
+          "in 2019 alone, 1.54 billion smartphone units were shipped worldwide"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2019,
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה סמארטפונים נשלחו לחנויות בעולם בכל שנייה, בממוצע, בשנת 2019?",
+    "unit": "סמארטפונים",
+    "answer": 49,
+    "explanation": "כ-49 בכל שנייה – 1.54 מיליארד טלפונים בשנה אחת. עד שתסיימו לקרוא את ההסבר הזה, יצאו כמה מאות.",
+    "id": "tech-096",
+    "origin": "editorial",
+    "retiredReason": "v1.1 editorial: duplicate of tech-066"
+  },
+  {
+    "sources": [
+      {
+        "title": "Video game — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Video_game",
+        "evidence": [
+          "the playstation 2 is the best-selling video game console , with over 155 million units sold"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה יחידות נמכרו מהקונסולה הנמכרת ביותר בהיסטוריה, פלייסטיישן 2?",
+    "unit": "יחידות",
+    "answer": 155000000,
+    "explanation": "יותר מ-155 מיליון! עד היום אף קונסולה ביתית לא עקפה אותה.",
+    "id": "tech-097",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Password — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Password",
+        "evidence": [
+          "26% of online adults reuse passwords"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2026,
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "לפי סקר בריטי שפורסם ב-2026, כמה אחוזים מהמבוגרים שגולשים ברשת משתמשים שוב ושוב באותה סיסמה?",
+    "unit": "אחוז",
+    "answer": 26,
+    "explanation": "26% – בערך אחד מכל ארבעה. ומתוכם, 13% כבר חוו פריצה לחשבון רשת חברתית או לדואר. אולי הגיע הזמן למנהל סיסמאות.",
+    "id": "tech-098",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Typewriter — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Typewriter",
+        "evidence": [
+          "historians have estimated that some form of the typewriter was invented 52 times"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "לפי הערכת היסטוריונים, כמה פעמים ״הומצאה״ מכונת הכתיבה, בגרסה כזאת או אחרת?",
+    "unit": "פעמים",
+    "answer": 52,
+    "explanation": "52 פעמים! ממציאים שונים ניסו שוב ושוב לבנות מכונה שעובדת, לפעמים בלי לדעת זה על זה. המסחרית הראשונה נמכרה רק ב-1870.",
+    "id": "tech-099",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Netflix — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Netflix",
+        "evidence": [
+          "in 2005, 35000 different films were available, and netflix shipped 1 million dvds out every day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2005,
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "לפני עידן הסטרימינג, נטפליקס שלחה סרטים על דיסקים בדואר. כמה דיסקים היא שלחה בכל יום, ב-2005?",
+    "unit": "דיסקים",
+    "answer": 1000000,
+    "explanation": "מיליון דיסקים ביום! אז היו בקטלוג כ-35,000 סרטים. בפברואר 2007 היא שלחה את הדיסק המיליארד.",
+    "id": "tech-100",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "200,000,000,000 × 1.2 מ״מ = 240,000,000,000 מ״מ = 240,000 ק״מ",
+      "240,000 ÷ 384,399 ≈ 0.62 = 62 אחוז"
+    ],
+    "assumptions": [
+      "יותר מ-200 מיליארד דיסקים; עובי דיסק: 1.2 מ״מ; מרחק ממוצע לירח: 384,399 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Compact disc — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Compact_disc",
+        "evidence": [
+          "by 2007, over 200 billion cds (including audio cds, cd-roms, and cd-rs ) had been sold worldwide"
+        ]
+      },
+      {
+        "title": "Compact disc — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Compact_disc",
+        "evidence": [
+          "thickness: 1.2 mm (0.047 in)"
+        ]
+      },
+      {
+        "title": "Moon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moon",
+        "evidence": [
+          "semi-major axis 384399 km"
+        ]
+      }
+    ],
+    "status": "rejected",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 2007,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם עורמים בערימה אחת את כל הדיסקים שנמכרו בעולם עד 2007, כמה אחוזים מהדרך לירח היא תעבור?",
+    "unit": "אחוז",
+    "answer": 62,
+    "explanation": "כ-62% מהדרך לירח – ערימה של 240,000 ק״מ! נמכרו יותר מ-200 מיליארד דיסקים, וכל אחד בעובי 1.2 מ״מ. עוד קצת מוזיקה, והיינו מגיעים.",
+    "id": "tech-101",
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — moon (stack template)"
+  },
+  {
+    "calculation": [
+      "7,473 ÷ 365 ≈ 20.5"
+    ],
+    "assumptions": [
+      "7,473 כרכים; כרך אחד ביום"
+    ],
+    "sources": [
+      {
+        "title": "Print Wikipedia — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Print_Wikipedia",
+        "evidence": [
+          "represented a portion of the 7473 total volumes needed to print the encyclopedia's text"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 2015,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "מישהו הדפיס את ויקיפדיה האנגלית כפי שהייתה ב-2015: צריך 7,473 כרכים. אם קוראים כרך אחד ביום, כמה שנים זה ייקח?",
+    "unit": "שנים",
+    "answer": 20.5,
+    "explanation": "כ-20 וחצי שנים, כרך ביום, בלי חופש! כל כרך – 700 עמודים. ובינתיים ויקיפדיה כמובן ממשיכה לגדול, אז לא תסיימו אף פעם.",
+    "id": "tech-102",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10 × 10 = 100 פיקסלים",
+      "100 × 1 = 100"
+    ],
+    "assumptions": [
+      "דולר לפיקסל; מינימום ריבוע של 10 × 10"
+    ],
+    "sources": [
+      {
+        "title": "The Million Dollar Homepage — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Million_Dollar_Homepage",
+        "evidence": [
+          "the image-based links on it were sold for $ 1 per pixel in 10 × 10 blocks"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2005,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ב-2005 סטודנט בריטי מכר פיקסלים בדף הבית שלו, דולר לפיקסל, אבל רק בריבועים של 10 על 10. כמה דולר עלה הריבוע הזול ביותר?",
+    "unit": "דולר",
+    "answer": 100,
+    "explanation": "100 דולר. בדף היו מיליון פיקסלים – רשת של 1,000 על 1,000 – ומכאן השם ״דף הבית של מיליון הדולר״. הוא עשה מזה כסף לשכר הלימוד.",
+    "id": "tech-103",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Boeing 747 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Boeing_747",
+        "evidence": [
+          "a 747 classic airframe has approximately 135 miles (215 km) of electrical wiring"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים של חוטי חשמל יש, בממוצע, בתוך מטוס בואינג 747 מהדגמים הקלאסיים?",
+    "unit": "ק\"מ",
+    "answer": 215,
+    "explanation": "כ-215 ק״מ של חיווט – יותר מחמישה מרתונים! ובדגם המאוחר יותר, ה-400, הצליחו לחסוך כ-30% מהחוטים.",
+    "id": "tech-104",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Rock paper scissors — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rock_paper_scissors",
+        "evidence": [
+          "using a high-speed camera the robot recognizes within one millisecond which shape the human hand is making"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2012,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ב-2012 בנו ביפן יד רובוטית שמנצחת תמיד באבן-נייר-ומספריים. תוך כמה אלפיות שנייה היא מזהה מה אתם עומדים לשלוף?",
+    "unit": "אלפיות שנייה",
+    "answer": 1,
+    "explanation": "תוך אלפית שנייה אחת! מצלמה מהירה מזהה את צורת היד שלכם עוד לפני שסיימתם, והרובוט שולף את התשובה המנצחת. 100% ניצחונות. לא הוגן בכלל.",
+    "id": "tech-105",
+    "origin": "editorial"
+  }
+]

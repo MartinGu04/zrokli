@@ -1,0 +1,33 @@
+# v1.1 batch 149 — cows, goldfish, cats that fall
+
+@ animals 2 fact
+s absurd
+? לפי הערכות של חוקרים, לפחות כמה אנשים צריך כדי ״להפיל פרה״ שעומדת, בדחיפה?
+u אנשים
+a 4
+e לפחות ארבעה, ואולי אפילו 14! צריך כוח של 3,000 עד 4,000 ניוטון. וחוץ מזה, פרות לא קל להפתיע – הן פשוט מתנגדות. אז ״הפלת פרות״ היא בעיקר אגדה אורבנית.
+w Cow_tipping | at least four and possibly as many as fourteen people would be required to achieve this
+
+@ animals 2 fact
+s absurd
+? לפי האגדה, לדג זהב יש זיכרון של שלוש שניות. בפועל, לפחות כמה חודשים הוא זוכר?
+u חודשים
+a 3
+e לפחות שלושה חודשים! דגי זהב גם יודעים להבחין בין צורות שונות, ולומדים לאכול מהיד של מי שמאכיל אותם. אז הוא כנראה זוכר גם אתכם.
+w Goldfish | goldfish have a memory span of at least three months
+
+@ animals 3 fact
+s absurd
+? במחקר על חתולים שנפלו מבניינים בניו יורק, חתול אחד נפל מגובה עצום – ולא נפצע בכלל. מכמה קומות הוא נפל?
+u קומות
+a 40
+e 40 קומות! הוא כנראה ניתר מסוכך ונחת בעציץ. ומוזר עוד יותר: במחקר, מעל שבע קומות החתולים נפצעו פחות – אולי כי הם מספיקים להירגע ולהתפרש כמו מצנח.
+w Cat_righting_reflex | one cat fell 40 stories without injury, having apparently bounced off a canopy and into a planter
+
+@ animals 3 fact
+s surprising
+? מבין החתולים שנפלו מגובה של שתיים עד 32 קומות והגיעו חיים לווטרינר, איזה אחוז שרדו אחרי טיפול?
+u אחוז
+a 90
+e כ-90%! חתולים מסתובבים באוויר כך שינחתו על הרגליים. ובכל זאת – רשת על החלון עדיפה על כל הסטטיסטיקה הזאת.
+w High-rise_syndrome | the overall survival rate is 90 percent of those treated
