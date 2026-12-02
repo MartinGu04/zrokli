@@ -5598,5 +5598,134 @@
     "explanation": "85 אותיות! השם, בשפה המאורית, מתחיל ב״טאומטה...״ – וכך גם כולם קוראים לה בקיצור. נסו לבקש הוראות הגעה.",
     "id": "world-207",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Smoot — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Smoot",
+        "evidence": [
+          "the bridge's length was measured to be 364.4 smoots"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1958,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ב-1958 סטודנטים מדדו את הגשר שבין בוסטון לקיימברידג׳ בעזרת חבר שלהם, ששכב שוב ושוב על הקרקע. כמה ״אורכי סטודנט״ יצא הגשר?",
+    "unit": "אורכי סטודנט",
+    "answer": 364.4,
+    "explanation": "364.4 ״סמוטים״, ועוד ״± אוזן אחת״! הסטודנט, אוליבר סמוט, היה בגובה 1.70 מטר. עד היום המספרים צבועים על המדרכה של הגשר.",
+    "id": "world-208",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Moment (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moment_(time)",
+        "evidence": [
+          "on average, a medieval moment corresponded to 90 seconds"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "״רגע״ היה פעם יחידת זמן רשמית. כמה שניות, בממוצע, נמשך רגע אחד בימי הביניים?",
+    "unit": "שניות",
+    "answer": 90,
+    "explanation": "90 שניות! אז ״רגע אחד, אני כבר בא״ היה כמעט דקה וחצי. וזה, מסתבר, די מדויק גם היום.",
+    "id": "world-209",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "List of humorous units of measurement — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_humorous_units_of_measurement",
+        "evidence": [
+          "a measure of distance equal to about 7 ⁄ 8 of a mile (1.4 km ) , defined as the closest distance at which sheep remain picturesque"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ה״שפי״ היא יחידת מרחק הומוריסטית: המרחק הקרוב ביותר שבו כבשים עדיין נראות ציוריות. כמה קילומטרים היא?",
+    "unit": "ק\"מ",
+    "answer": 1.4,
+    "explanation": "כ-1.4 ק״מ! קרוב יותר – ורואים שהכבשים מלוכלכות ולועסות. את היחידה המציאו דאגלס אדמס (״מדריך הטרמפיסט לגלקסיה״) וג׳ון לויד.",
+    "id": "world-210",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,600 ÷ 25 = 64"
+    ],
+    "assumptions": [
+      "שביל צ׳ישולם: 1,600 ק״מ; קצב ״בריא״: כ-25 ק״מ ביום"
+    ],
+    "sources": [
+      {
+        "title": "Cowboy — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cowboy",
+        "evidence": [
+          "the chisholm trail, for example, was 1000 miles (1600 km) miles long"
+        ]
+      },
+      {
+        "title": "Cowboy — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cowboy",
+        "evidence": [
+          "a herd could maintain a healthy weight moving about 15 miles (25 km) per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "במערב הפרוע הובילו עדרי בקר לאורך שביל צ׳ישולם, 1,600 ק״מ. בקצב שבו הפרות לא מאבדות משקל, כמה ימים לקח המסע?",
+    "unit": "ימים",
+    "answer": 64,
+    "explanation": "כ-64 ימים, יותר מחודשיים! אפשר היה ללכת 40 ק״מ ביום, אבל אז הפרות היו מגיעות רזות מדי – ואף אחד לא היה קונה אותן.",
+    "id": "world-211",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Knight — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Knight",
+        "evidence": [
+          "the knight generally held his lands by military tenure which was measured through military service that usually lasted 40 days a year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "אביר בימי הביניים קיבל אדמה, ובתמורה היה צריך לשרת בצבא. בדרך כלל, כמה ימים בשנה?",
+    "unit": "ימים",
+    "answer": 40,
+    "explanation": "40 ימים בשנה בדרך כלל. את שאר הזמן הוא העביר באחוזה שלו – בתנאי שלא פרצה מלחמה ארוכה יותר.",
+    "id": "world-212",
+    "origin": "editorial"
   }
 ]
