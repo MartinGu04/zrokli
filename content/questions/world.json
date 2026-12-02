@@ -5097,5 +5097,140 @@
     "explanation": "כ-2,671 שנה! לפי המקובל, המשחקים העתיקים התחילו ב-776 לפני הספירה. המשחקים המודרניים חזרו ב-1896.",
     "id": "world-189",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1.9 ק״מ = 1,900 מטר",
+      "1,900 ÷ 187 ≈ 10.2 → 10"
+    ],
+    "assumptions": [
+      "עובי ממוצע: 1.9 ק״מ; מגדל עזריאלי העגול: 187 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Antarctica — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Antarctica",
+        "evidence": [
+          "with an average thickness of 1.9 km (1.2 mi)"
+        ]
+      },
+      {
+        "title": "Azrieli Center — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Azrieli_Center",
+        "evidence": [
+          "height roof circular: 187 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "שכבת הקרח שמכסה את אנטארקטיקה עבה מאוד. כמה מגדלי עזריאלי עגולים, אחד על השני, צריך כדי להגיע לעובי הממוצע שלה?",
+    "unit": "מגדלים",
+    "answer": 10,
+    "explanation": "כעשרה מגדלי עזריאלי! העובי הממוצע הוא 1.9 ק״מ. ובקרח הזה כלואים כ-70% מכל המים המתוקים בעולם.",
+    "id": "world-190",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Antarctica — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Antarctica",
+        "evidence": [
+          "would raise global sea levels by almost 60 metres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "אם כל הקרח של אנטארקטיקה יימס, בכמה מטרים יעלה גובה פני הים בעולם?",
+    "unit": "מטר",
+    "answer": 60,
+    "explanation": "כמעט 60 מטר! זה בערך גובה של בניין בן 20 קומות. באנטארקטיקה כלואים כ-70% מכל המים המתוקים בעולם.",
+    "id": "world-191",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Monaco — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Monaco",
+        "evidence": [
+          "the company numbers exactly 116 officers and men"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה חיילים וקצינים יש בפלוגת השומרים של נסיך מונקו – חלק מרכזי מכל הכוח הצבאי של המדינה?",
+    "unit": "חיילים",
+    "answer": 116,
+    "explanation": "בדיוק 116! הפלוגה הוקמה ב-1817, והיא שומרת על הנסיך, על הארמון – וגם מפטרלת בחופים.",
+    "id": "world-192",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Monaco — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Monaco",
+        "evidence": [
+          "with over 48000 workers who commute from france and italy each day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה עובדים נכנסים כל יום למונקו מצרפת ומאיטליה כדי לעבוד בה?",
+    "unit": "עובדים",
+    "answer": 48000,
+    "explanation": "יותר מ-48,000 בכל יום! במונקו עצמה האבטלה היא 2% בלבד. המדינה הקטנטנה פשוט צריכה עוד ידיים.",
+    "id": "world-193",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "25 ÷ 1 = 25"
+    ],
+    "assumptions": [
+      "אז: כ-25% יער; היום: כ-1%"
+    ],
+    "sources": [
+      {
+        "title": "Iceland — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Iceland",
+        "evidence": [
+          "about 25% of iceland was covered with forest, compared to 1% in the present day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כשהגיעו המתיישבים הראשונים לאיסלנד, כרבע ממנה היה מכוסה ביער. פי כמה זה יותר מהיום?",
+    "unit": "פי",
+    "answer": 25,
+    "explanation": "פי 25! בתקופת ההתיישבות כ-25% מהאי היו מכוסים ביער, והיום רק כ-1%. מי שמחפש צל באיסלנד – שיביא מטרייה.",
+    "id": "world-194",
+    "origin": "editorial"
   }
 ]
