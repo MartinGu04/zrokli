@@ -1588,5 +1588,29 @@
     "explanation": "162 מטר – גבוה יותר מהפירמידה הגדולה בגיזה (138.8 מטר). וחלק מהאנשים עולים עליה מרצון.",
     "id": "everyday-061",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "fastest recorded ball (a golf ball ) in sports"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "באיזו מהירות, בקמ״ש, טס כדור הגולף המהיר ביותר שנמדד בספורט?",
+    "unit": "קמ\"ש",
+    "answer": 328,
+    "explanation": "328 קמ״ש – כדור הספורט המהיר ביותר שתועד, מהר יותר מרכבת מהירה. ועדיין, איכשהו, הוא תמיד נוחת בחול.",
+    "manualCheck": "Source table row: 91 m/s = 328 km/h, \"fastest recorded ball (a golf ball) in sports\".",
+    "id": "everyday-062",
+    "origin": "editorial"
   }
 ]

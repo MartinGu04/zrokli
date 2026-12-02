@@ -1993,5 +1993,97 @@
     "explanation": "רק 33 ס״מ! רוברט וודלו התנשא ל-2.72 מטר. עם קפיצה קטנה, הוא היה מטביע בלי מאמץ.",
     "id": "body-073",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5 ליטר ÷ 0.75 ליטר ≈ 6.7"
+    ],
+    "assumptions": [
+      "כ-5 ליטר דם באדם בוגר",
+      "בקבוק יין סטנדרטי: 750 מ״ל"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "approximate volume of the blood in one adult human",
+          "the most common volume for wine and liquor bottles"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה בקבוקי יין אפשר למלא מכל הדם שיש בגוף שלכם?",
+    "unit": "בקבוקים",
+    "answer": 6.7,
+    "explanation": "כ-6.7 בקבוקים. וזה גם בערך מה שהלב שלכם שואב בכל דקה במנוחה – בלי לעשות מזה עניין.",
+    "id": "body-074",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1.4 ליטר = 1,400 מ״ל",
+      "1,400 ÷ 5 = 280"
+    ],
+    "assumptions": [
+      "חלל המוח: כ-1.4 ליטר",
+      "כפית: 5 מ״ל"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "human brain cavity",
+          "3.55–5 × 10 -6 one teaspoon"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה כפיות צריך כדי למלא חלל בגודל של המוח שלכם?",
+    "unit": "כפיות",
+    "answer": 280,
+    "explanation": "כ-280 כפיות. כל המחשבות, הזיכרונות והשירים שנתקעים בראש – בפחות מ-300 כפיות.",
+    "id": "body-075",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5 ליטר בדקה × 90 = 450"
+    ],
+    "assumptions": [
+      "תפוקת לב במנוחה: כ-5 ליטר בדקה"
+    ],
+    "sources": [
+      {
+        "title": "Cardiac output — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cardiac_output",
+        "evidence": [
+          "the cardiac output at rest averages about 5 l/min"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה ליטר דם הלב שלכם שואב במהלך משחק כדורגל של 90 דקות, כשאתם יושבים מול הטלוויזיה?",
+    "unit": "ליטר",
+    "answer": 450,
+    "explanation": "כ-450 ליטר – שלוש אמבטיות של דם, רק בשביל לצפות. ואם יש פנדל בדקה ה-90, הרבה יותר.",
+    "id": "body-076",
+    "origin": "editorial"
   }
 ]

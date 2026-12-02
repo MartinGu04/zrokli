@@ -2352,5 +2352,136 @@
     "explanation": "182 מטר – כמעט פי 2 מפסל החירות, כולל הכן. ״פסל האחדות״ גבוה כמעט כמו מגדל עזריאלי העגול.",
     "id": "world-094",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,500 ÷ 105 ≈ 24"
+    ],
+    "assumptions": [
+      "נפח של אוטובוס קומתיים: 105 מ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "volume of a rear-engine leyland titan london double-decker bus"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה אוטובוסים לונדוניים בני שתי קומות נכנסים בבריכה אולימפית?",
+    "unit": "אוטובוסים",
+    "answer": 24,
+    "explanation": "כ-24 אוטובוסים. ואם הם נכנסים לבריכה, כנראה שהנהג באמת התבלבל במסלול.",
+    "id": "world-095",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2 × 828 ÷ 9.81 ≈ 169",
+      "‏√169 = 13"
+    ],
+    "assumptions": [
+      "נפילה חופשית בלי התנגדות אוויר: הזמן = שורש (2 × הגובה ÷ 9.81)",
+      "גובה בורג׳ ח׳ליפה: 828 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "828 metres – height of burj khalifa"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שניות ייקח לכדור ליפול מראש בורג׳ ח׳ליפה, אם לא היה אוויר בכלל?",
+    "unit": "שניות",
+    "answer": 13,
+    "explanation": "כ-13 שניות. עם אוויר זה לוקח יותר – אבל עדיין מספיק לכמה צעקות ״נזהר למטה!״.",
+    "id": "world-096",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "highest speed recorded during a free fall set by felix baumgartner"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2012,
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "באיזו מהירות, בקמ״ש, נפל פליקס באומגרטנר בקפיצה שלו מהסטרטוספרה?",
+    "unit": "קמ\"ש",
+    "answer": 1343,
+    "explanation": "כ-1,343 קמ״ש – מהר יותר מהקול! אדם בחליפה, בלי מטוס, שבר את מחסום הקול. ואז פתח מצנח.",
+    "manualCheck": "Source table row: 373 m/s = 1342.8 km/h, \"highest speed recorded during a free fall set by felix baumgartner\".",
+    "id": "world-097",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "650,000 מ״ק ÷ 0.159 מ״ק ≈ 4,090,000"
+    ],
+    "assumptions": [
+      "נפח נפט במכלית נוק נוויס: 650,000 מ״ק",
+      "חבית נפט: כ-159 ליטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "volume of crude oil that can be carried aboard the knock nevis supertanker",
+          "one oil barrel , 42 us gallons"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "458 metres – length of the knock nevis",
+          "390 metres – height of the empire state building"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה חביות נפט נכנסו במכלית הגדולה שנבנתה אי פעם?",
+    "unit": "חביות",
+    "answer": 4100000,
+    "explanation": "כ-4.1 מיליון חביות. המכלית עצמה הייתה ארוכה יותר מגובה האמפייר סטייט בילדינג – 458 מטר. חנייה במקביל? לא בדיוק.",
+    "id": "world-098",
+    "origin": "editorial"
   }
 ]

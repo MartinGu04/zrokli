@@ -2936,5 +2936,118 @@
     "explanation": "כ-2,350 קפיצות של 8.95 מטר. וכל אחת מהן מסתיימת – כמובן – במים.",
     "id": "israel-109",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,170.8 קמ״ש ÷ 60 ≈ 36.2 ק״מ בדקה",
+      "478.7 ÷ 36.2 ≈ 13.2"
+    ],
+    "assumptions": [
+      "מהירות שיוט של קונקורד: 2,170.8 קמ״ש",
+      "המרחק ממטולה לאילת לאורך כביש 90: 478.7 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "speed of the concorde airliner"
+        ]
+      },
+      {
+        "title": "כביש 90 — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%91%D7%99%D7%A9_90",
+        "evidence": [
+          "הכביש הארוך במדינה – 478.7 קילומטר"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה דקות ייקח למטוס קונקורד לטוס ממטולה לאילת?",
+    "unit": "דקות",
+    "answer": 13,
+    "explanation": "כ-13 דקות! פחות זמן ממה שלוקח למצוא חניה בנתב״ג. ובדרך תשמעו בום על-קולי מכל המדינה.",
+    "id": "israel-110",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,000,000 × 4.5 ק״ג = 4,500,000 ק״ג = 4,500 טון"
+    ],
+    "assumptions": [
+      "מעל מיליון חתולי רחוב",
+      "חתול ממוצע: 4.5 ק״ג (רחוב הוא לא בית, אבל ננדיב)"
+    ],
+    "sources": [
+      {
+        "title": "חתולי רחוב — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%97%D7%AA%D7%95%D7%9C%D7%99_%D7%A8%D7%97%D7%95%D7%91",
+        "evidence": [
+          "מספרם של חתולי הרחוב בישראל מוערך בלמעלה ממיליון"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "4–5 kg housecat"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה טונות שוקלים ביחד כל חתולי הרחוב בישראל?",
+    "unit": "טונות",
+    "answer": 4500,
+    "explanation": "כ-4,500 טון חתולים – יותר מחצי מגדל אייפל, שמסתובב לנו בין הפחים ומחכה לשאריות.",
+    "id": "israel-111",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8 ק״מ ÷ 10,000 צעדים = 0.8 מטר לצעד",
+      "14,000 ÷ 0.8 = 17,500"
+    ],
+    "assumptions": [
+      "כ-14 ק״מ של חוף",
+      "צעד ממוצע: 0.8 מטר (10,000 צעדים = 8 ק״מ)"
+    ],
+    "sources": [
+      {
+        "title": "חוף תל אביב — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%97%D7%95%D7%A3_%D7%AA%D7%9C_%D7%90%D7%91%D7%99%D7%91",
+        "evidence": [
+          "מתמשכת לאורך כ-14 קילומטרים"
+        ]
+      },
+      {
+        "title": "Pedometer — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pedometer",
+        "evidence": [
+          "a total of 10000 steps per day, equivalent to 8 kilometres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה צעדים צריך כדי ללכת לאורך כל חופי תל אביב-יפו?",
+    "unit": "צעדים",
+    "answer": 17500,
+    "explanation": "כ-17,500 צעדים – כמעט שני ימים של ״יעד הצעדים היומי״, רק לאורך החוף. כולל עצירות לארטיק, כמובן.",
+    "id": "israel-112",
+    "origin": "editorial"
   }
 ]
