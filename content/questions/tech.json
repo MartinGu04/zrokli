@@ -1740,7 +1740,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 2,
     "kind": "estimate",
@@ -1751,7 +1751,8 @@
     "answer": 3000000,
     "explanation": "כ-3 מיליון קלטות. ומישהו יצטרך לגלגל את כולן חזרה עם עיפרון.",
     "id": "tech-069",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — moon (line-up template)"
   },
   {
     "calculation": [
@@ -2693,7 +2694,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 3,
     "kind": "estimate",
@@ -2705,6 +2706,7 @@
     "answer": 62,
     "explanation": "כ-62% מהדרך לירח – ערימה של 240,000 ק״מ! נמכרו יותר מ-200 מיליארד דיסקים, וכל אחד בעובי 1.2 מ״מ. עוד קצת מוזיקה, והיינו מגיעים.",
     "id": "tech-101",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — moon (stack template)"
   }
 ]

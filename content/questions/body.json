@@ -3105,7 +3105,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 2,
     "kind": "estimate",
@@ -3116,7 +3116,8 @@
     "answer": 1.9,
     "explanation": "כמעט שני סניקרס! זו הסיבה שהזעה מקררת כל כך טוב: כל טיפה שמתאדה לוקחת איתה המון חום. בקיץ הישראלי זה פשוט קומקום הפוך.",
     "id": "body-109",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — Snickers energy (variant)"
   },
   {
     "calculation": [
@@ -3137,7 +3138,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "body",
     "difficulty": 2,
     "kind": "estimate",
@@ -3148,7 +3149,8 @@
     "answer": 50,
     "explanation": "כ-50 פעמים עשר קומות – וזה בלי לחשב את החום שהגוף מבזבז. בפועל פחות, אבל עדיין: המעלית לא כל כך רעה.",
     "id": "body-110",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — Snickers energy (same as body-107)"
   },
   {
     "calculation": [

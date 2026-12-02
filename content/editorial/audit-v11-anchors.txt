@@ -1,0 +1,38 @@
+# v1.1 final audit — overused anchors/frames. id|anchor
+absurd-044|moon
+space-120|moon (line-up template)
+tech-069|moon (line-up template)
+space-057|moon
+israel-153|moon (line-up template)
+tech-101|moon (stack template)
+space-077|moon recession, 3rd variant
+israel-151|kinneret (all humans in Kinneret, variant)
+israel-150|kinneret (all humans vs Kinneret, variant)
+space-082|kinneret (heat-by-one-degree, 2nd variant)
+absurd-019|kinneret (fill with bottles)
+israel-185|kinneret (spread over Israel, same frame as israel-186)
+israel-166|kinneret (line-up template)
+israel-123|olympic pool (2nd heart-blood variant)
+food-080|olympic pool (water-footprint variant)
+food-070|olympic pool (grains-in-pool, same as absurd-004)
+israel-197|all Israelis (Eiffel weight, 2nd variant)
+israel-189|all Israelis (packing variant)
+israel-158|all Israelis + Kinneret (packing variant)
+israel-095|all Israelis (queue variant)
+israel-214|all Israelis (queue variant)
+animals-100|Big Mac vs elephant (same as absurd-066)
+israel-140|Azrieli in Dead Sea (3rd variant)
+israel-164|Dead Sea vs Kinneret (same as israel-076)
+israel-188|Dead Sea salt (3rd variant)
+everyday-069|Snickers energy (convoluted)
+body-109|Snickers energy (variant)
+body-110|Snickers energy (same as body-107)
+everyday-116|bulb vs fridge (convoluted)
+everyday-104|LED kWh (textbook)
+animals-091|Route 90 (line-up template)
+israel-172|Route 90 / steps (same as everyday-056, absurd-040)
+israel-130|Vatican-sized (variant)
+world-135|Vatican floor area (same as world-110)
+world-143|pyramid volume (same as world-114)
+food-074|around-the-Earth line-up template
+everyday-066|around-the-Earth line-up template

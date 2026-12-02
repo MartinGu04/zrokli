@@ -1788,7 +1788,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 3,
     "kind": "estimate",
@@ -1799,7 +1799,8 @@
     "answer": 380000000000,
     "explanation": "כ-380 מיליארד גרגירים – כ-38 אלף לכל ישראלי. מספיק לארוחת שישי של כל המדינה, לכמה שבועות. רק בלי לשחות.",
     "id": "food-070",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — olympic pool (grains-in-pool, same as absurd-004)"
   },
   {
     "calculation": [
@@ -1930,7 +1931,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "estimate",
@@ -1941,7 +1942,8 @@
     "answer": 211000000,
     "explanation": "כ-211 מיליון בננות. בקצב שבו העולם מגדל בננות, אפשר לעשות את זה שוב ושוב – כמה פעמים ביום.",
     "id": "food-074",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — around-the-Earth line-up template"
   },
   {
     "calculation": [
@@ -2144,7 +2146,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "food",
     "difficulty": 2,
     "kind": "estimate",
@@ -2155,7 +2157,8 @@
     "answer": 162,
     "explanation": "רק כ-162 ק״ג בשר – בערך מנגל של חתונה בינונית. בריכה אולימפית שלמה של מים, בשביל קבב.",
     "id": "food-080",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — olympic pool (water-footprint variant)"
   },
   {
     "sources": [

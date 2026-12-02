@@ -2482,7 +2482,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "estimate",
@@ -2494,7 +2494,8 @@
     "id": "israel-095",
     "origin": "editorial",
     "style": "absurd",
-    "reviewed": "v1.1-he"
+    "reviewed": "v1.1-he",
+    "retiredReason": "v1.1 audit: overused frame — all Israelis (queue variant)"
   },
   {
     "sources": [
@@ -3455,7 +3456,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "estimate",
@@ -3466,7 +3467,8 @@
     "answer": 20,
     "explanation": "כ-20 בריכות אולימפיות של דם בכל דקה! ובזמן משחק של הנבחרת – הרבה יותר.",
     "id": "israel-123",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — olympic pool (2nd heart-blood variant)"
   },
   {
     "calculation": [
@@ -3719,7 +3721,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "estimate",
@@ -3730,7 +3732,8 @@
     "answer": 7.7,
     "explanation": "כ-7.7 ותיקנים! מבחינת שטח, פארק הירקון יכול להכיל כמעט שמונה מדינות. מבחינת מנגלים בשבת – אולי אפילו יותר.",
     "id": "israel-130",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — Vatican-sized (variant)"
   },
   {
     "calculation": [
@@ -4087,7 +4090,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "estimate",
@@ -4098,7 +4101,8 @@
     "answer": 111,
     "explanation": "כ-111 מטר מים מעל הגג! המגדל היה נעלם לגמרי – אבל לפחות היה צף על המים המלוחים, לא? (לא. הוא מבטון.)",
     "id": "israel-140",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — Azrieli in Dead Sea (3rd variant)"
   },
   {
     "calculation": [
@@ -4474,7 +4478,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "estimate",
@@ -4485,7 +4489,8 @@
     "answer": 6.7,
     "explanation": "כ-6.7 פעמים כל האנושות! אגם אחד, קטן יחסית, כבד יותר מכל 8 מיליארד בני האדם – כמעט פי שבעה.",
     "id": "israel-150",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — kinneret (all humans vs Kinneret, variant)"
   },
   {
     "calculation": [
@@ -4519,7 +4524,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 3,
     "kind": "estimate",
@@ -4530,7 +4535,8 @@
     "answer": 15,
     "explanation": "רק כ-15%! כל האנושות, דחוסה עד הסוף, נכנסת בכנרת שש פעמים וחצי. אז מבחינת נפח – אנחנו פחות ממה שנדמה.",
     "id": "israel-151",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — kinneret (all humans in Kinneret, variant)"
   },
   {
     "calculation": [
@@ -4594,7 +4600,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "estimate",
@@ -4605,7 +4611,8 @@
     "answer": 907,
     "explanation": "כ-907 ישראלים, מקצה לקצה! או בשפה של נהגים: 907 פעם מטולה–אילת. ועדיין, הכי קשה זה לצאת מגוש דן.",
     "id": "israel-153",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — moon (line-up template)"
   },
   {
     "calculation": [
@@ -4769,7 +4776,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "estimate",
@@ -4780,7 +4787,8 @@
     "answer": 5.3,
     "explanation": "רק כ-5%! כל המדינה צפה בכנרת – ועדיין יש מקום לסירות, לקייאקים ולמי שבא רק לשבת על החוף עם אבטיח.",
     "id": "israel-158",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — all Israelis + Kinneret (packing variant)"
   },
   {
     "calculation": [
@@ -4996,7 +5004,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 3,
     "kind": "estimate",
@@ -5007,7 +5015,8 @@
     "answer": 66,
     "explanation": "כ-66 כנרות! ים המלח יושב בבור של כמעט חצי קילומטר. ממלאים אותו עד הסוף – ויש לנו ים חדש. מלוח, אבל קצת פחות.",
     "id": "israel-164",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — Dead Sea vs Kinneret (same as israel-076)"
   },
   {
     "calculation": [
@@ -5070,7 +5079,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 3,
     "kind": "estimate",
@@ -5081,7 +5090,8 @@
     "answer": 210000000,
     "explanation": "כ-210 מיליון שערות – כל השיער מהראש של בערך 2,100 אנשים. בלי ספרים, בלי מספריים.",
     "id": "israel-166",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — kinneret (line-up template)"
   },
   {
     "calculation": [
@@ -5295,7 +5305,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "estimate",
@@ -5306,7 +5316,8 @@
     "answer": 6.1,
     "explanation": "כשש פעמים ממטולה לאילת – בשנה אחת, בלי לשים לב! הרגליים שלכם מטיילות בישראל יותר ממה שאתם חושבים.",
     "id": "israel-172",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — Route 90 / steps (same as everyday-056, absurd-040)"
   },
   {
     "calculation": [
@@ -5767,7 +5778,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "estimate",
@@ -5778,7 +5789,8 @@
     "answer": 18,
     "explanation": "רק כ-18 ס״מ – עד הקרסול, בערך! כל האגם הכי חשוב בישראל, מפוזר על כל המדינה, בקושי מרטיב את הגרביים.",
     "id": "israel-185",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — kinneret (spread over Israel, same frame as israel-186)"
   },
   {
     "calculation": [
@@ -5893,7 +5905,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 3,
     "kind": "estimate",
@@ -5904,7 +5916,8 @@
     "answer": 2.8,
     "explanation": "כ-2.8 ק״מ – בערך בגובה פסגת החרמון! קובייה לבנה ענקית באמצע הערבה. ואפשר היה לעשות עליה סקי.",
     "id": "israel-188",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — Dead Sea salt (3rd variant)"
   },
   {
     "calculation": [
@@ -5931,7 +5944,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 2,
     "kind": "estimate",
@@ -5942,7 +5955,8 @@
     "answer": 89,
     "explanation": "כ-89 מטר – כמעט בגובה פסל החירות! כל המדינה, כל הוויכוחים וכל הדעות – בקובייה אחת. מקום לאופוזיציה כנראה לא יישאר.",
     "id": "israel-189",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — all Israelis (packing variant)"
   },
   {
     "calculation": [
@@ -6224,7 +6238,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 3,
     "kind": "estimate",
@@ -6236,7 +6250,8 @@
     "explanation": "כ-133 מגדלי אייפל של שניצלים, שווארמה וקבבים – בכל שנה! אם כולם היו עומדים על המנגל באותו זמן, כנראה שהיה צריך כבאות.",
     "manualCheck": "Source table row \"israel 97.1 96 97.82 97.02\" (kg per capita per year) ≈ 97 kg.",
     "id": "israel-197",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — all Israelis (Eiffel weight, 2nd variant)"
   },
   {
     "calculation": [
@@ -6869,7 +6884,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "israel",
     "difficulty": 3,
     "kind": "estimate",
@@ -6880,6 +6895,7 @@
     "answer": 208,
     "explanation": "כ-208 ימים – יותר משבעה חודשים, 24 שעות ביממה! מדרגה נעה רגילה מעבירה כ-2,000 איש בשעה כשעומדים בטור אחד.",
     "id": "israel-214",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — all Israelis (queue variant)"
   }
 ]

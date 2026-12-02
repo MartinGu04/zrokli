@@ -1385,7 +1385,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 2,
     "kind": "estimate",
@@ -1396,7 +1396,8 @@
     "id": "space-057",
     "origin": "editorial",
     "style": "absurd",
-    "reviewed": "v1.1-he"
+    "reviewed": "v1.1-he",
+    "retiredReason": "v1.1 audit: overused frame — moon"
   },
   {
     "calculation": [
@@ -2000,7 +2001,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 2,
     "kind": "estimate",
@@ -2011,7 +2012,8 @@
     "answer": 8700,
     "explanation": "כ-8,700 שנה. הירח בורח בכ-3.8 ס״מ בשנה – לאט, אבל בעקביות. כשהוא יסיים את המגדל הראשון, אף אחד מאיתנו כבר לא יבדוק.",
     "id": "space-077",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — moon recession, 3rd variant"
   },
   {
     "sources": [
@@ -2171,7 +2173,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 3,
     "kind": "estimate",
@@ -2182,7 +2184,8 @@
     "answer": 4.4,
     "explanation": "כ-4.4 ימים של סערת ברקים עולמית בלי הפסקה. ואחרי זה – הכנרת חמימה בדיוק במעלה אחת. שווה את זה?",
     "id": "space-082",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — kinneret (heat-by-one-degree, 2nd variant)"
   },
   {
     "sources": [
@@ -3535,7 +3538,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 2,
     "kind": "estimate",
@@ -3546,7 +3549,8 @@
     "answer": 4.6,
     "explanation": "כ-4.6 פעמים! מיליארד אופניים, שורה של 1.75 מיליון ק״מ. הדרך לירח, בפדלים. רק שיש בעיה קטנה עם העלייה.",
     "id": "space-120",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — moon (line-up template)"
   },
   {
     "calculation": [

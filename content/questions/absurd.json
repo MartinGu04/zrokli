@@ -577,7 +577,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "absurd",
     "difficulty": 3,
     "kind": "estimate",
@@ -588,7 +588,8 @@
     "id": "absurd-019",
     "origin": "editorial",
     "style": "absurd",
-    "reviewed": "v1.1-he"
+    "reviewed": "v1.1-he",
+    "retiredReason": "v1.1 audit: overused frame — kinneret (fill with bottles)"
   },
   {
     "calculation": [
@@ -1426,7 +1427,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "absurd",
     "difficulty": 2,
     "kind": "estimate",
@@ -1437,7 +1438,8 @@
     "id": "absurd-044",
     "origin": "editorial",
     "style": "surprising",
-    "reviewed": "v1.1-he"
+    "reviewed": "v1.1-he",
+    "retiredReason": "v1.1 audit: overused frame — moon"
   },
   {
     "calculation": [

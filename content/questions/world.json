@@ -3585,7 +3585,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 2,
     "kind": "estimate",
@@ -3596,7 +3596,8 @@
     "answer": 1.8,
     "explanation": "פי 1.8! תחת גג אחד של מפעל מכוניות נכנסות כמעט שתי מדינות ותיקן. בלי האפיפיור, אבל עם הרבה יותר חניה.",
     "id": "world-135",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — Vatican floor area (same as world-110)"
   },
   {
     "sources": [
@@ -3798,7 +3799,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "world",
     "difficulty": 3,
     "kind": "estimate",
@@ -3809,7 +3810,8 @@
     "answer": 16.5,
     "explanation": "כ-16.5 פירמידות! מצרים העתיקה בנתה פירמידה אחת לפרעה. מצרים המודרנית בנתה שש-עשרה וחצי – בסכר אחד, על אותו נילוס.",
     "id": "world-143",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — pyramid volume (same as world-114)"
   },
   {
     "calculation": [

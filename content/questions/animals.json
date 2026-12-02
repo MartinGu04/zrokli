@@ -2302,7 +2302,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "estimate",
@@ -2313,7 +2313,8 @@
     "answer": 96000000,
     "explanation": "כ-96 מיליון נמלים. בעולם יש בערך 20 קוודריליון, כך שלא תהיה בעיה למצוא מתנדבות.",
     "id": "animals-091",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — Route 90 (line-up template)"
   },
   {
     "calculation": [
@@ -2613,7 +2614,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "animals",
     "difficulty": 2,
     "kind": "estimate",
@@ -2624,7 +2625,8 @@
     "answer": 1360,
     "explanation": "כ-1,360 ביג מקים ביום. וזה עוד לפני שהוא ביקש צ׳יפס. (פיל אמיתי, כמובן, מעדיף עשב.)",
     "id": "animals-100",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 audit: overused frame — Big Mac vs elephant (same as absurd-066)"
   },
   {
     "calculation": [
