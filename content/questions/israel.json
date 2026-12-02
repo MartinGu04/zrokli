@@ -6091,5 +6091,42 @@
     "explanation": "תוך 24 ימים בלבד! מאה שנה של נטיעות – בפחות מחודש, אם כולם יוצאים עם שתיל. ט״ו בשבט, גרסה מורחבת.",
     "id": "israel-193",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "14,000 מטר ÷ 340.3 מטר בשנייה ≈ 41"
+    ],
+    "assumptions": [
+      "מהירות הקול באוויר: 340.3 מטר בשנייה",
+      "חופי תל אביב: כ-14 ק״מ, בקו ישר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "speed of sound in standard atmosphere"
+        ]
+      },
+      {
+        "title": "חוף תל אביב — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%97%D7%95%D7%A3_%D7%AA%D7%9C_%D7%90%D7%91%D7%99%D7%91",
+        "evidence": [
+          "מתמשכת לאורך כ-14 קילומטרים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שניות לוקח לצעקה ״ארטיק!״ להגיע מקצה אחד של חופי תל אביב לקצה השני?",
+    "unit": "שניות",
+    "answer": 41,
+    "explanation": "כ-41 שניות! עד שהקריאה תגיע ליפו, מוכר הארטיקים כבר ימכור את האחרון בצפון. (בהנחה שמישהו בכלל ישמע אותה מעל הים.)",
+    "id": "israel-194",
+    "origin": "editorial"
   }
 ]

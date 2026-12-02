@@ -3471,5 +3471,43 @@
     "explanation": "כ-1.6 מ״מ – דק יותר מהפיתה עצמה! כל מה שאנחנו נושמים, העננים ומזג האוויר – שכבה דקיקה סביב כדור עצום.",
     "id": "space-118",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "384,399 ÷ 900 ≈ 427 שעות",
+      "427 ÷ 24 ≈ 17.8"
+    ],
+    "assumptions": [
+      "מהירות שיוט של מטוס נוסעים: 900 קמ״ש",
+      "המרחק הממוצע לירח, בקו ישר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "typical cruising speed of a modern jet airliner"
+        ]
+      },
+      {
+        "title": "Moon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moon",
+        "evidence": [
+          "semi-major axis 384399 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ימים ייקח לטוס לירח במטוס נוסעים רגיל, במהירות שיוט?",
+    "unit": "ימים",
+    "answer": 18,
+    "explanation": "כ-18 ימים של טיסה רצופה! כלומר הרבה סרטים, הרבה ארוחות של עוף או פסטה, ותור ארוך מאוד לשירותים.",
+    "id": "space-119",
+    "origin": "editorial"
   }
 ]
