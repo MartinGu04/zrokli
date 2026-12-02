@@ -3519,5 +3519,81 @@
     "explanation": "כ-270 לבנים לכל תינוק! מספיק כדי שכל ילד בעולם ידרוך על לבנה בחושך כמה מאות פעמים בחייו.",
     "id": "everyday-121",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10,000 צעדים ≈ 8 ק״מ",
+      "8 × 11.8 דקות ≈ 94"
+    ],
+    "assumptions": [
+      "10,000 צעדים הם כ-8 ק״מ",
+      "קילומטר הליכה בקצב ממוצע: 11 דקות ו-50 שניות"
+    ],
+    "sources": [
+      {
+        "title": "Pedometer — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pedometer",
+        "evidence": [
+          "a total of 10000 steps per day, equivalent to 8 kilometres"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "the time for a human walking at average speed of 1.4 m/s to walk 1 kilometre"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה דקות של הליכה צריך כדי להגיע ל-10,000 צעדים ביום?",
+    "unit": "דקות",
+    "answer": 94,
+    "explanation": "כשעה וחצי של הליכה! זה הרבה פחות מפחיד כשמחלקים את זה: הליכה לעבודה, לסופר, ואולי עלייה אחת במדרגות במקום במעלית.",
+    "id": "everyday-122",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "930,000 ÷ 355 ≈ 2,620 דקות",
+      "2,620 ÷ 60 ≈ 43.7"
+    ],
+    "assumptions": [
+      "כ-930 אלף מילים",
+      "קריאה שקטה ממוצעת: 355 מילים בדקה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "930000 words in the king james version of the bible"
+        ]
+      },
+      {
+        "title": "Words per minute — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Words_per_minute",
+        "evidence": [
+          "average silent reading speed, using huey's standardized method is 5.91 words per second (355 wpm)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה שעות לוקח לקרוא בשקט את כל התרגום האנגלי של כתבי הקודש (קינג ג׳יימס), בקצב קריאה ממוצע?",
+    "unit": "שעות",
+    "answer": 44,
+    "explanation": "כ-44 שעות – בערך שבוע עבודה של קריאה, בלי הפסקות. אז מי שאומר ״קראתי את כל זה״ – כנראה השקיע.",
+    "id": "everyday-123",
+    "origin": "editorial"
   }
 ]

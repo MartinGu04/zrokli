@@ -6442,5 +6442,43 @@
     "explanation": "בדיוק כנרת אחת, בערך! כל האוכל של כל בני האדם בשנה – כל האורז, הלחם, הפלאפל והשוקולד – שוקל כמו המים באגם אחד בגליל.",
     "id": "israel-202",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "160 ÷ 28 ≈ 5.7 קלוריות לגרם",
+      "580 ÷ 5.7 ≈ 102"
+    ],
+    "assumptions": [
+      "במבה: 160 קלוריות ל-28 גרם",
+      "ביג מק: 580 קלוריות"
+    ],
+    "sources": [
+      {
+        "title": "Bamba (snack) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bamba_(snack)",
+        "evidence": [
+          "the energy content is 160 calories per 28 grams"
+        ]
+      },
+      {
+        "title": "Big Mac — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Big_Mac",
+        "evidence": [
+          "energy 580 kcal"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה גרם במבה מכילים את אותן קלוריות כמו ביג מק אחד?",
+    "unit": "גרם",
+    "answer": 102,
+    "explanation": "כ-100 גרם – בערך שקית אחת. אז מבחינת קלוריות, שקית במבה ״שווה״ המבורגר שלם. ההבדל: את הבמבה מסיימים בדרך מהסופר.",
+    "id": "israel-203",
+    "origin": "editorial"
   }
 ]

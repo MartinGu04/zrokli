@@ -1,0 +1,40 @@
+# v1.1 batch 86 — snacks, steps and long reads
+
+@ israel 1 estimate
+s everyday
+? כמה גרם במבה מכילים את אותן קלוריות כמו ביג מק אחד?
+u גרם
+a 102
+e כ-100 גרם – בערך שקית אחת. אז מבחינת קלוריות, שקית במבה ״שווה״ המבורגר שלם. ההבדל: את הבמבה מסיימים בדרך מהסופר.
+c 160 ÷ 28 ≈ 5.7 קלוריות לגרם
+c 580 ÷ 5.7 ≈ 102
+h במבה: 160 קלוריות ל-28 גרם
+h ביג מק: 580 קלוריות
+w Bamba_(snack) | the energy content is 160 calories per 28 grams
+w Big_Mac | energy 580 kcal
+
+@ everyday 1 estimate
+s everyday
+? כמה דקות של הליכה צריך כדי להגיע ל-10,000 צעדים ביום?
+u דקות
+a 94
+e כשעה וחצי של הליכה! זה הרבה פחות מפחיד כשמחלקים את זה: הליכה לעבודה, לסופר, ואולי עלייה אחת במדרגות במקום במעלית.
+c 10,000 צעדים ≈ 8 ק״מ
+c 8 × 11.8 דקות ≈ 94
+h 10,000 צעדים הם כ-8 ק״מ
+h קילומטר הליכה בקצב ממוצע: 11 דקות ו-50 שניות
+w Pedometer | a total of 10000 steps per day, equivalent to 8 kilometres
+w Orders_of_magnitude_(time) | the time for a human walking at average speed of 1.4 m/s to walk 1 kilometre
+
+@ everyday 2 estimate
+s everyday
+? כמה שעות לוקח לקרוא בשקט את כל התרגום האנגלי של כתבי הקודש (קינג ג׳יימס), בקצב קריאה ממוצע?
+u שעות
+a 44
+e כ-44 שעות – בערך שבוע עבודה של קריאה, בלי הפסקות. אז מי שאומר ״קראתי את כל זה״ – כנראה השקיע.
+c 930,000 ÷ 355 ≈ 2,620 דקות
+c 2,620 ÷ 60 ≈ 43.7
+h כ-930 אלף מילים
+h קריאה שקטה ממוצעת: 355 מילים בדקה
+w Orders_of_magnitude_(numbers) | 930000 words in the king james version of the bible
+w Words_per_minute | average silent reading speed, using huey's standardized method is 5.91 words per second (355 wpm)
