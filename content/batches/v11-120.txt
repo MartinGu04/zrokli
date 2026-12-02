@@ -1,0 +1,40 @@
+# v1.1 batch 120 — rivers, deserts, quakes
+
+@ world 3 estimate
+s absurd
+? כמה בריכות אולימפיות של מים שופך נהר האמזונס לאוקיינוס בכל שנייה?
+u בריכות
+a 89
+e כ-89 בריכות אולימפיות – בכל שנייה! האמזונס לבדו אחראי לכחמישית מכל המים שהנהרות בעולם שופכים לים.
+c ספיקה ממוצעת: (215,000 + 230,000) ÷ 2 = 222,500 מ״ק לשנייה
+c 222,500 ÷ 2,500 = 89
+h ספיקה: 215,000–230,000 מ״ק לשנייה; בריכה אולימפית: 2,500 מ״ק
+w Amazon_River | the amazon river has an average discharge of about 215000 to 230000 cubic meters per second
+w Olympic-size_swimming_pool | volume 2500000 l (2500 m 3
+
+@ world 2 estimate
+s absurd
+? כמה מדינות בגודל של ישראל אפשר להכניס במדבר סהרה?
+u מדינות
+a 417
+e כ-417! הסהרה משתרעת על כ-31% משטח יבשת אפריקה, ויש בה דיונות חול שמתנשאות לגובה של יותר מ-180 מטר.
+c 9,200,000 ÷ 22,072 ≈ 417
+h שטח הסהרה: 9.2 מיליון קמ״ר; שטח יבשתי של ישראל: 22,072 קמ״ר
+w Sahara | with an area of 9200000 square kilometres (3600000 sq mi) , it is the largest hot desert in the world
+hw ישראל | שטח יבשתי 22072 קמ"ר
+
+@ world 3 fact
+s surprising
+? פי כמה יותר אנרגיה משחררת רעידת אדמה בעוצמה 7, לעומת רעידה בעוצמה 5?
+u פי
+a 1000
+e בערך פי 1,000! כל דרגה בסולם היא פי 32 בערך באנרגיה. כלומר, ״רק שתי דרגות״ זה הבדל עצום.
+w Earthquake | a 7.0 magnitude earthquake releases about 1000 times as much energy
+
+@ world 3 fact
+s surprising
+? במדידות שגילו שהאוורסט הוא ההר הגבוה בעולם, השתמשו במכשירי מדידה ענקיים. כמה אנשים היו צריכים לסחוב כל אחד מהם?
+u אנשים
+a 12
+e 12 איש! כל תאודוליט כזה שקל כ-500 ק״ג. והמודדים עבדו ממרחק של יותר מ-170 ק״מ מההר.
+w Mount_Everest | giant theodolites , each weighing 500 kg (1100 lb) and requiring 12 men to carry
