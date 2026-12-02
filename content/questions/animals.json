@@ -3826,5 +3826,186 @@
     "explanation": "כ-79 מיליון פעמים אורך הגוף שלו! אדם שהיה עושה מסע כזה ביחס לגובה שלו היה מקיף את כדור הארץ יותר משלוש פעמים. וכל זה בגוף של 3–4 גרם.",
     "id": "animals-141",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Spider silk — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Spider_silk",
+        "evidence": [
+          "a strand long enough to circle the earth would weigh about 2 kilograms"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילו ישקול חוט של משי עכביש, ארוך מספיק כדי להקיף את כל כדור הארץ?",
+    "unit": "ק\"ג",
+    "answer": 2,
+    "explanation": "רק כשני קילו! משי עכביש קל פי שישה מפלדה, ובאותו משקל – חזק ממנה פי חמישה.",
+    "id": "animals-142",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tardigrade — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tardigrade",
+        "evidence": [
+          "on mosses, they can reach a density of over 2 million per square metre"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה דובוני מים יכולים לחיות על מטר רבוע אחד של טחב?",
+    "unit": "דובונים",
+    "answer": 2000000,
+    "explanation": "יותר משני מיליון! דובוני מים הם יצורים זעירים, באורך של כחצי מילימטר, ונחשבים לאחד מבעלי החיים העמידים ביותר שמוכרים.",
+    "id": "animals-143",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "900 × 3.6 = 3,240"
+    ],
+    "assumptions": [
+      "שרידות בפגיעה של עד כ-900 מטר לשנייה"
+    ],
+    "sources": [
+      {
+        "title": "Tardigrade — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tardigrade",
+        "evidence": [
+          "tardigrades can survive impacts up to about 900 metres per second"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "באיזו מהירות, בקמ״ש, יכול דובון מים להיטח בקיר – ולשרוד?",
+    "unit": "קמ\"ש",
+    "answer": 3240,
+    "explanation": "כ-3,240 קמ״ש – יותר מפי שניים וחצי ממהירות הקול! בניסויים, דובוני מים שרדו פגיעות של עד 900 מטר לשנייה.",
+    "id": "animals-144",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Cockroach — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cockroach",
+        "evidence": [
+          "cockroaches can remain submerged for up to 40 minutes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה דקות יכול תיקן להחזיק מעמד כשהוא שקוע כולו מתחת למים?",
+    "unit": "דקות",
+    "answer": 40,
+    "explanation": "עד 40 דקות! אז אם חשבתם להיפטר ממנו בכיור, כדאי שתהיה לכם סבלנות.",
+    "id": "animals-145",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mosquito — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mosquito",
+        "evidence": [
+          "traveling up to 12 km (7.5 mi) in a night"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים יכול יתוש אנופלס לעוף בלילה אחד?",
+    "unit": "ק\"מ",
+    "answer": 12,
+    "explanation": "עד 12 ק״מ בלילה – עד ארבע שעות של מעוף רצוף, במהירות של 1–2 קמ״ש. אז הוא בהחלט יכול להגיע אליכם מהשכונה הבאה.",
+    "id": "animals-146",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Shark — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shark",
+        "evidence": [
+          "their liver constitutes up to 30% of their total body mass"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה אחוזים, לכל היותר, ממשקל הגוף של כריש הם הכבד שלו?",
+    "unit": "אחוז",
+    "answer": 30,
+    "explanation": "עד 30%! הכבד מלא שמן, וזה עוזר לכריש לצוף – כי אין לו שלפוחית שחייה כמו לרוב הדגים.",
+    "id": "animals-147",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "6.17 מטר = 617 ס״מ",
+      "617 ÷ 20 ≈ 31"
+    ],
+    "assumptions": [
+      "בבקיעה: כ-20 ס״מ; לולונג: 6.17 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Crocodile — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Crocodile",
+        "evidence": [
+          "crocodiles start their lives at around 20 cm (7.9 in) long"
+        ]
+      },
+      {
+        "title": "Crocodile — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Crocodile",
+        "evidence": [
+          "measured at 6.17 m (20.2 ft) and weighed at 1075 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "תנין מים מלוחים בוקע מהביצה באורך של כ-20 ס״מ. פי כמה הוא התארך, אם הגיע לאורך של התנין הארוך ביותר שנלכד חי?",
+    "unit": "פי",
+    "answer": 31,
+    "explanation": "פי 31 בערך! לולונג, התנין הארוך ביותר שנלכד חי, נמדד באורך 6.17 מטר ושקל יותר מטון.",
+    "id": "animals-148",
+    "origin": "editorial"
   }
 ]
