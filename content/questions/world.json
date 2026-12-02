@@ -4321,5 +4321,42 @@
     "explanation": "כ-4.3 כוסות ביום, לכל אחד – כולל תינוקות! טורקיה היא אלופת העולם בתה. ובכוסות הקטנות שלהם, כנראה שזה הרבה יותר.",
     "id": "world-161",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "211,890 מ״ק × 0.0898 ק״ג למ״ק ≈ 19,000 ק״ג ≈ 19"
+    ],
+    "assumptions": [
+      "נפח הגז בהינדנבורג: 211,890 מ״ק",
+      "צפיפות מימן: 0.0898 ק״ג למ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "volume of gas in the hindenburg zeppelin"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (density) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(density)",
+        "evidence": [
+          "hydrogen 0.0898"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה טונות שקל כל גז המימן שמילא את ספינת האוויר הינדנבורג?",
+    "unit": "טונות",
+    "answer": 19,
+    "explanation": "רק כ-19 טון – כמו ארבעה פילים, בספינה באורך 245 מטר! מימן הוא הגז הקל ביותר, ולכן הוא הרים את כל הענק הזה לשמיים. (והוא גם בוער מצוין. עצוב.)",
+    "id": "world-162",
+    "origin": "editorial"
   }
 ]

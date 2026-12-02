@@ -6480,5 +6480,42 @@
     "explanation": "כ-100 גרם – בערך שקית אחת. אז מבחינת קלוריות, שקית במבה ״שווה״ המבורגר שלם. ההבדל: את הבמבה מסיימים בדרך מהסופר.",
     "id": "israel-203",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "882 × 9 ≈ 7,940"
+    ],
+    "assumptions": [
+      "882 תושבים בוותיקן",
+      "ישראלי ממוצע: 9 קרמבו בעונה"
+    ],
+    "sources": [
+      {
+        "title": "Vatican City — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vatican_City",
+        "evidence": [
+          "\"population_estimate\":{\"wt\":\"882"
+        ]
+      },
+      {
+        "title": "Krembo — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krembo",
+        "evidence": [
+          "an average of 9 per person"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם תושבי הוותיקן היו אוכלים קרמבו כמו ישראלים ממוצעים, כמה קרמבו היו נאכלים שם בעונה?",
+    "unit": "קרמבו",
+    "answer": 7900,
+    "explanation": "כ-7,900 קרמבו – כמות שישראל מחסלת בפחות מחצי שעה! ואז היה צריך להחליט, ברמה האפיפיורית: קודם הקצף או קודם הביסקוויט.",
+    "id": "israel-204",
+    "origin": "editorial"
   }
 ]

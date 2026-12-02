@@ -1,0 +1,25 @@
+# v1.1 batch 89 — the weight of a giant airship's gas, Krembo in the Vatican
+
+@ world 2 estimate
+s surprising
+? כמה טונות שקל כל גז המימן שמילא את ספינת האוויר הינדנבורג?
+u טונות
+a 19
+e רק כ-19 טון – כמו ארבעה פילים, בספינה באורך 245 מטר! מימן הוא הגז הקל ביותר, ולכן הוא הרים את כל הענק הזה לשמיים. (והוא גם בוער מצוין. עצוב.)
+c 211,890 מ״ק × 0.0898 ק״ג למ״ק ≈ 19,000 ק״ג ≈ 19
+h נפח הגז בהינדנבורג: 211,890 מ״ק
+h צפיפות מימן: 0.0898 ק״ג למ״ק
+w Orders_of_magnitude_(volume) | volume of gas in the hindenburg zeppelin
+w Orders_of_magnitude_(density) | hydrogen 0.0898
+
+@ israel 2 estimate
+s absurd
+? אם תושבי הוותיקן היו אוכלים קרמבו כמו ישראלים ממוצעים, כמה קרמבו היו נאכלים שם בעונה?
+u קרמבו
+a 7900
+e כ-7,900 קרמבו – כמות שישראל מחסלת בפחות מחצי שעה! ואז היה צריך להחליט, ברמה האפיפיורית: קודם הקצף או קודם הביסקוויט.
+c 882 × 9 ≈ 7,940
+h 882 תושבים בוותיקן
+h ישראלי ממוצע: 9 קרמבו בעונה
+w Vatican_City | "population_estimate":{"wt":"882
+w Krembo | an average of 9 per person
