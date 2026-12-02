@@ -1,0 +1,20 @@
+# v1.1 batch 91 — floating metals and the Sun's heavy heart
+
+@ tech 1 fact
+s other
+? כמה גרם שוקל ליטר של ליתיום – המתכת הקלה ביותר?
+u גרם
+a 535
+e רק 535 גרם – כמעט חצי ממשקל ליטר מים! ליתיום צף על מים (ואז מגיב איתם בהתלהבות). והוא נמצא בסוללה של הטלפון שבידכם.
+m Source density table: lithium 535 kg/m3 = 535 grams per litre.
+w Orders_of_magnitude_(density) | lithium 535 least dense metal
+
+@ space 3 estimate
+s absurd
+? כמה קילו שוקל ליטר אחד מהליבה של השמש, בחלק הצפוף ביותר שלה?
+u ק"ג
+a 160
+e עד כ-160 ק״ג – בקבוק אחד שוקל כמו שני אנשים! ובכל זאת זה גז-פלזמה, לא מוצק. בלחץ ובחום כאלה, החוקים הרגילים פשוט לא עובדים.
+c 160,000 ק״ג למ״ק × 0.001 מ״ק = 160
+h צפיפות ליבת השמש: 33,000–160,000 ק״ג למ״ק (הערך העליון)
+w Orders_of_magnitude_(density) | the core of the sun 33000–160000

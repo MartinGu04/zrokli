@@ -2472,5 +2472,29 @@
     "explanation": "רק כקילו אחד! פחות מהאוויר שבתוך אותו נפח (1.2 ק״ג). חומר מוצק שנראה כמו ״עשן קפוא״ – ואפשר להחזיק מקרר שלם ממנו ביד אחת.",
     "id": "tech-093",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (density) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(density)",
+        "evidence": [
+          "lithium 535 least dense metal"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה גרם שוקל ליטר של ליתיום – המתכת הקלה ביותר?",
+    "unit": "גרם",
+    "answer": 535,
+    "explanation": "רק 535 גרם – כמעט חצי ממשקל ליטר מים! ליתיום צף על מים (ואז מגיב איתם בהתלהבות). והוא נמצא בסוללה של הטלפון שבידכם.",
+    "id": "tech-094",
+    "origin": "editorial",
+    "manualCheck": "Source density table: lithium 535 kg/m3 = 535 grams per litre."
   }
 ]

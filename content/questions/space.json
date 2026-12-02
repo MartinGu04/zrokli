@@ -3547,5 +3547,34 @@
     "explanation": "כ-4.6 פעמים! מיליארד אופניים, שורה של 1.75 מיליון ק״מ. הדרך לירח, בפדלים. רק שיש בעיה קטנה עם העלייה.",
     "id": "space-120",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "160,000 ק״ג למ״ק × 0.001 מ״ק = 160"
+    ],
+    "assumptions": [
+      "צפיפות ליבת השמש: 33,000–160,000 ק״ג למ״ק (הערך העליון)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (density) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(density)",
+        "evidence": [
+          "the core of the sun 33000–160000"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילו שוקל ליטר אחד מהליבה של השמש, בחלק הצפוף ביותר שלה?",
+    "unit": "ק\"ג",
+    "answer": 160,
+    "explanation": "עד כ-160 ק״ג – בקבוק אחד שוקל כמו שני אנשים! ובכל זאת זה גז-פלזמה, לא מוצק. בלחץ ובחום כאלה, החוקים הרגילים פשוט לא עובדים.",
+    "id": "space-121",
+    "origin": "editorial"
   }
 ]

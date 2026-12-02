@@ -20026,6 +20026,26 @@
    "notes": []
   }
  },
+ "space-121": {
+  "ok": true,
+  "hash": "8c835ec9b1796a61",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(density)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "tech-001": {
   "ok": true,
   "hash": "823150a47344561c",
@@ -21936,6 +21956,28 @@
    "year": "n/a",
    "evidence": "ok",
    "notes": []
+  }
+ },
+ "tech-094": {
+  "ok": true,
+  "hash": "1f0739852998ddf1",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(density)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "manual",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": [
+    "unit verified manually: Source density table: lithium 535 kg/m3 = 535 grams per litre."
+   ]
   }
  },
  "world-001": {
