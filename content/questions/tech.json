@@ -2496,5 +2496,44 @@
     "id": "tech-094",
     "origin": "editorial",
     "manualCheck": "Source density table: lithium 535 kg/m3 = 535 grams per litre."
+  },
+  {
+    "calculation": [
+      "569,000 ÷ 9.8 ≈ 58,000 ק״ג",
+      "58,000 ÷ 4,350 ≈ 13"
+    ],
+    "assumptions": [
+      "דחף מרבי של GE90: 569 קילו-ניוטון",
+      "פיל ממוצע: 4,350 ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (force) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(force)",
+        "evidence": [
+          "maximum thrust of a large turbofan engine ( general electric ge90 )",
+          "nominal weight of a 1 kg (2.2 lb) object at sea level on earth"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "2700–6000 kg adult elephant"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "מנוע סילון אחד מהגדולים בעולם (GE90) דוחף בכוח שהיה מרים כמה פילים?",
+    "unit": "פילים",
+    "answer": 13,
+    "explanation": "כ-13 פילים – ממנוע אחד! למטוס יש שניים כאלה. ולמזלנו, כל מה שהם צריכים להרים זה אנשים, מזוודות ועוף או פסטה.",
+    "id": "tech-095",
+    "origin": "editorial"
   }
 ]

@@ -3700,5 +3700,35 @@
     "explanation": "כ-34 ק״ג – כמו שבעה חתולי בית בתוך בקבוק אחד! שימו לב: לא להרים מהמדף העליון בסופר.",
     "id": "everyday-126",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "100,000 ÷ 9.8 ≈ 10,200 ק״ג ≈ 10"
+    ],
+    "assumptions": [
+      "כוח ממוצע של חגורה וכרית בפגיעה במחסום ב-100 קמ״ש: 100 קילו-ניוטון"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (force) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(force)",
+        "evidence": [
+          "the average force applied by seatbelt and airbag to a restrained passenger in a car which hits a stationary barrier at 100 km/h",
+          "nominal weight of a 1 kg (2.2 lb) object at sea level on earth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בתאונה חזיתית ב-100 קמ״ש, החגורה והכרית מחזיקות את הנוסע בכוח השקול למשקל של כמה טונות?",
+    "unit": "טונות",
+    "answer": 10,
+    "explanation": "כ-10 טון – כמו שני פילים שנשענים עליכם לשבריר שנייה! ולמרות זאת, זה מה שמציל חיים. אז חגורה – תמיד, גם בנסיעה לסופר.",
+    "id": "everyday-127",
+    "origin": "editorial"
   }
 ]
