@@ -2915,5 +2915,73 @@
     "explanation": "כ-3.4 קוט״ש ביום – בערך כמו להשאיר קומקום רותח קצת יותר משעה וחצי. כל יום. רק בשביל שהחלב יישאר קר.",
     "id": "everyday-103",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "7 ואט × 8,760 שעות ≈ 61,300 ואט-שעה ≈ 61"
+    ],
+    "assumptions": [
+      "נורת LED: 7 ואט",
+      "365 ימים × 24 שעות"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "the power consumption of a typical light-emitting diode (led) light bulb"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילוואט-שעה צורכת נורת LED ביתית שדולקת שנה שלמה בלי הפסקה?",
+    "unit": "קוט״ש",
+    "answer": 61,
+    "explanation": "כ-61 קוט״ש – פחות ממה שמקרר צורך בשלושה שבועות. אז ״כבו את האור!״ זה נחמד, אבל המקרר הוא החשוד האמיתי.",
+    "id": "everyday-104",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8,400,000 ג׳אול ÷ 7 ואט = 1,200,000 שניות",
+      "1,200,000 ÷ 86,400 ≈ 13.9"
+    ],
+    "assumptions": [
+      "צריכה יומית: 2,000 קלוריות (8.4 מיליון ג׳אול)",
+      "נורת LED: 7 ואט, בלי הפסדים"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "recommended food energy intake per day for a moderately active woman (2000 food calories)"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "the power consumption of a typical light-emitting diode (led) light bulb"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ימים הייתה יכולה האנרגיה של כל האוכל שאתם אוכלים ביום אחד להדליק נורת LED?",
+    "unit": "ימים",
+    "answer": 14,
+    "explanation": "כשבועיים! 2,000 קלוריות של אוכל – מספיק לנורה קטנה לשבועיים שלמים. אתם, לעומת זאת, צריכים להתחיל מחדש מחר בבוקר.",
+    "id": "everyday-105",
+    "origin": "editorial"
   }
 ]

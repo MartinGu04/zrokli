@@ -3085,5 +3085,69 @@
     "explanation": "כ-4,200 סוללות! הגוף שלכם הוא מצבר מצוין. הבעיה היא רק שאי אפשר לחבר אותו לשלט של הטלוויזיה.",
     "id": "body-108",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,000 גרם × 2,300 ג׳אול = 2,300,000 ג׳אול",
+      "2,300,000 ÷ 1,200,000 ≈ 1.9"
+    ],
+    "assumptions": [
+      "כל גרם מים שמתאדה לוקח כ-2,300 ג׳אול",
+      "ליטר זיעה שמתאדה כולו"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "energy to vaporize 1 g of water into steam",
+          "approximate food energy of a snack such as a snickers bar (280 food calories)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "הזעה של ליטר אחד מוציאה מהגוף חום כמו האנרגיה של כמה חטיפי סניקרס?",
+    "unit": "חטיפים",
+    "answer": 1.9,
+    "explanation": "כמעט שני סניקרס! זו הסיבה שהזעה מקררת כל כך טוב: כל טיפה שמתאדה לוקחת איתה המון חום. בקיץ הישראלי זה פשוט קומקום הפוך.",
+    "id": "body-109",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "801 ג׳אול למטר × 30 מטר ≈ 24,000 ג׳אול לעלייה",
+      "1,200,000 ÷ 24,000 ≈ 50"
+    ],
+    "assumptions": [
+      "הרמת אדם של 81.7 ק״ג במטר אחד: 801 ג׳אול",
+      "עשר קומות = 30 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "amount of work needed to lift a man with an average weight (81.7 kg) one meter above earth",
+          "approximate food energy of a snack such as a snickers bar (280 food calories)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים צריך לעלות ברגל עשר קומות (30 מטר) כדי ״לשרוף״ באנרגיה נטו חטיף סניקרס אחד?",
+    "unit": "פעמים",
+    "answer": 50,
+    "explanation": "כ-50 פעמים עשר קומות – וזה בלי לחשב את החום שהגוף מבזבז. בפועל פחות, אבל עדיין: המעלית לא כל כך רעה.",
+    "id": "body-110",
+    "origin": "editorial"
   }
 ]
