@@ -4377,5 +4377,159 @@
     "explanation": "כ-12 מטר – בגודל של רחבת הפנדל, פחות או יותר. וים המלח? שלולית קטנה ליד הקורנר.",
     "id": "israel-147",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "78 ÷ 4,500,000,000 ≈ 0.0000000173",
+      "0.0000000173 × 86,400 שניות ≈ 0.0015 שניות = 1.5"
+    ],
+    "assumptions": [
+      "גיל כדור הארץ: כ-4.5 מיליארד שנה",
+      "מדינת ישראל: כ-78 שנה (1948–2026)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "the age of the earth by our best estimates"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כל ההיסטוריה של כדור הארץ הייתה נדחסת ליממה אחת, כמה אלפיות שנייה הייתה קיימת מדינת ישראל?",
+    "unit": "אלפיות שנייה",
+    "answer": 1.5,
+    "explanation": "כ-1.5 אלפיות שנייה – פחות ממצמוץ! ובזמן הזה הספקנו להמציא את הבמבה, להתווכח על הקרמבו, ולא להסכים כמעט על שום דבר אחר.",
+    "id": "israel-148",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "114 קמ״ק = 114,000,000,000 מ״ק",
+      "114,000,000,000 × 1,240 ק״ג ≈ 141,000,000,000,000 ק״ג",
+      "141,000,000,000,000 ÷ 6,000,000,000 ≈ 23,600"
+    ],
+    "assumptions": [
+      "נפח ים המלח: 114 קמ״ק, צפיפות 1.24 ק״ג לליטר",
+      "הפירמידה הגדולה: כ-6 מיליון טון"
+    ],
+    "sources": [
+      {
+        "title": "Dead Sea — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dead_Sea",
+        "evidence": [
+          "water volume 114 km 3",
+          "has a density of 1.24 kg/l"
+        ]
+      },
+      {
+        "title": "Great Pyramid of Giza — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+        "evidence": [
+          "weighing 6 million tonnes in total"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה פירמידות גיזה שוקלים כל המים של ים המלח?",
+    "unit": "פירמידות",
+    "answer": 23600,
+    "explanation": "כ-23,600 פירמידות! 114 קמ״ק של מים כבדים ומלוחים. ועדיין, איכשהו, אפשר לצוף עליהם עם עיתון.",
+    "id": "israel-149",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4 קמ״ק = 4,000,000,000,000 ק״ג מים",
+      "4,000,000,000,000 ÷ 600,000,000,000 ≈ 6.7"
+    ],
+    "assumptions": [
+      "נפח הכנרת: כ-4 קמ״ק (טון לכל מ״ק)",
+      "מסת כל בני האדם: כ-6×10¹¹ ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "water volume 4 km 3"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "total mass of the world's human population"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "המים בכנרת שוקלים כמו כמה פעמים כל בני האדם על כדור הארץ, ביחד?",
+    "unit": "פעמים",
+    "answer": 6.7,
+    "explanation": "כ-6.7 פעמים כל האנושות! אגם אחד, קטן יחסית, כבד יותר מכל 8 מיליארד בני האדם – כמעט פי שבעה.",
+    "id": "israel-150",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8,300,000,000 × 0.071 מ״ק ≈ 589,000,000 מ״ק",
+      "589,000,000 ÷ 4,000,000,000 ≈ 0.15 = 15%"
+    ],
+    "assumptions": [
+      "נפח אדם ממוצע: 71 ליטר",
+      "כ-8.3 מיליארד בני אדם, בלי רווחים ביניהם"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "average volume of an adult human"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "water volume 4 km 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כל בני האדם בעולם ״נכנסים״ לתוך הכנרת, איזה אחוז מהנפח שלה הם יתפסו?",
+    "unit": "אחוזים",
+    "answer": 15,
+    "explanation": "רק כ-15%! כל האנושות, דחוסה עד הסוף, נכנסת בכנרת שש פעמים וחצי. אז מבחינת נפח – אנחנו פחות ממה שנדמה.",
+    "id": "israel-151",
+    "origin": "editorial"
   }
 ]
