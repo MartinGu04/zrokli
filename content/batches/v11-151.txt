@@ -1,0 +1,35 @@
+# v1.1 batch 151 — bird superpowers
+
+@ animals 3 fact
+s absurd
+? כמה קילומטרים, לפחות, עף סיס חומות בשנה אחת?
+u ק"מ
+a 200000
+e לפחות 200,000 ק״מ בשנה – וכשני מיליון ק״מ במשך החיים! שם המשפחה המדעי שלו פירושו ״חסר רגליים״: הרגליים שלו קטנות וחלשות, והוא תופס את האוכל שלו באוויר.
+w Swift_(bird) | in a single year the common swift can cover at least 200000 km
+
+@ animals 3 estimate
+s absurd
+? ביצה של קיווי יכולה לשקול עד 20% ממשקל הנקבה. אם לאישה של 60 ק״ג הייתה ״ביצת קיווי״ באותו יחס, כמה קילו היא הייתה שוקלת?
+u ק"ג
+a 12
+e 12 ק״ג – כמו אבטיח ענק! הביצה של הקיווי היא מהגדולות בעולם ביחס לגוף. אין פלא שהיא נראית מותשת.
+c 60 × 0.2 = 12
+h ביצת קיווי: עד 20% ממשקל הנקבה; אישה של 60 ק״ג
+w Kiwi_(bird) | kiwi eggs are one of the largest in proportion to body size (up to 20% of the female's weight)
+
+@ animals 3 fact
+s absurd
+? כמה קילומטרים ביום יכול אלבטרוס לעבור, בלי לנפנף בכנפיים כמעט בכלל?
+u ק"מ
+a 1000
+e כמעט 1,000 ק״מ ביום – בדאייה על הרוח מעל הגלים! המאמץ היחיד שלו הוא בפניות. עם מוטת כנפיים של עד 3.5 מטר, הוא בעצם רחפן.
+w Albatross | this maneuver allows the bird to cover almost 1000 km/d (620 mi/d) without flapping its wings
+
+@ animals 3 fact
+s surprising
+? ציפור חוף נודדת, שנאי מסוג Bar-tailed godwit, עפה מאלסקה לניו זילנד בלי לעצור לאכול. כמה קילומטרים זה המסע?
+u ק"מ
+a 11000
+e כ-11,000 ק״מ בלי הפסקה מעל האוקיינוס השקט – הטיסה הרצופה הארוכה ביותר של ציפור, והמסע הארוך ביותר של חיה בלי לעצור לאכול!
+w Bar-tailed_godwit | migrate directly across the pacific to australasia 11000 km (7000 mi) away

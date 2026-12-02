@@ -4675,5 +4675,103 @@
     "explanation": "כ-90%! חתולים מסתובבים באוויר כך שינחתו על הרגליים. ובכל זאת – רשת על החלון עדיפה על כל הסטטיסטיקה הזאת.",
     "id": "animals-175",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Swift (bird) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Swift_(bird)",
+        "evidence": [
+          "in a single year the common swift can cover at least 200000 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים, לפחות, עף סיס חומות בשנה אחת?",
+    "unit": "ק\"מ",
+    "answer": 200000,
+    "explanation": "לפחות 200,000 ק״מ בשנה – וכשני מיליון ק״מ במשך החיים! שם המשפחה המדעי שלו פירושו ״חסר רגליים״: הרגליים שלו קטנות וחלשות, והוא תופס את האוכל שלו באוויר.",
+    "id": "animals-176",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "60 × 0.2 = 12"
+    ],
+    "assumptions": [
+      "ביצת קיווי: עד 20% ממשקל הנקבה; אישה של 60 ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Kiwi (bird) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kiwi_(bird)",
+        "evidence": [
+          "kiwi eggs are one of the largest in proportion to body size (up to 20% of the female's weight)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ביצה של קיווי יכולה לשקול עד 20% ממשקל הנקבה. אם לאישה של 60 ק״ג הייתה ״ביצת קיווי״ באותו יחס, כמה קילו היא הייתה שוקלת?",
+    "unit": "ק\"ג",
+    "answer": 12,
+    "explanation": "12 ק״ג – כמו אבטיח ענק! הביצה של הקיווי היא מהגדולות בעולם ביחס לגוף. אין פלא שהיא נראית מותשת.",
+    "id": "animals-177",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Albatross — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Albatross",
+        "evidence": [
+          "this maneuver allows the bird to cover almost 1000 km/d (620 mi/d) without flapping its wings"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים ביום יכול אלבטרוס לעבור, בלי לנפנף בכנפיים כמעט בכלל?",
+    "unit": "ק\"מ",
+    "answer": 1000,
+    "explanation": "כמעט 1,000 ק״מ ביום – בדאייה על הרוח מעל הגלים! המאמץ היחיד שלו הוא בפניות. עם מוטת כנפיים של עד 3.5 מטר, הוא בעצם רחפן.",
+    "id": "animals-178",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bar-tailed godwit — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bar-tailed_godwit",
+        "evidence": [
+          "migrate directly across the pacific to australasia 11000 km (7000 mi) away"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "ציפור חוף נודדת, שנאי מסוג Bar-tailed godwit, עפה מאלסקה לניו זילנד בלי לעצור לאכול. כמה קילומטרים זה המסע?",
+    "unit": "ק\"מ",
+    "answer": 11000,
+    "explanation": "כ-11,000 ק״מ בלי הפסקה מעל האוקיינוס השקט – הטיסה הרצופה הארוכה ביותר של ציפור, והמסע הארוך ביותר של חיה בלי לעצור לאכול!",
+    "id": "animals-179",
+    "origin": "editorial"
   }
 ]
