@@ -3002,5 +3002,29 @@
     "id": "world-115",
     "origin": "editorial",
     "year": 1940
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "the british library holds more than 150 million items"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה פריטים יש בספרייה הבריטית בלונדון?",
+    "unit": "פריטים",
+    "answer": 150000000,
+    "explanation": "יותר מ-150 מיליון פריטים – ספרים, כתבי יד, מפות, הקלטות. אם תקראו אחד ביום, תסיימו בעוד 400 אלף שנה. בערך.",
+    "manualCheck": "Source: \"the british library holds more than 150 million items\".",
+    "id": "world-116",
+    "origin": "editorial"
   }
 ]

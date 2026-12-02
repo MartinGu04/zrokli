@@ -1,0 +1,91 @@
+# v1.1 batch 26 — Israeli absurdities, a road to the ISS, A4 people
+
+@ israel 1 estimate
+s absurd
+? צלחת הפלאפל ששברה את שיא העולם שקלה כמו כמה פילים?
+u פילים
+a 1.2
+e כמו פיל אחד ועוד חתיכה – 5,173 ק״ג של כדורי פלאפל. ואף אחד לא שאל אם יש עמבה.
+c (2,700 + 6,000) ÷ 2 = 4,350 ק״ג לפיל
+c 5,173 ÷ 4,350 ≈ 1.2
+h מנת השיא: 5,173 ק״ג פלאפל
+h פיל בוגר ממוצע: 4,350 ק״ג
+hw חומוס | מנת פלאפל במשקל 5173 קילוגרם
+w Orders_of_magnitude_(mass) | 2700–6000 kg adult elephant
+
+@ israel 2 estimate 2024
+s absurd
+? כמה מגדלי עזריאלי עגולים צריך לערום על חוף ים המלח כדי להגיע לגובה פני הים?
+u מגדלים
+a 2.35
+e קצת יותר משניים! 439 מטר מתחת לפני הים – כלומר מראש מגדל עזריאלי בחוף ים המלח עדיין לא רואים את הים התיכון. רחוק מזה.
+c 439 ÷ 187 ≈ 2.35
+h מפלס ים המלח: כ-439 מטר מתחת לפני הים (2024)
+h המגדל העגול: 187 מטר
+hw ים_המלח | נכון לאוגוסט 2024 מפלס הים הוא כ-439 מטרים מתחת לפני הים
+w Azrieli_Center | height roof circular: 187 m
+
+@ israel 2 estimate
+s everyday
+? כמה סיבובים סביב חומות העיר העתיקה בירושלים צריך לרוץ כדי להשלים מרתון?
+u סיבובים
+a 10.5
+e כ-10.5 סיבובים. ובכל סיבוב תעברו ליד אותו מוכר בייגלה – שבסוף כבר יכיר אתכם בשם.
+c 42,195 ÷ 4,018 ≈ 10.5
+h היקף החומות: 4,018 מטר
+h מרתון: 42.195 ק״מ
+w Walls_of_Jerusalem | the length of the walls is 4018 meters
+w Marathon | the modern 42.195 km (26.219 mi) standard distance
+
+@ israel 2 estimate
+s absurd
+? כמה מדינות בגודל הוותיקן נכנסות בפארק הירקון בתל אביב?
+u מדינות
+a 7.7
+e כ-7.7 ותיקנים! מבחינת שטח, פארק הירקון יכול להכיל כמעט שמונה מדינות. מבחינת מנגלים בשבת – אולי אפילו יותר.
+c 3,750 דונם = 3,750,000 מ״ר
+c 3,750,000 ÷ 490,000 ≈ 7.65
+h פארק הירקון: כ-3,750 דונם
+h הוותיקן: 490,000 מ״ר
+hw פארק_הירקון | שטח הפארק כ-3750 דונם
+w Orders_of_magnitude_(area) | 490000 m 2 vatican city
+
+@ space 2 estimate
+s absurd
+? אם היה כביש ישר למעלה, כמה שעות הייתה לוקחת נסיעה ב-100 קמ״ש עד תחנת החלל הבינלאומית?
+u שעות
+a 4.1
+e רק כ-4 שעות! פחות מנסיעה לאילת ביום שישי. החלל ממש קרוב – הבעיה היא רק המהירות שצריך כדי להישאר שם.
+c 413 ק״מ ÷ 100 קמ״ש ≈ 4.1
+h גובה תחנת החלל: כ-413 ק״מ (נקודה נמוכה במסלול)
+h נסיעה קבועה ב-100 קמ״ש, בלי פקקים בדרך למעלה
+w International_Space_Station | perigee altitude 413 km (256.6 mi) amsl
+
+@ body 2 estimate
+s everyday
+? כמה דפי A4 צריך כדי לכסות את כל העור שלכם?
+u דפים
+a 28
+e כ-28 דפים בלבד! כל העור שלכם – פחות מחצי חבילה של נייר מדפסת. (תלבושת לפורים, מישהו?)
+c 1.73 ÷ 0.06237 ≈ 27.7
+h שטח פני הגוף הממוצע: 1.73 מ״ר
+h דף A4: 0.06237 מ״ר
+w Orders_of_magnitude_(area) | a number commonly used as the average body surface area of a human | 62370 mm 2 international a4 paper (210 × 297 mm)
+
+@ tech 1 fact 2026
+s other
+? כמה ערכים יש בכל מהדורות ויקיפדיה ביחד, בכל השפות (דצמבר 2026)?
+u ערכים
+a 68000000
+e כ-68 מיליון ערכים ב-364 שפות. ועדיין, הערך שחיפשתם תמיד בשפה שאתם לא מבינים.
+m Source: "wikipedia contains a total of around 68 million articles in 364 languages as of december 2026".
+w Orders_of_magnitude_(numbers) | wikipedia contains a total of around 68 million articles in 364
+
+@ world 2 fact
+s other
+? כמה פריטים יש בספרייה הבריטית בלונדון?
+u פריטים
+a 150000000
+e יותר מ-150 מיליון פריטים – ספרים, כתבי יד, מפות, הקלטות. אם תקראו אחד ביום, תסיימו בעוד 400 אלף שנה. בערך.
+m Source: "the british library holds more than 150 million items".
+w Orders_of_magnitude_(numbers) | the british library holds more than 150 million items

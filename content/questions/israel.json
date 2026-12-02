@@ -3580,5 +3580,156 @@
     "explanation": "כ-150 מגדלי אייפל של פח ובנזין – כל יום. ועדיין, בשמונה בבוקר, נראה שכולם עומדים באותו מקום.",
     "id": "israel-126",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(2,700 + 6,000) ÷ 2 = 4,350 ק״ג לפיל",
+      "5,173 ÷ 4,350 ≈ 1.2"
+    ],
+    "assumptions": [
+      "מנת השיא: 5,173 ק״ג פלאפל",
+      "פיל בוגר ממוצע: 4,350 ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "חומוס — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%97%D7%95%D7%9E%D7%95%D7%A1",
+        "evidence": [
+          "מנת פלאפל במשקל 5173 קילוגרם"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "2700–6000 kg adult elephant"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "צלחת הפלאפל ששברה את שיא העולם שקלה כמו כמה פילים?",
+    "unit": "פילים",
+    "answer": 1.2,
+    "explanation": "כמו פיל אחד ועוד חתיכה – 5,173 ק״ג של כדורי פלאפל. ואף אחד לא שאל אם יש עמבה.",
+    "id": "israel-127",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "439 ÷ 187 ≈ 2.35"
+    ],
+    "assumptions": [
+      "מפלס ים המלח: כ-439 מטר מתחת לפני הים (2024)",
+      "המגדל העגול: 187 מטר"
+    ],
+    "sources": [
+      {
+        "title": "ים המלח — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%9D_%D7%94%D7%9E%D7%9C%D7%97",
+        "evidence": [
+          "נכון לאוגוסט 2024 מפלס הים הוא כ-439 מטרים מתחת לפני הים"
+        ]
+      },
+      {
+        "title": "Azrieli Center — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Azrieli_Center",
+        "evidence": [
+          "height roof circular: 187 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2024,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מגדלי עזריאלי עגולים צריך לערום על חוף ים המלח כדי להגיע לגובה פני הים?",
+    "unit": "מגדלים",
+    "answer": 2.35,
+    "explanation": "קצת יותר משניים! 439 מטר מתחת לפני הים – כלומר מראש מגדל עזריאלי בחוף ים המלח עדיין לא רואים את הים התיכון. רחוק מזה.",
+    "id": "israel-128",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "42,195 ÷ 4,018 ≈ 10.5"
+    ],
+    "assumptions": [
+      "היקף החומות: 4,018 מטר",
+      "מרתון: 42.195 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Walls of Jerusalem — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Walls_of_Jerusalem",
+        "evidence": [
+          "the length of the walls is 4018 meters"
+        ]
+      },
+      {
+        "title": "Marathon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Marathon",
+        "evidence": [
+          "the modern 42.195 km (26.219 mi) standard distance"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה סיבובים סביב חומות העיר העתיקה בירושלים צריך לרוץ כדי להשלים מרתון?",
+    "unit": "סיבובים",
+    "answer": 10.5,
+    "explanation": "כ-10.5 סיבובים. ובכל סיבוב תעברו ליד אותו מוכר בייגלה – שבסוף כבר יכיר אתכם בשם.",
+    "id": "israel-129",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3,750 דונם = 3,750,000 מ״ר",
+      "3,750,000 ÷ 490,000 ≈ 7.65"
+    ],
+    "assumptions": [
+      "פארק הירקון: כ-3,750 דונם",
+      "הוותיקן: 490,000 מ״ר"
+    ],
+    "sources": [
+      {
+        "title": "פארק הירקון — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%A4%D7%90%D7%A8%D7%A7_%D7%94%D7%99%D7%A8%D7%A7%D7%95%D7%9F",
+        "evidence": [
+          "שטח הפארק כ-3750 דונם"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "490000 m 2 vatican city"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מדינות בגודל הוותיקן נכנסות בפארק הירקון בתל אביב?",
+    "unit": "מדינות",
+    "answer": 7.7,
+    "explanation": "כ-7.7 ותיקנים! מבחינת שטח, פארק הירקון יכול להכיל כמעט שמונה מדינות. מבחינת מנגלים בשבת – אולי אפילו יותר.",
+    "id": "israel-130",
+    "origin": "editorial"
   }
 ]

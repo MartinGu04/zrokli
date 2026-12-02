@@ -5979,6 +5979,26 @@
    "notes": []
   }
  },
+ "body-091": {
+  "ok": true,
+  "hash": "1e0098be33b9e31a",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "everyday-001": {
   "ok": true,
   "hash": "748f6c2591e47681",
@@ -12095,6 +12115,106 @@
    "notes": []
   }
  },
+ "israel-127": {
+  "ok": true,
+  "hash": "847663f92fa5cf1d",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%97%D7%95%D7%9E%D7%95%D7%A1",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-128": {
+  "ok": true,
+  "hash": "e31fddebc584228f",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%99%D7%9D_%D7%94%D7%9E%D7%9C%D7%97",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Azrieli_Center",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-129": {
+  "ok": true,
+  "hash": "8f11d6b78cfcb998",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Walls_of_Jerusalem",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Marathon",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-130": {
+  "ok": true,
+  "hash": "64eda948fce24469",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%A4%D7%90%D7%A8%D7%A7_%D7%94%D7%99%D7%A8%D7%A7%D7%95%D7%9F",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "money-001": {
   "ok": true,
   "hash": "c19d64a3e1b4c177",
@@ -14939,6 +15059,26 @@
    "notes": []
   }
  },
+ "space-089": {
+  "ok": true,
+  "hash": "b094c029e45e7006",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "tech-001": {
   "ok": true,
   "hash": "823150a47344561c",
@@ -16370,6 +16510,26 @@
    "unit": "n/a",
    "calc": "ok",
    "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "tech-071": {
+  "ok": true,
+  "hash": "6db5319e03feedaa",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "ok",
    "evidence": "ok",
    "notes": []
   }
@@ -18770,6 +18930,26 @@
    "notes": [
     "unit verified manually: Source row: \"194.67 Gs (6.173 ka): the approximate lifespan of time capsule crypt of civilization, 28 May 1940 – 28 May 8113\" = 6,173 years."
    ]
+  }
+ },
+ "world-116": {
+  "ok": true,
+  "hash": "0be696061b78c8de",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
   }
  }
 }

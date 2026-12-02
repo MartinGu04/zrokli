@@ -2385,5 +2385,35 @@
     "explanation": "רק כ-18 סיבובים! כל ״שנה גלקטית״ נמשכת כ-250 מיליון שנה. בפעם הקודמת שהיינו באותה נקודה בגלקסיה – עוד לא היו דינוזאורים.",
     "id": "space-088",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "413 ק״מ ÷ 100 קמ״ש ≈ 4.1"
+    ],
+    "assumptions": [
+      "גובה תחנת החלל: כ-413 ק״מ (נקודה נמוכה במסלול)",
+      "נסיעה קבועה ב-100 קמ״ש, בלי פקקים בדרך למעלה"
+    ],
+    "sources": [
+      {
+        "title": "International Space Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+        "evidence": [
+          "perigee altitude 413 km (256.6 mi) amsl"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם היה כביש ישר למעלה, כמה שעות הייתה לוקחת נסיעה ב-100 קמ״ש עד תחנת החלל הבינלאומית?",
+    "unit": "שעות",
+    "answer": 4.1,
+    "explanation": "רק כ-4 שעות! פחות מנסיעה לאילת ביום שישי. החלל ממש קרוב – הבעיה היא רק המהירות שצריך כדי להישאר שם.",
+    "id": "space-089",
+    "origin": "editorial"
   }
 ]

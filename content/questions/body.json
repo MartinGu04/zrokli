@@ -2491,5 +2491,36 @@
     "id": "body-090",
     "origin": "editorial",
     "year": 2014
+  },
+  {
+    "calculation": [
+      "1.73 ÷ 0.06237 ≈ 27.7"
+    ],
+    "assumptions": [
+      "שטח פני הגוף הממוצע: 1.73 מ״ר",
+      "דף A4: 0.06237 מ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "a number commonly used as the average body surface area of a human",
+          "62370 mm 2 international a4 paper (210 × 297 mm)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה דפי A4 צריך כדי לכסות את כל העור שלכם?",
+    "unit": "דפים",
+    "answer": 28,
+    "explanation": "כ-28 דפים בלבד! כל העור שלכם – פחות מחצי חבילה של נייר מדפסת. (תלבושת לפורים, מישהו?)",
+    "id": "body-091",
+    "origin": "editorial"
   }
 ]
