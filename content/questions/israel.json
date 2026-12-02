@@ -4531,5 +4531,80 @@
     "explanation": "רק כ-15%! כל האנושות, דחוסה עד הסוף, נכנסת בכנרת שש פעמים וחצי. אז מבחינת נפח – אנחנו פחות ממה שנדמה.",
     "id": "israel-151",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10,000 ÷ 10.44 ≈ 958 שניות",
+      "958 ÷ 60 ≈ 16"
+    ],
+    "assumptions": [
+      "רוחב ישראל בנקודה הצרה ביותר: 10 ק״מ",
+      "קצב ממוצע של בולט בשיא העולם: 10.44 מטר בשנייה, כל הדרך"
+    ],
+    "sources": [
+      {
+        "title": "Geography of Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Israel",
+        "evidence": [
+          "its width ranges from 114 km (71 mi) at its widest point to 10 km (6.2 mi) at its narrowest point"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "average speed of jamaican athlete usain bolt while setting the 100-meter world record"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה דקות ייקח לאוסיין בולט, בקצב של שיא העולם, לחצות את ישראל בנקודה הצרה ביותר שלה?",
+    "unit": "דקות",
+    "answer": 16,
+    "explanation": "כ-16 דקות! פחות מהזמן שלוקח למצוא חניה בתל אביב. כמובן, אף אחד לא רץ 10 ק״מ בקצב של ספרינט – גם לא בולט.",
+    "id": "israel-152",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "384,399 ÷ 424 ≈ 907"
+    ],
+    "assumptions": [
+      "אורך ישראל מצפון לדרום: 424 ק״מ",
+      "המרחק הממוצע לירח: 384,399 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Geography of Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Israel",
+        "evidence": [
+          "424 km (263 mi) from north to south"
+        ]
+      },
+      {
+        "title": "Moon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moon",
+        "evidence": [
+          "semi-major axis 384399 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים צריך להניח את ישראל לאורכה, מצפון לדרום, כדי להגיע לירח?",
+    "unit": "פעמים",
+    "answer": 907,
+    "explanation": "כ-907 ישראלים, מקצה לקצה! או בשפה של נהגים: 907 פעם מטולה–אילת. ועדיין, הכי קשה זה לצאת מגוש דן.",
+    "id": "israel-153",
+    "origin": "editorial"
   }
 ]

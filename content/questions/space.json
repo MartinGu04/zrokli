@@ -3167,5 +3167,73 @@
     "explanation": "כ-28 מיליארד ק״מ – יותר מהמרחק שבו נמצאת היום וויאג׳ר 1, החללית הרחוקה ביותר! רק שאתם עשיתם את זה במעגלים.",
     "id": "space-109",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "110,000 ÷ 0.25 = 440,000"
+    ],
+    "assumptions": [
+      "אור שמש חזק: 110,000 לוקס",
+      "ירח מלא בלילה בהיר: 0.25 לוקס"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (illuminance) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(illuminance)",
+        "evidence": [
+          "110 kilolux bright sunlight",
+          "2.5 decilux full moon on a clear night"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ירחים מלאים היו צריכים להיות בשמיים כדי שיהיה בהיר כמו בצהרי יום שמשי?",
+    "unit": "ירחים",
+    "answer": 440000,
+    "explanation": "כ-440 אלף ירחים מלאים! העין שלנו פשוט מדהימה בהסתגלות – אנחנו רואים גם בלילה וגם בצהריים, בהפרש של פי מאות אלפים.",
+    "id": "space-110",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "600 ÷ 424 ≈ 1.4"
+    ],
+    "assumptions": [
+      "רוחב הר אולימפוס: 600 ק״מ",
+      "אורך ישראל מצפון לדרום: 424 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Olympus Mons — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympus_Mons",
+        "evidence": [
+          "width 600 km (370 mi)"
+        ]
+      },
+      {
+        "title": "Geography of Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Israel",
+        "evidence": [
+          "424 km (263 mi) from north to south"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה בסיס ההר הגבוה במאדים, הר אולימפוס, רחב יותר מכל ישראל לאורכה?",
+    "unit": "פי",
+    "answer": 1.4,
+    "explanation": "פי 1.4! הר אחד שהבסיס שלו מכסה את כל המדינה מהחרמון עד אילת, ועוד נשאר. והפסגה שלו גבוהה פי 2.5 מהאוורסט.",
+    "id": "space-111",
+    "origin": "editorial"
   }
 ]
