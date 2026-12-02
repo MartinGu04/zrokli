@@ -3254,5 +3254,28 @@
     "explanation": "פי 16 בערך! המוח של פיל כבד פי ארבעה משלכם – אבל הוא רק כעשירית אחוז מהגוף שלו. אצלכם המוח הוא כמעט 2% מהגוף. מכאן גם החשבון של חשמל.",
     "id": "body-113",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Lee Redmond — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lee_Redmond",
+        "evidence": [
+          "total length 751.3 cm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה סנטימטרים היה האורך הכולל של כל הציפורניים של לי רדמונד, בעלת שיא הציפורניים הארוכות?",
+    "unit": "ס\"מ",
+    "answer": 751.3,
+    "explanation": "כ-7.5 מטר של ציפורניים – יותר מגובה של ג׳ירפה! היא גידלה אותן כמעט 30 שנה. ולא, לא היה לה קל לפתוח קופסת שימורים.",
+    "id": "body-114",
+    "origin": "editorial"
   }
 ]

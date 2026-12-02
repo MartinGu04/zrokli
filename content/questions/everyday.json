@@ -3450,5 +3450,36 @@
     "explanation": "כחצי מיליון סוללות! מגדל של סוללות בשביל חלב קר וגבינה צהובה. בגלל זה, כנראה, המקרר מחובר לקיר.",
     "id": "everyday-119",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4,491,863 שניות ÷ 86,400 ≈ 52"
+    ],
+    "assumptions": [
+      "4,491,863 אבנים שהופלו ברצף אחד (2009)",
+      "אבן אחת בכל שנייה, 24/7"
+    ],
+    "sources": [
+      {
+        "title": "Domino toppling — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Domino_toppling",
+        "evidence": [
+          "the world record of most dominoes toppled in one chain reaction was set to be 4491863"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2009,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ימים ייקח לאדם אחד להעמיד את כל אבני הדומינו של שיא העולם, אבן אחת בשנייה ובלי הפסקה?",
+    "unit": "ימים",
+    "answer": 52,
+    "explanation": "כ-52 ימים בלי לישון! ואז מישהו מתעטש ליד האבן הראשונה. בשיא האמיתי, כמובן, עבדו צוותים שלמים במשך שבועות.",
+    "id": "everyday-120",
+    "origin": "editorial"
   }
 ]
