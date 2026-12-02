@@ -2549,5 +2549,44 @@
     "explanation": "כ-14 שניות בלבד. במים הקול טס פי ארבעה מבאוויר. אז אם היה לווייתן בכנרת, כל טבריה הייתה שומעת עליו לפני ארוחת הבוקר.",
     "id": "animals-098",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(4.5 + 5.5) ÷ 2 = 5 ק״ג",
+      "(1.2 + 1.4) ÷ 2 = 1.3 ק״ג",
+      "5 ÷ 1.3 ≈ 3.8"
+    ],
+    "assumptions": [
+      "מוח של פיל: 5 ק״ג (אמצע הטווח 4.5–5.5)",
+      "מוח אנושי: 1.3 ק״ג (אמצע הטווח 1.2–1.4)"
+    ],
+    "sources": [
+      {
+        "title": "Elephant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elephant",
+        "evidence": [
+          "the brain of an elephant weighs 4.5–5.5 kg"
+        ]
+      },
+      {
+        "title": "Human brain — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_brain",
+        "evidence": [
+          "weighs on average about 1.2–1.4 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה כבד המוח של פיל מהמוח שלכם?",
+    "unit": "פי",
+    "answer": 3.8,
+    "explanation": "פי 3.8 בערך – 5 ק״ג מול כ-1.3 ק״ג. ובכל זאת, אתם אלה שקוראים את השאלה. (טוב, הפיל זוכר יותר טוב.)",
+    "id": "animals-099",
+    "origin": "editorial"
   }
 ]

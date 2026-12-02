@@ -1942,5 +1942,75 @@
     "explanation": "כ-20 מיליארד – פי 2.4 מכל האנושות, מכל שנייה של אור שמש. השמש היא בעצם מסעדה ענקית. רק שהצמחים מבשלים.",
     "id": "space-075",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(2,700 + 6,000) ÷ 2 = 4,350 ק״ג לפיל",
+      "4,300,000,000 ÷ 4,350 ≈ 988,000"
+    ],
+    "assumptions": [
+      "השמש הופכת כ-4.3 מיליארד ק״ג חומר לאנרגיה בכל שנייה",
+      "פיל ממוצע: 4.35 טון"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "amount of matter converted into energy by the sun each second",
+          "2700–6000 kg adult elephant"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה פילים של מסה השמש הופכת לאנרגיה בכל שנייה?",
+    "unit": "פילים",
+    "answer": 990000,
+    "explanation": "כמיליון פילים בשנייה! השמש ״שורפת״ 4.3 מיליון טון בכל שנייה, וזה מה שמחמם לכם את הים בחוף. ויש לה דלק לעוד מיליארדי שנים.",
+    "id": "space-076",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "330 מטר = 330,000 מ״מ",
+      "330,000 ÷ 38 ≈ 8,680"
+    ],
+    "assumptions": [
+      "הירח מתרחק בכ-38 מ״מ בשנה",
+      "מגדל אייפל: 330 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "average rate of the moon receding from the earth (approx. 38 mm/yr)"
+        ]
+      },
+      {
+        "title": "Eiffel Tower — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+        "evidence": [
+          "the tower is 330 metres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שנים ייקח לירח להתרחק מאיתנו בעוד גובה של מגדל אייפל?",
+    "unit": "שנים",
+    "answer": 8700,
+    "explanation": "כ-8,700 שנה. הירח בורח בכ-3.8 ס״מ בשנה – לאט, אבל בעקביות. כשהוא יסיים את המגדל הראשון, אף אחד מאיתנו כבר לא יבדוק.",
+    "id": "space-077",
+    "origin": "editorial"
   }
 ]

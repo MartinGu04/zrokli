@@ -1612,5 +1612,34 @@
     "manualCheck": "Source table row: 91 m/s = 328 km/h, \"fastest recorded ball (a golf ball) in sports\".",
     "id": "everyday-062",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "0.0000102 מטר בשנייה × 31,557,600 שניות ≈ 322"
+    ],
+    "assumptions": [
+      "קצה של מחוג שעות באורך 7 ס״מ נע ב-1.02×10⁻⁵ מטר בשנייה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "speed of the tip of a 7 cm (2.8 in) -long hour hand on a clock"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר עובר קצה מחוג השעות בשעון קיר (מחוג של 7 ס״מ) במשך שנה שלמה?",
+    "unit": "מטרים",
+    "answer": 322,
+    "explanation": "כ-322 מטר – יותר מגובה מגדל אייפל, בלי לזוז מהקיר. ואתם עוד מתלוננים שהזמן עובר לאט.",
+    "id": "everyday-063",
+    "origin": "editorial"
   }
 ]

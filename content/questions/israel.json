@@ -3049,5 +3049,43 @@
     "explanation": "כ-17,500 צעדים – כמעט שני ימים של ״יעד הצעדים היומי״, רק לאורך החוף. כולל עצירות לארטיק, כמובן.",
     "id": "israel-112",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "166 קמ״ר = 166,000,000 מ״ר",
+      "166,000,000 ÷ 8,300,000,000 = 0.02 מ״ר = 200"
+    ],
+    "assumptions": [
+      "שטח הכנרת: 166 קמ״ר",
+      "כ-8.3 מיליארד בני אדם"
+    ],
+    "sources": [
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "surface area 166 km 2"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כל בני האדם בעולם ינסו לעמוד בשטח של הכנרת, כמה סנטימטר רבוע יקבל כל אחד?",
+    "unit": "סמ\"ר",
+    "answer": 200,
+    "explanation": "רק כ-200 סמ״ר – בערך גודל של גלויה. אפילו בתור לסופר לפני חג יש יותר מקום.",
+    "id": "israel-113",
+    "origin": "editorial"
   }
 ]

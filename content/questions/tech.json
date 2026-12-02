@@ -1636,5 +1636,35 @@
     "explanation": "כ-133 סוללות! השלט של הטלוויזיה היה עובד עליהן עשורים. ואתם שורפים את זה בחצי שעה של ריצה.",
     "id": "tech-065",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,540,000,000 ÷ 31,536,000 ≈ 48.8"
+    ],
+    "assumptions": [
+      "1.54 מיליארד סמארטפונים שנשלחו ב-2019"
+    ],
+    "sources": [
+      {
+        "title": "Smartphone — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Smartphone",
+        "evidence": [
+          "in 2019 alone, 1.54 billion smartphone units were shipped worldwide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2019,
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה סמארטפונים נמכרו בעולם בכל שנייה, בממוצע, בשנת 2019?",
+    "unit": "סמארטפונים",
+    "answer": 49,
+    "explanation": "כ-49 בכל שנייה. בזמן שקראתם את השאלה, עוד מאה ומשהו אנשים קיבלו טלפון חדש – ושכחו אותו בשירותים.",
+    "id": "tech-066",
+    "origin": "editorial"
   }
 ]
