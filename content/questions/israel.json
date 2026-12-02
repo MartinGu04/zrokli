@@ -4219,5 +4219,81 @@
     "explanation": "כ-232 איש על כל מגרש כדורגל! בשתי הקבוצות על המגרש יש 22 שחקנים. בבני ברק – פי עשרה, ואין שופט.",
     "id": "israel-143",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8.9 ÷ 7.088 ≈ 1.26"
+    ],
+    "assumptions": [
+      "הפטרייה מתפרשת על 8.9 קמ״ר",
+      "בני ברק: 7.088 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Largest organisms — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Largest_organisms",
+        "evidence": [
+          "spanning 8.9 km 2 (3.4 sq mi) of area"
+        ]
+      },
+      {
+        "title": "Bnei Brak — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bnei_Brak",
+        "evidence": [
+          "total 7088 dunams (7.088 km 2 ; 2.737 sq mi)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פטריית ״דבש״ אחת באורגון היא אולי היצור החי הגדול בעולם. פי כמה השטח שלה גדול מכל העיר בני ברק?",
+    "unit": "פי",
+    "answer": 1.26,
+    "explanation": "פי 1.26! פטרייה אחת, מתחת לאדמה, גדולה מעיר שלמה עם 230 אלף תושבים. וגם היא, כנראה, לא מוצאת חניה.",
+    "id": "israel-144",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(6 + 7) ÷ 2 = 6.5 מטר בשנייה",
+      "53,000 ÷ 6.5 ≈ 8,150 שניות",
+      "8,150 ÷ 3,600 ≈ 2.3"
+    ],
+    "assumptions": [
+      "רכיבה נוחה: 6.5 מטר בשנייה (אמצע הטווח 6–7)",
+      "קו החוף של הכנרת: כ-53 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "comfortable bicycling speed"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "shore length 1 53 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה שעות לוקח להקיף את הכנרת באופניים, בקצב רכיבה נוח ובלי עצירות?",
+    "unit": "שעות",
+    "answer": 2.3,
+    "explanation": "כ-2.3 שעות. בפועל, עם עצירה לקפה בעין גב ולטבילה – אפשר להפוך את זה ליום שלם.",
+    "id": "israel-145",
+    "origin": "editorial"
   }
 ]

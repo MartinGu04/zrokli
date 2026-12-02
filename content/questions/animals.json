@@ -3001,5 +3001,28 @@
     "explanation": "כ-755 אלף נמלים לכל תרנגולת! אז אם התרנגולות יום אחד יחליטו להתנקם – אין להן סיכוי.",
     "id": "animals-112",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Largest organisms — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Largest_organisms",
+        "evidence": [
+          "the longest non- colonial animal is the lion's mane jellyfish (120 ft, 36.6 m)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר אורכה של מדוזת ״רעמת האריה״ – החיה הארוכה ביותר שאינה מושבה?",
+    "unit": "מטרים",
+    "answer": 36.6,
+    "explanation": "36.6 מטר – ארוכה יותר מהלווייתן הכחול! רוב האורך הוא זרועות דקות וצורבות. אז אם ראיתם אחת כזאת בים – תצאו לשתות קפה בחוף.",
+    "id": "animals-113",
+    "origin": "editorial"
   }
 ]

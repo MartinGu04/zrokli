@@ -2789,5 +2789,36 @@
     "explanation": "רק כ-5 דקות! המוח צורך כ-30 ואט – יותר מנורת LED. אז אם אתם מרגישים שחשבתם קשה היום, אתם צודקים: שרפתם מאות סוללות.",
     "id": "body-099",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,100 ÷ 500 = 2.2"
+    ],
+    "assumptions": [
+      "רשתית: כ-1,100 מ״מ²",
+      "בול דואר טיפוסי: 500 מ״מ²"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "1100 mm 2 area of a human retina",
+          "500 mm 2 area of a typical postage stamp"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "שטח הרשתית בעין שלכם שווה לכמה בולי דואר?",
+    "unit": "בולים",
+    "answer": 2.2,
+    "explanation": "רק כ-2.2 בולים! על משטח כזה קטן נוחתת כל התמונה של העולם – השקיעה, הים והמסך שאתם מסתכלים עליו עכשיו.",
+    "id": "body-100",
+    "origin": "editorial"
   }
 ]

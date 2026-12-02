@@ -1998,5 +1998,36 @@
     "explanation": "פי 1.8! מטוס נוסעים עם שמפניה ומפות לבנות – מהיר יותר מקליע. הנוסעים, כנראה, לא שמו לב.",
     "id": "tech-077",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "11,796,480 ÷ 8,343,400 ≈ 1.4"
+    ],
+    "assumptions": [
+      "דיסקט 3.5 אינץ׳: 11,796,480 ביט",
+      "תמונה ״טיפוסית״ באיכות סבירה: 8,343,400 ביט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (data) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)",
+        "evidence": [
+          "capacity of a 3.5 in floppy disk",
+          "one \"typical\" sized photograph with reasonably good quality"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה תמונות ״רגילות״ באיכות טובה (1024×768) נכנסות בדיסקט אחד?",
+    "unit": "תמונות",
+    "answer": 1.4,
+    "explanation": "תמונה אחת וקצת! בשנות ה-90 העברתם עבודה שלמה על דיסקט. היום הטלפון מצלם תמונה אחת שלא נכנסת בעשרה.",
+    "id": "tech-078",
+    "origin": "editorial"
   }
 ]

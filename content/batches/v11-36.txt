@@ -1,0 +1,57 @@
+# v1.1 batch 36 — giant jellyfish, a fungus bigger than Bnei Brak, Kinneret by bike
+
+@ animals 2 fact
+s surprising
+? כמה מטר אורכה של מדוזת ״רעמת האריה״ – החיה הארוכה ביותר שאינה מושבה?
+u מטרים
+a 36.6
+e 36.6 מטר – ארוכה יותר מהלווייתן הכחול! רוב האורך הוא זרועות דקות וצורבות. אז אם ראיתם אחת כזאת בים – תצאו לשתות קפה בחוף.
+w Largest_organisms | the longest non- colonial animal is the lion's mane jellyfish (120 ft, 36.6 m)
+
+@ israel 3 estimate
+s absurd
+? פטריית ״דבש״ אחת באורגון היא אולי היצור החי הגדול בעולם. פי כמה השטח שלה גדול מכל העיר בני ברק?
+u פי
+a 1.26
+e פי 1.26! פטרייה אחת, מתחת לאדמה, גדולה מעיר שלמה עם 230 אלף תושבים. וגם היא, כנראה, לא מוצאת חניה.
+c 8.9 ÷ 7.088 ≈ 1.26
+h הפטרייה מתפרשת על 8.9 קמ״ר
+h בני ברק: 7.088 קמ״ר
+w Largest_organisms | spanning 8.9 km 2 (3.4 sq mi) of area
+w Bnei_Brak | total 7088 dunams (7.088 km 2 ; 2.737 sq mi)
+
+@ israel 1 estimate
+s everyday
+? כמה שעות לוקח להקיף את הכנרת באופניים, בקצב רכיבה נוח ובלי עצירות?
+u שעות
+a 2.3
+e כ-2.3 שעות. בפועל, עם עצירה לקפה בעין גב ולטבילה – אפשר להפוך את זה ליום שלם.
+c (6 + 7) ÷ 2 = 6.5 מטר בשנייה
+c 53,000 ÷ 6.5 ≈ 8,150 שניות
+c 8,150 ÷ 3,600 ≈ 2.3
+h רכיבה נוחה: 6.5 מטר בשנייה (אמצע הטווח 6–7)
+h קו החוף של הכנרת: כ-53 ק״מ
+w Orders_of_magnitude_(speed) | comfortable bicycling speed
+w Sea_of_Galilee | shore length 1 53 km
+
+@ body 2 estimate
+s absurd
+? שטח הרשתית בעין שלכם שווה לכמה בולי דואר?
+u בולים
+a 2.2
+e רק כ-2.2 בולים! על משטח כזה קטן נוחתת כל התמונה של העולם – השקיעה, הים והמסך שאתם מסתכלים עליו עכשיו.
+c 1,100 ÷ 500 = 2.2
+h רשתית: כ-1,100 מ״מ²
+h בול דואר טיפוסי: 500 מ״מ²
+w Orders_of_magnitude_(area) | 1100 mm 2 area of a human retina | 500 mm 2 area of a typical postage stamp
+
+@ tech 1 estimate
+s everyday
+? כמה תמונות ״רגילות״ באיכות טובה (1024×768) נכנסות בדיסקט אחד?
+u תמונות
+a 1.4
+e תמונה אחת וקצת! בשנות ה-90 העברתם עבודה שלמה על דיסקט. היום הטלפון מצלם תמונה אחת שלא נכנסת בעשרה.
+c 11,796,480 ÷ 8,343,400 ≈ 1.4
+h דיסקט 3.5 אינץ׳: 11,796,480 ביט
+h תמונה ״טיפוסית״ באיכות סבירה: 8,343,400 ביט
+w Orders_of_magnitude_(data) | capacity of a 3.5 in floppy disk | one "typical" sized photograph with reasonably good quality
