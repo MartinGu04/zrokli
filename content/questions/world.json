@@ -2988,17 +2988,17 @@
         ]
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "category": "world",
     "difficulty": 2,
     "kind": "fact",
     "style": "other",
     "reviewed": "v1.1-he",
-    "question": "באיזו שנה אמורה להיפתח ״קריפטת הציוויליזציה״ – קפסולת זמן שנאטמה בארה״ב ב-1940?",
-    "unit": "שנה",
-    "answer": 8113,
-    "explanation": "בשנת 8113! בפנים יש, בין השאר, תסריט של ״חלף עם הרוח״ ובקבוק בירה. נקווה שמישהו עוד יזכור לפתוח.",
-    "manualCheck": "Source: \"the approximate lifespan of time capsule crypt of civilization, 28 may 1940 – 28 may 8113\".",
+    "question": "כמה שנים אמורה להישאר סגורה ״קריפטת הציוויליזציה״ – קפסולת זמן שנאטמה בארה״ב ב-1940?",
+    "unit": "שנים",
+    "answer": 6173,
+    "explanation": "6,173 שנים – היא אמורה להיפתח רק בשנת 8113! בפנים יש, בין השאר, תסריט של ״חלף עם הרוח״. נקווה שמישהו עוד יזכור איפה שמו את המפתח.",
+    "manualCheck": "Source row: \"194.67 Gs (6.173 ka): the approximate lifespan of time capsule crypt of civilization, 28 May 1940 – 28 May 8113\" = 6,173 years.",
     "id": "world-115",
     "origin": "editorial",
     "year": 1940

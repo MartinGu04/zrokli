@@ -18647,7 +18647,7 @@
  },
  "world-115": {
   "ok": true,
-  "hash": "13aba5a2b1447c29",
+  "hash": "07e8f90e74c7af1e",
   "checkedAt": "2026-12-02",
   "sources": [
    {
@@ -18658,11 +18658,13 @@
   ],
   "checks": {
    "value": "ok",
-   "unit": "n/a",
+   "unit": "manual",
    "calc": "n/a",
    "year": "ok",
    "evidence": "ok",
-   "notes": []
+   "notes": [
+    "unit verified manually: Source row: \"194.67 Gs (6.173 ka): the approximate lifespan of time capsule crypt of civilization, 28 May 1940 – 28 May 8113\" = 6,173 years."
+   ]
   }
  }
 }

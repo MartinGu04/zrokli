@@ -72,11 +72,11 @@ w Orders_of_magnitude_(time) | the length of one galactic year or cosmic year | 
 
 @ world 2 fact 1940
 s other
-? באיזו שנה אמורה להיפתח ״קריפטת הציוויליזציה״ – קפסולת זמן שנאטמה בארה״ב ב-1940?
-u שנה
-a 8113
-e בשנת 8113! בפנים יש, בין השאר, תסריט של ״חלף עם הרוח״ ובקבוק בירה. נקווה שמישהו עוד יזכור לפתוח.
-m Source: "the approximate lifespan of time capsule crypt of civilization, 28 may 1940 – 28 may 8113".
+? כמה שנים אמורה להישאר סגורה ״קריפטת הציוויליזציה״ – קפסולת זמן שנאטמה בארה״ב ב-1940?
+u שנים
+a 6173
+e 6,173 שנים – היא אמורה להיפתח רק בשנת 8113! בפנים יש, בין השאר, תסריט של ״חלף עם הרוח״. נקווה שמישהו עוד יזכור איפה שמו את המפתח.
+m Source row: "194.67 Gs (6.173 ka): the approximate lifespan of time capsule crypt of civilization, 28 May 1940 – 28 May 8113" = 6,173 years.
 w Orders_of_magnitude_(time) | the approximate lifespan of time capsule crypt of civilization , 28 may 1940 – 28 may 8113
 
 @ food 2 fact 2006
