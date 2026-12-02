@@ -6159,5 +6159,36 @@
     "explanation": "פי 7.2! 126 ליטר בשנה בצ׳כיה, מול כ-17 ליטר בישראל. צ׳כי ממוצע שותה בערך בקבוק בירה ביום – ישראלי ממוצע, בעיקר בשישי בערב.",
     "id": "israel-195",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "97 ק״ג = 97,000 גרם",
+      "97,000 ÷ 365 ≈ 266"
+    ],
+    "assumptions": [
+      "ישראל: כ-97 ק״ג בשר לאדם בשנה"
+    ],
+    "sources": [
+      {
+        "title": "List of countries by meat consumption — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_countries_by_meat_consumption",
+        "evidence": [
+          "israel 97.1 96 97.82 97.02"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה גרם בשר אוכל ישראלי ממוצע ביום?",
+    "unit": "גרם",
+    "answer": 266,
+    "explanation": "כ-266 גרם ביום – כמעט רבע קילו, כל יום, לכל אחד. ישראל היא מהמדינות עם צריכת הבשר הגבוהה בעולם (בעיקר עוף והודו). המנגל ביום העצמאות לא עושה את זה לבד.",
+    "manualCheck": "Source table row \"israel 97.1 96 97.82 97.02\" (kg per capita per year across the listed years) ≈ 97 kg.",
+    "id": "israel-196",
+    "origin": "editorial"
   }
 ]

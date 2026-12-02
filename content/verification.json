@@ -15837,6 +15837,26 @@
    "notes": []
   }
  },
+ "israel-196": {
+  "ok": true,
+  "hash": "915ab4a8100b3cb3",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_countries_by_meat_consumption",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "money-001": {
   "ok": true,
   "hash": "c19d64a3e1b4c177",
@@ -24783,6 +24803,26 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/List_of_countries_by_milk_consumption_per_capita",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-161": {
+  "ok": true,
+  "hash": "8bebfee837d215dd",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_countries_by_tea_consumption_per_capita",
     "status": 200,
     "missing": []
    }

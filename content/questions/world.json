@@ -4289,5 +4289,37 @@
     "explanation": "כ-1.18 ליטר ביום, כל יום! יותר מחבילה של שקית חלב. בישראל, לעומת זאת, בערך חצי מזה – וכנראה שרובו הולך לקפה.",
     "id": "world-160",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3,160 גרם ÷ 2 גרם = 1,580 כוסות בשנה",
+      "1,580 ÷ 365 ≈ 4.3"
+    ],
+    "assumptions": [
+      "טורקיה: 3.16 ק״ג תה לאדם בשנה (2016)",
+      "2 גרם עלי תה לכוס"
+    ],
+    "sources": [
+      {
+        "title": "List of countries by tea consumption per capita — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_countries_by_tea_consumption_per_capita",
+        "evidence": [
+          "1 turkey 3.16 kg (6.96 lb)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2016,
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה כוסות תה ביום שותה טורקי ממוצע, אם כל כוס צורכת 2 גרם תה?",
+    "unit": "כוסות",
+    "answer": 4.3,
+    "explanation": "כ-4.3 כוסות ביום, לכל אחד – כולל תינוקות! טורקיה היא אלופת העולם בתה. ובכוסות הקטנות שלהם, כנראה שזה הרבה יותר.",
+    "id": "world-161",
+    "origin": "editorial"
   }
 ]
