@@ -1,0 +1,86 @@
+# v1.1 batch 31 — cats vs space shuttles, pianos in orbit, brains on batteries
+
+@ israel 3 estimate
+s absurd
+? כמה חתולי רחוב צריך כדי לשקול כמו מעבורת חלל ברגע השיגור?
+u חתולים
+a 450000
+e כ-450 אלף חתולים – בערך חצי מחתולי הרחוב בישראל. אז תיאורטית, יש לנו מספיק חתולים לשתי מעבורות. מעשית, הם לא ייכנסו לחללית בלי ויכוח.
+c 2,041,000 ק״ג ÷ 4.5 ק״ג ≈ 453,600
+h מעבורת חלל בשיגור: 2,041 טון
+h חתול: 4.5 ק״ג
+w Orders_of_magnitude_(mass) | launch mass of the space shuttle (2041 tonnes) | 4–5 kg housecat
+hw חתולי_רחוב | מספרם של חתולי הרחוב בישראל מוערך בלמעלה ממיליון
+
+@ space 2 estimate
+s absurd
+? כמה פסנתרי כנף שוקלת תחנת החלל הבינלאומית?
+u פסנתרים
+a 870
+e כ-870 פסנתרי כנף שמרחפים מעל הראש שלכם. מספיק לתזמורת שמנגנת בחוסר משקל – רק שאף צליל לא יגיע אליכם.
+c 417,000 ÷ 480 ≈ 869
+h תחנת החלל: 417 טון
+h פסנתר כנף לקונצרטים: 480 ק״ג
+w Orders_of_magnitude_(mass) | international space station (417 tonnes)
+w Grand_piano | the steinway concert grand (model d) weighs 480 kg
+
+@ animals 2 estimate
+s absurd
+? כמה עכברים צריך כדי לשקול כמו פסנתר כנף לקונצרטים?
+u עכברים
+a 16000
+e כ-16 אלף עכברים. ואם כולם יעלו על הקלידים, אולי סוף סוף תהיה הופעה שהחתול ירצה לראות.
+c 480,000 גרם ÷ 30 גרם = 16,000
+h פסנתר כנף: 480 ק״ג
+h עכבר: 30 גרם (אמצע הטווח 20–40)
+w Grand_piano | the steinway concert grand (model d) weighs 480 kg
+w Orders_of_magnitude_(mass) | adult mouse ( mus musculus , 20–40 grams)
+
+@ money 1 estimate
+s absurd
+? כמה מטבעות של יורו אחד שוקלים כמו חתול בית?
+u מטבעות
+a 600
+e כ-600 מטבעות – כלומר החתול שלכם ״שווה את משקלו״ בכ-600 יורו. הוא, כמובן, חושב שהוא שווה הרבה יותר.
+c 4,500 גרם ÷ 7.5 גרם = 600
+h חתול: 4.5 ק״ג
+h מטבע של יורו: 7.5 גרם
+w Orders_of_magnitude_(mass) | coins of one euro (7.5 grams) | 4–5 kg housecat
+
+@ body 1 estimate
+s everyday
+? כמה כוסות של דם (250 מ״ל) הלב שלכם שואב ביום אחד?
+u כוסות
+a 28800
+e כ-28,800 כוסות ביום! כ-7,200 ליטר – והלב לא לוקח הפסקת קפה אף פעם.
+c 5 ליטר × 1,440 דקות = 7,200 ליטר
+c 7,200 ÷ 0.25 = 28,800
+h תפוקת לב במנוחה: כ-5 ליטר בדקה
+h כוס: 250 מ״ל
+w Cardiac_output | the cardiac output at rest averages about 5 l/min
+
+@ animals 2 estimate
+s absurd
+? כמה שעות ייקח לעצלן לטפס עד ראש בורג׳ ח׳ליפה, במהירות המרבית שלו?
+u שעות
+a 2.9
+e פחות משלוש שעות! מסתבר שעצלן ממהר מגיע לגג הבניין הגבוה בעולם מהר יותר מנסיעה לאילת. השאלה רק אם הוא ירצה לרדת.
+c 828 ÷ 0.08 = 10,350 שניות
+c 10,350 ÷ 3,600 ≈ 2.9
+h מהירות מרבית של עצלן: 0.08 מטר בשנייה, גם בטיפוס
+h גובה הבניין: 828 מטר
+w Orders_of_magnitude_(speed) | the top speed of a sloth
+w Orders_of_magnitude_(length) | 828 metres – height of burj khalifa
+
+@ body 3 estimate
+s surprising
+? כמה דקות היה מחזיק המוח שלכם על סוללת AA אחת?
+u דקות
+a 5
+e רק כ-5 דקות! המוח צורך כ-30 ואט – יותר מנורת LED. אז אם אתם מרגישים שחשבתם קשה היום, אתם צודקים: שרפתם מאות סוללות.
+c 9,000 ג׳אול ÷ 30 ואט = 300 שניות
+c 300 ÷ 60 = 5
+h המוח צורך כ-30 ואט (אמצע הטווח 20–40)
+h סוללת AA אלקליין: כ-9,000 ג׳אול
+w Orders_of_magnitude_(power) | approximate power consumption of the human brain
+w Orders_of_magnitude_(energy) | energy in an alkaline aa battery

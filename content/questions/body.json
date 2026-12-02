@@ -2720,5 +2720,74 @@
     "explanation": "פי 2.9 בערך. כלומר המוח שלכם הוא ״גלקסיה״ קטנה – רק עם שליש מהכוכבים. מצד שני, הכוכבים לא יודעים לעשות שיעורי בית.",
     "id": "body-097",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5 ליטר × 1,440 דקות = 7,200 ליטר",
+      "7,200 ÷ 0.25 = 28,800"
+    ],
+    "assumptions": [
+      "תפוקת לב במנוחה: כ-5 ליטר בדקה",
+      "כוס: 250 מ״ל"
+    ],
+    "sources": [
+      {
+        "title": "Cardiac output — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cardiac_output",
+        "evidence": [
+          "the cardiac output at rest averages about 5 l/min"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה כוסות של דם (250 מ״ל) הלב שלכם שואב ביום אחד?",
+    "unit": "כוסות",
+    "answer": 28800,
+    "explanation": "כ-28,800 כוסות ביום! כ-7,200 ליטר – והלב לא לוקח הפסקת קפה אף פעם.",
+    "id": "body-098",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "9,000 ג׳אול ÷ 30 ואט = 300 שניות",
+      "300 ÷ 60 = 5"
+    ],
+    "assumptions": [
+      "המוח צורך כ-30 ואט (אמצע הטווח 20–40)",
+      "סוללת AA אלקליין: כ-9,000 ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "approximate power consumption of the human brain"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "energy in an alkaline aa battery"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה דקות היה מחזיק המוח שלכם על סוללת AA אחת?",
+    "unit": "דקות",
+    "answer": 5,
+    "explanation": "רק כ-5 דקות! המוח צורך כ-30 ואט – יותר מנורת LED. אז אם אתם מרגישים שחשבתם קשה היום, אתם צודקים: שרפתם מאות סוללות.",
+    "id": "body-099",
+    "origin": "editorial"
   }
 ]

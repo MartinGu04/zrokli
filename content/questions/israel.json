@@ -3874,5 +3874,43 @@
     "explanation": "כ-162 אלף גביעי קוטג׳! צדק פואטי: קנס על חטיף שהתכווץ, שווה מספיק קוטג׳ לעיר קטנה.",
     "id": "israel-134",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,041,000 ק״ג ÷ 4.5 ק״ג ≈ 453,600"
+    ],
+    "assumptions": [
+      "מעבורת חלל בשיגור: 2,041 טון",
+      "חתול: 4.5 ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "launch mass of the space shuttle (2041 tonnes)",
+          "4–5 kg housecat"
+        ]
+      },
+      {
+        "title": "חתולי רחוב — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%97%D7%AA%D7%95%D7%9C%D7%99_%D7%A8%D7%97%D7%95%D7%91",
+        "evidence": [
+          "מספרם של חתולי הרחוב בישראל מוערך בלמעלה ממיליון"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה חתולי רחוב צריך כדי לשקול כמו מעבורת חלל ברגע השיגור?",
+    "unit": "חתולים",
+    "answer": 450000,
+    "explanation": "כ-450 אלף חתולים – בערך חצי מחתולי הרחוב בישראל. אז תיאורטית, יש לנו מספיק חתולים לשתי מעבורות. מעשית, הם לא ייכנסו לחללית בלי ויכוח.",
+    "id": "israel-135",
+    "origin": "editorial"
   }
 ]

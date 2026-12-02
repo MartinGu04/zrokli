@@ -1305,5 +1305,36 @@
     "explanation": "כ-30 אלף קופסאות! אם תשכנעו את הנסיך הסעודי לקבל כסף מונופול – זה המבצע של המאה.",
     "id": "money-048",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4,500 גרם ÷ 7.5 גרם = 600"
+    ],
+    "assumptions": [
+      "חתול: 4.5 ק״ג",
+      "מטבע של יורו: 7.5 גרם"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "coins of one euro (7.5 grams)",
+          "4–5 kg housecat"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטבעות של יורו אחד שוקלים כמו חתול בית?",
+    "unit": "מטבעות",
+    "answer": 600,
+    "explanation": "כ-600 מטבעות – כלומר החתול שלכם ״שווה את משקלו״ בכ-600 יורו. הוא, כמובן, חושב שהוא שווה הרבה יותר.",
+    "id": "money-049",
+    "origin": "editorial"
   }
 ]

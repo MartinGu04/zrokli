@@ -2859,5 +2859,80 @@
     "explanation": "כ-18 הרץ – כמעט הצליל הנמוך ביותר שבני אדם מסוגלים לשמוע. יש אפילו מחקרים שבודקים אם הגרגור הזה עוזר לעצמות להחלים.",
     "id": "animals-108",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "480,000 גרם ÷ 30 גרם = 16,000"
+    ],
+    "assumptions": [
+      "פסנתר כנף: 480 ק״ג",
+      "עכבר: 30 גרם (אמצע הטווח 20–40)"
+    ],
+    "sources": [
+      {
+        "title": "Grand piano — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Grand_piano",
+        "evidence": [
+          "the steinway concert grand (model d) weighs 480 kg"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "adult mouse ( mus musculus , 20–40 grams)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה עכברים צריך כדי לשקול כמו פסנתר כנף לקונצרטים?",
+    "unit": "עכברים",
+    "answer": 16000,
+    "explanation": "כ-16 אלף עכברים. ואם כולם יעלו על הקלידים, אולי סוף סוף תהיה הופעה שהחתול ירצה לראות.",
+    "id": "animals-109",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "828 ÷ 0.08 = 10,350 שניות",
+      "10,350 ÷ 3,600 ≈ 2.9"
+    ],
+    "assumptions": [
+      "מהירות מרבית של עצלן: 0.08 מטר בשנייה, גם בטיפוס",
+      "גובה הבניין: 828 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "the top speed of a sloth"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "828 metres – height of burj khalifa"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שעות ייקח לעצלן לטפס עד ראש בורג׳ ח׳ליפה, במהירות המרבית שלו?",
+    "unit": "שעות",
+    "answer": 2.9,
+    "explanation": "פחות משלוש שעות! מסתבר שעצלן ממהר מגיע לגג הבניין הגבוה בעולם מהר יותר מנסיעה לאילת. השאלה רק אם הוא ירצה לרדת.",
+    "id": "animals-110",
+    "origin": "editorial"
   }
 ]

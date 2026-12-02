@@ -2583,5 +2583,42 @@
     "explanation": "פי 12 בערך! 3 טריליון עצים, מול כ-250 מיליארד כוכבים. אז מי שאומר ״יותר כוכבים מעצים״ – טועה.",
     "id": "space-094",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "417,000 ÷ 480 ≈ 869"
+    ],
+    "assumptions": [
+      "תחנת החלל: 417 טון",
+      "פסנתר כנף לקונצרטים: 480 ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "international space station (417 tonnes)"
+        ]
+      },
+      {
+        "title": "Grand piano — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Grand_piano",
+        "evidence": [
+          "the steinway concert grand (model d) weighs 480 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה פסנתרי כנף שוקלת תחנת החלל הבינלאומית?",
+    "unit": "פסנתרים",
+    "answer": 870,
+    "explanation": "כ-870 פסנתרי כנף שמרחפים מעל הראש שלכם. מספיק לתזמורת שמנגנת בחוסר משקל – רק שאף צליל לא יגיע אליכם.",
+    "id": "space-095",
+    "origin": "editorial"
   }
 ]
