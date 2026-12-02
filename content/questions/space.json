@@ -3827,5 +3827,89 @@
     "explanation": "כ-24%! זה יותר מפי 12 מכל היסודות הכבדים ביחד – כל הברזל, הזהב והחמצן ביקום. רוב ההליום נוצר במפץ הגדול.",
     "id": "space-129",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "50 × 25 = 1,250 שניות",
+      "1,250 ÷ 60 ≈ 20.8 → 21"
+    ],
+    "assumptions": [
+      "כ-25 שניות של ריחוף בכל קשת; טיסה של 50 קשתות (בטווח של 40–60)"
+    ],
+    "sources": [
+      {
+        "title": "Vomit Comet — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vomit_Comet",
+        "evidence": [
+          "giving them about 25 seconds of weightlessness out of 65 seconds of flight in each parabola"
+        ]
+      },
+      {
+        "title": "Vomit Comet — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vomit_Comet",
+        "evidence": [
+          "the airplane typically flies about 40–60 p"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "״כוכב השביט המקיא״ – מטוס שמאמן אסטרונאוטים בריחוף – טס בקשתות. כמה דקות של ריחוף מקבלים בטיסה של 50 קשתות?",
+    "unit": "דקות",
+    "answer": 21,
+    "explanation": "כ-21 דקות של ריחוף, ב-25 שניות בכל פעם! בכל טיסה עושים 40–60 קשתות כאלה. השם של המטוס מסביר מה קורה לחלק מהנוסעים.",
+    "id": "space-130",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Space toilet — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Space_toilet",
+        "evidence": [
+          "a $23 million next-generation space toilet called the universal waste management system"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה דולר עלתה האסלה החדשה שנאס״א פיתחה בשביל חלליות ותחנת החלל?",
+    "unit": "דולר",
+    "answer": 23000000,
+    "explanation": "23 מיליון דולר! בלי כוח משיכה, צריך מערכת שאובה מיוחדת כדי שהכול ילך לכיוון הנכון. זו כנראה הישיבה היקרה בעולם.",
+    "id": "space-131",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Ham (chimpanzee) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ham_(chimpanzee)",
+        "evidence": [
+          "ham was trained for 219 hours during a 15-month period"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "לפני שטס לחלל ב-1961, השימפנזה האם התאמן ללחוץ על ידיות, ועל כל תשובה נכונה קיבל כדור בננה. כמה שעות אימון הוא עבר?",
+    "unit": "שעות",
+    "answer": 219,
+    "explanation": "219 שעות במשך 15 חודשים! הקפסולה שלו נחתה באוקיינוס האטלנטי, והוא חולץ באותו היום. השכר על כל העבודה הזאת: כדורי בננה.",
+    "id": "space-132",
+    "origin": "editorial",
+    "year": 1961
   }
 ]

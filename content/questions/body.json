@@ -3893,5 +3893,34 @@
     "explanation": "54.6 ס״מ בלבד – פחות משני סרגלים של 30 ס״מ! הוא היה חקלאי ובעל מלאכה מנפאל, וחי עד גיל 75.",
     "id": "body-136",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1.6 × 7 = 11.2"
+    ],
+    "assumptions": [
+      "עלה בננה גדל עד 1.6 מטר ביום"
+    ],
+    "sources": [
+      {
+        "title": "Banana — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Banana",
+        "evidence": [
+          "with a growth rate of the sheathing leaves of up to 1.6 metres (5.2 ft) per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם השיער שלכם היה צומח בקצב של עלה בננה, כמה מטרים הוא היה מתארך בשבוע אחד?",
+    "unit": "מטר",
+    "answer": 11.2,
+    "explanation": "11.2 מטר בשבוע – בערך גובה של בניין בן ארבע קומות! עלה בננה יכול לגדול עד 1.6 מטר ביום. התור למספרה היה ארוך מאוד.",
+    "id": "body-137",
+    "origin": "editorial"
   }
 ]

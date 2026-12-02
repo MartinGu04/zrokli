@@ -6927,5 +6927,78 @@
     "explanation": "69%! השאר מתחלקים בין מי שנוגס הכול ביחד, מי שמקלף קודם את השוקולד, ומי ש״משטח״ את הקרמבו במכה קלה. וויכוח לאומי שלא ייגמר אף פעם.",
     "id": "israel-215",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,000 ÷ 115 ≈ 17.4 → 17"
+    ],
+    "assumptions": [
+      "צריכה יומית מומלצת: 2,000 קלוריות; קרמבו: כ-115 קלוריות"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "recommended food energy intake per day for a moderately active woman (2000 food calories)"
+        ]
+      },
+      {
+        "title": "קרמבו — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%A8%D7%9E%D7%91%D7%95",
+        "evidence": [
+          "משקלו הכולל הוא כ-24 גרם, והוא מכיל כ-115 קלוריות"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם הייתם אוכלים רק קרמבו כדי לקבל את כל הקלוריות שמבוגר צריך ביום, כמה קרמבו הייתם צריכים לאכול?",
+    "unit": "קרמבו",
+    "answer": 17,
+    "explanation": "כ-17 קרמבו ביום! בכל אחד כ-115 קלוריות. רופאי השיניים של ישראל מבקשים שלא תנסו.",
+    "id": "israel-216",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "40 ק״מ = 40,000 מטר",
+      "40,000 ÷ 343 ≈ 117"
+    ],
+    "assumptions": [
+      "מהירות הקול באוויר (20°): כ-343 מ׳/שנייה; מרחק: כ-40 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Speed of sound — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Speed_of_sound",
+        "evidence": [
+          "at 20 °c (68 °f) , the speed of sound in air is about 343 m/s"
+        ]
+      },
+      {
+        "title": "נמל התעופה בן גוריון — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%A0%D7%9E%D7%9C_%D7%94%D7%AA%D7%A2%D7%95%D7%A4%D7%94_%D7%91%D7%9F_%D7%92%D7%95%D7%A8%D7%99%D7%95%D7%9F",
+        "evidence": [
+          "הנמל שוכן במרחק של כ־40 ק\"מ מ ירושלים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "מישהו צועק חזק מאוד בנמל התעופה בן גוריון. אם הקול היה מגיע עד ירושלים, אחרי כמה שניות היו שומעים אותו שם?",
+    "unit": "שניות",
+    "answer": 117,
+    "explanation": "כמעט שתי דקות! הקול נע באוויר כ-343 מטר בשנייה, והנמל נמצא כ-40 ק״מ מירושלים. עד שזה מגיע, הטיסה כבר המריאה.",
+    "id": "israel-217",
+    "origin": "editorial"
   }
 ]
