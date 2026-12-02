@@ -1,0 +1,25 @@
+# v1.1 batch 147 — beards and birds
+
+@ body 2 fact 1927
+s absurd
+? מה היה אורך הזקן הארוך בהיסטוריה, במטרים, כשבעליו מת ב-1927?
+u מטר
+a 5.33
+e 5.33 מטר – כמעט כמו שתי קומות! הוא התחיל לגדל אותו בגיל 19 ולא התגלח יותר אף פעם, 62 שנה. היום הזקן שמור במוזיאון סמית׳סוניאן בוושינגטון.
+w Hans_Langseth | when he died, his beard measured 5.33 meters (17.5 ft)
+
+@ animals 2 fact 2014
+s absurd
+? בגיל כמה, לפחות, מתה ב-2014 הפלמינגו הזקנה בעולם, בגן החיות של אדלייד באוסטרליה?
+u שנים
+a 83
+e לפחות 83 שנים! קראו לה פשוט ״גרייטר״ (״הגדולה״). היא כנראה בקעה עוד לפני מלחמת העולם השנייה.
+w Flamingo | a greater flamingo who was at least 83 years old and believed to be the oldest in the world, died at the adelaide zoo
+
+@ animals 3 fact
+s surprising
+? פי כמה רגישה ראיית הצבעים של שממית באור חלש, לעומת העין האנושית?
+u פי
+a 350
+e פי 350! רוב השממיות פעילות בלילה, ובזכות זה הן רואות צבעים גם כשאנחנו כבר רואים רק אפור. אז השממית על התקרה רואה אתכם מצוין.
+w Gecko | their colour vision in low light is 350 times more sensitive than human eyes

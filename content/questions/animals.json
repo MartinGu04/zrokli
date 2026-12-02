@@ -4536,5 +4536,52 @@
     "explanation": "21.3 ק״ג – בערך כמו ארבעה-חמישה חתולים רגילים ביחד! בגלל שיאים כאלה, גינס הפסיקו לרשום את ״חיית המחמד הכבדה ביותר״: זה עודד אנשים להאכיל יותר מדי.",
     "id": "animals-169",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Flamingo — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Flamingo",
+        "evidence": [
+          "a greater flamingo who was at least 83 years old and believed to be the oldest in the world, died at the adelaide zoo"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2014,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בגיל כמה, לפחות, מתה ב-2014 הפלמינגו הזקנה בעולם, בגן החיות של אדלייד באוסטרליה?",
+    "unit": "שנים",
+    "answer": 83,
+    "explanation": "לפחות 83 שנים! קראו לה פשוט ״גרייטר״ (״הגדולה״). היא כנראה בקעה עוד לפני מלחמת העולם השנייה.",
+    "id": "animals-170",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Gecko — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gecko",
+        "evidence": [
+          "their colour vision in low light is 350 times more sensitive than human eyes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה רגישה ראיית הצבעים של שממית באור חלש, לעומת העין האנושית?",
+    "unit": "פי",
+    "answer": 350,
+    "explanation": "פי 350! רוב השממיות פעילות בלילה, ובזכות זה הן רואות צבעים גם כשאנחנו כבר רואים רק אפור. אז השממית על התקרה רואה אתכם מצוין.",
+    "id": "animals-171",
+    "origin": "editorial"
   }
 ]

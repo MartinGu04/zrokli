@@ -4051,5 +4051,29 @@
     "explanation": "רק 32%! עוד 32% היו אדישים, ו-36% לא נהנו. אז בפעם הבאה – כדאי לשאול לפני.",
     "id": "body-142",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hans Langseth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hans_Langseth",
+        "evidence": [
+          "when he died, his beard measured 5.33 meters (17.5 ft)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1927,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "מה היה אורך הזקן הארוך בהיסטוריה, במטרים, כשבעליו מת ב-1927?",
+    "unit": "מטר",
+    "answer": 5.33,
+    "explanation": "5.33 מטר – כמעט כמו שתי קומות! הוא התחיל לגדל אותו בגיל 19 ולא התגלח יותר אף פעם, 62 שנה. היום הזקן שמור במוזיאון סמית׳סוניאן בוושינגטון.",
+    "id": "body-143",
+    "origin": "editorial"
   }
 ]
