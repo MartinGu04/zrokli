@@ -4189,5 +4189,74 @@
     "explanation": "26 מטר – בניין של תשע קומות, עם אונייה של עשרות אלפי טונות בפנים! הכול כדי לעבור דרך אגם מלאכותי באמצע היבשה.",
     "id": "world-156",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Leaning Tower of Pisa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa",
+        "evidence": [
+          "the tower has 296 or 294 step"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מדרגות יש עד ראש מגדל פיזה הנטוי?",
+    "unit": "מדרגות",
+    "answer": 296,
+    "explanation": "296 מדרגות (או 294, תלוי את מי שואלים) – וכולן קצת עקומות. אחרי הטיפוס, כל מי שלמעלה מצטלם ״מחזיק״ את המגדל. בכיוון ההפוך.",
+    "id": "world-157",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Empire State Building — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Empire_State_Building",
+        "evidence": [
+          "the building also contains 6514 windows"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה חלונות יש בבניין האמפייר סטייט בניו יורק?",
+    "unit": "חלונות",
+    "answer": 6514,
+    "explanation": "6,514 חלונות! מנקי החלונות שם עובדים כל השנה – וכשהם מגיעים לחלון האחרון, הראשון כבר מלוכלך שוב.",
+    "id": "world-158",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Titanic — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Titanic",
+        "evidence": [
+          "the hull was held together with over three million iron and steel rivets"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מסמרות (ריבטים) החזיקו את גוף הטיטאניק?",
+    "unit": "מסמרות",
+    "answer": 3000000,
+    "explanation": "יותר משלושה מיליון מסמרות! חלקן במכונות הידראוליות וחלקן ביד, אחת-אחת. ובכל זאת, קרחון אחד הספיק.",
+    "id": "world-159",
+    "origin": "editorial"
   }
 ]

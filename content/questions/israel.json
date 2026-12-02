@@ -6054,5 +6054,42 @@
     "explanation": "פי 6! מסילה אחת ברוסיה, ארוכה משש רשתות רכבת ישראל שלמות. ונסיעה בה לוקחת שבוע – גם בלי ״עיכוב קל״.",
     "id": "israel-192",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "240,000,000 ÷ 10,000,000 = 24"
+    ],
+    "assumptions": [
+      "יותר מ-240 מיליון עצים שנטעה קק״ל",
+      "10 מיליון תושבים, עץ ליום כל אחד"
+    ],
+    "sources": [
+      {
+        "title": "Jewish National Fund — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jewish_National_Fund",
+        "evidence": [
+          "planting over 240 million trees in israel"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "אם כל תושב בישראל ייטע עץ אחד בכל יום, תוך כמה ימים יגיעו לכל העצים שנטעה קק״ל לאורך ההיסטוריה?",
+    "unit": "ימים",
+    "answer": 24,
+    "explanation": "תוך 24 ימים בלבד! מאה שנה של נטיעות – בפחות מחודש, אם כולם יוצאים עם שתיל. ט״ו בשבט, גרסה מורחבת.",
+    "id": "israel-193",
+    "origin": "editorial"
   }
 ]
