@@ -2091,5 +2091,28 @@
     "explanation": "כ-123 אלף תמונות – מספיק כדי לצלם 33 תמונות ביום, כל יום, עשר שנים. ועדיין הטלפון יגיד ״אין מקום״.",
     "id": "tech-080",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "1.4 m – length of a peel p50 , the world's smallest car"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר אורכה של המכונית הקטנה בעולם שיוצרה בייצור סדרתי?",
+    "unit": "מטרים",
+    "answer": 1.4,
+    "explanation": "1.4 מטר – פחות מאורך של אופניים! ל״פיל P50״ אין בכלל הילוך אחורי. רוצים לחנות? מרימים אותה ביד ומסובבים.",
+    "id": "tech-081",
+    "origin": "editorial"
   }
 ]

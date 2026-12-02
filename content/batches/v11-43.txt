@@ -1,0 +1,42 @@
+# v1.1 batch 43 — tiny churches, tiny cars, very tall bridges
+
+@ world 1 fact
+s other
+? כמה מטר אורכה של הכנסייה הקטנה בעולם?
+u מטרים
+a 1.29
+e 1.29 מטר בלבד! קטנה יותר ממעלית בבניין. חתונה שם? רק לחתן, לכלה – ואולי לכומר שמחכה בחוץ.
+w Orders_of_magnitude_(length) | 1.29 m – length of the cross island chapel , the smallest church in the world
+
+@ tech 1 fact
+s other
+? כמה מטר אורכה של המכונית הקטנה בעולם שיוצרה בייצור סדרתי?
+u מטרים
+a 1.4
+e 1.4 מטר – פחות מאורך של אופניים! ל״פיל P50״ אין בכלל הילוך אחורי. רוצים לחנות? מרימים אותה ביד ומסובבים.
+w Orders_of_magnitude_(length) | 1.4 m – length of a peel p50 , the world's smallest car
+
+@ world 2 fact 2026
+s other
+? כמה מטר גובהו של הגשר הגבוה בעולם, נכון לסוף 2026?
+u מטרים
+a 625
+e 625 מטר מעל הקרקע – יותר מפי שלושה מגדל עזריאלי העגול. גשר ״חואג׳יאנג״ בסין. מי שמפחד גבהים – שייסע בעיניים עצומות. (לא הנהג.)
+w Orders_of_magnitude_(length) | 625 metres – height of the tallest bridge in the world as of october 2026
+
+@ world 2 fact
+s other
+? כמה מטר אורכה של ״אייקון אוף דה סיז״ – ספינת התענוגות הגדולה בעולם?
+u מטרים
+a 364.75
+e כ-365 מטר – יותר מגובה מגדל אייפל! עיר צפה עם פארקי מים, מסעדות ותור לבופה שמתחיל בשש בבוקר.
+w Orders_of_magnitude_(length) | 364.75 metres – length of the icon of the seas
+
+@ world 2 fact
+s other
+? באיזה גובה, במטרים, עובר הכביש הגבוה בעולם, בצ׳ילה?
+u מטרים
+a 5800
+e כ-5,800 מטר – כמעט בגובה פסגת הקילימנג׳רו! ושם האוויר כל כך דליל, שגם המנוע של הרכב מתנשף.
+m Source row: 5.8 km elevation of Cerro Aucanquilcha, highest road in the world = 5,800 metres.
+w Orders_of_magnitude_(length) | 5.8 km – elevation of cerro aucanquilcha, highest road in the world

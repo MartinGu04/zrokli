@@ -3247,5 +3247,99 @@
     "explanation": "כ-0.17 מ״מ – פחות מעובי של דף נייר! כדור הארץ, עם כל ההרים שלו, חלק יותר מכדור כדורסל אמיתי.",
     "id": "world-122",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "1.29 m – length of the cross island chapel , the smallest church in the world"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר אורכה של הכנסייה הקטנה בעולם?",
+    "unit": "מטרים",
+    "answer": 1.29,
+    "explanation": "1.29 מטר בלבד! קטנה יותר ממעלית בבניין. חתונה שם? רק לחתן, לכלה – ואולי לכומר שמחכה בחוץ.",
+    "id": "world-123",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "625 metres – height of the tallest bridge in the world as of october 2026"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2026,
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר גובהו של הגשר הגבוה בעולם, נכון לסוף 2026?",
+    "unit": "מטרים",
+    "answer": 625,
+    "explanation": "625 מטר מעל הקרקע – יותר מפי שלושה מגדל עזריאלי העגול. גשר ״חואג׳יאנג״ בסין. מי שמפחד גבהים – שייסע בעיניים עצומות. (לא הנהג.)",
+    "id": "world-124",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "364.75 metres – length of the icon of the seas"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר אורכה של ״אייקון אוף דה סיז״ – ספינת התענוגות הגדולה בעולם?",
+    "unit": "מטרים",
+    "answer": 364.75,
+    "explanation": "כ-365 מטר – יותר מגובה מגדל אייפל! עיר צפה עם פארקי מים, מסעדות ותור לבופה שמתחיל בשש בבוקר.",
+    "id": "world-125",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "5.8 km – elevation of cerro aucanquilcha, highest road in the world"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "באיזה גובה, במטרים, עובר הכביש הגבוה בעולם, בצ׳ילה?",
+    "unit": "מטרים",
+    "answer": 5800,
+    "explanation": "כ-5,800 מטר – כמעט בגובה פסגת הקילימנג׳רו! ושם האוויר כל כך דליל, שגם המנוע של הרכב מתנשף.",
+    "id": "world-126",
+    "origin": "editorial",
+    "manualCheck": "Source row: 5.8 km elevation of Cerro Aucanquilcha, highest road in the world = 5,800 metres."
   }
 ]
