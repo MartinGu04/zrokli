@@ -1,0 +1,41 @@
+# v1.1 batch 141 — record-breaking silliness
+
+@ animals 2 fact 1986
+s absurd
+? החתול הכבד ביותר ברשומות גינס היה צריך לנסוע במריצה. כמה קילו הוא שקל?
+u ק"ג
+a 21.3
+e 21.3 ק״ג – בערך כמו ארבעה-חמישה חתולים רגילים ביחד! בגלל שיאים כאלה, גינס הפסיקו לרשום את ״חיית המחמד הכבדה ביותר״: זה עודד אנשים להאכיל יותר מדי.
+w Guinness_World_Records | the winner for heaviest cat, himmy, had to be transported in a wheelbarrow and weighed 21.3 kg
+
+@ everyday 2 fact 1994
+s absurd
+? מה היה הקוטר, בסנטימטרים, של בועת המסטיק הגדולה ביותר שנופחה, בשיא מ-1994?
+u ס"מ
+a 58
+e 58 ס״מ – בגודל של כדור פיטנס קטן! היא נעזרה בידיים כדי לעצב את הבועה. בלי ידיים, השיא ״רק״ 51 ס״מ.
+w Bubble_gum | which was 23 inches (58 cm) in diameter
+
+@ everyday 3 fact 2022
+s absurd
+? כמה מטרים טס מטוס הנייר שקבע שיא עולם ב-2022?
+u מטר
+a 77
+e 76.99 מטר! השיא הקודם, מ-2012, היה 69 מטר – ומאז 2022 השיא כבר נשבר שוב. מתברר שקיפול מטוסי נייר הוא עסק תחרותי מאוד.
+w Paper_airplane | kim kyu tae set a new record of 252 feet 7 inches (76.99 m) in 2022
+
+@ everyday 3 fact 2012
+s absurd
+? כמה דקות הסתובב יו-יו ״במקום״ (בלי לעלות חזרה) בשיא העולם של 2012?
+u דקות
+a 30
+e יותר מ-30 דקות של סיבוב רצוף! יו-יו זול מסתובב 10–20 שניות, ויו-יו עם מיסב כדורי – כמה דקות. לשיא הזה כבר צריך הנדסה רצינית.
+w Yo-yo | the transaxle yo-yo sleep time record was broken by the c3yoyodesign bth, with a time of 30:28.30 minutes
+
+@ everyday 2 fact
+s everyday
+? לאיזה גובה, במטרים, יכול ספורטאי מקצועי לקפוץ על טרמפולינה תחרותית?
+u מטר
+a 10
+e עד 10 מטר – כמו קומה שלישית בבניין! ובזמן הזה הם מספיקים כמה סלטות וסיבובים. על הטרמפולינה בחצר, עדיף להישאר בגובה נמוך.
+w Trampoline | a skilled athlete can bounce to a height of up to 10 metres

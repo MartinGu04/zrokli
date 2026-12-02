@@ -4118,5 +4118,100 @@
     "explanation": "בכ-9%! לכן בקבוק מלא שנשכח במקפיא מתפוצץ, ולכן קרח צף על המים.",
     "id": "everyday-141",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bubble gum — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bubble_gum",
+        "evidence": [
+          "which was 23 inches (58 cm) in diameter"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1994,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "מה היה הקוטר, בסנטימטרים, של בועת המסטיק הגדולה ביותר שנופחה, בשיא מ-1994?",
+    "unit": "ס\"מ",
+    "answer": 58,
+    "explanation": "58 ס״מ – בגודל של כדור פיטנס קטן! היא נעזרה בידיים כדי לעצב את הבועה. בלי ידיים, השיא ״רק״ 51 ס״מ.",
+    "id": "everyday-142",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Paper airplane — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paper_airplane",
+        "evidence": [
+          "kim kyu tae set a new record of 252 feet 7 inches (76.99 m) in 2022"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2022,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטרים טס מטוס הנייר שקבע שיא עולם ב-2022?",
+    "unit": "מטר",
+    "answer": 77,
+    "explanation": "76.99 מטר! השיא הקודם, מ-2012, היה 69 מטר – ומאז 2022 השיא כבר נשבר שוב. מתברר שקיפול מטוסי נייר הוא עסק תחרותי מאוד.",
+    "id": "everyday-143",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Yo-yo — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yo-yo",
+        "evidence": [
+          "the transaxle yo-yo sleep time record was broken by the c3yoyodesign bth, with a time of 30:28.30 minutes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2012,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה דקות הסתובב יו-יו ״במקום״ (בלי לעלות חזרה) בשיא העולם של 2012?",
+    "unit": "דקות",
+    "answer": 30,
+    "explanation": "יותר מ-30 דקות של סיבוב רצוף! יו-יו זול מסתובב 10–20 שניות, ויו-יו עם מיסב כדורי – כמה דקות. לשיא הזה כבר צריך הנדסה רצינית.",
+    "id": "everyday-144",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Trampoline — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Trampoline",
+        "evidence": [
+          "a skilled athlete can bounce to a height of up to 10 metres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "לאיזה גובה, במטרים, יכול ספורטאי מקצועי לקפוץ על טרמפולינה תחרותית?",
+    "unit": "מטר",
+    "answer": 10,
+    "explanation": "עד 10 מטר – כמו קומה שלישית בבניין! ובזמן הזה הם מספיקים כמה סלטות וסיבובים. על הטרמפולינה בחצר, עדיף להישאר בגובה נמוך.",
+    "id": "everyday-145",
+    "origin": "editorial"
   }
 ]

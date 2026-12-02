@@ -4512,5 +4512,29 @@
     "explanation": "כמעט 100 מעלות – כמו מים רותחים! תגובה כימית בגוף שלה מחממת את התערובת, וחלק ממנה הופך לאדים ונורה החוצה בפיצוץ קטן.",
     "id": "animals-168",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Guinness World Records — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Guinness_World_Records",
+        "evidence": [
+          "the winner for heaviest cat, himmy, had to be transported in a wheelbarrow and weighed 21.3 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1986,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "החתול הכבד ביותר ברשומות גינס היה צריך לנסוע במריצה. כמה קילו הוא שקל?",
+    "unit": "ק\"ג",
+    "answer": 21.3,
+    "explanation": "21.3 ק״ג – בערך כמו ארבעה-חמישה חתולים רגילים ביחד! בגלל שיאים כאלה, גינס הפסיקו לרשום את ״חיית המחמד הכבדה ביותר״: זה עודד אנשים להאכיל יותר מדי.",
+    "id": "animals-169",
+    "origin": "editorial"
   }
 ]
