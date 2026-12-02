@@ -4483,6 +4483,26 @@
    "notes": []
   }
  },
+ "animals-125": {
+  "ok": true,
+  "hash": "1e00ce9608065152",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "body-001": {
   "ok": true,
   "hash": "39f4cbf59e55f0ee",
@@ -15140,6 +15160,31 @@
    "notes": []
   }
  },
+ "israel-178": {
+  "ok": true,
+  "hash": "0e103bdc729283d4",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "money-001": {
   "ok": true,
   "hash": "c19d64a3e1b4c177",
@@ -18734,6 +18779,26 @@
    "value": "n/a",
    "unit": "n/a",
    "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "space-117": {
+  "ok": true,
+  "hash": "b011547d8160753c",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
    "year": "n/a",
    "evidence": "ok",
    "notes": []
@@ -23597,6 +23662,26 @@
  "world-142": {
   "ok": true,
   "hash": "af32d6b755ae0527",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-143": {
+  "ok": true,
+  "hash": "0824125bebd39aa9",
   "checkedAt": "2026-12-02",
   "sources": [
    {

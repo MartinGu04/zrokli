@@ -1,0 +1,42 @@
+# v1.1 batch 66 — Sydney harbours, Egyptian dams vs pyramids, the slow wobble of Earth
+
+@ israel 2 estimate
+s absurd
+? באוסטרליה מודדים נפח ב״סידהרב״ – הנפח של נמל סידני. כמה סידהרבים של מים יש בכנרת?
+u סידהרבים
+a 8
+e 8 סידהרבים! יחידת מידה אמיתית שאוסטרלים משתמשים בה כדי לתאר כמויות מים ענקיות. אצלנו, כמובן, אנחנו מודדים הכול בכנרות.
+c 4,000,000,000 ÷ 500,000,000 = 8
+h סידהרב: כ-5×10⁸ מ״ק
+h הכנרת: כ-4 קמ״ק
+w Orders_of_magnitude_(volume) | one sydharb —volume of sydney harbour
+w Sea_of_Galilee | water volume 4 km 3
+
+@ world 3 estimate
+s absurd
+? סכר אסואן במצרים מכיל חומר בנפח של כמה פירמידות גיזה?
+u פירמידות
+a 16.5
+e כ-16.5 פירמידות! מצרים העתיקה בנתה פירמידה אחת לפרעה. מצרים המודרנית בנתה שש-עשרה וחצי – בסכר אחד, על אותו נילוס.
+c 43,000,000 ÷ 2,600,600 ≈ 16.5
+h נפח סכר אסואן: 4.3×10⁷ מ״ק
+h נפח האבן בפירמידה הגדולה: 2,600,600 מ״ק
+w Orders_of_magnitude_(volume) | volume of aswan dam | volume of stone in the great pyramid of giza
+
+@ space 3 fact
+s other
+? כל כמה שנים משלים ציר כדור הארץ ״נדנוד״ שלם, כמו סביבון מאט?
+u שנים
+a 25800
+e כ-25,800 שנה! בגלל הנדנוד הזה, כוכב הצפון של היום לא יהיה כוכב הצפון בעוד כמה אלפי שנים. כדאי לעדכן את המפות.
+m Source row: "814 Gs (25.8 ka): the approximate time for the cycle of precession of the Earth's axis" = 25,800 years.
+w Orders_of_magnitude_(time) | the approximate time for the cycle of precession of the earth's axis
+
+@ animals 3 fact
+s other
+? כמה שנים, בממוצע, ״חי״ מין ביולוגי על כדור הארץ, עד שהוא נכחד או הופך למשהו אחר?
+u שנים
+a 4000000
+e כ-4 מיליון שנה. בני האדם המודרניים קיימים בערך 300 אלף שנה – אז מבחינה סטטיסטית, אנחנו עדיין בגן.
+m Source row: "130 Ts (4 Ma): the typical lifetime of a biological species on Earth" = 4 million years.
+w Orders_of_magnitude_(time) | the typical lifetime of a biological species on earth

@@ -3402,5 +3402,29 @@
     "explanation": "כ-2.5 שניות ממטולה לאילת! זה החפץ המהיר ביותר שבני אדם בנו. בשביל פרקר, כל המדינה היא סיבוב בכיכר.",
     "id": "space-116",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "the approximate time for the cycle of precession of the earth's axis"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כל כמה שנים משלים ציר כדור הארץ ״נדנוד״ שלם, כמו סביבון מאט?",
+    "unit": "שנים",
+    "answer": 25800,
+    "explanation": "כ-25,800 שנה! בגלל הנדנוד הזה, כוכב הצפון של היום לא יהיה כוכב הצפון בעוד כמה אלפי שנים. כדאי לעדכן את המפות.",
+    "manualCheck": "Source row: \"814 Gs (25.8 ka): the approximate time for the cycle of precession of the Earth's axis\" = 25,800 years.",
+    "id": "space-117",
+    "origin": "editorial"
   }
 ]

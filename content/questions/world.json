@@ -3779,5 +3779,36 @@
     "explanation": "כ-60 שנה בלבד! ההערכות משתנות כל הזמן, אבל הכיוון ברור: הנפט שנוצר במשך מיליוני שנים נשרף אצלנו בשני דורות.",
     "id": "world-142",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "43,000,000 ÷ 2,600,600 ≈ 16.5"
+    ],
+    "assumptions": [
+      "נפח סכר אסואן: 4.3×10⁷ מ״ק",
+      "נפח האבן בפירמידה הגדולה: 2,600,600 מ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "volume of aswan dam",
+          "volume of stone in the great pyramid of giza"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "סכר אסואן במצרים מכיל חומר בנפח של כמה פירמידות גיזה?",
+    "unit": "פירמידות",
+    "answer": 16.5,
+    "explanation": "כ-16.5 פירמידות! מצרים העתיקה בנתה פירמידה אחת לפרעה. מצרים המודרנית בנתה שש-עשרה וחצי – בסכר אחד, על אותו נילוס.",
+    "id": "world-143",
+    "origin": "editorial"
   }
 ]

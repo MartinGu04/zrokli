@@ -5493,5 +5493,42 @@
     "explanation": "פי 8.9! לפריז לקח יותר ממאה שנה להגיע לשם. אז יש תקווה – אולי ב-2140 גם לנו יהיה מטרו כזה.",
     "id": "israel-177",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4,000,000,000 ÷ 500,000,000 = 8"
+    ],
+    "assumptions": [
+      "סידהרב: כ-5×10⁸ מ״ק",
+      "הכנרת: כ-4 קמ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "one sydharb —volume of sydney harbour"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "water volume 4 km 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "באוסטרליה מודדים נפח ב״סידהרב״ – הנפח של נמל סידני. כמה סידהרבים של מים יש בכנרת?",
+    "unit": "סידהרבים",
+    "answer": 8,
+    "explanation": "8 סידהרבים! יחידת מידה אמיתית שאוסטרלים משתמשים בה כדי לתאר כמויות מים ענקיות. אצלנו, כמובן, אנחנו מודדים הכול בכנרות.",
+    "id": "israel-178",
+    "origin": "editorial"
   }
 ]

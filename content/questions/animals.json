@@ -3332,5 +3332,29 @@
     "explanation": "פי 11.7! גדר אחת, 5,614 ק״מ, שנבנתה כדי להרחיק כלבי בר מהכבשים. אצלנו כל גדר כזאת הייתה נתקעת בוועדה.",
     "id": "animals-124",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "the typical lifetime of a biological species on earth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה שנים, בממוצע, ״חי״ מין ביולוגי על כדור הארץ, עד שהוא נכחד או הופך למשהו אחר?",
+    "unit": "שנים",
+    "answer": 4000000,
+    "explanation": "כ-4 מיליון שנה. בני האדם המודרניים קיימים בערך 300 אלף שנה – אז מבחינה סטטיסטית, אנחנו עדיין בגן.",
+    "manualCheck": "Source row: \"130 Ts (4 Ma): the typical lifetime of a biological species on Earth\" = 4 million years.",
+    "id": "animals-125",
+    "origin": "editorial"
   }
 ]
