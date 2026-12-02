@@ -3638,5 +3638,44 @@
     "explanation": "פי 6.4 מיליון! לכן אסור להסתכל ישירות על השמש, ואילו במסך אתם בוהים שמונה שעות ביום. (גם זה לא מומלץ, אבל מסיבות אחרות.)",
     "id": "space-123",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "570,000,000 ניוטון ÷ 9.8 ≈ 58,200,000 ק״ג = 58,200 טון",
+      "58,200 ÷ 7,300 ≈ 8"
+    ],
+    "assumptions": [
+      "כוח אור השמש על כדור הארץ: כ-570 מגה-ניוטון (הערכה פשטנית)",
+      "שלד מגדל אייפל: 7,300 טון"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (force) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(force)",
+        "evidence": [
+          "simplistic estimate of force of sunlight on earth",
+          "nominal weight of a 1 kg (2.2 lb) object at sea level on earth"
+        ]
+      },
+      {
+        "title": "Eiffel Tower — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+        "evidence": [
+          "the puddle iron (wrought iron) of the eiffel tower weighs 7300 tonnes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אור השמש ״דוחף״ את כדור הארץ בכוח השקול למשקל של כמה מגדלי אייפל?",
+    "unit": "מגדלים",
+    "answer": 8,
+    "explanation": "כשמונה מגדלי אייפל! אור, שאין לו משקל, דוחף כל הזמן – אבל כדור הארץ כבד כל כך שהוא פשוט לא שם לב.",
+    "id": "space-124",
+    "origin": "editorial"
   }
 ]

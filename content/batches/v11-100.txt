@@ -1,0 +1,27 @@
+# v1.1 batch 100 — standing on eggs, sunlight pushing Earth
+
+@ food 2 estimate
+s absurd
+? על כמה ביצים צריך לעמוד, אם המשקל מתחלק שווה, כדי שאדם של 70 ק״ג לא ישבור אף אחת?
+u ביצים
+a 14
+e על כ-14 ביצים! זה תרגיל מפורסם בשיעורי פיזיקה – וזה עובד, כל עוד אף אחד לא זז. מומלץ לנסות עם ניילון מתחת.
+c 50 ניוטון ÷ 9.8 ≈ 5.1 ק״ג שכל ביצה מחזיקה
+c 70 ÷ 5.1 ≈ 13.7 → 14
+h ביצה נשברת בכוח ממוצע של 50 ניוטון
+h המשקל מתחלק בדיוק שווה בין הביצים
+w Orders_of_magnitude_(force) | average force to break the shell of a chicken egg from a young hen | nominal weight of a 1 kg (2.2 lb) object at sea level on earth
+w Orders_of_magnitude_(mass) | 70 kg adult human
+
+@ space 3 estimate
+s absurd
+? אור השמש ״דוחף״ את כדור הארץ בכוח השקול למשקל של כמה מגדלי אייפל?
+u מגדלים
+a 8
+e כשמונה מגדלי אייפל! אור, שאין לו משקל, דוחף כל הזמן – אבל כדור הארץ כבד כל כך שהוא פשוט לא שם לב.
+c 570,000,000 ניוטון ÷ 9.8 ≈ 58,200,000 ק״ג = 58,200 טון
+c 58,200 ÷ 7,300 ≈ 8
+h כוח אור השמש על כדור הארץ: כ-570 מגה-ניוטון (הערכה פשטנית)
+h שלד מגדל אייפל: 7,300 טון
+w Orders_of_magnitude_(force) | simplistic estimate of force of sunlight on earth | nominal weight of a 1 kg (2.2 lb) object at sea level on earth
+w Eiffel_Tower | the puddle iron (wrought iron) of the eiffel tower weighs 7300 tonnes

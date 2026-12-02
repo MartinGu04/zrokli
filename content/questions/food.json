@@ -2623,5 +2623,44 @@
     "explanation": "כ-5 ק״ג – יותר מחתול בית שלם! הצורה המעוגלת מפזרת את הלחץ. לכן קשה לשבור ביצה כשלוחצים מהקצוות, וקל כשמכים בשולי הקערה.",
     "id": "food-094",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "50 ניוטון ÷ 9.8 ≈ 5.1 ק״ג שכל ביצה מחזיקה",
+      "70 ÷ 5.1 ≈ 13.7 → 14"
+    ],
+    "assumptions": [
+      "ביצה נשברת בכוח ממוצע של 50 ניוטון",
+      "המשקל מתחלק בדיוק שווה בין הביצים"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (force) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(force)",
+        "evidence": [
+          "average force to break the shell of a chicken egg from a young hen",
+          "nominal weight of a 1 kg (2.2 lb) object at sea level on earth"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "70 kg adult human"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "על כמה ביצים צריך לעמוד, אם המשקל מתחלק שווה, כדי שאדם של 70 ק״ג לא ישבור אף אחת?",
+    "unit": "ביצים",
+    "answer": 14,
+    "explanation": "על כ-14 ביצים! זה תרגיל מפורסם בשיעורי פיזיקה – וזה עובד, כל עוד אף אחד לא זז. מומלץ לנסות עם ניילון מתחת.",
+    "id": "food-095",
+    "origin": "editorial"
   }
 ]
