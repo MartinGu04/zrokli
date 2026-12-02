@@ -28201,5 +28201,95 @@
    "evidence": "ok",
    "notes": []
   }
+ },
+ "world-196": {
+  "ok": true,
+  "hash": "685bff35df3c31b1",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Azrieli_Center",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-197": {
+  "ok": true,
+  "hash": "872c30cff760a0cf",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-198": {
+  "ok": true,
+  "hash": "ea42cfe04ff06d64",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Skyscraper",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Skyscraper",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-199": {
+  "ok": true,
+  "hash": "6f34f9019d547b03",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Skyscraper",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
  }
 }

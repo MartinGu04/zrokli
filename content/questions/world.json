@@ -5256,5 +5256,130 @@
     "explanation": "כ-200 דולר בקיץ אחד – כך לפי פנקסי החשבונות של סוחר מניו יורק. הנשיא הראשון של ארה״ב, מסתבר, אהב גלידה.",
     "id": "world-195",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "200 − 187 = 13"
+    ],
+    "assumptions": [
+      "צינור הצריח: 200 מטר; מגדל עזריאלי העגול: 187 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Burj Khalifa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+        "evidence": [
+          "the central pinnacle pipe weighs 350 tonnes (390 short tons; 340 long tons) and has a height of 200 m"
+        ]
+      },
+      {
+        "title": "Azrieli Center — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Azrieli_Center",
+        "evidence": [
+          "height roof circular: 187 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "רק הצינור שבקצה הצריח של בורג׳ ח׳ליפה – בכמה מטרים הוא גבוה ממגדל עזריאלי העגול כולו?",
+    "unit": "מטר",
+    "answer": 13,
+    "explanation": "בכ-13 מטר! הצינור המרכזי בראש הצריח לבדו גבוה 200 מטר ושוקל 350 טון. וזה רק ״הקישוט״ בקצה.",
+    "id": "world-196",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3,600 ÷ 18 = 200"
+    ],
+    "assumptions": [
+      "צפירה כל 18 שניות"
+    ],
+    "sources": [
+      {
+        "title": "Golden Gate Bridge — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
+        "evidence": [
+          "producing a 2-second blast every 18 seconds"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בלילה ערפילי, כמה פעמים בשעה צופרת צופרי הערפל שמתחת לגשר שער הזהב?",
+    "unit": "פעמים",
+    "answer": 200,
+    "explanation": "כ-200 פעמים בשעה – צפירה של שתי שניות כל 18 שניות. ב-2013 אחד הצופרים נתקע וצפר בלי הפסקה כמעט שעה, באמצע הלילה.",
+    "id": "world-197",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "אמצע המאה ה-26 לפנה״ס ≈ 2550 לפנה״ס",
+      "2,550 + 1,311 − 1 = 3,860"
+    ],
+    "assumptions": [
+      "נבנתה במאה ה-26 לפנה״ס; נעקפה ב-1311"
+    ],
+    "sources": [
+      {
+        "title": "Skyscraper — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Skyscraper",
+        "evidence": [
+          "the tallest structure in ancient times was the 146 m (479 ft) great pyramid of giza in ancient egypt , built in the 26th century bc"
+        ]
+      },
+      {
+        "title": "Skyscraper — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Skyscraper",
+        "evidence": [
+          "the 160 m (520 ft) lincoln cathedral having exceeded it in 1311"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "הפירמידה הגדולה בגיזה הייתה המבנה הגבוה בעולם עד שקתדרלת לינקולן עקפה אותה, ב-1311. כמה שנים בערך היא החזיקה בשיא?",
+    "unit": "שנים",
+    "answer": 3860,
+    "explanation": "כ-3,860 שנה! הפירמידה (146 מטר) נבנתה במאה ה-26 לפני הספירה. ובסוף, גם הצריח של הקתדרלה התמוטט.",
+    "id": "world-198",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Skyscraper — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Skyscraper",
+        "evidence": [
+          "a florentine law of 1251 decreed that all urban buildings be immediately reduced to less than 26 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "חוק בפירנצה של המאה ה-13 הורה לקצר מיד את כל הבניינים בעיר. מתחת לאיזה גובה, במטרים?",
+    "unit": "מטר",
+    "answer": 26,
+    "explanation": "26 מטר – בערך בניין של שמונה קומות! כל מגדל גבוה יותר היה צריך ״להתקצר״ מיד.",
+    "id": "world-199",
+    "origin": "editorial"
   }
 ]
