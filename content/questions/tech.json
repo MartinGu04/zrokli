@@ -2017,7 +2017,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "tech",
     "difficulty": 1,
     "kind": "estimate",
@@ -2028,7 +2028,8 @@
     "answer": 1.4,
     "explanation": "תמונה אחת וקצת! בשנות ה-90 העברתם עבודה שלמה על דיסקט. היום הטלפון מצלם תמונה אחת שלא נכנסת בעשרה.",
     "id": "tech-078",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 editorial: template clone of a newer question"
   },
   {
     "calculation": [

@@ -2608,7 +2608,7 @@
         ]
       }
     ],
-    "status": "published",
+    "status": "rejected",
     "category": "space",
     "difficulty": 2,
     "kind": "estimate",
@@ -2619,7 +2619,8 @@
     "answer": 870,
     "explanation": "כ-870 פסנתרי כנף שמרחפים מעל הראש שלכם. מספיק לתזמורת שמנגנת בחוסר משקל – רק שאף צליל לא יגיע אליכם.",
     "id": "space-095",
-    "origin": "editorial"
+    "origin": "editorial",
+    "retiredReason": "v1.1 editorial: template clone of a newer question"
   },
   {
     "calculation": [
