@@ -4113,5 +4113,81 @@
     "explanation": "כ-237 ק״מ – חצי כביש 90, בלי לזוז מהקיר! מחוג באורך 4.3 מטר, שמסתובב 24 פעמים ביום כבר יותר מ-150 שנה.",
     "id": "world-153",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Statue of Liberty — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+        "evidence": [
+          "index finger 8 ft 1 in 2.44 m"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "2.45 m – highest high jump by a human ( javier sotomayor )"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר אורכה של האצבע המורה של פסל החירות?",
+    "unit": "מטרים",
+    "answer": 2.44,
+    "explanation": "2.44 מטר – כמעט בדיוק שיא העולם בקפיצה לגובה (2.45)! אצבע אחת גבוהה יותר מכל שחקן כדורסל שאי פעם שיחק.",
+    "id": "world-154",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Burj Khalifa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+        "evidence": [
+          "more than 26000 reflective glass panels"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה לוחות זכוכית מבריקים מכסים את בורג׳ ח׳ליפה?",
+    "unit": "לוחות",
+    "answer": 26000,
+    "explanation": "יותר מ-26,000 לוחות! ניקוי החלונות לוקח חודשים – וכשמסיימים, מתחילים שוב מלמעלה. העבודה הכי עם נוף בעולם.",
+    "id": "world-155",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Panama Canal — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Panama_Canal",
+        "evidence": [
+          "gatun lake , an artificial fresh water lake 26 meters (85 ft) above sea l"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "לאיזה גובה מעל פני הים מרימים התאים של תעלת פנמה את האוניות?",
+    "unit": "מטרים",
+    "answer": 26,
+    "explanation": "26 מטר – בניין של תשע קומות, עם אונייה של עשרות אלפי טונות בפנים! הכול כדי לעבור דרך אגם מלאכותי באמצע היבשה.",
+    "id": "world-156",
+    "origin": "editorial"
   }
 ]
