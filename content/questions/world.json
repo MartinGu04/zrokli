@@ -3365,5 +3365,68 @@
     "id": "world-127",
     "origin": "editorial",
     "manualCheck": "Source row: 1.008 km proposed height of the Jeddah Tower = 1,008 metres."
+  },
+  {
+    "calculation": [
+      "8,300,000,000 דקות ÷ 60 ≈ 138,000,000 שעות",
+      "138,000,000 ÷ 8,766 ≈ 15,800"
+    ],
+    "assumptions": [
+      "דקה בדיוק לכל אדם, בלי הפסקות",
+      "כ-8.3 מיליארד בני אדם"
+    ],
+    "sources": [
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כל בני האדם בעולם יעמדו בתור אחד לשירותים, דקה לכל אחד, כמה שנים יימשך התור?",
+    "unit": "שנים",
+    "answer": 15800,
+    "explanation": "כ-15,800 שנה! מי שעומד בסוף יחכה בערך פי שלושה מכל ההיסטוריה הכתובה. וכמובן, תמיד מישהו עוקף.",
+    "id": "world-128",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "בכל דקה כל יודע מוסיף שניים → מספר היודעים גדל פי 3",
+      "‏3²⁰ ≈ 3,500,000,000 – עוד לא מספיק; ‏3²¹ ≈ 10,500,000,000 – כבר כולם",
+      "מספר הדקות: log₃ 8,300,000,000 ≈ 20.8 → 21"
+    ],
+    "assumptions": [
+      "כל מי שיודע מספר לשני אנשים חדשים בכל דקה, ואף אחד לא שומע פעמיים",
+      "כ-8.3 מיליארד בני אדם"
+    ],
+    "sources": [
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "שמועה: כל מי ששומע אותה מספר לשני אנשים חדשים בכל דקה. תוך כמה דקות כל בני האדם בעולם יודעים?",
+    "unit": "דקות",
+    "answer": 21,
+    "explanation": "תוך כ-21 דקות בלבד! בכל דקה מספר היודעים גדל פי 3 – וזה מתפוצץ מהר מאוד. בגלל זה קבוצות הוואטסאפ של ההורים עובדות כל כך טוב.",
+    "id": "world-129",
+    "origin": "editorial"
   }
 ]

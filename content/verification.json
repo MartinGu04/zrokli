@@ -13835,6 +13835,46 @@
    "notes": []
   }
  },
+ "israel-154": {
+  "ok": true,
+  "hash": "1ee4cba4f03377b6",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-155": {
+  "ok": true,
+  "hash": "22ae9060d57ef0e5",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "money-001": {
   "ok": true,
   "hash": "c19d64a3e1b4c177",
@@ -21644,6 +21684,46 @@
    "notes": [
     "unit verified manually: Source row: 1.008 km proposed height of the Jeddah Tower = 1,008 metres."
    ]
+  }
+ },
+ "world-128": {
+  "ok": true,
+  "hash": "b9d1e3dfee5be5a4",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/World_population",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-129": {
+  "ok": true,
+  "hash": "862b906905b1f912",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/World_population",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
   }
  }
 }
