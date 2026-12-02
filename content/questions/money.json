@@ -1159,5 +1159,43 @@
     "explanation": "רק כ-4 בריכות! כל הזהב בהיסטוריה, כל הטבעות, המטילים והכתרים – נכנסים בארבע בריכות. בגלל זה הוא כל כך יקר.",
     "id": "money-044",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "72 פעימות × 1,440 דקות ≈ 103,700 פעימות ביום",
+      "103,700 אגורות ÷ 100 ≈ 1,037"
+    ],
+    "assumptions": [
+      "דופק של 72 פעימות בדקה, כל היום",
+      "שקל = 100 אגורות"
+    ],
+    "sources": [
+      {
+        "title": "Heart — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Heart",
+        "evidence": [
+          "close to 72 beats per minute"
+        ]
+      },
+      {
+        "title": "שקל חדש — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%A9%D7%A7%D7%9C_%D7%97%D7%93%D7%A9",
+        "evidence": [
+          "השקל החדש מחולק ל-100 אגורות"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "אם הייתם מקבלים אגורה על כל פעימת לב, כמה שקלים הייתם מרוויחים ביום?",
+    "unit": "ש\"ח",
+    "answer": 1040,
+    "explanation": "כ-1,040 ש״ח ביום – בלי לקום מהספה! ובחודש עם כמה סרטי אימה, אולי אפילו העלאה במשכורת.",
+    "id": "money-045",
+    "origin": "editorial"
   }
 ]

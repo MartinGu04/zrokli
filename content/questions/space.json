@@ -2245,5 +2245,78 @@
     "explanation": "כ-3,800 ק״מ – בערך מתל אביב ללונדון, בזמן שהאור עושה מסע של 150 מיליון ק״מ. עדיין, לא רע בשביל מעבדה מעופפת.",
     "id": "space-084",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "29.78 ק״מ בשנייה × 9.58 שניות ≈ 285"
+    ],
+    "assumptions": [
+      "מהירות כדור הארץ במסלול: 29.78 ק״מ בשנייה",
+      "שיא העולם ב-100 מטר: 9.58 שניות"
+    ],
+    "sources": [
+      {
+        "title": "Earth's orbit — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth's_orbit",
+        "evidence": [
+          "earth's orbital speed averages 29.78 km/s"
+        ]
+      },
+      {
+        "title": "Usain Bolt — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Usain_Bolt",
+        "evidence": [
+          "with 9.58 seconds in 2009"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בזמן שאוסיין בולט רץ 100 מטר בשיא העולם, כמה קילומטרים עבר כדור הארץ במסלולו סביב השמש?",
+    "unit": "ק\"מ",
+    "answer": 285,
+    "explanation": "כ-285 ק״מ – בערך מתל אביב לאילת, בתשע וחצי שניות! אז בעצם, כולנו רצים מהר יותר מבולט. רק בלי להזיע.",
+    "id": "space-085",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "299,792 ק״מ בשנייה × 0.125 שניות ≈ 37,500"
+    ],
+    "assumptions": [
+      "מצמוץ: 125 אלפיות שנייה (אמצע הטווח 100–150)"
+    ],
+    "sources": [
+      {
+        "title": "Speed of light — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+        "evidence": [
+          "299792458 metres per second"
+        ]
+      },
+      {
+        "title": "Blinking — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blinking",
+        "evidence": [
+          "the duration of a blink is on average 100–150 milliseconds"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים עובר האור בזמן מצמוץ אחד של העין?",
+    "unit": "ק\"מ",
+    "answer": 37500,
+    "explanation": "כ-37,500 ק״מ – כמעט הקפה שלמה של כדור הארץ, בזמן שעצמתם את העיניים. אז לא, לא פספסתם כלום. האור כן.",
+    "id": "space-086",
+    "origin": "editorial"
   }
 ]

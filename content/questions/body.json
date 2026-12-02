@@ -2368,5 +2368,80 @@
     "explanation": "כ-100 אלף ק״מ – פעמיים וחצי מסביב לכדור הארץ! צינורות דקים כל כך שתאי דם עוברים בהם בטור, אחד-אחד.",
     "id": "body-086",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8,300,000,000 × 0.128 ק״ג ≈ 1,060,000,000 ק״ג ביום",
+      "1,060,000,000 ק״ג ≈ 1,060,000 מ״ק",
+      "1,060,000 ÷ 2,500 ≈ 425"
+    ],
+    "assumptions": [
+      "אדם ממוצע: 128 גרם ביום",
+      "צפיפות קרובה לזו של מים (טון למטר מעוקב)"
+    ],
+    "sources": [
+      {
+        "title": "Human feces — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_feces",
+        "evidence": [
+          "healthy humans eliminate 128 g of fresh feces per person per day"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה בריכות אולימפיות של קקי מייצרת האנושות בכל יום?",
+    "unit": "בריכות",
+    "answer": 425,
+    "explanation": "כ-425 בריכות אולימפיות – בכל יום. אז בפעם הבאה שמישהו אומר שאין לו מה לתרום לעולם… יש.",
+    "id": "body-087",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "7 × 365 × 80 ≈ 204,400"
+    ],
+    "assumptions": [
+      "7 פעמים ביום (אמצע הטווח 6–8)"
+    ],
+    "sources": [
+      {
+        "title": "Urine — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Urine",
+        "evidence": [
+          "produced in around 6 to 8 urinations per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים תלכו לעשות פיפי במשך 80 שנות חיים?",
+    "unit": "פעמים",
+    "answer": 204000,
+    "explanation": "כ-204 אלף פעמים! אם כל ביקור לוקח דקה, זה יותר מ-140 ימים שלמים בשירותים. שווה להשקיע בספר טוב.",
+    "id": "body-088",
+    "origin": "editorial"
   }
 ]
