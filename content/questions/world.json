@@ -5490,5 +5490,90 @@
     "explanation": "12 ימים! הפקק השתרע על יותר מ-100 ק״מ, והיו נהגים שהתקדמו קילומטר אחד ביום. חלק דיווחו שנתקעו בו חמישה ימים.",
     "id": "world-203",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10,000 ÷ 986 ≈ 10.1 → 10"
+    ],
+    "assumptions": [
+      "10,000 כדורים; 986 אמו"
+    ],
+    "sources": [
+      {
+        "title": "Emu War — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emu_War",
+        "evidence": [
+          "armed with two lewis guns and 10000 rounds of ammunition"
+        ]
+      },
+      {
+        "title": "Emu War — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emu_War",
+        "evidence": [
+          "986 emus confirmed killed"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 1932,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ב-1932 צבא אוסטרליה יצא ל״מלחמה״ נגד ציפורי אמו, עם 10,000 כדורים. 986 אמו נהרגו. כמה כדורים, בערך, נורו על כל אמו?",
+    "unit": "כדורים",
+    "answer": 10,
+    "explanation": "כעשרה כדורים לכל אמו – אם השתמשו בכולם! ״המלחמה״ נמשכה יותר מחודש, ולפי הסיכום הרשמי ההשפעה על אוכלוסיית האמו הייתה מינימלית. האמו ניצחו.",
+    "id": "world-204",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Exploding whale — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Exploding_whale",
+        "evidence": [
+          "the explosion threw whale flesh up to 800 feet (240 metres) away"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1970,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ב-1970 פוצצו באורגון לווייתן מת עם דינמיט, כדי להיפטר ממנו. למרחק של כמה מטרים עפו חתיכות ממנו?",
+    "unit": "מטר",
+    "answer": 240,
+    "explanation": "עד 240 מטר! החתיכות נחתו על צופים ועל מכוניות, והריח נשאר באזור עוד הרבה זמן. לא התוכנית הכי מוצלחת של משרד התחבורה.",
+    "id": "world-205",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tanganyika laughter epidemic — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tanganyika_laughter_epidemic",
+        "evidence": [
+          "in all, 14 schools were shut down and 1000 people were affected"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 1962,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ב-1962 פרצה בטנזניה ״מגפת צחוק״ שהתחילה בבית ספר. כמה בתי ספר נסגרו בגללה?",
+    "unit": "בתי ספר",
+    "answer": 14,
+    "explanation": "14 בתי ספר! כאלף אנשים ״נדבקו״, והתופעה נמשכה כשנה וחצי. מתברר שצחוק באמת מדבק.",
+    "id": "world-206",
+    "origin": "editorial"
   }
 ]

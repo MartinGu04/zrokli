@@ -1542,5 +1542,34 @@
     "explanation": "בשכבה ה-13! בשכבה ה-12 יש כבר 2.2 מיליארד איש, והם צריכים לגייס עוד 13.1 מיליארד – יותר מכל האנושות. לכן שיטות פירמידה תמיד קורסות.",
     "id": "money-056",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,500,000 × 0.95 = 1,425,000"
+    ],
+    "assumptions": [
+      "כמעט 1.5 מיליון אבנים; רווח של 95 סנט לכל אחת"
+    ],
+    "sources": [
+      {
+        "title": "Pet Rock — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pet_Rock",
+        "evidence": [
+          "dahl sold nearly 1.5 million pet rocks for just under $4 each during the initial release, turning 95 cents profit on each unit"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בשנות ה-70 מכר אמריקאי אבנים רגילות בקופסה בתור ״חיית מחמד״, וכמעט 1.5 מיליון נקנו. הרווח היה 95 סנט לאבן. כמה דולר הרוויח?",
+    "unit": "דולר",
+    "answer": 1425000,
+    "explanation": "כ-1.4 מיליון דולר, על אבנים! הוא נעשה מיליונר. בשנה שאחרי הוא ניסה למכור אבן עם דגל אמריקה מצויר עליה – וזה כבר לא עבד.",
+    "id": "money-057",
+    "origin": "editorial"
   }
 ]

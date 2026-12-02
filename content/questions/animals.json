@@ -4306,5 +4306,53 @@
     "explanation": "כ-274 גרם ביום – 100 ק״ג בשנה לכל פרה! ומתאן הוא גז חממה חזק, אז הגיהוקים האלה הם עניין רציני מאוד לאקלים.",
     "id": "animals-160",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mike the Headless Chicken — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mike_the_Headless_Chicken",
+        "evidence": [
+          "was a male wyandotte chicken that lived for 18 months after he was beheaded"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1945,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "״מייק התרנגול חסר הראש״ המשיך לחיות אחרי שכרתו לו את הראש ב-1945. כמה חודשים?",
+    "unit": "חודשים",
+    "answer": 18,
+    "explanation": "18 חודשים! רוב גזע המוח שלו נשאר שלם, וקריש דם מנע ממנו לדמם. הוא אפילו הופיע בירידים ובמופעי ראווה.",
+    "id": "animals-161",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Paul the Octopus — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paul_the_Octopus",
+        "evidence": [
+          "paul amassed an overall record of 12 correct predictions out of 14"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2010,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פול התמנון ״ניחש״ תוצאות של משחקי כדורגל בינלאומיים. בכמה ניחושים, מתוך 14, הוא צדק?",
+    "unit": "ניחושים",
+    "answer": 12,
+    "explanation": "12 מתוך 14 – כ-86% הצלחה! הוא אפילו ניחש נכון שספרד תזכה במונדיאל 2010. רוב הפרשנים בטלוויזיה היו מתים לאחוזים כאלה.",
+    "id": "animals-162",
+    "origin": "editorial"
   }
 ]

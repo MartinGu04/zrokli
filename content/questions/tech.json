@@ -2738,5 +2738,36 @@
     "explanation": "כ-20 וחצי שנים, כרך ביום, בלי חופש! כל כרך – 700 עמודים. ובינתיים ויקיפדיה כמובן ממשיכה לגדול, אז לא תסיימו אף פעם.",
     "id": "tech-102",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10 × 10 = 100 פיקסלים",
+      "100 × 1 = 100"
+    ],
+    "assumptions": [
+      "דולר לפיקסל; מינימום ריבוע של 10 × 10"
+    ],
+    "sources": [
+      {
+        "title": "The Million Dollar Homepage — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Million_Dollar_Homepage",
+        "evidence": [
+          "the image-based links on it were sold for $ 1 per pixel in 10 × 10 blocks"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2005,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ב-2005 סטודנט בריטי מכר פיקסלים בדף הבית שלו, דולר לפיקסל, אבל רק בריבועים של 10 על 10. כמה דולר עלה הריבוע הזול ביותר?",
+    "unit": "דולר",
+    "answer": 100,
+    "explanation": "100 דולר. בדף היו מיליון פיקסלים – רשת של 1,000 על 1,000 – ומכאן השם ״דף הבית של מיליון הדולר״. הוא עשה מזה כסף לשכר הלימוד.",
+    "id": "tech-103",
+    "origin": "editorial"
   }
 ]
