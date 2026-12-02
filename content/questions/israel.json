@@ -6190,5 +6190,97 @@
     "manualCheck": "Source table row \"israel 97.1 96 97.82 97.02\" (kg per capita per year across the listed years) ≈ 97 kg.",
     "id": "israel-196",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "97 ק״ג × 10,000,000 = 970,000,000 ק״ג = 970,000 טון",
+      "970,000 ÷ 7,300 ≈ 133"
+    ],
+    "assumptions": [
+      "כ-97 ק״ג בשר לאדם בשנה",
+      "10 מיליון תושבים",
+      "שלד מגדל אייפל: 7,300 טון"
+    ],
+    "sources": [
+      {
+        "title": "List of countries by meat consumption — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_countries_by_meat_consumption",
+        "evidence": [
+          "israel 97.1 96 97.82 97.02"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      },
+      {
+        "title": "Eiffel Tower — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+        "evidence": [
+          "the puddle iron (wrought iron) of the eiffel tower weighs 7300 tonnes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מגדלי אייפל של בשר אוכלים כל תושבי ישראל ביחד בשנה?",
+    "unit": "מגדלים",
+    "answer": 133,
+    "explanation": "כ-133 מגדלי אייפל של שניצלים, שווארמה וקבבים – בכל שנה! אם כולם היו עומדים על המנגל באותו זמן, כנראה שהיה צריך כבאות.",
+    "manualCheck": "Source table row \"israel 97.1 96 97.82 97.02\" (kg per capita per year) ≈ 97 kg.",
+    "id": "israel-197",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "17.4 ליטר × 10,000,000 = 174,000,000 ליטר",
+      "174,000,000 ÷ 2,500,000 ≈ 70"
+    ],
+    "assumptions": [
+      "17.4 ליטר בירה לאדם בשנה (נתון 2013, לפי האוכלוסייה של היום)",
+      "10 מיליון תושבים"
+    ],
+    "sources": [
+      {
+        "title": "List of countries by beer consumption per capita — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_countries_by_beer_consumption_per_capita",
+        "evidence": [
+          "israel 17.4 2013"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה בריכות אולימפיות של בירה שותים כל תושבי ישראל בשנה?",
+    "unit": "בריכות",
+    "answer": 70,
+    "explanation": "כ-70 בריכות של בירה! הרבה פחות מצ׳כיה, ובכל זאת – מספיק לפתוח פארק מים עם קצף.",
+    "id": "israel-198",
+    "origin": "editorial"
   }
 ]
