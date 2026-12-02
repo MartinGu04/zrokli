@@ -2713,5 +2713,99 @@
     "explanation": "300 כפיות! אז כשאומרים ״רק כפית סוכר״ לקפה – בבקבוק כזה זה היה 300 כפיות. בבקשה, לא.",
     "id": "everyday-097",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "110,000,000 ÷ 1,200,000 ≈ 92"
+    ],
+    "assumptions": [
+      "כל הטור: כ-1.1×10⁸ ג׳אול (90 שעות ב-5 ואט לק״ג, רוכב של 65 ק״ג)",
+      "סניקרס: כ-1.2 מיליון ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "1 tour de france , or ~90 hours ridden at 5 w/kg by a 65 kg rider",
+          "approximate food energy of a snack such as a snickers bar (280 food calories)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "רוכב בטור דה פראנס משקיע בכל המרוץ אנרגיה מכנית כמו כמה חטיפי סניקרס?",
+    "unit": "חטיפים",
+    "answer": 92,
+    "explanation": "רק כ-92 סניקרס של עבודה ״נטו״ – 3,500 ק״מ על אופניים. הגוף כמובן שורף פי כמה, כי רוב האנרגיה הופכת לחום. אז בפועל – הרבה יותר שוקולד.",
+    "id": "everyday-098",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4,500,000,000 ÷ 1,000,000,000 = 4.5"
+    ],
+    "assumptions": [
+      "מקרר סטנדרטי: כ-4.5 מיליארד ג׳אול בשנה",
+      "ברק ממוצע: כמיליארד ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "average annual energy usage of a standard refrigerator",
+          "energy in an average lightning bolt (thunder)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "המקרר שלכם צורך בשנה אנרגיה כמו כמה ברקים?",
+    "unit": "ברקים",
+    "answer": 4.5,
+    "explanation": "כ-4.5 ברקים בשנה! מכשיר שקט בפינה של המטבח, שבולע אנרגיה של סופת ברקים קטנה. רק בלי הרעם.",
+    "id": "everyday-099",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "125 ג׳אול ÷ 0.04 ג׳אול בשנייה ≈ 3,125 שניות",
+      "3,125 ÷ 60 ≈ 52"
+    ],
+    "assumptions": [
+      "אנרגיית תנועה של כדור בייסבול בזריקה ממוצעת: 125 ג׳אול",
+      "נורית LED קטנה צורכת 0.04 ג׳אול בשנייה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "kinetic energy of a regulation (standard) baseball",
+          "use of a typical led for 1 second"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כדור בייסבול שנזרק במהירות רגילה – לכמה דקות האנרגיה שלו יכולה להדליק נורית LED קטנה?",
+    "unit": "דקות",
+    "answer": 52,
+    "explanation": "כ-52 דקות! זריקה אחת, כמעט שעה של אור. אז אולי כדאי לחבר את המגרשים בליגה לרשת החשמל.",
+    "id": "everyday-100",
+    "origin": "editorial"
   }
 ]

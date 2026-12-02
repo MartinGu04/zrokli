@@ -3022,5 +3022,68 @@
     "explanation": "כ-47 ק״ג בשנה – בערך כמו משקל של אדם קטן. כל שנה מחדש. תודו שלא חשבתם על זה אף פעם.",
     "id": "body-106",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,200,000 ÷ 300 = 4,000"
+    ],
+    "assumptions": [
+      "סניקרס: כ-1.2 מיליון ג׳אול",
+      "קפיצה מרבית של אדם ממוצע: כ-300 ג׳אול של אנרגיית תנועה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "kinetic energy of an average person jumping as high as they can",
+          "approximate food energy of a snack such as a snickers bar (280 food calories)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קפיצות לגובה, בכל הכוח, צריך כדי ״להשתמש״ באנרגיה של חטיף סניקרס אחד?",
+    "unit": "קפיצות",
+    "answer": 4000,
+    "explanation": "כ-4,000 קפיצות – וזה רק האנרגיה של התנועה עצמה. בפועל הגוף מבזבז הרבה יותר על חום, אז תצטרכו פחות. אבל עדיין: הרבה.",
+    "id": "body-107",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,000 × 38,000 ג׳אול = 38,000,000 ג׳אול",
+      "38,000,000 ÷ 9,000 ≈ 4,200"
+    ],
+    "assumptions": [
+      "גרם שומן משחרר כ-38,000 ג׳אול",
+      "סוללת AA אלקליין: כ-9,000 ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "energy released by the metabolism of 1 gram of fat",
+          "energy in an alkaline aa battery"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "קילו אחד של שומן בגוף מכיל אנרגיה כמו כמה סוללות AA?",
+    "unit": "סוללות",
+    "answer": 4200,
+    "explanation": "כ-4,200 סוללות! הגוף שלכם הוא מצבר מצוין. הבעיה היא רק שאי אפשר לחבר אותו לשלט של הטלוויזיה.",
+    "id": "body-108",
+    "origin": "editorial"
   }
 ]
