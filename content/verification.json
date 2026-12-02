@@ -25214,6 +25214,26 @@
    "notes": []
   }
  },
+ "tech-104": {
+  "ok": true,
+  "hash": "91bf83da132bbc3e",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Boeing_747",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "world-001": {
   "ok": true,
   "hash": "97513aa0ffb23782",
@@ -29697,6 +29717,46 @@
    "value": "n/a",
    "unit": "n/a",
    "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-214": {
+  "ok": true,
+  "hash": "5703bf090f8bc183",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Westray_to_Papa_Westray_flight",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-215": {
+  "ok": true,
+  "hash": "3ee1b0498824dcfe",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
    "year": "n/a",
    "evidence": "ok",
    "notes": []

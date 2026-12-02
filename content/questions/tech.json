@@ -2769,5 +2769,28 @@
     "explanation": "100 דולר. בדף היו מיליון פיקסלים – רשת של 1,000 על 1,000 – ומכאן השם ״דף הבית של מיליון הדולר״. הוא עשה מזה כסף לשכר הלימוד.",
     "id": "tech-103",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Boeing 747 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Boeing_747",
+        "evidence": [
+          "a 747 classic airframe has approximately 135 miles (215 km) of electrical wiring"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים של חוטי חשמל יש, בממוצע, בתוך מטוס בואינג 747 מהדגמים הקלאסיים?",
+    "unit": "ק\"מ",
+    "answer": 215,
+    "explanation": "כ-215 ק״מ של חיווט – יותר מחמישה מרתונים! ובדגם המאוחר יותר, ה-400, הצליחו לחסוך כ-30% מהחוטים.",
+    "id": "tech-104",
+    "origin": "editorial"
   }
 ]

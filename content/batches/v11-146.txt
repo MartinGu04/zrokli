@@ -1,0 +1,25 @@
+# v1.1 batch 146 — very short flights, very long trains
+
+@ world 2 fact
+s absurd
+? הטיסה הסדירה הקצרה בעולם עוברת בין שני איים בסקוטלנד. כמה שניות נמשכה הטיסה המהירה ביותר במסלול?
+u שניות
+a 53
+e 53 שניות בלבד! הטיסה מתוכננת לדקה וחצי, למרחק של 2.7 ק״מ. עד שמסיימים להדק חגורה, כבר צריך לשחרר אותה.
+w Westray_to_Papa_Westray_flight | the record for the fastest flight is 53 seconds
+
+@ tech 3 fact
+s absurd
+? כמה קילומטרים של חוטי חשמל יש, בממוצע, בתוך מטוס בואינג 747 מהדגמים הקלאסיים?
+u ק"מ
+a 215
+e כ-215 ק״מ של חיווט – יותר מחמישה מרתונים! ובדגם המאוחר יותר, ה-400, הצליחו לחסוך כ-30% מהחוטים.
+w Boeing_747 | a 747 classic airframe has approximately 135 miles (215 km) of electrical wiring
+
+@ world 2 fact
+s surprising
+? מסילת הרכבת הטרנס-סיבירית, ממוסקבה לוולדיווסטוק, חוצה שיא עולמי של אזורי זמן. כמה?
+u אזורי זמן
+a 8
+e שמונה אזורי זמן! המסע לאורך 9,289 ק״מ לוקח שמונה ימים. כדאי לכוון את השעון כמעט כל יום.
+w Trans-Siberian_Railway | it spans a record eight time zones

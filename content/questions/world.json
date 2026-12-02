@@ -5757,5 +5757,51 @@
     "explanation": "2,160 נוסעים בבת אחת! כל ״קרון״ היה בעצם חדר קטן עם 40 כיסאות מסתובבים. הגלגל התנשא לגובה 80 מטר, והסיבוב הרצוף נמשך תשע דקות.",
     "id": "world-213",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Westray to Papa Westray flight — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Westray_to_Papa_Westray_flight",
+        "evidence": [
+          "the record for the fastest flight is 53 seconds"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "הטיסה הסדירה הקצרה בעולם עוברת בין שני איים בסקוטלנד. כמה שניות נמשכה הטיסה המהירה ביותר במסלול?",
+    "unit": "שניות",
+    "answer": 53,
+    "explanation": "53 שניות בלבד! הטיסה מתוכננת לדקה וחצי, למרחק של 2.7 ק״מ. עד שמסיימים להדק חגורה, כבר צריך לשחרר אותה.",
+    "id": "world-214",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Trans-Siberian Railway — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway",
+        "evidence": [
+          "it spans a record eight time zones"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "מסילת הרכבת הטרנס-סיבירית, ממוסקבה לוולדיווסטוק, חוצה שיא עולמי של אזורי זמן. כמה?",
+    "unit": "אזורי זמן",
+    "answer": 8,
+    "explanation": "שמונה אזורי זמן! המסע לאורך 9,289 ק״מ לוקח שמונה ימים. כדאי לכוון את השעון כמעט כל יום.",
+    "id": "world-215",
+    "origin": "editorial"
   }
 ]
