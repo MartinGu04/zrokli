@@ -3132,5 +3132,98 @@
     "explanation": "כ-390 אלף מינים, וכחמישית מהם בסכנת הכחדה. כל קקטוס שמת לכם על אדן החלון – בבקשה, תשקו.",
     "id": "animals-117",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4,500 גרם ÷ 0.2 גרם = 22,500"
+    ],
+    "assumptions": [
+      "חתול: 4.5 ק״ג",
+      "קראט: 200 מיליגרם"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "metric carat (200 milligrams)",
+          "4–5 kg housecat"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קראט ״שוקל״ חתול בית ממוצע?",
+    "unit": "קראט",
+    "answer": 22500,
+    "explanation": "כ-22,500 קראט! פי שבעה מהיהלום הגולמי הגדול בעולם. ובשונה מיהלום – החתול לא מסכים שישבצו אותו בטבעת.",
+    "id": "animals-118",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "0.000014 מטר בשנייה × 5,400 שניות ≈ 0.076 מטר = 7.6"
+    ],
+    "assumptions": [
+      "קצב צמיחה של במבוק: 1.4×10⁻⁵ מטר בשנייה (ממוצע של 24 שעות)",
+      "90 דקות בדיוק"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "growth rate of bamboo , the fastest-growing woody plant, over 24 hours"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בכמה סנטימטרים גדל במבוק במהלך משחק כדורגל אחד של 90 דקות?",
+    "unit": "ס\"מ",
+    "answer": 7.6,
+    "explanation": "כ-7.6 ס״מ! אם תשבו ליד במבוק בזמן משחק, ממש אפשר לראות את ההבדל במחצית. ומהר יותר מהמשחק של כמה קבוצות בליגה.",
+    "id": "animals-119",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(1 + 3) ÷ 2 = 2 ק״ג לצ׳יוואווה",
+      "50 ÷ 2 = 25"
+    ],
+    "assumptions": [
+      "צ׳יוואווה: 2 ק״ג (אמצע הטווח 1–3)",
+      "גרייט דיין: 50 ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "smallest breed of dog ( chihuahua )",
+          "50 kg large dog breed ( great dane )"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה כלבי צ׳יוואווה שוקלים ביחד כמו כלב גרייט דיין אחד?",
+    "unit": "כלבים",
+    "answer": 25,
+    "explanation": "כ-25 צ׳יוואווה! ובשכונה – כולם, כמובן, ינבחו עליו כאילו הם הגדולים.",
+    "id": "animals-120",
+    "origin": "editorial"
   }
 ]

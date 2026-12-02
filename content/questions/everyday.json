@@ -2646,5 +2646,43 @@
     "explanation": "ב-57 ס״מ! מייק פאוול היה יכול לקפוץ מעל אוטובוס קומתיים לאורכו – ועוד לנחות בנוחות. הנהג בטח היה מבקש כרטיס.",
     "id": "everyday-095",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "24 × 7,200 = 172,800 פריימים",
+      "172,800 × 157 מיליגרם ≈ 27,100,000 מיליגרם ≈ 27"
+    ],
+    "assumptions": [
+      "פריים של סרט 35 מ״מ: 157 מיליגרם",
+      "24 פריימים בשנייה, שעתיים"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "a frame of 35mm motion picture film (157 milligrams)"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (frequency) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(frequency)",
+        "evidence": [
+          "24 hz common frame rate of movies"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילו שוקל סרט צילום של 35 מ״מ, לסרט קולנוע באורך שעתיים?",
+    "unit": "ק\"ג",
+    "answer": 27,
+    "explanation": "כ-27 ק״ג של צלולואיד – כמו שישה חתולי בית. מקרין שהיה צריך להחליף סלילים באמצע הסרט ידע בדיוק כמה זה שוקל.",
+    "id": "everyday-096",
+    "origin": "editorial"
   }
 ]
