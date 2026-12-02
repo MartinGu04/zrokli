@@ -2469,5 +2469,52 @@
     "explanation": "פי 2.3 בערך! בקבוק זכוכית אחד מחזיק לחץ גדול יותר מגלגל של רכב. לכן הפקק עף כמו טיל – ולכן לא מכוונים אותו לאף אחד.",
     "id": "food-090",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "גרגיר סוכר כקובייה של 0.5 מ״מ: 0.125 מ״מ³",
+      "5,000 מ״מ³ × 0.64 = 3,200 מ״מ³ של סוכר",
+      "3,200 ÷ 0.125 = 25,600"
+    ],
+    "assumptions": [
+      "כפית: 5 מ״ל = 5,000 מ״מ³",
+      "גרגיר סוכר: קובייה בצלע 0.5 מ״מ",
+      "הגרגירים ממלאים כ-64% מהנפח"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "500 μm – average length of a grain of sugar"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "3.55–5 × 10 -6 one teaspoon"
+        ]
+      },
+      {
+        "title": "Random close packing — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Random_close_packing",
+        "evidence": [
+          "approximately 64% of the volume of a container is occupied by the spheres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה גרגירי סוכר יש בכפית אחת?",
+    "unit": "גרגירים",
+    "answer": 25600,
+    "explanation": "כ-25 אלף גרגירים! אז כשמישהו ביקש ״רק קצת סוכר״ לקפה – הוא בעצם ביקש עשרות אלפים.",
+    "id": "food-091",
+    "origin": "editorial"
   }
 ]

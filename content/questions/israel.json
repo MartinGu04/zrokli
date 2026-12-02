@@ -5082,5 +5082,43 @@
     "explanation": "כ-210 מיליון שערות – כל השיער מהראש של בערך 2,100 אנשים. בלי ספרים, בלי מספריים.",
     "id": "israel-166",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "160 קלוריות ÷ 28 גרם ≈ 5.7 קלוריות לגרם",
+      "2,000 ÷ 5.7 ≈ 350"
+    ],
+    "assumptions": [
+      "צריכה יומית מומלצת: 2,000 קלוריות",
+      "במבה: 160 קלוריות ל-28 גרם"
+    ],
+    "sources": [
+      {
+        "title": "Bamba (snack) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bamba_(snack)",
+        "evidence": [
+          "the energy content is 160 calories per 28 grams"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "recommended food energy intake per day for a moderately active woman (2000 food calories)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה גרם במבה מכילים את כל הקלוריות שאדם מבוגר צריך ביום?",
+    "unit": "גרם",
+    "answer": 350,
+    "explanation": "כ-350 גרם – בערך ארבע שקיות בינוניות. תזונאים לא ממליצים, ילדים בני חמש בהחלט כן.",
+    "id": "israel-167",
+    "origin": "editorial"
   }
 ]

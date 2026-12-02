@@ -2844,5 +2844,76 @@
     "explanation": "כ-27,500 ק״מ – פי 66 מגובה תחנת החלל! מגדל של צבעים שאף אחד, כמובן, לא פתר.",
     "id": "everyday-101",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4,184 ג׳אול × 80 מעלות ≈ 335,000 ג׳אול",
+      "335,000 ÷ 2,000 ואט ≈ 167 שניות",
+      "167 ÷ 60 ≈ 2.8"
+    ],
+    "assumptions": [
+      "קומקום של 2,000 ואט (אמצע הטווח 1,000–3,000)",
+      "חימום ליטר מים במעלה: כ-4,184 ג׳אול; מ-20 ל-100 מעלות"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "heat output of a domestic electric kettle"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "4.184 j ≡ 1 thermochemical calorie (small calorie)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה דקות לוקח, תיאורטית, לקומקום של 2,000 ואט להרתיח ליטר מים שמתחיל ב-20 מעלות?",
+    "unit": "דקות",
+    "answer": 2.8,
+    "explanation": "כ-2.8 דקות, אם שום חום לא בורח. בפועל קצת יותר – אבל עדיין פחות מהזמן שלוקח להחליט איזה תה לשתות.",
+    "id": "everyday-102",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4,500,000,000 ג׳אול ÷ 3,600,000 = 1,250 קוט״ש בשנה",
+      "1,250 ÷ 365 ≈ 3.4"
+    ],
+    "assumptions": [
+      "מקרר סטנדרטי: כ-4.5 מיליארד ג׳אול בשנה",
+      "קילוואט-שעה = 3.6 מיליון ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "average annual energy usage of a standard refrigerator",
+          "1 kwh (kilowatt-hour)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילוואט-שעה צורך מקרר ביתי רגיל ביום, בממוצע?",
+    "unit": "קוט״ש",
+    "answer": 3.4,
+    "explanation": "כ-3.4 קוט״ש ביום – בערך כמו להשאיר קומקום רותח קצת יותר משעה וחצי. כל יום. רק בשביל שהחלב יישאר קר.",
+    "id": "everyday-103",
+    "origin": "editorial"
   }
 ]
