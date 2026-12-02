@@ -4414,5 +4414,103 @@
     "explanation": "בערך 12 דקות, בלי פקקים ובלי לחפש חניה! תל אביב נמצאת כ-20 ק״מ מהנמל. בפועל ברדלס בנוי לספרינטים קצרים, אז באמצע הדרך הוא כבר היה עוצר לנוח.",
     "id": "animals-164",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(80 + 100) ÷ 2 = 90"
+    ],
+    "assumptions": [
+      "וומבט בוגר: 80–100 קוביות בלילה"
+    ],
+    "sources": [
+      {
+        "title": "Wombat — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wombat",
+        "evidence": [
+          "the adult wombat produces between 80 and 100, 2 cm (0.8 in) pieces of feces in a single night"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "וומבט מטיל צואה בצורת קוביות. כמה קוביות כאלה, בערך, הוא מייצר בלילה אחד?",
+    "unit": "קוביות",
+    "answer": 90,
+    "explanation": "כ-90 קוביות בלילה – בין 80 ל-100, כל אחת בגודל של כ-2 ס״מ! הוא מסדר אותן כדי לסמן טריטוריה, וקוביות פשוט לא מתגלגלות.",
+    "id": "animals-165",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Naked mole-rat — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Naked_mole-rat",
+        "evidence": [
+          "naked mole-rats can live longer than any other rodent, with lifespans in excess of 37 years"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "חולד עירום הוא מכרסם קטן ומקומט. עד כמה שנים הוא יכול לחיות?",
+    "unit": "שנים",
+    "answer": 37,
+    "explanation": "יותר מ-37 שנה – יותר מכל מכרסם אחר! המקום השני, הדורבן האפריקאי, ״רק״ 28. ומוזר עוד יותר: הסיכוי שלו למות לא עולה עם הגיל.",
+    "id": "animals-166",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Capybara — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Capybara",
+        "evidence": [
+          "40% were recaptured within 100m of the marking site"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "חוקרים סימנו קפיברות בטבע ומצאו אותן שוב אחרי שנתיים. איזה אחוז מהן היו במרחק של פחות מ-100 מטר מהמקום שבו סומנו?",
+    "unit": "אחוז",
+    "answer": 40,
+    "explanation": "40%! שנתיים – ולא זזו מהשכונה. ו-80% נמצאו במרחק של פחות מקילומטר. הקפיברה היא, מסתבר, האלופה העולמית של ״למה לצאת מהבית״.",
+    "id": "animals-167",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bombardier beetle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bombardier_beetle",
+        "evidence": [
+          "the released energy raises the temperature of the mixture to near 100 °c"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "חיפושית ההפצצה מגינה על עצמה בריסוס של נוזל רותח. לאיזו טמפרטורה, במעלות צלזיוס, הוא מגיע?",
+    "unit": "מעלות",
+    "answer": 100,
+    "explanation": "כמעט 100 מעלות – כמו מים רותחים! תגובה כימית בגוף שלה מחממת את התערובת, וחלק ממנה הופך לאדים ונורה החוצה בפיצוץ קטן.",
+    "id": "animals-168",
+    "origin": "editorial"
   }
 ]
