@@ -10820,6 +10820,26 @@
    "notes": []
   }
  },
+ "everyday-141": {
+  "ok": true,
+  "hash": "2827c26a842f0231",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Water",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "food-001": {
   "ok": true,
   "hash": "83c77df6df54c048",
@@ -22005,6 +22025,26 @@
    "notes": []
   }
  },
+ "space-129": {
+  "ok": true,
+  "hash": "8363e87c485fa27e",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Helium",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "tech-001": {
   "ok": true,
   "hash": "823150a47344561c",
@@ -28286,6 +28326,46 @@
   "checks": {
    "value": "ok",
    "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-200": {
+  "ok": true,
+  "hash": "6fc001c9e04b0488",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Rainbow",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-201": {
+  "ok": true,
+  "hash": "3be3ff6fdbc524b4",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Speed_of_sound",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
    "calc": "n/a",
    "year": "n/a",
    "evidence": "ok",

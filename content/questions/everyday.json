@@ -4091,5 +4091,28 @@
     "explanation": "כ-200 קמ״ש! במהירות הזאת התנגדות האוויר שווה לכוח המשיכה, ולכן הוא מפסיק להאיץ. עם הראש למטה אפשר להגיע להרבה יותר.",
     "id": "everyday-140",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Water — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Water",
+        "evidence": [
+          "as it freezes and becomes ice, water expands by about 9%"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "בכמה אחוזים גדל הנפח של מים כשהם קופאים לקרח?",
+    "unit": "אחוז",
+    "answer": 9,
+    "explanation": "בכ-9%! לכן בקבוק מלא שנשכח במקפיא מתפוצץ, ולכן קרח צף על המים.",
+    "id": "everyday-141",
+    "origin": "editorial"
   }
 ]

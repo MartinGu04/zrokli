@@ -1,0 +1,35 @@
+# v1.1 batch 133 — rainbows, sound, ice
+
+@ world 3 estimate 2017
+s absurd
+? הקשת בענן הארוכה ביותר שנצפתה נראתה בטייוואן ב-2017. כמה דקות היא נמשכה?
+u דקות
+a 538
+e 538 דקות – כמעט תשע שעות! הקשת נצפתה בהרים של טאיפיי, ונכנסה לספר השיאים של גינס.
+c 8 שעות ו-58 דקות = 8 × 60 + 58 = 538
+h שיא גינס: 8 שעות ו-58 דקות
+w Rainbow | the guinness world records holder of the longest-lasting rainbow observed was 8 hours 58 minutes
+
+@ world 3 fact
+s surprising
+? פי כמה מהר עובר צליל בתוך יהלום, לעומת באוויר?
+u פי
+a 35
+e בערך פי 35 – כ-12,000 מטר בשנייה! יהלום קשיח מאוד, וזה בערך הכי מהר שקול יכול לנוע בתנאים רגילים.
+w Speed_of_sound | in an exceptionally stiff material such as diamond , sound travels at 12000 m/s (39000 ft/s), – about 35 times its speed in air
+
+@ everyday 2 fact
+s everyday
+? בכמה אחוזים גדל הנפח של מים כשהם קופאים לקרח?
+u אחוז
+a 9
+e בכ-9%! לכן בקבוק מלא שנשכח במקפיא מתפוצץ, ולכן קרח צף על המים.
+w Water | as it freezes and becomes ice, water expands by about 9%
+
+@ space 3 fact
+s surprising
+? איזה אחוז מכל המסה של היסודות ביקום הוא הליום – אותו גז של בלונים?
+u אחוז
+a 24
+e כ-24%! זה יותר מפי 12 מכל היסודות הכבדים ביחד – כל הברזל, הזהב והחמצן ביקום. רוב ההליום נוצר במפץ הגדול.
+w Helium | it is present at about 24% of the total elemental mass, which is more than 12 times the mass of all the heavier elements combined

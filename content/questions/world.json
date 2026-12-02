@@ -5381,5 +5381,58 @@
     "explanation": "26 מטר – בערך בניין של שמונה קומות! כל מגדל גבוה יותר היה צריך ״להתקצר״ מיד.",
     "id": "world-199",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8 שעות ו-58 דקות = 8 × 60 + 58 = 538"
+    ],
+    "assumptions": [
+      "שיא גינס: 8 שעות ו-58 דקות"
+    ],
+    "sources": [
+      {
+        "title": "Rainbow — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rainbow",
+        "evidence": [
+          "the guinness world records holder of the longest-lasting rainbow observed was 8 hours 58 minutes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 2017,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "הקשת בענן הארוכה ביותר שנצפתה נראתה בטייוואן ב-2017. כמה דקות היא נמשכה?",
+    "unit": "דקות",
+    "answer": 538,
+    "explanation": "538 דקות – כמעט תשע שעות! הקשת נצפתה בהרים של טאיפיי, ונכנסה לספר השיאים של גינס.",
+    "id": "world-200",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Speed of sound — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Speed_of_sound",
+        "evidence": [
+          "in an exceptionally stiff material such as diamond , sound travels at 12000 m/s (39000 ft/s), – about 35 times its speed in air"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה מהר עובר צליל בתוך יהלום, לעומת באוויר?",
+    "unit": "פי",
+    "answer": 35,
+    "explanation": "בערך פי 35 – כ-12,000 מטר בשנייה! יהלום קשיח מאוד, וזה בערך הכי מהר שקול יכול לנוע בתנאים רגילים.",
+    "id": "world-201",
+    "origin": "editorial"
   }
 ]

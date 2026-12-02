@@ -3800,5 +3800,28 @@
     "explanation": "75 פעמים – שיא של יצורים חיים! לעכברים קראו פי, פיי, פו, פאם ופוּאי, והם בילו יותר משישה ימים במסלול סביב הירח.",
     "id": "space-128",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Helium — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Helium",
+        "evidence": [
+          "it is present at about 24% of the total elemental mass, which is more than 12 times the mass of all the heavier elements combined"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "איזה אחוז מכל המסה של היסודות ביקום הוא הליום – אותו גז של בלונים?",
+    "unit": "אחוז",
+    "answer": 24,
+    "explanation": "כ-24%! זה יותר מפי 12 מכל היסודות הכבדים ביחד – כל הברזל, הזהב והחמצן ביקום. רוב ההליום נוצר במפץ הגדול.",
+    "id": "space-129",
+    "origin": "editorial"
   }
 ]
