@@ -3478,5 +3478,111 @@
     "explanation": "פי 59! ״ממות״, סוס עבודה מהמאה ה-19, שקל כ-1.5 טון. הסוסה הקטנה בעולם – 26 ק״ג, בגובה 43 ס״מ. כמו כלב בינוני, רק עם פרסות.",
     "id": "animals-129",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Octopus — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Octopus",
+        "evidence": [
+          "even the larger species can pass through a gap little more than 2.5 cm (1 in) in diameter"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "דרך חור בקוטר של כמה סנטימטרים יכול להשתחל תמנון ענק, ששוקל עשרות קילוגרמים?",
+    "unit": "ס\"מ",
+    "answer": 2.5,
+    "explanation": "רק 2.5 ס״מ – בערך מטבע של עשרה שקלים! לתמנון אין שלד, ולכן הוא עובר כמעט בכל מקום שהמקור שלו עובר. אקווריומים מכירים את זה היטב.",
+    "id": "animals-130",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Penguin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Penguin",
+        "evidence": [
+          "they can dive to depths of approximately 550 meters (1800 feet)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "לאיזה עומק, במטרים, מסוגלים פינגווינים מסוימים לצלול בחיפוש אחר מזון?",
+    "unit": "מטרים",
+    "answer": 550,
+    "explanation": "כ-550 מטר – כמעט שלושה מגדלי עזריאלי לעומק! בלי מיכל חמצן, בלי מסכה, ובחליפה של נוצות.",
+    "id": "animals-131",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "450 ÷ 50 = 9"
+    ],
+    "assumptions": [
+      "ביצת פינגווין קיסרי: 450 גרם",
+      "ביצת תרנגולת גדולה (בלי קליפה): 50 גרם"
+    ],
+    "sources": [
+      {
+        "title": "Penguin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Penguin",
+        "evidence": [
+          "the 450 g (1 lb) emperor"
+        ]
+      },
+      {
+        "title": "Egg as food — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Egg_as_food",
+        "evidence": [
+          "yields 50 grams of egg without shell"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ביצה אחת של פינגווין קיסרי שוקלת כמו כמה ביצי תרנגולת?",
+    "unit": "ביצים",
+    "answer": 9,
+    "explanation": "כמו 9 ביצים! שקשוקה משפחתית מביצה אחת. ואת הביצה הזאת, אגב, האבא מחזיק על הרגליים כל החורף האנטארקטי.",
+    "id": "animals-132",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Penguin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Penguin",
+        "evidence": [
+          "nordenskjoeld's giant penguin was the tallest, growing nearly 1.80 meters (5.9 feet) tall"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר היה גובהו של הפינגווין הגבוה ביותר שחי אי פעם (כיום נכחד)?",
+    "unit": "מטרים",
+    "answer": 1.8,
+    "explanation": "כמעט 1.8 מטר – גבוה יותר מרוב האנשים! פינגווין ענק שחי לפני עשרות מיליוני שנים באנטארקטיקה. תדמיינו אותו מנסה להיכנס למעלית.",
+    "id": "animals-133",
+    "origin": "editorial"
   }
 ]
