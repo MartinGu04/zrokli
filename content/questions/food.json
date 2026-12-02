@@ -2436,5 +2436,38 @@
     "explanation": "כ-3.75 לכל אחד – כולל קליאופטרה, יוליוס קיסר וסבא של סבא שלכם. רובם, כמובן, פספסו את ההזדמנות.",
     "id": "food-089",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(400 + 600) ÷ 2 = 500 קילו-פסקל",
+      "(180 + 250) ÷ 2 = 215 קילו-פסקל",
+      "500 ÷ 215 ≈ 2.3"
+    ],
+    "assumptions": [
+      "לחץ פחמן דו-חמצני בבקבוק שמפניה: 400–600 קילו-פסקל",
+      "לחץ בצמיג של מכונית: 180–250 קילו-פסקל (מעל לחץ האוויר)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (pressure) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(pressure)",
+        "evidence": [
+          "carbon dioxide pressure in a champagne bottle",
+          "air pressure in an automobile tire relative to atmosphere"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה גדול הלחץ בבקבוק שמפניה סגור מהלחץ בצמיג של מכונית?",
+    "unit": "פי",
+    "answer": 2.3,
+    "explanation": "פי 2.3 בערך! בקבוק זכוכית אחד מחזיק לחץ גדול יותר מגלגל של רכב. לכן הפקק עף כמו טיל – ולכן לא מכוונים אותו לאף אחד.",
+    "id": "food-090",
+    "origin": "editorial"
   }
 ]

@@ -2253,5 +2253,191 @@
     "explanation": "כ-17,500 דפים – בערך 35 חבילות של נייר למדפסת. או, במונחי משרד: עבודה של שבוע לפני ביקורת.",
     "id": "everyday-082",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1 ÷ 0.0000015 ≈ 667,000 ידיים",
+      "667,000 דקות ÷ 1,440 ≈ 463"
+    ],
+    "assumptions": [
+      "סיכוי לרויאל פלאש ביד אחת: 1.5×10⁻⁶",
+      "יד בכל דקה, 24/7"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (probability) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(probability)",
+        "evidence": [
+          "probability of being dealt a royal flush in poker"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם משחקים יד של פוקר בכל דקה בלי הפסקה, כמה ימים ייקח בממוצע עד שתקבלו רויאל פלאש?",
+    "unit": "ימים",
+    "answer": 460,
+    "explanation": "כ-460 ימים – יותר משנה וארבעה חודשים, בלי לישון ובלי לאכול. ואז, כמובן, כולם יקפלו.",
+    "id": "everyday-083",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1 ÷ 0.000000000000000274 ≈ 3,650,000,000,000,000 ניסיונות",
+      "3,650,000,000,000,000 ÷ 31,557,600 ≈ 116,000,000 שנים = 116"
+    ],
+    "assumptions": [
+      "סיכוי ל״אחד-אחד״ עשר פעמים ברצף: 2.74×10⁻¹⁶",
+      "ניסיון (סדרה של עשר זריקות) בכל שנייה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (probability) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(probability)",
+        "evidence": [
+          "probability of rolling snake eyes 10 times in a row on a pair of fair dice"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם זורקים זוג קוביות פעם בשנייה, כמה מיליוני שנים ייקח בממוצע לקבל ״אחד-אחד״ עשר פעמים ברצף?",
+    "unit": "מיליוני שנים",
+    "answer": 116,
+    "explanation": "כ-116 מיליון שנה! כשתצליחו, הדינוזאורים כבר יספיקו לחזור. וכולם יגידו שרימיתם.",
+    "id": "everyday-084",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1 ÷ 0.000000117 ≈ 8,550,000 טיסות",
+      "8,550,000 ÷ 365 ≈ 23,400"
+    ],
+    "assumptions": [
+      "סיכוי למוות לכל טיסה: 1.17×10⁻⁷",
+      "טיסה אחת בכל יום"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (probability) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(probability)",
+        "evidence": [
+          "death per aircraft journey"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "אם טסים כל יום, כמה שנים צפוי לעבור, לפי הסטטיסטיקה, עד טיסה קטלנית אחת?",
+    "unit": "שנים",
+    "answer": 23400,
+    "explanation": "כ-23 אלף שנה! הסיכוי למות בטיסה הוא בערך 1 ל-8.5 מיליון. הנסיעה לנתב״ג, כנראה, מסוכנת יותר.",
+    "id": "everyday-085",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "15,500 קילו-פסקל ÷ 101.325 ≈ 153 אטמוספרות",
+      "כל 10 מטר מים מוסיפים כאטמוספרה אחת → 153 × 10 ≈ 1,530"
+    ],
+    "assumptions": [
+      "עקב סטילטו של אישה במשקל 45 ק״ג: כ-15.5 מגה-פסקל ברגע הפגיעה ברצפה",
+      "כל 10 מטר מים מוסיפים כאטמוספרה אחת של לחץ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (pressure) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(pressure)",
+        "evidence": [
+          "pressure exerted by a 45 kg (100 lb) person wearing stiletto heels when a heel hits the floor",
+          "101.325 kpa 14.7 psi standard atmospheric press"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "לאיזה עומק מתחת לים צריך לצלול כדי להרגיש לחץ כמו זה שעקב סטילטו מפעיל על הרצפה?",
+    "unit": "מטרים",
+    "answer": 1530,
+    "explanation": "כ-1,500 מטר! עקב דק של אישה במשקל 45 ק״ג לוחץ על הרצפה כמו המים בעומק של קילומטר וחצי. לכן הפרקט בבית מתלונן.",
+    "id": "everyday-086",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4 × 4 × 2.5 = 40 מ״ק",
+      "40 × 1.2 = 48"
+    ],
+    "assumptions": [
+      "צפיפות האוויר בגובה פני הים: 1.2 ק״ג למ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (density) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(density)",
+        "evidence": [
+          "air 1.2 at sea level"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילו שוקל כל האוויר בחדר שינה בגודל 4 על 4 מטר, בגובה 2.5 מטר?",
+    "unit": "ק\"ג",
+    "answer": 48,
+    "explanation": "כ-48 ק״ג – בערך כמו עשרה חתולי בית! אתם פשוט לא מרגישים את זה, כי האוויר לוחץ מכל הכיוונים.",
+    "id": "everyday-087",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,000 ÷ 8 = 250 שניות",
+      "250 ÷ 60 ≈ 4.2"
+    ],
+    "assumptions": [
+      "טיפה בקוטר 3 מ״מ נופלת במהירות סופית של כ-8 מטר בשנייה",
+      "בסיס הענן בגובה 2 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Raindrop — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Raindrop",
+        "evidence": [
+          "a droplet with a diameter of 3 mm has a terminal velocity of approximately 8 m/s"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה דקות לוקח לטיפת גשם ליפול מענן בגובה שני קילומטרים?",
+    "unit": "דקות",
+    "answer": 4.2,
+    "explanation": "כ-4 דקות! טיפה גדולה נופלת בכ-8 מטר בשנייה – לא יותר, כי האוויר בולם אותה. אם לא היה אוויר, היא הייתה פוגעת בכם כמו כדור.",
+    "id": "everyday-088",
+    "origin": "editorial"
   }
 ]

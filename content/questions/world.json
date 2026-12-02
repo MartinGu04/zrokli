@@ -3155,5 +3155,52 @@
     "explanation": "כ-100 אלף בתים! פי עשרה בערך מהאיליאדה והאודיסיאה ביחד. ספר שאי אפשר לסיים בטיסה אחת להודו.",
     "id": "world-120",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "110,000,000 פסקל × 0.0005 מ״ר = 55,000 ניוטון",
+      "55,000 ÷ 9.81 ≈ 5,600 ק״ג",
+      "5,600 ÷ 4,350 ≈ 1.3"
+    ],
+    "assumptions": [
+      "לחץ בתחתית תעלת מריאנה: 110 מגה-פסקל",
+      "בול דואר: 500 מ״מ² (0.0005 מ״ר)",
+      "פיל ממוצע: 4,350 ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (pressure) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(pressure)",
+        "evidence": [
+          "pressure at bottom of mariana trench , about 11 km below ocean surface (1100 bar)"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "500 mm 2 area of a typical postage stamp"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "2700–6000 kg adult elephant"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "הלחץ בתחתית תעלת מריאנה שווה למשקל של כמה פילים שעומדים על בול דואר אחד?",
+    "unit": "פילים",
+    "answer": 1.3,
+    "explanation": "כמו פיל ורבע על בול דואר! זה הלחץ שצוללות מיוחדות צריכות לעמוד בו. וגם הדגים שם נראים בהתאם.",
+    "id": "world-121",
+    "origin": "editorial"
   }
 ]
