@@ -7696,6 +7696,26 @@
    "notes": []
   }
  },
+ "body-128": {
+  "ok": true,
+  "hash": "8ee535acfc2e4eb2",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Toothbrush",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "everyday-001": {
   "ok": true,
   "hash": "748f6c2591e47681",
@@ -10511,6 +10531,66 @@
    "unit": "n/a",
    "calc": "ok",
    "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "everyday-134": {
+  "ok": true,
+  "hash": "230aacf7362110ec",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Toothbrush",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "everyday-135": {
+  "ok": true,
+  "hash": "f414527003c3ec0d",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Washing_machine",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "everyday-136": {
+  "ok": true,
+  "hash": "ab70798ed3822fbf",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Light_bulb",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
    "evidence": "ok",
    "notes": []
   }
@@ -27466,6 +27546,26 @@
   "checks": {
    "value": "ok",
    "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-182": {
+  "ok": true,
+  "hash": "92ce8723c8e4c71f",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mattress",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
    "calc": "n/a",
    "year": "n/a",
    "evidence": "ok",

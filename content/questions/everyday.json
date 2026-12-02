@@ -3902,5 +3902,80 @@
     "id": "everyday-133",
     "origin": "editorial",
     "year": 2010
+  },
+  {
+    "calculation": [
+      "1,000,000,000 ÷ 31,536,000 ≈ 31.7 → 32"
+    ],
+    "assumptions": [
+      "יותר ממיליארד מברשות בשנה; בשנה יש 31,536,000 שניות"
+    ],
+    "sources": [
+      {
+        "title": "Toothbrush — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Toothbrush",
+        "evidence": [
+          "over 1 billion toothbrushes are discarded into landfills annually in the united states alone"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מברשות שיניים נזרקות לפח בארצות הברית בכל שנייה?",
+    "unit": "מברשות",
+    "answer": 32,
+    "explanation": "כ-32 בכל שנייה – יותר ממיליארד בשנה, רק בארה״ב! והן עשויות פלסטיק שלא מתפרק.",
+    "id": "everyday-134",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Washing machine — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Washing_machine",
+        "evidence": [
+          "many residential front-loading washing machines typically have a 25 kg (55 lb) concrete block to dampen vibration"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בתוך מכונת כביסה רגילה עם פתח מלפנים מוסתר גוש בטון. כמה קילו הוא שוקל?",
+    "unit": "ק\"ג",
+    "answer": 25,
+    "explanation": "כ-25 ק״ג של בטון! הוא שם כדי לייצב את המכונה ולהחליש את הרעידות בסחיטה. בלעדיו, המכונה הייתה ״הולכת״ במטבח.",
+    "id": "everyday-135",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Light bulb — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Light_bulb",
+        "evidence": [
+          "just 2–5% of the energy consumed is emitted as visible, usable light"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "נורת להט ישנה: כמה אחוזים, לכל היותר, מהחשמל שהיא צורכת יוצאים כאור שאפשר לראות?",
+    "unit": "אחוז",
+    "answer": 5,
+    "explanation": "רק 2–5%! כל השאר הופך בעיקר לחום. לכן נורת להט חמה כל כך, ולכן עברו לנורות לד.",
+    "id": "everyday-136",
+    "origin": "editorial"
   }
 ]

@@ -4884,5 +4884,28 @@
     "explanation": "יותר מ-20 מיליון! ועד שנת 1600 כבר 150–200 מיליון. מכונת הדפוס של גוטנברג הומצאה בסביבות 1440.",
     "id": "world-181",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mattress — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mattress",
+        "evidence": [
+          "the oldest known mattress dates to around 77000 years ago from south africa"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בן כמה שנים המזרן העתיק ביותר שנמצא?",
+    "unit": "שנים",
+    "answer": 77000,
+    "explanation": "כ-77,000 שנה! הוא נמצא בדרום אפריקה, והיה עשוי משכבות של זרדים ועלים – כולל עלים שמרחיקים חרקים. לא נשמע נוח, אבל חכם.",
+    "id": "world-182",
+    "origin": "editorial"
   }
 ]

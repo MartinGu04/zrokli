@@ -3660,5 +3660,28 @@
     "explanation": "כ-22 יום בלבד – כלומר בערך בשבוע החמישי להריון, לפי הספירה המקובלת אצל רופאים. ומאז הוא לא מפסיק לעבוד.",
     "id": "body-127",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Toothbrush — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Toothbrush",
+        "evidence": [
+          "lay people clean at most 40% of their tooth margins at the gum line"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כשאנשים מצחצחים שיניים בבית, כמה אחוזים לכל היותר מקו החניכיים הם מנקים באמת?",
+    "unit": "אחוז",
+    "answer": 40,
+    "explanation": "לכל היותר 40%! לכן מחלות חניכיים נפוצות כל כך, גם אצל מי שמצחצח כל יום. כדאי לא למהר.",
+    "id": "body-128",
+    "origin": "editorial"
   }
 ]
