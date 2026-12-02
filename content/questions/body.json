@@ -2443,5 +2443,53 @@
     "explanation": "כ-204 אלף פעמים! אם כל ביקור לוקח דקה, זה יותר מ-140 ימים שלמים בשירותים. שווה להשקיע בספר טוב.",
     "id": "body-088",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Taste bud — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Taste_bud",
+        "evidence": [
+          "on average, the human tongue has 2000–8000 taste buds"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה בלוטות טעם יש על הלשון שלכם, לכל היותר?",
+    "unit": "בלוטות",
+    "answer": 8000,
+    "explanation": "עד כ-8,000 (ולפעמים רק 2,000). וכל אחת מהן מתחלפת בערך כל 10 ימים – אז אם נכוויתם מקפה, יש תקווה.",
+    "id": "body-089",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Olfaction — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olfaction",
+        "evidence": [
+          "the average individual is capable of distinguishing over one trillion unique odors"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה ריחות שונים יכול אדם להבחין, לפי מחקר מ-2014?",
+    "unit": "ריחות",
+    "answer": 1000000000000,
+    "explanation": "יותר מטריליון ריחות! פי מיליון בערך מכמות הצבעים שהעין מבחינה. אז כשמישהו אומר ״זה מריח מוזר״ – יש לו המון אפשרויות.",
+    "manualCheck": "Source: \"the average individual is capable of distinguishing over one trillion unique odors\" (2014 study).",
+    "id": "body-090",
+    "origin": "editorial",
+    "year": 2014
   }
 ]

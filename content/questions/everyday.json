@@ -1959,5 +1959,38 @@
     "explanation": "רק 42 קיפולים! כל קיפול מכפיל את העובי, והכפלות יוצאות משליטה מהר. בפועל, אגב, השיא הוא 12 קיפולים. אז הירח עוד מחכה.",
     "id": "everyday-072",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "17 מצמוצים × 60 דקות = 1,020 מצמוצים בשעה",
+      "1,020 × 0.125 שניות ≈ 128 שניות",
+      "128 ÷ 3,600 × 100 ק״מ ≈ 3.5"
+    ],
+    "assumptions": [
+      "17 מצמוצים בדקה, כל אחד 125 אלפיות שנייה",
+      "נסיעה של שעה במהירות קבועה של 100 קמ״ש"
+    ],
+    "sources": [
+      {
+        "title": "Blinking — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blinking",
+        "evidence": [
+          "around 17 blinks per minute",
+          "the duration of a blink is on average 100–150 milliseconds"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "בנסיעה של שעה ב-100 קמ״ש, כמה קילומטרים אתם נוסעים עם עיניים עצומות – רק בגלל מצמוצים?",
+    "unit": "ק\"מ",
+    "answer": 3.5,
+    "explanation": "כ-3.5 ק״מ בעיניים עצומות! ועדיין, איכשהו, אתם מגיעים. המוח פשוט ״מדביק״ את התמונה ולא שם לב.",
+    "id": "everyday-073",
+    "origin": "editorial"
   }
 ]

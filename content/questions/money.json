@@ -1197,5 +1197,76 @@
     "explanation": "כ-1,040 ש״ח ביום – בלי לקום מהספה! ובחודש עם כמה סרטי אימה, אולי אפילו העלאה במשכורת.",
     "id": "money-045",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,040,000,000 ÷ 100 = 20,400,000 שטרות",
+      "20,400,000 גרם = 20,400 ק״ג ≈ 20.4 טון"
+    ],
+    "assumptions": [
+      "הזכייה: 2.04 מיליארד דולר",
+      "כל שטר שוקל כגרם אחד"
+    ],
+    "sources": [
+      {
+        "title": "Powerball — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Powerball",
+        "evidence": [
+          "highest = $2.04 billion"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "us dollar bill (1 gram)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה טונות הייתה שוקלת הזכייה הגדולה בהיסטוריה של הפאוורבול, אם היו משלמים אותה בשטרות של 100 דולר?",
+    "unit": "טונות",
+    "answer": 20.4,
+    "explanation": "כ-20 טון של שטרות – בערך כמו שלושה-ארבעה פילים. אז חוץ מכרטיס הגרלה, כדאי להצטייד גם במשאית.",
+    "id": "money-046",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "0.77 × 0.53 ≈ 0.408 מ״ר",
+      "100,000,000 ÷ 0.408 ≈ 245,000,000"
+    ],
+    "assumptions": [
+      "ביטוח של 100 מיליון דולר (1962)",
+      "גודל הציור: 77 על 53 ס״מ"
+    ],
+    "sources": [
+      {
+        "title": "Mona Lisa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mona_Lisa",
+        "evidence": [
+          "highest known painting insurance valuation in history at us$100 million in 1962",
+          "dimensions 77 cm × 53 cm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "לפי ערך הביטוח שלה ב-1962, כמה דולר היה שווה כל מטר רבוע של המונה ליזה?",
+    "unit": "דולר",
+    "answer": 245000000,
+    "explanation": "כ-245 מיליון דולר למטר רבוע! הנדל״ן הכי יקר בעולם הוא כנראה בד קטן ישן מאחורי זכוכית בלובר.",
+    "id": "money-047",
+    "origin": "editorial",
+    "year": 1962
   }
 ]
