@@ -2277,5 +2277,35 @@
     "manualCheck": "Source row: \"39.000 Mm – length of the SEA-ME-WE 3 optical submarine telecommunications cable\" = 39,000 km.",
     "id": "tech-087",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "30,000,000,000 ÷ 700,000,000 ≈ 43"
+    ],
+    "assumptions": [
+      "30 מיליארד הודעות ביום, 700 מיליון משתמשים חודשיים"
+    ],
+    "sources": [
+      {
+        "title": "WhatsApp — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/WhatsApp",
+        "evidence": [
+          "by early january 2015, whatsapp had 700 million monthly users and over 30 billion messages every day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2015,
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "בינואר 2015, כמה הודעות וואטסאפ שלח בממוצע כל משתמש ביום?",
+    "unit": "הודעות",
+    "answer": 43,
+    "explanation": "כ-43 הודעות ביום לכל משתמש! 30 מיליארד הודעות ביום מ-700 מיליון משתמשים. ובישראל, עם קבוצת ההורים של הגן, כנראה פי שלושה.",
+    "id": "tech-088",
+    "origin": "editorial"
   }
 ]

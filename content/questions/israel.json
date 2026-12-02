@@ -5307,5 +5307,79 @@
     "explanation": "כשש פעמים ממטולה לאילת – בשנה אחת, בלי לשים לב! הרגליים שלכם מטיילות בישראל יותר ממה שאתם חושבים.",
     "id": "israel-172",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "14,000 מטר ÷ 0.0071 מטר ≈ 1,970,000"
+    ],
+    "assumptions": [
+      "גרעין חמנייה: 7.1 מ״מ אורך",
+      "חופי תל אביב: כ-14 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "7.1 mm – length of a sunflower seed"
+        ]
+      },
+      {
+        "title": "חוף תל אביב — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%97%D7%95%D7%A3_%D7%AA%D7%9C_%D7%90%D7%91%D7%99%D7%91",
+        "evidence": [
+          "מתמשכת לאורך כ-14 קילומטרים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה גרעיני חמנייה צריך לסדר בשורה כדי למתוח קו לאורך כל חופי תל אביב?",
+    "unit": "גרעינים",
+    "answer": 2000000,
+    "explanation": "כ-2 מיליון גרעינים. בקצב פיצוח של שבת בצהריים בחוף – הקו הזה כבר נאכל מזמן, והקליפות נשארו לסמן את הדרך.",
+    "id": "israel-173",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "187 מטר ÷ 0.012 מטר ≈ 15,600"
+    ],
+    "assumptions": [
+      "קובייה בגודל 1.2 ס״מ",
+      "המגדל העגול: 187 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "1.2 cm – diameter of a die"
+        ]
+      },
+      {
+        "title": "Azrieli Center — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Azrieli_Center",
+        "evidence": [
+          "height roof circular: 187 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קוביות של שש-בש צריך לערום זו על זו כדי להגיע לראש מגדל עזריאלי העגול?",
+    "unit": "קוביות",
+    "answer": 15600,
+    "explanation": "כ-15,600 קוביות! ואם תזרקו את כולן בבת אחת – הסיכוי שכולן ייפלו על שש הוא… בואו נגיד שתמשיכו לשחק.",
+    "id": "israel-174",
+    "origin": "editorial"
   }
 ]

@@ -3178,5 +3178,34 @@
     "explanation": "כ-104 אלף פעימות ביום – בלי שביקשתם, בלי שהודיתם. גם עכשיו, בזמן שקראתם את השאלה, עוד כמה.",
     "id": "body-111",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "42 ÷ 1.5 = 28"
+    ],
+    "assumptions": [
+      "גבר בוגר: כ-42 ליטר מים בגוף"
+    ],
+    "sources": [
+      {
+        "title": "Human body — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_body",
+        "evidence": [
+          "total body water content of some 42 litres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה בקבוקי מים של 1.5 ליטר יש בגוף של גבר בוגר?",
+    "unit": "בקבוקים",
+    "answer": 28,
+    "explanation": "כ-28 בקבוקים! כ-42 ליטר מים בגוף אחד – כמעט חמש שישיות. אז כשאומרים ״תשתו מים״, זה בעצם ״תמלאו את עצמכם מחדש״.",
+    "id": "body-112",
+    "origin": "editorial"
   }
 ]
