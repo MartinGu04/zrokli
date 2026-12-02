@@ -3380,5 +3380,59 @@
     "explanation": "כ-87.5 מטר – כמעט חצי מגדל עזריאלי בקפיצה אחת! עכביש קופץ מזנק עד פי 50 מאורך גופו, בעזרת לחץ דם בלבד. בלי נעלי ספורט.",
     "id": "body-117",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(10 + 14) ÷ 2 = 12 ליטר ביום",
+      "12 ÷ 1.5 = 8"
+    ],
+    "assumptions": [
+      "קצב הזעה מרבי של מבוגר: 10–14 ליטר ביום"
+    ],
+    "sources": [
+      {
+        "title": "Perspiration — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Perspiration",
+        "evidence": [
+          "10–14 litres (2.5–3.5 us gal) per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה בקבוקים של 1.5 ליטר יכול אדם להזיע, בשיא, ביום חם ומאומץ במיוחד?",
+    "unit": "בקבוקים",
+    "answer": 8,
+    "explanation": "עד כ-8 בקבוקים ביום! לכן בקיץ הישראלי ״תשתו מים״ זה לא סתם משפט של אמא. במצב רגיל, כמובן, מזיעים הרבה פחות.",
+    "id": "body-118",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bone — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bone",
+        "evidence": [
+          "bone has a high compressive strength of about 170 mpa (1700 kgf/cm 2 )"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילו יכול לשאת סנטימטר רבוע אחד של עצם בלחיצה, לפני שהוא נשבר?",
+    "unit": "ק\"ג",
+    "answer": 1700,
+    "explanation": "כ-1,700 ק״ג – יותר ממכונית משפחתית על שטח של ציפורן! העצמות שלכם חזקות מאוד במעיכה. בכיפוף ובסיבוב? הרבה פחות. לכן נזהרים בסקי.",
+    "manualCheck": "Source: \"bone has a high compressive strength of about 170 MPa (1700 kgf/cm²)\" = 1,700 kg-force per cm².",
+    "id": "body-119",
+    "origin": "editorial"
   }
 ]

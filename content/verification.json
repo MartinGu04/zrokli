@@ -7264,6 +7264,48 @@
    "notes": []
   }
  },
+ "body-118": {
+  "ok": true,
+  "hash": "5c48c27e4e752403",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Perspiration",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "body-119": {
+  "ok": true,
+  "hash": "9bdbb3833479072b",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Bone",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "manual",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": [
+    "unit verified manually: Source: \"bone has a high compressive strength of about 170 MPa (1700 kgf/cm²)\" = 1,700 kg-force per cm²."
+   ]
+  }
+ },
  "everyday-001": {
   "ok": true,
   "hash": "748f6c2591e47681",

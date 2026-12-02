@@ -1,0 +1,21 @@
+# v1.1 batch 107 — sweat and bones
+
+@ body 2 estimate
+s everyday
+? כמה בקבוקים של 1.5 ליטר יכול אדם להזיע, בשיא, ביום חם ומאומץ במיוחד?
+u בקבוקים
+a 8
+e עד כ-8 בקבוקים ביום! לכן בקיץ הישראלי ״תשתו מים״ זה לא סתם משפט של אמא. במצב רגיל, כמובן, מזיעים הרבה פחות.
+c (10 + 14) ÷ 2 = 12 ליטר ביום
+c 12 ÷ 1.5 = 8
+h קצב הזעה מרבי של מבוגר: 10–14 ליטר ביום
+w Perspiration | 10–14 litres (2.5–3.5 us gal) per day
+
+@ body 3 fact
+s surprising
+? כמה קילו יכול לשאת סנטימטר רבוע אחד של עצם בלחיצה, לפני שהוא נשבר?
+u ק"ג
+a 1700
+e כ-1,700 ק״ג – יותר ממכונית משפחתית על שטח של ציפורן! העצמות שלכם חזקות מאוד במעיכה. בכיפוף ובסיבוב? הרבה פחות. לכן נזהרים בסקי.
+m Source: "bone has a high compressive strength of about 170 MPa (1700 kgf/cm²)" = 1,700 kg-force per cm².
+w Bone | bone has a high compressive strength of about 170 mpa (1700 kgf/cm 2 )
