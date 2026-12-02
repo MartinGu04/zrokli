@@ -4054,5 +4054,87 @@
     "explanation": "16 שנה! תרנגולת חיה בדרך כלל 5–10 שנים, תלוי בגזע. רוב התרנגולות בעולם, כמובן, לא מגיעות לזה.",
     "id": "animals-150",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "760 ÷ 1.5 ≈ 507"
+    ],
+    "assumptions": [
+      "סגוארו בוגר יכול לספוג עד 760 ליטר"
+    ],
+    "sources": [
+      {
+        "title": "Cactus — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cactus",
+        "evidence": [
+          "a mature saguaro ( carnegiea gigantea ) is said to be able to absorb as much as 760 liters"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "קקטוס סגוארו בוגר יכול לספוג כמות מים עצומה אחרי גשם. כמה בקבוקים של ליטר וחצי זה?",
+    "unit": "בקבוקים",
+    "answer": 507,
+    "explanation": "כ-507 בקבוקים – עד 760 ליטר מים! אצל קקטוסים, עד 90% מהמשקל יכולים להיות מים. זו כל התוכנית שלהם לשרוד את המדבר.",
+    "id": "animals-151",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "19.2 מטר = 1,920 ס״מ",
+      "1,920 ÷ 1 = 1,920"
+    ],
+    "assumptions": [
+      "הגבוה: 19.2 מטר; הקטן: כ-1 ס״מ"
+    ],
+    "sources": [
+      {
+        "title": "Cactus — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cactus",
+        "evidence": [
+          "with a maximum recorded height of 19.2 m (63 ft) , and the smallest is blossfeldia liliputiana , only about 1 cm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה גבוה הקקטוס הגבוה בעולם מהקקטוס הקטן בעולם?",
+    "unit": "פי",
+    "answer": 1920,
+    "explanation": "פי 1,920 בערך! הגבוה הגיע ל-19.2 מטר – בניין של שש קומות – והקטן הוא בגובה של סנטימטר אחד בלבד.",
+    "id": "animals-152",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sequoiadendron giganteum — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sequoiadendron_giganteum",
+        "evidence": [
+          "the oldest known giant sequoia is 3200–3266 years old"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בת כמה שנים הסקוויה הענקית הזקנה ביותר שידוע עליה?",
+    "unit": "שנים",
+    "answer": 3200,
+    "explanation": "יותר מ-3,200 שנה! וסקוויות הן לא רק זקנות: הן מגיעות בממוצע לגובה של 50–85 מטר, עם גזע בקוטר של 6–8 מטר.",
+    "id": "animals-153",
+    "origin": "editorial"
   }
 ]

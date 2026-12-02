@@ -4907,5 +4907,28 @@
     "explanation": "כ-77,000 שנה! הוא נמצא בדרום אפריקה, והיה עשוי משכבות של זרדים ועלים – כולל עלים שמרחיקים חרקים. לא נשמע נוח, אבל חכם.",
     "id": "world-182",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Oak — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oak",
+        "evidence": [
+          "has an estimated age of 1637 years, making it the oldest oak in europe"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בן כמה שנים, לפי ההערכה, עץ האלון הזקן ביותר באירופה?",
+    "unit": "שנים",
+    "answer": 1637,
+    "explanation": "כ-1,637 שנה! הוא נבט בערך במאה הרביעית לספירה, כשהאימפריה הרומית עוד הייתה קיימת.",
+    "id": "world-183",
+    "origin": "editorial"
   }
 ]
