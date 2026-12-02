@@ -3024,5 +3024,36 @@
     "explanation": "36.6 מטר – ארוכה יותר מהלווייתן הכחול! רוב האורך הוא זרועות דקות וצורבות. אז אם ראיתם אחת כזאת בים – תצאו לשתות קפה בחוף.",
     "id": "animals-113",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "16 טסלה ÷ 0.01 טסלה = 1,600"
+    ],
+    "assumptions": [
+      "השדה שבו רחפה צפרדע: 16 טסלה",
+      "מגנט מקרר: כ-10 מיליטסלה (הערך הנמוך בטווח)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (magnetic field) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(magnetic_field)",
+        "evidence": [
+          "levitate a frog by distorting its atomic orbitals",
+          "refrigerator magnets"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה חזק השדה המגנטי שבעזרתו הצליחו לגרום לצפרדע לרחף, לעומת מגנט רגיל על המקרר?",
+    "unit": "פי",
+    "answer": 1600,
+    "explanation": "פי 1,600! בשדה של 16 טסלה, צפרדע ממש מרחפת באוויר – בלי שום טריק. הצפרדע, אגב, יצאה מזה בריאה (ומבולבלת).",
+    "id": "animals-114",
+    "origin": "editorial"
   }
 ]

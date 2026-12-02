@@ -2713,5 +2713,37 @@
     "explanation": "כ-124.5! שנה על כוכב חמה נמשכת רק 88 ימים. אז שם הייתם חוגגים יום הולדת ארבע פעמים בשנה – וגם מקבלים מתנות בהתאם.",
     "id": "space-098",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10 מיליטסלה = 10,000 מיקרוטסלה",
+      "10,000 ÷ 31 ≈ 323"
+    ],
+    "assumptions": [
+      "מגנט מקרר: כ-10 מיליטסלה (הערך הנמוך בטווח)",
+      "שדה כדור הארץ בקו המשווה: 31 מיקרוטסלה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (magnetic field) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(magnetic_field)",
+        "evidence": [
+          "refrigerator magnets",
+          "earth's magnetic field at 0° latitude (on the equator )"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה מגנט רגיל על המקרר חזק יותר מהשדה המגנטי של כדור הארץ, בקו המשווה?",
+    "unit": "פי",
+    "answer": 320,
+    "explanation": "פי 320 בערך! שדה כדור הארץ חלש מאוד – אבל הוא עוטף את כל הכוכב, מגן עלינו מקרינה מהשמש ומכוון כל מצפן בעולם.",
+    "id": "space-099",
+    "origin": "editorial"
   }
 ]

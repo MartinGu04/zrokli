@@ -2439,5 +2439,67 @@
     "explanation": "כ-4 דקות! טיפה גדולה נופלת בכ-8 מטר בשנייה – לא יותר, כי האוויר בולם אותה. אם לא היה אוויר, היא הייתה פוגעת בכם כמו כדור.",
     "id": "everyday-088",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "100,000,000 ÷ 12 ≈ 8,330,000"
+    ],
+    "assumptions": [
+      "ההפרש במתח בין קצות ברק: כ-100 מיליון וולט",
+      "מצבר רכב: 12 וולט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (voltage) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(voltage)",
+        "evidence": [
+          "the potential difference between the ends of a typical lightning bolt",
+          "12 v typical car battery"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מצברים של מכונית צריך לחבר בטור כדי להגיע למתח של ברק?",
+    "unit": "מצברים",
+    "answer": 8300000,
+    "explanation": "כ-8.3 מיליון מצברים, אחד אחרי השני! ברק אחד שווה ערימת מצברים שלא נכנסת באף חניון. אל תנסו את זה בבית.",
+    "id": "everyday-089",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "0.07 ÷ 0.06 ≈ 1.2"
+    ],
+    "assumptions": [
+      "טיסה טרנס-אטלנטית: כ-0.07 מיליסיוורט",
+      "צילום חזה (שני כיוונים): כ-0.06 מיליסיוורט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (radiation) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(radiation)",
+        "evidence": [
+          "acute - transatlantic airplane flight",
+          "acute - chest x-ray (ap+lat)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "טיסה אחת מעבר לאוקיינוס האטלנטי חושפת אתכם לקרינה כמו כמה צילומי חזה ברנטגן?",
+    "unit": "צילומים",
+    "answer": 1.2,
+    "explanation": "כמו צילום חזה אחד ועוד קצת! בגובה של מטוס יש יותר קרינה קוסמית. אבל אל דאגה – זו עדיין כמות קטנה מאוד.",
+    "id": "everyday-090",
+    "origin": "editorial"
   }
 ]
