@@ -3715,5 +3715,69 @@
     "manualCheck": "Source row: \"10.001 Mm – length of the meridian arc from the North Pole to the Equator (the original definition of the metre was based on this length)\" = 10,001 km.",
     "id": "world-140",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(3 + 5) ÷ 2 = 4 × 10⁸ מ״ק של בני אדם",
+      "(3.2 + 3.35) ÷ 2 ≈ 3.3 × 10⁸ מ״ק של חומה",
+      "4 ÷ 3.3 ≈ 1.2"
+    ],
+    "assumptions": [
+      "נפח כל בני האדם: 3–5 × 10⁸ מ״ק (אמצע הטווח)",
+      "נפח החומה הסינית: 3.2–3.35 × 10⁸ מ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "volume of all humans alive on the planet",
+          "volume of the great wall of china"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כל בני האדם בעולם ביחד, בנפח, הם בערך כמו כמה חומות סין?",
+    "unit": "חומות",
+    "answer": 1.2,
+    "explanation": "בערך חומה סינית אחת ועוד קצת! כל האנושות, דחוסה לגוש אחד, תופסת נפח כמו חומה שבנו במשך כאלפיים שנה.",
+    "id": "world-141",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "300,000,000,000 ÷ 5,000,000,000 = 60"
+    ],
+    "assumptions": [
+      "כל הנפט הגולמי: כ-3×10¹¹ מ״ק",
+      "צריכה עולמית: כ-5 מיליארד מ״ק בשנה, קבועה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "volume of crude oil on earth",
+          "volume of crude oil consumed by the world in a year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בקצב הצריכה העולמי, לכמה שנים היה מספיק כל הנפט הגולמי שעל כדור הארץ, לפי ההערכה?",
+    "unit": "שנים",
+    "answer": 60,
+    "explanation": "כ-60 שנה בלבד! ההערכות משתנות כל הזמן, אבל הכיוון ברור: הנפט שנוצר במשך מיליוני שנים נשרף אצלנו בשני דורות.",
+    "id": "world-142",
+    "origin": "editorial"
   }
 ]

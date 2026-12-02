@@ -14740,6 +14740,56 @@
    "notes": []
   }
  },
+ "israel-170": {
+  "ok": true,
+  "hash": "a96853c20734fc60",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "israel-171": {
+  "ok": true,
+  "hash": "3983365bc493cef3",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "money-001": {
   "ok": true,
   "hash": "c19d64a3e1b4c177",
@@ -18301,6 +18351,31 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "space-116": {
+  "ok": true,
+  "hash": "9ea766a7b93aa28f",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%91%D7%99%D7%A9_90",
     "status": 200,
     "missing": []
    }
@@ -23037,6 +23112,46 @@
    "notes": [
     "unit verified manually: Source row: \"10.001 Mm – length of the meridian arc from the North Pole to the Equator (the original definition of the metre was based on this length)\" = 10,001 km."
    ]
+  }
+ },
+ "world-141": {
+  "ok": true,
+  "hash": "d50f6f26a8364c6b",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-142": {
+  "ok": true,
+  "hash": "af32d6b755ae0527",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
   }
  }
 }

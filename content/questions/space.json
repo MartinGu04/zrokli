@@ -3363,5 +3363,43 @@
     "explanation": "ב-383 ק״מ! ירח גדול יותר מכוכב לכת שלם. אם גנימד היה מקיף את השמש לבד, אולי היינו קוראים לו כוכב לכת.",
     "id": "space-115",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "690,000 קמ״ש ÷ 3,600 ≈ 192 ק״מ בשנייה",
+      "478.7 ÷ 192 ≈ 2.5"
+    ],
+    "assumptions": [
+      "מהירות שיא חזויה של פרקר: 690,000 קמ״ש",
+      "כביש 90: 478.7 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "predicted [ needs update ] top speed of the parker solar probe at its closest perihelion in 2024"
+        ]
+      },
+      {
+        "title": "כביש 90 — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%91%D7%99%D7%A9_90",
+        "evidence": [
+          "הכביש הארוך במדינה – 478.7 קילומטר"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בכמה שניות הייתה החללית ״פרקר״, במהירות השיא שלה ליד השמש, עוברת את כל כביש 90?",
+    "unit": "שניות",
+    "answer": 2.5,
+    "explanation": "כ-2.5 שניות ממטולה לאילת! זה החפץ המהיר ביותר שבני אדם בנו. בשביל פרקר, כל המדינה היא סיבוב בכיכר.",
+    "id": "space-116",
+    "origin": "editorial"
   }
 ]

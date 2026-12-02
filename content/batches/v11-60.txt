@@ -1,0 +1,62 @@
+# v1.1 batch 60 — oil lakes, volcanoes in Kinnerets, the fastest probe
+
+@ israel 2 estimate
+s absurd
+? כמה כנרות של נפט שורף העולם בשנה אחת?
+u כנרות
+a 1.25
+e כנרת ורבע של נפט – בכל שנה! תחשבו על האגם הכי חשוב בישראל, מלא בנפט, נגמר עד חנוכה של השנה הבאה.
+c 5,000,000,000 ÷ 4,000,000,000 = 1.25
+h צריכת נפט עולמית: כ-5 מיליארד מ״ק בשנה
+h נפח הכנרת: כ-4 קמ״ק
+w Orders_of_magnitude_(volume) | volume of crude oil consumed by the world in a year
+w Sea_of_Galilee | water volume 4 km 3
+
+@ world 3 estimate
+s surprising
+? כל בני האדם בעולם ביחד, בנפח, הם בערך כמו כמה חומות סין?
+u חומות
+a 1.2
+e בערך חומה סינית אחת ועוד קצת! כל האנושות, דחוסה לגוש אחד, תופסת נפח כמו חומה שבנו במשך כאלפיים שנה.
+c (3 + 5) ÷ 2 = 4 × 10⁸ מ״ק של בני אדם
+c (3.2 + 3.35) ÷ 2 ≈ 3.3 × 10⁸ מ״ק של חומה
+c 4 ÷ 3.3 ≈ 1.2
+h נפח כל בני האדם: 3–5 × 10⁸ מ״ק (אמצע הטווח)
+h נפח החומה הסינית: 3.2–3.35 × 10⁸ מ״ק
+w Orders_of_magnitude_(volume) | volume of all humans alive on the planet | volume of the great wall of china
+
+@ world 3 estimate
+s surprising
+? בקצב הצריכה העולמי, לכמה שנים היה מספיק כל הנפט הגולמי שעל כדור הארץ, לפי ההערכה?
+u שנים
+a 60
+e כ-60 שנה בלבד! ההערכות משתנות כל הזמן, אבל הכיוון ברור: הנפט שנוצר במשך מיליוני שנים נשרף אצלנו בשני דורות.
+c 300,000,000,000 ÷ 5,000,000,000 = 60
+h כל הנפט הגולמי: כ-3×10¹¹ מ״ק
+h צריכה עולמית: כ-5 מיליארד מ״ק בשנה, קבועה
+w Orders_of_magnitude_(volume) | volume of crude oil on earth | volume of crude oil consumed by the world in a year
+
+@ israel 3 estimate 1815
+s absurd
+? התפרצות הר הגעש טמבורה ב-1815 העיפה סלעים בנפח של כמה כנרות?
+u כנרות
+a 25
+e כ-25 כנרות של סלע! ההתפרצות הזאת קיררה את כל כדור הארץ, ו-1816 נקראה ״השנה בלי קיץ״. בישראל, כנראה, אף אחד לא התלונן.
+c 100,000,000,000 ÷ 4,000,000,000 = 25
+h סלעים שהועפו: כ-10¹¹ מ״ק
+h נפח הכנרת: כ-4 קמ״ק
+w Orders_of_magnitude_(volume) | estimated volume of rock exploded in eruption of mount tambora volcano on 12 april 1815
+w Sea_of_Galilee | water volume 4 km 3
+
+@ space 2 estimate
+s absurd
+? בכמה שניות הייתה החללית ״פרקר״, במהירות השיא שלה ליד השמש, עוברת את כל כביש 90?
+u שניות
+a 2.5
+e כ-2.5 שניות ממטולה לאילת! זה החפץ המהיר ביותר שבני אדם בנו. בשביל פרקר, כל המדינה היא סיבוב בכיכר.
+c 690,000 קמ״ש ÷ 3,600 ≈ 192 ק״מ בשנייה
+c 478.7 ÷ 192 ≈ 2.5
+h מהירות שיא חזויה של פרקר: 690,000 קמ״ש
+h כביש 90: 478.7 ק״מ
+w Orders_of_magnitude_(speed) | predicted [ needs update ] top speed of the parker solar probe at its closest perihelion in 2024
+hw כביש_90 | הכביש הארוך במדינה – 478.7 קילומטר

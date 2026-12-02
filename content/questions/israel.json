@@ -5194,5 +5194,80 @@
     "explanation": "פי 1.44! גשר אחד – 164 ק״מ – ארוך יותר ממה שישראל רחבה. אפשר היה לחצות עליו את המדינה מהים עד הירדן, ולהמשיך עוד קצת.",
     "id": "israel-169",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5,000,000,000 ÷ 4,000,000,000 = 1.25"
+    ],
+    "assumptions": [
+      "צריכת נפט עולמית: כ-5 מיליארד מ״ק בשנה",
+      "נפח הכנרת: כ-4 קמ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "volume of crude oil consumed by the world in a year"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "water volume 4 km 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה כנרות של נפט שורף העולם בשנה אחת?",
+    "unit": "כנרות",
+    "answer": 1.25,
+    "explanation": "כנרת ורבע של נפט – בכל שנה! תחשבו על האגם הכי חשוב בישראל, מלא בנפט, נגמר עד חנוכה של השנה הבאה.",
+    "id": "israel-170",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "100,000,000,000 ÷ 4,000,000,000 = 25"
+    ],
+    "assumptions": [
+      "סלעים שהועפו: כ-10¹¹ מ״ק",
+      "נפח הכנרת: כ-4 קמ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "estimated volume of rock exploded in eruption of mount tambora volcano on 12 april 1815"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "water volume 4 km 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 1815,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "התפרצות הר הגעש טמבורה ב-1815 העיפה סלעים בנפח של כמה כנרות?",
+    "unit": "כנרות",
+    "answer": 25,
+    "explanation": "כ-25 כנרות של סלע! ההתפרצות הזאת קיררה את כל כדור הארץ, ו-1816 נקראה ״השנה בלי קיץ״. בישראל, כנראה, אף אחד לא התלונן.",
+    "id": "israel-171",
+    "origin": "editorial"
   }
 ]
