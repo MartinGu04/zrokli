@@ -6806,5 +6806,43 @@
     "explanation": "כ-342 מיליון כנרות! ועדיין, בכל קיץ מישהו בטלוויזיה מודאג שהיא יורדת בעוד סנטימטר. פרופורציות.",
     "id": "israel-212",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "42,800,000 ÷ 10,000,000 ≈ 4.3"
+    ],
+    "assumptions": [
+      "כ-42.8 מיליון קנגורו באזורי הציד המסחרי באוסטרליה (2019)",
+      "10 מיליון תושבים בישראל"
+    ],
+    "sources": [
+      {
+        "title": "Kangaroo — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kangaroo",
+        "evidence": [
+          "42.8 million kangaroos lived within the commercial harvest areas of australia in 2019"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2019,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כל הקנגורו באוסטרליה היו עוברים לגור בישראל, כמה קנגורו היו על כל תושב?",
+    "unit": "קנגורו",
+    "answer": 4.3,
+    "explanation": "יותר מארבעה קנגורו לכל אחד! כל משפחה הייתה מקבלת חצי עדר. ובכביש 6 – שלטים חדשים של ״זהירות, קופצים״.",
+    "id": "israel-213",
+    "origin": "editorial"
   }
 ]

@@ -3674,5 +3674,52 @@
     "explanation": "אולי 194! הוא בקע בערך כשהמציאו את המצלמה, ועדיין אוכל חסה בשקט. וכנראה לא מבין על מה כל המהומה.",
     "id": "animals-136",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Kangaroo — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kangaroo",
+        "evidence": [
+          "after a gestation of 31–36 days"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה ימים נמשך היריון של קנגורו?",
+    "unit": "ימים",
+    "answer": 33,
+    "explanation": "רק כחודש – 31 עד 36 ימים! הגור נולד בגודל של שעועית, זוחל לבד לכיס, ונשאר שם כחצי שנה עד שהוא מעז לצאת.",
+    "manualCheck": "Source: \"after a gestation of 31–36 days\" (midpoint ≈ 33 days).",
+    "id": "animals-137",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Pig — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pig",
+        "evidence": [
+          "a pig called big bill weighed 1157 kg (2551 lb)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילו שקל החזיר הכבד ביותר שתועד אי פעם?",
+    "unit": "ק\"ג",
+    "answer": 1157,
+    "explanation": "1,157 ק״ג! ״ביג ביל״ היה בגובה של 1.5 מטר בכתפיים. כלומר, חזיר בגודל של פרה גדולה במיוחד.",
+    "id": "animals-138",
+    "origin": "editorial"
   }
 ]
