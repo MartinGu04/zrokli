@@ -2592,5 +2592,36 @@
     "explanation": "כ-3.3 פחיות! עם כמעט 130 גרם סוכר בדרך. אז אם אתם צריכים להתעורר – הקפה הרבה יותר יעיל (ומתוק פחות).",
     "id": "food-093",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "50 ניוטון ÷ 9.8 ניוטון לק״ג ≈ 5.1"
+    ],
+    "assumptions": [
+      "ביצה של תרנגולת צעירה נשברת בכוח ממוצע של 50 ניוטון",
+      "קילו אחד שוקל 9.8 ניוטון"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (force) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(force)",
+        "evidence": [
+          "average force to break the shell of a chicken egg from a young hen",
+          "nominal weight of a 1 kg (2.2 lb) object at sea level on earth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילו צריך להניח, בממוצע, על ביצה כדי שהקליפה שלה תישבר?",
+    "unit": "ק\"ג",
+    "answer": 5.1,
+    "explanation": "כ-5 ק״ג – יותר מחתול בית שלם! הצורה המעוגלת מפזרת את הלחץ. לכן קשה לשבור ביצה כשלוחצים מהקצוות, וקל כשמכים בשולי הקערה.",
+    "id": "food-094",
+    "origin": "editorial"
   }
 ]

@@ -1,0 +1,34 @@
+# v1.1 batch 95 — bites, rockets and eggs
+
+@ animals 2 estimate
+s surprising
+? פי כמה חזקה נשיכה של תנין מים מלוחים באורך 5.2 מטר מנשיכה של אדם?
+u פי
+a 23
+e פי 23! תנין אחד נושך בכוח של 1.7 טון. אתם, בטוחנות, בערך 73 ק״ג. אז אם תנין מבקש ביס מהסנדוויץ׳ – תנו לו את כולו.
+c 16,500 ÷ 720 ≈ 23
+h נשיכת תנין מים מלוחים באורך 5.2 מטר: 16.5 קילו-ניוטון
+h נשיכת אדם (בטוחנות): 720 ניוטון
+w Orders_of_magnitude_(force) | the bite force of a 5.2 m (17 ft) saltwater crocodile | average force of human bite, measured at molars
+
+@ space 2 estimate
+s absurd
+? הכוח שבו המריאה רקטת ״סטורן 5״ אל הירח היה יכול להרים כמה לווייתנים כחולים?
+u לווייתנים
+a 18
+e כ-18 לווייתנים כחולים! זו הרקטה שלקחה את אפולו 11 לירח. בדרך, למזלנו, היא לקחה רק שלושה אסטרונאוטים.
+c 35,000,000 ÷ 1,900,000 ≈ 18
+h דחף סטורן 5 בהמראה: 35 מגה-ניוטון
+h משקל הלווייתן הכחול הגדול ביותר: 1.9 מגה-ניוטון
+w Orders_of_magnitude_(force) | thrust of saturn v rocket at lift-off | weight of the largest blue whale
+
+@ food 1 estimate
+s everyday
+? כמה קילו צריך להניח, בממוצע, על ביצה כדי שהקליפה שלה תישבר?
+u ק"ג
+a 5.1
+e כ-5 ק״ג – יותר מחתול בית שלם! הצורה המעוגלת מפזרת את הלחץ. לכן קשה לשבור ביצה כשלוחצים מהקצוות, וקל כשמכים בשולי הקערה.
+c 50 ניוטון ÷ 9.8 ניוטון לק״ג ≈ 5.1
+h ביצה של תרנגולת צעירה נשברת בכוח ממוצע של 50 ניוטון
+h קילו אחד שוקל 9.8 ניוטון
+w Orders_of_magnitude_(force) | average force to break the shell of a chicken egg from a young hen | nominal weight of a 1 kg (2.2 lb) object at sea level on earth

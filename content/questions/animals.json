@@ -3385,5 +3385,36 @@
     "explanation": "כ-93 בקבוקים בבת אחת! והמים לא נשמרים בדבשת (שם יש שומן) – הם נכנסים ישר לדם. מסיבת מים, גרסת המדבר.",
     "id": "animals-126",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "16,500 ÷ 720 ≈ 23"
+    ],
+    "assumptions": [
+      "נשיכת תנין מים מלוחים באורך 5.2 מטר: 16.5 קילו-ניוטון",
+      "נשיכת אדם (בטוחנות): 720 ניוטון"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (force) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(force)",
+        "evidence": [
+          "the bite force of a 5.2 m (17 ft) saltwater crocodile",
+          "average force of human bite, measured at molars"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה חזקה נשיכה של תנין מים מלוחים באורך 5.2 מטר מנשיכה של אדם?",
+    "unit": "פי",
+    "answer": 23,
+    "explanation": "פי 23! תנין אחד נושך בכוח של 1.7 טון. אתם, בטוחנות, בערך 73 ק״ג. אז אם תנין מבקש ביס מהסנדוויץ׳ – תנו לו את כולו.",
+    "id": "animals-127",
+    "origin": "editorial"
   }
 ]

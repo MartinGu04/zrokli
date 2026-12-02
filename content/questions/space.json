@@ -3576,5 +3576,36 @@
     "explanation": "עד כ-160 ק״ג – בקבוק אחד שוקל כמו שני אנשים! ובכל זאת זה גז-פלזמה, לא מוצק. בלחץ ובחום כאלה, החוקים הרגילים פשוט לא עובדים.",
     "id": "space-121",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "35,000,000 ÷ 1,900,000 ≈ 18"
+    ],
+    "assumptions": [
+      "דחף סטורן 5 בהמראה: 35 מגה-ניוטון",
+      "משקל הלווייתן הכחול הגדול ביותר: 1.9 מגה-ניוטון"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (force) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(force)",
+        "evidence": [
+          "thrust of saturn v rocket at lift-off",
+          "weight of the largest blue whale"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "הכוח שבו המריאה רקטת ״סטורן 5״ אל הירח היה יכול להרים כמה לווייתנים כחולים?",
+    "unit": "לווייתנים",
+    "answer": 18,
+    "explanation": "כ-18 לווייתנים כחולים! זו הרקטה שלקחה את אפולו 11 לירח. בדרך, למזלנו, היא לקחה רק שלושה אסטרונאוטים.",
+    "id": "space-122",
+    "origin": "editorial"
   }
 ]
