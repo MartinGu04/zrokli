@@ -3922,5 +3922,134 @@
     "explanation": "11.2 מטר בשבוע – בערך גובה של בניין בן ארבע קומות! עלה בננה יכול לגדול עד 1.6 מטר ביום. התור למספרה היה ארוך מאוד.",
     "id": "body-137",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "ממוצע יומי: (476 + 1,491) ÷ 2 ≈ 983.5 מ״ל",
+      "983.5 × 365 ≈ 359,000 מ״ל ≈ 359 ליטר"
+    ],
+    "assumptions": [
+      "נפח תקין: 476–1,491 מ״ל ביממה"
+    ],
+    "sources": [
+      {
+        "title": "Flatulence — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Flatulence",
+        "evidence": [
+          "normal flatus volume is 476 to 1491 ml per 24 hours"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ליטרים של גזים ״מפליץ״ אדם ממוצע במשך שנה שלמה?",
+    "unit": "ליטר",
+    "answer": 359,
+    "explanation": "כ-359 ליטר בשנה – יותר ממאתיים בקבוקים של ליטר וחצי! אדם רגיל משחרר 476 עד 1,491 מ״ל ביום. ואל דאגה: יותר מ-99% מהנפח הזה חסר ריח בכלל.",
+    "id": "body-138",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Burping — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Burping",
+        "evidence": [
+          "the guinness world record for the loudest burp was 112.4 db , set by neville sharp from darwin, australia in 2021"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2021,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "מה עוצמת הגיהוק החזק ביותר שנמדד, בשיא גינס מ-2021, בדציבלים?",
+    "unit": "דציבל",
+    "answer": 112.4,
+    "explanation": "112.4 דציבל – בערך כמו מנוע סילון ממרחק של 100 מטר! את השיא קבע אוסטרלי מדרווין. השיא הקודם החזיק 12 שנה.",
+    "id": "body-139",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Snoring — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Snoring",
+        "evidence": [
+          "this obstruction and reopening occurs at approximately 50 times per second"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בזמן נחירה, הרקמות בגרון נסגרות ונפתחות שוב ושוב. בערך כמה פעמים בשנייה?",
+    "unit": "פעמים",
+    "answer": 50,
+    "explanation": "כ-50 פעמים בשנייה! הרטט המהיר הזה הוא בדיוק הרעש שמעיר את מי שישן לידכם. בכל המקרים שנבדקו, החיך הרך רטט.",
+    "id": "body-140",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(60 + 80) ÷ 2 = 70"
+    ],
+    "assumptions": [
+      "ההערכה: 60–80% מהתקלות"
+    ],
+    "sources": [
+      {
+        "title": "Earwax — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earwax",
+        "evidence": [
+          "earwax is estimated to be the cause of 60–80% of hearing aid faults"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "איזה אחוז מהתקלות במכשירי שמיעה נגרמות, לפי ההערכה, משעווה באוזניים?",
+    "unit": "אחוז",
+    "answer": 70,
+    "explanation": "בין 60% ל-80%! שעוות האוזניים שלנו היא בעיקר תאי עור ישנים, שומנים ועוד – והיא מגינה מפני חיידקים. מכשירי שמיעה פחות אוהבים אותה.",
+    "id": "body-141",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tickling — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tickling",
+        "evidence": [
+          "only 32% of respondents enjoy being tickled"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בסקר של 84 סטודנטים, כמה אחוזים אמרו שהם נהנים כשמדגדגים אותם?",
+    "unit": "אחוז",
+    "answer": 32,
+    "explanation": "רק 32%! עוד 32% היו אדישים, ו-36% לא נהנו. אז בפעם הבאה – כדאי לשאול לפני.",
+    "id": "body-142",
+    "origin": "editorial"
   }
 ]

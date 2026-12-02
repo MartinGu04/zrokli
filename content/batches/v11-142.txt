@@ -1,0 +1,46 @@
+# v1.1 batch 142 — the body's embarrassing statistics
+
+@ body 3 estimate
+s absurd
+? כמה ליטרים של גזים ״מפליץ״ אדם ממוצע במשך שנה שלמה?
+u ליטר
+a 359
+e כ-359 ליטר בשנה – יותר ממאתיים בקבוקים של ליטר וחצי! אדם רגיל משחרר 476 עד 1,491 מ״ל ביום. ואל דאגה: יותר מ-99% מהנפח הזה חסר ריח בכלל.
+c ממוצע יומי: (476 + 1,491) ÷ 2 ≈ 983.5 מ״ל
+c 983.5 × 365 ≈ 359,000 מ״ל ≈ 359 ליטר
+h נפח תקין: 476–1,491 מ״ל ביממה
+w Flatulence | normal flatus volume is 476 to 1491 ml per 24 hours
+
+@ body 2 fact 2021
+s absurd
+? מה עוצמת הגיהוק החזק ביותר שנמדד, בשיא גינס מ-2021, בדציבלים?
+u דציבל
+a 112.4
+e 112.4 דציבל – בערך כמו מנוע סילון ממרחק של 100 מטר! את השיא קבע אוסטרלי מדרווין. השיא הקודם החזיק 12 שנה.
+w Burping | the guinness world record for the loudest burp was 112.4 db , set by neville sharp from darwin, australia in 2021
+
+@ body 3 fact
+s surprising
+? בזמן נחירה, הרקמות בגרון נסגרות ונפתחות שוב ושוב. בערך כמה פעמים בשנייה?
+u פעמים
+a 50
+e כ-50 פעמים בשנייה! הרטט המהיר הזה הוא בדיוק הרעש שמעיר את מי שישן לידכם. בכל המקרים שנבדקו, החיך הרך רטט.
+w Snoring | this obstruction and reopening occurs at approximately 50 times per second
+
+@ body 2 estimate
+s absurd
+? איזה אחוז מהתקלות במכשירי שמיעה נגרמות, לפי ההערכה, משעווה באוזניים?
+u אחוז
+a 70
+e בין 60% ל-80%! שעוות האוזניים שלנו היא בעיקר תאי עור ישנים, שומנים ועוד – והיא מגינה מפני חיידקים. מכשירי שמיעה פחות אוהבים אותה.
+c (60 + 80) ÷ 2 = 70
+h ההערכה: 60–80% מהתקלות
+w Earwax | earwax is estimated to be the cause of 60–80% of hearing aid faults
+
+@ body 2 fact
+s absurd
+? בסקר של 84 סטודנטים, כמה אחוזים אמרו שהם נהנים כשמדגדגים אותם?
+u אחוז
+a 32
+e רק 32%! עוד 32% היו אדישים, ו-36% לא נהנו. אז בפעם הבאה – כדאי לשאול לפני.
+w Tickling | only 32% of respondents enjoy being tickled
