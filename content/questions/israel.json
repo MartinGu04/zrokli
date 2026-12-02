@@ -6628,5 +6628,42 @@
     "explanation": "פי 27! הירדן – 251 ק״מ, והנילוס – 6,758. אבל בשירים, בסיפורים ובהיסטוריה, הירדן לגמרי מחזיק את עצמו.",
     "id": "israel-207",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10,000,000 ÷ 29,400 ≈ 340"
+    ],
+    "assumptions": [
+      "קיבולת בלומפילד: 29,400 מקומות",
+      "10 מיליון תושבים"
+    ],
+    "sources": [
+      {
+        "title": "Bloomfield Stadium — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bloomfield_Stadium",
+        "evidence": [
+          "capacity 29400"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה אצטדיוני בלומפילד מלאים צריך כדי להושיב את כל תושבי ישראל?",
+    "unit": "אצטדיונים",
+    "answer": 340,
+    "explanation": "כ-340 בלומפילדים מלאים! ואם כולם צועקים ״גול!״ באותו רגע – כנראה שגם בקפריסין ישמעו.",
+    "id": "israel-208",
+    "origin": "editorial"
   }
 ]

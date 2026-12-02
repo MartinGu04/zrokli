@@ -4419,5 +4419,44 @@
     "explanation": "כ-714 אלף שנה, בממוצע. אז לא צריך לבטל את הטיול לארה״ב. אבל זה הר געש שיכול לכסות חצי יבשת באפר – טוב שהוא עצלן.",
     "id": "world-164",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "132,000,000 ÷ 525,960 ≈ 251 תינוקות בדקה",
+      "29,400 ÷ 251 ≈ 117"
+    ],
+    "assumptions": [
+      "כ-132 מיליון לידות בשנה (2024)",
+      "קיבולת בלומפילד: 29,400"
+    ],
+    "sources": [
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "the total number of births globally, as of 2024, is approximately 132 million/year"
+        ]
+      },
+      {
+        "title": "Bloomfield Stadium — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bloomfield_Stadium",
+        "evidence": [
+          "capacity 29400"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2024,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "תוך כמה דקות נולדים בעולם מספיק תינוקות כדי למלא את אצטדיון בלומפילד?",
+    "unit": "דקות",
+    "answer": 117,
+    "explanation": "תוך כשעתיים בלבד – בערך משחק כדורגל עם הארכה! עד שהשופט שורק לסיום, יש קהל חדש לגמרי. רק שהוא בוכה הרבה יותר.",
+    "id": "world-165",
+    "origin": "editorial"
   }
 ]
