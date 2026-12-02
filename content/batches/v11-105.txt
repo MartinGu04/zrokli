@@ -1,0 +1,44 @@
+# v1.1 batch 105 — spiders, mosquitoes and a very old tortoise
+
+@ animals 3 estimate
+s surprising
+? כמה מיליוני טונות של טרף אוכלים כל העכבישים בעולם ביחד, בשנה?
+u מיליון טונות
+a 600
+e כ-600 מיליון טון בשנה! 25 מיליון טון של עכבישים, ששומרים על העולם מלהיות מוצף בחרקים. אז בפעם הבאה – אולי תשאירו את העכביש בפינה.
+c (400 + 800) ÷ 2 = 600
+h הערכה: 400–800 מיליון טון טרף בשנה (אמצע הטווח)
+w Spider | an estimated 25 million tons of spiders kill 400–800 million tons of prey every year
+
+@ body 2 estimate
+s absurd
+? אם הייתם קופצים כמו עכביש קופץ, ביחס לגובה שלכם, כמה מטר הייתם מגיעים בקפיצה אחת?
+u מטרים
+a 87.5
+e כ-87.5 מטר – כמעט חצי מגדל עזריאלי בקפיצה אחת! עכביש קופץ מזנק עד פי 50 מאורך גופו, בעזרת לחץ דם בלבד. בלי נעלי ספורט.
+c 1.75 × 50 = 87.5
+h עכביש קופץ מזנק עד פי 50 מאורכו
+h גובה אדם: 1.75 מטר
+w Spider | jumping spiders can jump up to 50 times their own length
+w Orders_of_magnitude_(length) | 1.75 m – (5 feet 8 inches) – height of average us male human
+
+@ animals 2 estimate
+s absurd
+? כמה פעמים מנפנף יתוש זכר בכנפיים בזמן שאתם ממצמצים פעם אחת?
+u פעמים
+a 66
+e כ-66 פעמים – בזמן מצמוץ אחד! מזה מגיע הזמזום המעצבן באוזן בשתיים בלילה: 500 נפנופים בשנייה.
+c (450 + 600) ÷ 2 = 525 נפנופים בשנייה
+c 525 × 0.125 ≈ 66
+h יתוש זכר: 450–600 נפנופים בשנייה
+h מצמוץ: 125 אלפיות שנייה
+w Mosquito | males beat their wings between 450 and 600 times per second
+w Blinking | the duration of a blink is on average 100–150 milliseconds
+
+@ animals 2 fact
+s other
+? בן כמה עשוי להיות ג׳ונתן, צב הענק מסיישל שחי באי סנט הלנה – אחד מבעלי החיים היבשתיים הוותיקים בעולם?
+u שנים
+a 194
+e אולי 194! הוא בקע בערך כשהמציאו את המצלמה, ועדיין אוכל חסה בשקט. וכנראה לא מבין על מה כל המהומה.
+w Tortoise | jonathan , a seychelles giant tortoise living on the island of st helena , may be as old as 194 years

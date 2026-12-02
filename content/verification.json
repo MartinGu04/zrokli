@@ -4668,6 +4668,71 @@
    "notes": []
   }
  },
+ "animals-134": {
+  "ok": true,
+  "hash": "b49ca9ba27420d75",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Spider",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "animals-135": {
+  "ok": true,
+  "hash": "775bbee547db6c25",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mosquito",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Blinking",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "animals-136": {
+  "ok": true,
+  "hash": "d71f4461f26cd4f6",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tortoise",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "body-001": {
   "ok": true,
   "hash": "39f4cbf59e55f0ee",
@@ -7121,6 +7186,31 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(probability)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "body-117": {
+  "ok": true,
+  "hash": "24033c2d320341d7",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Spider",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
     "status": 200,
     "missing": []
    }

@@ -3343,5 +3343,42 @@
     "explanation": "בכ-33 לידות מכל אלף – בערך פעם בשלושים. אז בשכבה של 150 ילדים בבית הספר, סביר שיהיו כמה זוגות שהמורים מתבלבלים ביניהם.",
     "id": "body-116",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1.75 × 50 = 87.5"
+    ],
+    "assumptions": [
+      "עכביש קופץ מזנק עד פי 50 מאורכו",
+      "גובה אדם: 1.75 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Spider — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Spider",
+        "evidence": [
+          "jumping spiders can jump up to 50 times their own length"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "1.75 m – (5 feet 8 inches) – height of average us male human"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם הייתם קופצים כמו עכביש קופץ, ביחס לגובה שלכם, כמה מטר הייתם מגיעים בקפיצה אחת?",
+    "unit": "מטרים",
+    "answer": 87.5,
+    "explanation": "כ-87.5 מטר – כמעט חצי מגדל עזריאלי בקפיצה אחת! עכביש קופץ מזנק עד פי 50 מאורך גופו, בעזרת לחץ דם בלבד. בלי נעלי ספורט.",
+    "id": "body-117",
+    "origin": "editorial"
   }
 ]

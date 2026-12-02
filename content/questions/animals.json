@@ -3584,5 +3584,95 @@
     "explanation": "כמעט 1.8 מטר – גבוה יותר מרוב האנשים! פינגווין ענק שחי לפני עשרות מיליוני שנים באנטארקטיקה. תדמיינו אותו מנסה להיכנס למעלית.",
     "id": "animals-133",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(400 + 800) ÷ 2 = 600"
+    ],
+    "assumptions": [
+      "הערכה: 400–800 מיליון טון טרף בשנה (אמצע הטווח)"
+    ],
+    "sources": [
+      {
+        "title": "Spider — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Spider",
+        "evidence": [
+          "an estimated 25 million tons of spiders kill 400–800 million tons of prey every year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה מיליוני טונות של טרף אוכלים כל העכבישים בעולם ביחד, בשנה?",
+    "unit": "מיליון טונות",
+    "answer": 600,
+    "explanation": "כ-600 מיליון טון בשנה! 25 מיליון טון של עכבישים, ששומרים על העולם מלהיות מוצף בחרקים. אז בפעם הבאה – אולי תשאירו את העכביש בפינה.",
+    "id": "animals-134",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(450 + 600) ÷ 2 = 525 נפנופים בשנייה",
+      "525 × 0.125 ≈ 66"
+    ],
+    "assumptions": [
+      "יתוש זכר: 450–600 נפנופים בשנייה",
+      "מצמוץ: 125 אלפיות שנייה"
+    ],
+    "sources": [
+      {
+        "title": "Mosquito — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mosquito",
+        "evidence": [
+          "males beat their wings between 450 and 600 times per second"
+        ]
+      },
+      {
+        "title": "Blinking — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blinking",
+        "evidence": [
+          "the duration of a blink is on average 100–150 milliseconds"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים מנפנף יתוש זכר בכנפיים בזמן שאתם ממצמצים פעם אחת?",
+    "unit": "פעמים",
+    "answer": 66,
+    "explanation": "כ-66 פעמים – בזמן מצמוץ אחד! מזה מגיע הזמזום המעצבן באוזן בשתיים בלילה: 500 נפנופים בשנייה.",
+    "id": "animals-135",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tortoise — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tortoise",
+        "evidence": [
+          "jonathan , a seychelles giant tortoise living on the island of st helena , may be as old as 194 years"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "בן כמה עשוי להיות ג׳ונתן, צב הענק מסיישל שחי באי סנט הלנה – אחד מבעלי החיים היבשתיים הוותיקים בעולם?",
+    "unit": "שנים",
+    "answer": 194,
+    "explanation": "אולי 194! הוא בקע בערך כשהמציאו את המצלמה, ועדיין אוכל חסה בשקט. וכנראה לא מבין על מה כל המהומה.",
+    "id": "animals-136",
+    "origin": "editorial"
   }
 ]
