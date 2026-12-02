@@ -3272,5 +3272,65 @@
     "explanation": "כ-195 נורות! מטר רבוע אחד של אור שמש בחלל – תאורה לבניין שלם. על הקרקע זה פחות, כי האוויר והעננים בולעים חלק. ועדיין, הרבה.",
     "id": "space-112",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "43 km – diameter difference of earth 's equatorial bulge"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בכמה קילומטרים גדול קוטר כדור הארץ בקו המשווה מהקוטר שלו בין הקטבים?",
+    "unit": "ק\"מ",
+    "answer": 43,
+    "explanation": "ב-43 ק״מ! כדור הארץ מסתובב כל כך מהר שהוא ״מתנפח״ באמצע. כדור? יותר כמו תפוז שמישהו ישב עליו קצת.",
+    "id": "space-113",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "974.6 ÷ 424 ≈ 2.3"
+    ],
+    "assumptions": [
+      "קוטר קרס (הגדול ביותר): 974.6 ק״מ",
+      "ישראל מצפון לדרום: 424 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "974.6 km – greatest diameter of 1 ceres"
+        ]
+      },
+      {
+        "title": "Geography of Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Israel",
+        "evidence": [
+          "424 km (263 mi) from north to south"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה קוטר האסטרואיד הגדול במערכת השמש, קרס, גדול מאורכה של ישראל?",
+    "unit": "פי",
+    "answer": 2.3,
+    "explanation": "פי 2.3! אסטרואיד אחד, ובו מקום לשתי מדינות ישראל לאורך – ועוד שוליים. רק אין שם חומוס, ואין כוח משיכה כמעט.",
+    "id": "space-114",
+    "origin": "editorial"
   }
 ]

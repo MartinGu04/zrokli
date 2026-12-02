@@ -5120,5 +5120,79 @@
     "explanation": "כ-350 גרם – בערך ארבע שקיות בינוניות. תזונאים לא ממליצים, ילדים בני חמש בהחלט כן.",
     "id": "israel-167",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "27 ÷ 53 ≈ 0.51 = 51%"
+    ],
+    "assumptions": [
+      "היקף ה-LHC: 27 ק״מ",
+      "קו החוף של הכנרת: כ-53 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "27 km – circumference of the large hadron collider"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "shore length 1 53 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "היקף מאיץ החלקיקים הגדול בעולם, ב-CERN, שווה לכמה אחוז מהיקף הכנרת?",
+    "unit": "אחוזים",
+    "answer": 51,
+    "explanation": "כ-51% – חצי כנרת! מכונה אחת, מתחת לאדמה בשווייץ, שבה חלקיקים עושים אלפי סיבובים בשנייה. בכנרת, לעומת זאת, באופניים זה לוקח יותר משעתיים.",
+    "id": "israel-168",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "164 ÷ 114 ≈ 1.44"
+    ],
+    "assumptions": [
+      "גשר דאניאנג–קונשאן: 164 ק״מ",
+      "ישראל בנקודה הרחבה ביותר: 114 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "164 km – length of the danyang–kunshan grand bridge"
+        ]
+      },
+      {
+        "title": "Geography of Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Israel",
+        "evidence": [
+          "its width ranges from 114 km (71 mi) at its widest point to 10 km (6.2 mi) at its narrowest point"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה ארוך הגשר הארוך בעולם, בסין, מהרוחב של ישראל בנקודה הרחבה ביותר שלה?",
+    "unit": "פי",
+    "answer": 1.44,
+    "explanation": "פי 1.44! גשר אחד – 164 ק״מ – ארוך יותר ממה שישראל רחבה. אפשר היה לחצות עליו את המדינה מהים עד הירדן, ולהמשיך עוד קצת.",
+    "id": "israel-169",
+    "origin": "editorial"
   }
 ]

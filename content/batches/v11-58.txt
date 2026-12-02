@@ -1,0 +1,70 @@
+# v1.1 batch 58 — bulges, lonely ocean points, bridges longer than Israel is wide
+
+@ world 2 fact
+s surprising
+? כמה קילומטרים גובהו של הר הגעש מאונה קאה בהוואי, אם מודדים אותו מקרקעית האוקיינוס?
+u ק"מ
+a 10
+e כ-10 ק״מ – יותר מהאוורסט! רוב ההר פשוט מתחת למים. אז ״ההר הגבוה בעולם״ תלוי מאיפה מתחילים לספור.
+w Orders_of_magnitude_(length) | 10 km – height of mauna kea in hawaii , measured from its base on the ocean floor
+
+@ space 2 fact
+s surprising
+? בכמה קילומטרים גדול קוטר כדור הארץ בקו המשווה מהקוטר שלו בין הקטבים?
+u ק"מ
+a 43
+e ב-43 ק״מ! כדור הארץ מסתובב כל כך מהר שהוא ״מתנפח״ באמצע. כדור? יותר כמו תפוז שמישהו ישב עליו קצת.
+w Orders_of_magnitude_(length) | 43 km – diameter difference of earth 's equatorial bulge
+
+@ israel 2 estimate
+s absurd
+? היקף מאיץ החלקיקים הגדול בעולם, ב-CERN, שווה לכמה אחוז מהיקף הכנרת?
+u אחוזים
+a 51
+e כ-51% – חצי כנרת! מכונה אחת, מתחת לאדמה בשווייץ, שבה חלקיקים עושים אלפי סיבובים בשנייה. בכנרת, לעומת זאת, באופניים זה לוקח יותר משעתיים.
+c 27 ÷ 53 ≈ 0.51 = 51%
+h היקף ה-LHC: 27 ק״מ
+h קו החוף של הכנרת: כ-53 ק״מ
+w Orders_of_magnitude_(length) | 27 km – circumference of the large hadron collider
+w Sea_of_Galilee | shore length 1 53 km
+
+@ israel 2 estimate
+s absurd
+? פי כמה ארוך הגשר הארוך בעולם, בסין, מהרוחב של ישראל בנקודה הרחבה ביותר שלה?
+u פי
+a 1.44
+e פי 1.44! גשר אחד – 164 ק״מ – ארוך יותר ממה שישראל רחבה. אפשר היה לחצות עליו את המדינה מהים עד הירדן, ולהמשיך עוד קצת.
+c 164 ÷ 114 ≈ 1.44
+h גשר דאניאנג–קונשאן: 164 ק״מ
+h ישראל בנקודה הרחבה ביותר: 114 ק״מ
+w Orders_of_magnitude_(length) | 164 km – length of the danyang–kunshan grand bridge
+w Geography_of_Israel | its width ranges from 114 km (71 mi) at its widest point to 10 km (6.2 mi) at its narrowest point
+
+@ world 2 fact
+s surprising
+? כמה קילומטרים מהיבשה הקרובה ביותר נמצאת ״פוינט נמו״ – הנקודה המבודדת ביותר באוקיינוס?
+u ק"מ
+a 2688
+e 2,688 ק״מ! האנשים הכי קרובים אליה הם בדרך כלל… האסטרונאוטים בתחנת החלל, שחולפים כ-400 ק״מ מעליה.
+m Source row: "2.688 Mm – distance from Point Nemo, the farthest place anyone could get from any land, to the closest point of land, Easter Island" = 2,688 km.
+w Orders_of_magnitude_(length) | distance from point nemo , the farthest place anyone could get from any land
+
+@ space 2 estimate
+s absurd
+? פי כמה קוטר האסטרואיד הגדול במערכת השמש, קרס, גדול מאורכה של ישראל?
+u פי
+a 2.3
+e פי 2.3! אסטרואיד אחד, ובו מקום לשתי מדינות ישראל לאורך – ועוד שוליים. רק אין שם חומוס, ואין כוח משיכה כמעט.
+c 974.6 ÷ 424 ≈ 2.3
+h קוטר קרס (הגדול ביותר): 974.6 ק״מ
+h ישראל מצפון לדרום: 424 ק״מ
+w Orders_of_magnitude_(length) | 974.6 km – greatest diameter of 1 ceres
+w Geography_of_Israel | 424 km (263 mi) from north to south
+
+@ world 1 fact
+s surprising
+? כמה קילומטרים אורכו של הגרנד קניון בארה״ב?
+u ק"מ
+a 450
+e כ-450 ק״מ – כמעט כמו כל כביש 90, ממטולה לאילת! תחשבו על נסיעה של כמעט חמש שעות לאורך תהום אחת.
+w Orders_of_magnitude_(length) | 450 km – length of the grand canyon

@@ -3597,5 +3597,75 @@
     "explanation": "פי 1.8! תחת גג אחד של מפעל מכוניות נכנסות כמעט שתי מדינות ותיקן. בלי האפיפיור, אבל עם הרבה יותר חניה.",
     "id": "world-135",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "10 km – height of mauna kea in hawaii , measured from its base on the ocean floor"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים גובהו של הר הגעש מאונה קאה בהוואי, אם מודדים אותו מקרקעית האוקיינוס?",
+    "unit": "ק\"מ",
+    "answer": 10,
+    "explanation": "כ-10 ק״מ – יותר מהאוורסט! רוב ההר פשוט מתחת למים. אז ״ההר הגבוה בעולם״ תלוי מאיפה מתחילים לספור.",
+    "id": "world-136",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "distance from point nemo , the farthest place anyone could get from any land"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים מהיבשה הקרובה ביותר נמצאת ״פוינט נמו״ – הנקודה המבודדת ביותר באוקיינוס?",
+    "unit": "ק\"מ",
+    "answer": 2688,
+    "explanation": "2,688 ק״מ! האנשים הכי קרובים אליה הם בדרך כלל… האסטרונאוטים בתחנת החלל, שחולפים כ-400 ק״מ מעליה.",
+    "manualCheck": "Source row: \"2.688 Mm – distance from Point Nemo, the farthest place anyone could get from any land, to the closest point of land, Easter Island\" = 2,688 km.",
+    "id": "world-137",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "450 km – length of the grand canyon"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים אורכו של הגרנד קניון בארה״ב?",
+    "unit": "ק\"מ",
+    "answer": 450,
+    "explanation": "כ-450 ק״מ – כמעט כמו כל כביש 90, ממטולה לאילת! תחשבו על נסיעה של כמעט חמש שעות לאורך תהום אחת.",
+    "id": "world-138",
+    "origin": "editorial"
   }
 ]
