@@ -3992,5 +3992,126 @@
     "explanation": "רק 2.4 מ״מ – בערך כמו שני מטבעות זה על זה! פסל בגובה 46 מטר, עם עור דק כמו קליפה. כל השאר – שלד פלדה שתכנן גוסטב אייפל.",
     "id": "world-149",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sydney Opera House — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sydney_Opera_House",
+        "evidence": [
+          "a subtle chevron pattern composed of 1056006 tiles"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה אריחים מכסים את ״המפרשים״ של בית האופרה בסידני?",
+    "unit": "אריחים",
+    "answer": 1056006,
+    "explanation": "1,056,006 אריחים – יותר ממיליון! מרחוק זה נראה לבן חלק, אבל מקרוב יש דוגמה עדינה של שני גוונים. מישהו בטח ספר אותם פעמיים.",
+    "id": "world-150",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Christ the Redeemer (statue) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Christ_the_Redeemer_(statue)",
+        "evidence": [
+          "the arms stretch 28 metres (92 ft) wide"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "28 metres – length of a standard fiba basketball court"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר מוטת הידיים של פסל ישו הגואל בריו דה ז׳נרו?",
+    "unit": "מטרים",
+    "answer": 28,
+    "explanation": "28 מטר – בדיוק כמו אורך של מגרש כדורסל! זה חיבוק שהעיר כולה רואה. והוא אפילו נפגע מברקים כמה פעמים בשנה.",
+    "id": "world-151",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "14,500 ÷ 7,300 ≈ 2"
+    ],
+    "assumptions": [
+      "מגדל פיזה: כ-14,500 טון",
+      "שלד הברזל של אייפל: 7,300 טון"
+    ],
+    "sources": [
+      {
+        "title": "Leaning Tower of Pisa — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa",
+        "evidence": [
+          "its weight is estimated at 14500 tonnes"
+        ]
+      },
+      {
+        "title": "Eiffel Tower — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+        "evidence": [
+          "the puddle iron (wrought iron) of the eiffel tower weighs 7300 tonnes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "מגדל פיזה הנטוי, הקטן יחסית, כבד פי כמה ממגדל אייפל?",
+    "unit": "פי",
+    "answer": 2,
+    "explanation": "פי 2 בערך! מגדל אבן קצר של 56 מטר שוקל כפליים משלד הברזל של אייפל, שגבוה פי שש. אין פלא שהוא שוקע ונוטה.",
+    "id": "world-152",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "היקף: 2 × π × 4.3 ≈ 27 מטר בכל סיבוב (שעה)",
+      "27 × 8,766 שעות ≈ 237,000 מטר ≈ 237"
+    ],
+    "assumptions": [
+      "מחוג דקות באורך 4.3 מטר",
+      "סיבוב שלם בכל שעה"
+    ],
+    "sources": [
+      {
+        "title": "Big Ben — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Big_Ben",
+        "evidence": [
+          "copper minute hands are 8.75 feet (2.7 m) and 14 feet (4.3 m) long respecti"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים עובר קצה מחוג הדקות של השעון ״ביג בן״ במשך שנה?",
+    "unit": "ק\"מ",
+    "answer": 237,
+    "explanation": "כ-237 ק״מ – חצי כביש 90, בלי לזוז מהקיר! מחוג באורך 4.3 מטר, שמסתובב 24 פעמים ביום כבר יותר מ-150 שנה.",
+    "id": "world-153",
+    "origin": "editorial"
   }
 ]

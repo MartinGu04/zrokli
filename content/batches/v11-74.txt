@@ -1,0 +1,42 @@
+# v1.1 batch 74 — tiles, arms, leaning towers, clock hands
+
+@ world 2 fact
+s other
+? כמה אריחים מכסים את ״המפרשים״ של בית האופרה בסידני?
+u אריחים
+a 1056006
+e 1,056,006 אריחים – יותר ממיליון! מרחוק זה נראה לבן חלק, אבל מקרוב יש דוגמה עדינה של שני גוונים. מישהו בטח ספר אותם פעמיים.
+w Sydney_Opera_House | a subtle chevron pattern composed of 1056006 tiles
+
+@ world 1 fact
+s other
+? כמה מטר מוטת הידיים של פסל ישו הגואל בריו דה ז׳נרו?
+u מטרים
+a 28
+e 28 מטר – בדיוק כמו אורך של מגרש כדורסל! זה חיבוק שהעיר כולה רואה. והוא אפילו נפגע מברקים כמה פעמים בשנה.
+w Christ_the_Redeemer_(statue) | the arms stretch 28 metres (92 ft) wide
+w Orders_of_magnitude_(length) | 28 metres – length of a standard fiba basketball court
+
+@ world 2 estimate
+s surprising
+? מגדל פיזה הנטוי, הקטן יחסית, כבד פי כמה ממגדל אייפל?
+u פי
+a 2
+e פי 2 בערך! מגדל אבן קצר של 56 מטר שוקל כפליים משלד הברזל של אייפל, שגבוה פי שש. אין פלא שהוא שוקע ונוטה.
+c 14,500 ÷ 7,300 ≈ 2
+h מגדל פיזה: כ-14,500 טון
+h שלד הברזל של אייפל: 7,300 טון
+w Leaning_Tower_of_Pisa | its weight is estimated at 14500 tonnes
+w Eiffel_Tower | the puddle iron (wrought iron) of the eiffel tower weighs 7300 tonnes
+
+@ world 3 estimate
+s absurd
+? כמה קילומטרים עובר קצה מחוג הדקות של השעון ״ביג בן״ במשך שנה?
+u ק"מ
+a 237
+e כ-237 ק״מ – חצי כביש 90, בלי לזוז מהקיר! מחוג באורך 4.3 מטר, שמסתובב 24 פעמים ביום כבר יותר מ-150 שנה.
+c היקף: 2 × π × 4.3 ≈ 27 מטר בכל סיבוב (שעה)
+c 27 × 8,766 שעות ≈ 237,000 מטר ≈ 237
+h מחוג דקות באורך 4.3 מטר
+h סיבוב שלם בכל שעה
+w Big_Ben | copper minute hands are 8.75 feet (2.7 m) and 14 feet (4.3 m) long respecti
