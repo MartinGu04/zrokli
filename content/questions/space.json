@@ -3607,5 +3607,36 @@
     "explanation": "כ-18 לווייתנים כחולים! זו הרקטה שלקחה את אפולו 11 לירח. בדרך, למזלנו, היא לקחה רק שלושה אסטרונאוטים.",
     "id": "space-122",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,600,000,000 ÷ 250 = 6,400,000"
+    ],
+    "assumptions": [
+      "בהירות דיסקת השמש בצהריים: 1.6 מיליארד קנדלה למ״ר",
+      "מסך LCD טיפוסי בשיא: 250 קנדלה למ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (illuminance) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(illuminance)",
+        "evidence": [
+          "1.6 gcd/m 2 solar disk at noon",
+          "250 cd/m 2 peak luminance of a typical lcd monitor"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה השמש בצהריים בוהקת יותר ממסך מחשב רגיל בעוצמה המלאה שלו?",
+    "unit": "פי",
+    "answer": 6400000,
+    "explanation": "פי 6.4 מיליון! לכן אסור להסתכל ישירות על השמש, ואילו במסך אתם בוהים שמונה שעות ביום. (גם זה לא מומלץ, אבל מסיבות אחרות.)",
+    "id": "space-123",
+    "origin": "editorial"
   }
 ]
