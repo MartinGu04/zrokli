@@ -11625,6 +11625,26 @@
    "notes": []
   }
  },
+ "everyday-146": {
+  "ok": true,
+  "hash": "ec0e15e7bbb72c78",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sock",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "food-001": {
   "ok": true,
   "hash": "83c77df6df54c048",
@@ -29958,6 +29978,26 @@
    "unit": "ok",
    "calc": "n/a",
    "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-218": {
+  "ok": true,
+  "hash": "0577ef46b11f2981",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Message_in_a_bottle",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "ok",
    "evidence": "ok",
    "notes": []
   }

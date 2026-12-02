@@ -5856,5 +5856,35 @@
     "explanation": "5,440 מטר מעל פני הים! זה נחשב לשיא הגובה של הענף. אגב, באותה תקופה גיהצו גם מעל ערוץ בדרום אפריקה. חולצה מגוהצת זה דבר חשוב.",
     "id": "world-217",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,955 − 1,903 = 52"
+    ],
+    "assumptions": [
+      "נזרק ב-1903; נמצא ב-1955"
+    ],
+    "sources": [
+      {
+        "title": "Message in a bottle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Message_in_a_bottle",
+        "evidence": [
+          "in 1955, a bottle from a 1903 german antarctic expedition was found in new zealand , about 5500 kilometres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 1955,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בקבוק עם מכתב, שנזרק לים במשלחת גרמנית לאנטארקטיקה ב-1903, נמצא בניו זילנד ב-1955. כמה שנים הוא היה בדרך?",
+    "unit": "שנים",
+    "answer": 52,
+    "explanation": "52 שנה, ו-5,500 ק״מ מהמקום שבו נזרק! נקווה שזה לא היה מכתב דחוף.",
+    "id": "world-218",
+    "origin": "editorial"
   }
 ]

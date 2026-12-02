@@ -4213,5 +4213,34 @@
     "explanation": "עד 10 מטר – כמו קומה שלישית בבניין! ובזמן הזה הם מספיקים כמה סלטות וסיבובים. על הטרמפולינה בחצר, עדיף להישאר בגובה נמוך.",
     "id": "everyday-145",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8,000,000,000 ÷ 31,536,000 ≈ 254"
+    ],
+    "assumptions": [
+      "8 מיליארד זוגות בשנה; בשנה יש 31,536,000 שניות"
+    ],
+    "sources": [
+      {
+        "title": "Sock — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sock",
+        "evidence": [
+          "the town currently produces 8 billion pairs of socks each year, a third of the world's sock production"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בסין יש עיר שמכונה ״עיר הגרביים״: היא מייצרת שליש מכל הגרביים בעולם. כמה זוגות גרביים יוצאים ממנה בכל שנייה?",
+    "unit": "זוגות",
+    "answer": 254,
+    "explanation": "כ-254 זוגות בשנייה – 8 מיליארד זוגות בשנה! וזה עדיין לא מסביר לאן נעלמת תמיד הגרב השנייה מהמכונה.",
+    "id": "everyday-146",
+    "origin": "editorial"
   }
 ]
