@@ -3524,5 +3524,141 @@
     "explanation": "כ-30 שעות – לפחות לפי התחושה של הנבדקים. אם קמתם בשבע בבוקר, השיא מגיע בערך באחת בצהריים של היום שאחרי. בזמן הזה מצטבר במוח החומר אדנוזין, שמכבה בהדרגה את הערנות.",
     "id": "body-122",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Stomach — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stomach",
+        "evidence": [
+          "volumes of up to 15 litres have been observed in extreme circumstances"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "הקיבה הגדולה ביותר שנצפתה החזיקה כמות עצומה. כמה ליטרים?",
+    "unit": "ליטר",
+    "answer": 15,
+    "explanation": "עד 15 ליטר, במקרים קיצוניים – עשרה בקבוקים של ליטר וחצי! קיבה רגילה של מבוגר מחזיקה 2–4 ליטר לכל היותר.",
+    "id": "body-123",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "קיבה בוגרת: (2 + 4) ÷ 2 = 3 ליטר = 3,000 מ״ל",
+      "3,000 ÷ 30 = 100"
+    ],
+    "assumptions": [
+      "תינוק: כ-30 מ״ל; מבוגר: 2–4 ליטר"
+    ],
+    "sources": [
+      {
+        "title": "Stomach — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stomach",
+        "evidence": [
+          "in a newborn human baby the stomach will only be able to hold about 30 millilitres"
+        ]
+      },
+      {
+        "title": "Stomach — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stomach",
+        "evidence": [
+          "the maximum stomach volume in adults is between 2 and 4 litres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה גדלה הקיבה, מתינוק שרק נולד ועד אדם בוגר?",
+    "unit": "פי",
+    "answer": 100,
+    "explanation": "בערך פי 100! לתינוק שנולד יש קיבה של כ-30 מ״ל – בערך שתי כפות – ולמבוגר 2–4 ליטר. לכן תינוקות אוכלים מעט וכל הזמן.",
+    "id": "body-124",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Human skin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_skin",
+        "evidence": [
+          "one average square inch (6.5 cm 2 ) of skin holds 650 sweat glands, 20 blood vessels, 60000 melanocytes, and more than 1000 nerve endings"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה קצות עצבים יש בממוצע בחתיכת עור בגודל של 6.5 סמ״ר (אינץ׳ רבוע)?",
+    "unit": "קצות עצבים",
+    "answer": 1000,
+    "explanation": "יותר מאלף! ובאותו שטח קטן יש גם כ-650 בלוטות זיעה ו-60,000 תאי פיגמנט. העור שלכם עמוס יותר ממה שנדמה.",
+    "id": "body-125",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(5 + 6) ÷ 2 = 5.5 שעות",
+      "24 ÷ 5.5 ≈ 4.4"
+    ],
+    "assumptions": [
+      "נוזל המוח מתחלף פעם ב-5–6 שעות"
+    ],
+    "sources": [
+      {
+        "title": "Human brain — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_brain",
+        "evidence": [
+          "it is constantly being regenerated and absorbed, and is replaced about once every 5–6 hours"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים ביממה מתחלף כל הנוזל שעוטף את המוח שלכם?",
+    "unit": "פעמים",
+    "answer": 4.4,
+    "explanation": "בערך ארבע פעמים ביום! הנוזל נוצר ונספג כל הזמן, ומתחלף כולו פעם ב-5–6 שעות. כמו מערכת סינון של בריכה, רק בתוך הראש.",
+    "id": "body-126",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Human heart — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_heart",
+        "evidence": [
+          "the embryonic heart begins beating at around 22 days after conception"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה ימים אחרי ההפריה מתחיל הלב של העובר לפעום?",
+    "unit": "ימים",
+    "answer": 22,
+    "explanation": "כ-22 יום בלבד – כלומר בערך בשבוע החמישי להריון, לפי הספירה המקובלת אצל רופאים. ומאז הוא לא מפסיק לעבוד.",
+    "id": "body-127",
+    "origin": "editorial"
   }
 ]
