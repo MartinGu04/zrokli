@@ -2747,5 +2747,119 @@
     "explanation": "כחצי כיכר ליום לכל אדם בעולם! מספיק לסנדוויץ׳ טוב בבוקר. השאר, כמובן, הולך גם לפסטה, לעוגות – ולבורקס.",
     "id": "food-097",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Pizza — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pizza",
+        "evidence": [
+          "about 11% of the us population consumed pizza on any given day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "בכל יום נתון, כמה אחוז מתושבי ארצות הברית אוכלים פיצה?",
+    "unit": "אחוז",
+    "answer": 11,
+    "explanation": "כ-11% – יותר מאחד מכל עשרה אמריקאים, בכל יום מחדש. בארצות הברית לבד היו 76,000 פיצריות.",
+    "id": "food-098",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Banana — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Banana",
+        "evidence": [
+          "with a growth rate of the sheathing leaves of up to 1.6 metres (5.2 ft) per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה סנטימטרים ביום יכול לגדול עלה של צמח בננה?",
+    "unit": "ס\"מ",
+    "answer": 160,
+    "explanation": "עד 1.6 מטר ביום! כמעט אפשר לראות אותו גדל. ובסוף העלה יכול להגיע לאורך של 2.7 מטר.",
+    "manualCheck": "Source gives \"1.6 metres (5.2 ft) per day\" = 160 cm.",
+    "id": "food-099",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "שבוע = 7 × 24 × 3,600 = 604,800 שניות",
+      "12,000,000 ÷ 604,800 ≈ 19.8 → 20"
+    ],
+    "assumptions": [
+      "12 מיליון ביצים בשבוע"
+    ],
+    "sources": [
+      {
+        "title": "Egg as food — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Egg_as_food",
+        "evidence": [
+          "the largest egg factory in british columbia, for example, ships 12 million eggs per week"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "מפעל הביצים הגדול בקולומביה הבריטית שבקנדה שולח 12 מיליון ביצים בשבוע. כמה ביצים זה בכל שנייה?",
+    "unit": "ביצים",
+    "answer": 20,
+    "explanation": "כ-20 ביצים בכל שנייה, יום ולילה. בזמן שקראתם את השאלה, יצאו משם בערך מאה.",
+    "id": "food-100",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "540 ÷ 89 ≈ 6.07",
+      "6.07 × 100 ≈ 607"
+    ],
+    "assumptions": [
+      "100 גרם שוקולד חלב: 540 קלוריות; 100 גרם בננה: 89 קלוריות"
+    ],
+    "sources": [
+      {
+        "title": "Chocolate — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chocolate",
+        "evidence": [
+          "one hundred grams of milk chocolate supplies 540 calories"
+        ]
+      },
+      {
+        "title": "Banana — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Banana",
+        "evidence": [
+          "a reference amount of 100 grams (3.5 oz) supplies 89 calories"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה גרם בננה צריך לאכול כדי לקבל אנרגיה כמו מטבלה של 100 גרם שוקולד חלב?",
+    "unit": "גרם",
+    "answer": 607,
+    "explanation": "כ-600 גרם בננה! ב-100 גרם שוקולד חלב יש 540 קלוריות, ובאותה כמות בננה רק 89. מצד שני, קשה מאוד לאכול חצי קילו בננות בטעות.",
+    "id": "food-101",
+    "origin": "editorial"
   }
 ]

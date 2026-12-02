@@ -12217,6 +12217,93 @@
    "notes": []
   }
  },
+ "food-098": {
+  "ok": true,
+  "hash": "d98085b0df91d09f",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pizza",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "food-099": {
+  "ok": true,
+  "hash": "7e0bec7711d4d2af",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Banana",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "manual",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": [
+    "value verified manually: Source gives \"1.6 metres (5.2 ft) per day\" = 160 cm."
+   ]
+  }
+ },
+ "food-100": {
+  "ok": true,
+  "hash": "39d03cbf79cb9318",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Egg_as_food",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "food-101": {
+  "ok": true,
+  "hash": "c09facd4c53ed880",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Chocolate",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Banana",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "israel-001": {
   "ok": true,
   "hash": "870a0fe1b02a1e31",
