@@ -4354,5 +4354,28 @@
     "explanation": "12 מתוך 14 – כ-86% הצלחה! הוא אפילו ניחש נכון שספרד תזכה במונדיאל 2010. רוב הפרשנים בטלוויזיה היו מתים לאחוזים כאלה.",
     "id": "animals-162",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hachikō — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hachik%C5%8D",
+        "evidence": [
+          "faithfully waiting for the return of his deceased owner for more than nine years"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "הכלב היפני האצ׳יקו חיכה בתחנת הרכבת לבעליו שמת. כמה שנים הוא המשיך לחכות?",
+    "unit": "שנים",
+    "answer": 9,
+    "explanation": "יותר מתשע שנים, כל יום מחדש! היום עומד לו פסל ליד התחנה בטוקיו, והוא סמל לנאמנות.",
+    "id": "animals-163",
+    "origin": "editorial"
   }
 ]

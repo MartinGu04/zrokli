@@ -6897,5 +6897,35 @@
     "id": "israel-214",
     "origin": "editorial",
     "retiredReason": "v1.1 audit: overused frame — all Israelis (queue variant)"
+  },
+  {
+    "sources": [
+      {
+        "title": "קרמבו — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%A8%D7%9E%D7%91%D7%95",
+        "evidence": [
+          "סקר שערכה חברת שטראוס גילה כי בישראל 69% מהאוכלוסייה מעדיפים לאכול את הקרמבו בדרך הראשונה"
+        ]
+      },
+      {
+        "title": "קרמבו — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%A7%D7%A8%D7%9E%D7%91%D7%95",
+        "evidence": [
+          "אכילת העוגייה בנפרד מאכילת הקצפת עם השוקולד"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "לפי סקר של שטראוס, כמה אחוזים מהישראלים מעדיפים לאכול את הקרמבו בנפרד: קודם הקצפת עם השוקולד, ובנפרד את הביסקוויט?",
+    "unit": "אחוז",
+    "answer": 69,
+    "explanation": "69%! השאר מתחלקים בין מי שנוגס הכול ביחד, מי שמקלף קודם את השוקולד, ומי ש״משטח״ את הקרמבו במכה קלה. וויכוח לאומי שלא ייגמר אף פעם.",
+    "id": "israel-215",
+    "origin": "editorial"
   }
 ]

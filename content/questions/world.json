@@ -5548,7 +5548,7 @@
     "question": "ב-1970 פוצצו באורגון לווייתן מת עם דינמיט, כדי להיפטר ממנו. למרחק של כמה מטרים עפו חתיכות ממנו?",
     "unit": "מטר",
     "answer": 240,
-    "explanation": "עד 240 מטר! החתיכות נחתו על צופים ועל מכוניות, והריח נשאר באזור עוד הרבה זמן. לא התוכנית הכי מוצלחת של משרד התחבורה.",
+    "explanation": "עד 240 מטר! חלק מהחתיכות עפו בחזרה לעבר הצופים והמכוניות שלהם, והריח נשאר באזור עוד הרבה זמן. לא התוכנית הכי מוצלחת של מחלקת הכבישים.",
     "id": "world-205",
     "origin": "editorial"
   },
@@ -5574,6 +5574,29 @@
     "answer": 14,
     "explanation": "14 בתי ספר! כאלף אנשים ״נדבקו״, והתופעה נמשכה כשנה וחצי. מתברר שצחוק באמת מדבק.",
     "id": "world-206",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Taumatawhakatangihangakoauauotamateaturipukakapikimaungahoronukupokaiwhenuakitanatahu",
+        "evidence": [
+          "with a name that is 85 characters long"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "לגבעה קטנה בניו זילנד יש את שם המקום הארוך ביותר במדינה דוברת אנגלית. כמה אותיות יש בשם שלה?",
+    "unit": "אותיות",
+    "answer": 85,
+    "explanation": "85 אותיות! השם, בשפה המאורית, מתחיל ב״טאומטה...״ – וכך גם כולם קוראים לה בקיצור. נסו לבקש הוראות הגעה.",
+    "id": "world-207",
     "origin": "editorial"
   }
 ]

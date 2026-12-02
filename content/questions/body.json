@@ -3870,5 +3870,28 @@
     "explanation": "264.4 שעות – 11 ימים ו-25 דקות! השיא שלו נשבר מאז כמה פעמים, אבל אל תנסו את זה בבית: זה מסוכן.",
     "id": "body-135",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Chandra Bahadur Dangi — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandra_Bahadur_Dangi",
+        "evidence": [
+          "world's shortest adult human height 54.6 cm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה סנטימטרים היה גובהו של האדם הנמוך ביותר שנמדד אי פעם?",
+    "unit": "ס\"מ",
+    "answer": 54.6,
+    "explanation": "54.6 ס״מ בלבד – פחות משני סרגלים של 30 ס״מ! הוא היה חקלאי ובעל מלאכה מנפאל, וחי עד גיל 75.",
+    "id": "body-136",
+    "origin": "editorial"
   }
 ]
