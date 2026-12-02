@@ -3381,5 +3381,91 @@
     "explanation": "כ-3.6 מיליון – יותר משליש ממדינת ישראל, בפחות מקילומטר רבוע. ותור לפלאפל, כמובן, עדיין יהיה.",
     "id": "israel-121",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10,000,000 אנשים × 100,000 שערות = 1,000,000,000,000 שערות",
+      "1 ס״מ בחודש ≈ 0.033 ס״מ ביום לשערה",
+      "1,000,000,000,000 × 0.033 = 33,000,000,000 ס״מ = 330,000 ק״מ"
+    ],
+    "assumptions": [
+      "כ-100 אלף שערות לראש (הנחה נדיבה גם לקירחים)",
+      "שערה מתארכת בכ-1 ס״מ בחודש",
+      "10 מיליון תושבים"
+    ],
+    "sources": [
+      {
+        "title": "Hair — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hair",
+        "evidence": [
+          "a black-haired person has 100000",
+          "hair grows about 1 cm per month on average"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כל השיער של כל תושבי ישראל ביחד מתארך ביום אחד בכמה קילומטרים?",
+    "unit": "ק\"מ",
+    "answer": 330000,
+    "explanation": "כ-330 אלף ק״מ ביום – כמעט עד הירח! כל יום מחדש. אז אם המספרות בארץ נראות לכם עמוסות, יש לזה הסבר.",
+    "id": "israel-122",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10,000,000 × 5 ליטר = 50,000,000 ליטר בדקה",
+      "50,000,000 ÷ 2,500,000 = 20"
+    ],
+    "assumptions": [
+      "כל לב שואב כ-5 ליטר בדקה במנוחה",
+      "10 מיליון תושבים"
+    ],
+    "sources": [
+      {
+        "title": "Cardiac output — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cardiac_output",
+        "evidence": [
+          "the cardiac output at rest averages about 5 l/min"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה בריכות אולימפיות של דם שואבים ביחד הלבבות של כל תושבי ישראל, בכל דקה?",
+    "unit": "בריכות",
+    "answer": 20,
+    "explanation": "כ-20 בריכות אולימפיות של דם בכל דקה! ובזמן משחק של הנבחרת – הרבה יותר.",
+    "id": "israel-123",
+    "origin": "editorial"
   }
 ]

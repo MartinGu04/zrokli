@@ -2271,5 +2271,34 @@
     "explanation": "כ-34 מטר של ציפורניים – בערך גובה של בניין בן 11 קומות. נסו לפתוח עם זה פחית.",
     "id": "body-083",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2 ÷ 4.5 ≈ 0.44"
+    ],
+    "assumptions": [
+      "מהירות האוויר בעיטוש: עד 4.5 מטר לשנייה, בלי האטה"
+    ],
+    "sources": [
+      {
+        "title": "Sneeze — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sneeze",
+        "evidence": [
+          "the maximum sneeze velocity derived was 4.5m/s"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה שניות לוקח לעיטוש חזק לחצות מרחק של שני מטרים?",
+    "unit": "שניות",
+    "answer": 0.44,
+    "explanation": "פחות מחצי שנייה! אז ״לשמור מרחק״ זה נחמד – אבל עדיף פשוט להתעטש לתוך המרפק.",
+    "id": "body-084",
+    "origin": "editorial"
   }
 ]

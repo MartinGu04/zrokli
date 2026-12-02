@@ -2320,5 +2320,36 @@
     "explanation": "כ-1.3 ק״ג לאדם ביום. כלומר יש מספיק בשביל כולם – הבעיה היא בעיקר מי מקבל מה.",
     "id": "food-085",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "15,415 ÷ 214 ≈ 72"
+    ],
+    "assumptions": [
+      "טביעות מים עולמיות ממוצעות"
+    ],
+    "sources": [
+      {
+        "title": "Water footprint — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Water_footprint",
+        "evidence": [
+          "product global average water footprint, l/kg",
+          "beef 15415",
+          "tomatoes, fresh 214"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה יותר מים צריך כדי לגדל קילו בשר בקר מאשר קילו עגבניות?",
+    "unit": "פי",
+    "answer": 72,
+    "explanation": "פי 72! קילו עגבניות – כ-214 ליטר. קילו בקר – כ-15,400. אז שקשוקה היא לא רק טעימה, היא גם חסכונית.",
+    "id": "food-086",
+    "origin": "editorial"
   }
 ]

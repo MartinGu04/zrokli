@@ -1120,5 +1120,44 @@
     "explanation": "כ-4.2 טריליון ״דולר״ – ובכל משחק, איכשהו, הכסף נגמר דווקא לכם. ודווקא כשנוחתים על הרחוב היקר.",
     "id": "money-043",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "201,296 טון ÷ 19.3 טון למ״ק ≈ 10,430 מ״ק",
+      "10,430 ÷ 2,500 ≈ 4.2"
+    ],
+    "assumptions": [
+      "כל הזהב מעל פני האדמה: כ-201,296 טון",
+      "צפיפות הזהב: 19.3 גרם לסמ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Gold — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gold",
+        "evidence": [
+          "a total of around 201296 tonnes of gold exist above ground",
+          "gold has a density of 19.3 g/cm 3"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה בריכות אולימפיות ימלא כל הזהב שהוציאו בני האדם מהאדמה אי פעם?",
+    "unit": "בריכות",
+    "answer": 4.2,
+    "explanation": "רק כ-4 בריכות! כל הזהב בהיסטוריה, כל הטבעות, המטילים והכתרים – נכנסים בארבע בריכות. בגלל זה הוא כל כך יקר.",
+    "id": "money-044",
+    "origin": "editorial"
   }
 ]

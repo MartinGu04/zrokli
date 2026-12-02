@@ -2135,5 +2135,53 @@
     "explanation": "כ-96%! מאדים קטן מכדור הארץ, אבל אין לו ימים – אז כמעט כל השטח שלו ״יבשה״. מקום לנדל״ן יש.",
     "id": "space-081",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4,000,000,000,000 ק״ג × 4,184 ג׳אול ≈ 16,700,000,000,000,000 ג׳אול",
+      "16,700,000,000,000,000 ÷ 1,000,000,000 ≈ 16,700,000 ברקים",
+      "16,700,000 ÷ 44 ≈ 380,000 שניות",
+      "380,000 ÷ 86,400 ≈ 4.4"
+    ],
+    "assumptions": [
+      "ברק ממוצע: מיליארד ג׳אול, וכולו הולך לחימום המים",
+      "כ-44 ברקים בשנייה בכל העולם",
+      "חימום ליטר מים במעלה: כ-4,184 ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "energy in an average lightning bolt (thunder)"
+        ]
+      },
+      {
+        "title": "Lightning — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lightning",
+        "evidence": [
+          "approximately 44 (± 5) times per second"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "water volume 4 km 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כל הברקים בעולם היו פוגעים רק בכנרת, כמה ימים היה לוקח להם לחמם אותה במעלה אחת?",
+    "unit": "ימים",
+    "answer": 4.4,
+    "explanation": "כ-4.4 ימים של סערת ברקים עולמית בלי הפסקה. ואחרי זה – הכנרת חמימה בדיוק במעלה אחת. שווה את זה?",
+    "id": "space-082",
+    "origin": "editorial"
   }
 ]
