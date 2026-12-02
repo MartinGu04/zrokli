@@ -1,0 +1,27 @@
+# v1.1 batch 148 — the world's silliest sports
+
+@ world 3 estimate 2018
+s absurd
+? באליפות העולם ב״שנירקול בביצה״ שוחים פעמיים לאורך תעלה של 55 מטר, רק בעזרת סנפירים. כמה שניות לקח לשיאן העולם ב-2018?
+u שניות
+a 79
+e 1 דקה ו-18.81 שניות – כ-79 שניות! בלי לשחות בידיים, בתוך מים של ביצת כבול בוויילס. השיא אצל הנשים: 1:22.56.
+c 60 + 18.81 = 78.81 ≈ 79
+h שיא הגברים: דקה ו-18.81 שניות
+w Bog_snorkelling | the men's world record was set by neil rutter in 2018, with a time of 1 min 18.81 seconds
+
+@ world 3 fact
+s absurd
+? ב״גיהוץ אקסטרים״ מגהצים בגדים במקומות הכי לא הגיוניים. באיזה גובה, במטרים, גיהצו דגל בריטניה ליד מחנה הבסיס של האוורסט?
+u מטר
+a 5440
+e 5,440 מטר מעל פני הים! זה נחשב לשיא הגובה של הענף. אגב, באותה תקופה גיהצו גם מעל ערוץ בדרום אפריקה. חולצה מגוהצת זה דבר חשוב.
+w Extreme_ironing | the reported height was 5440 metres (17850 ft) above sea level
+
+@ tech 3 fact 2012
+s absurd
+? ב-2012 בנו ביפן יד רובוטית שמנצחת תמיד באבן-נייר-ומספריים. תוך כמה אלפיות שנייה היא מזהה מה אתם עומדים לשלוף?
+u אלפיות שנייה
+a 1
+e תוך אלפית שנייה אחת! מצלמה מהירה מזהה את צורת היד שלכם עוד לפני שסיימתם, והרובוט שולף את התשובה המנצחת. 100% ניצחונות. לא הוגן בכלל.
+w Rock_paper_scissors | using a high-speed camera the robot recognizes within one millisecond which shape the human hand is making

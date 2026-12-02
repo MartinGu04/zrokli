@@ -2792,5 +2792,29 @@
     "explanation": "כ-215 ק״מ של חיווט – יותר מחמישה מרתונים! ובדגם המאוחר יותר, ה-400, הצליחו לחסוך כ-30% מהחוטים.",
     "id": "tech-104",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Rock paper scissors — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rock_paper_scissors",
+        "evidence": [
+          "using a high-speed camera the robot recognizes within one millisecond which shape the human hand is making"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2012,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ב-2012 בנו ביפן יד רובוטית שמנצחת תמיד באבן-נייר-ומספריים. תוך כמה אלפיות שנייה היא מזהה מה אתם עומדים לשלוף?",
+    "unit": "אלפיות שנייה",
+    "answer": 1,
+    "explanation": "תוך אלפית שנייה אחת! מצלמה מהירה מזהה את צורת היד שלכם עוד לפני שסיימתם, והרובוט שולף את התשובה המנצחת. 100% ניצחונות. לא הוגן בכלל.",
+    "id": "tech-105",
+    "origin": "editorial"
   }
 ]

@@ -5803,5 +5803,58 @@
     "explanation": "שמונה אזורי זמן! המסע לאורך 9,289 ק״מ לוקח שמונה ימים. כדאי לכוון את השעון כמעט כל יום.",
     "id": "world-215",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "60 + 18.81 = 78.81 ≈ 79"
+    ],
+    "assumptions": [
+      "שיא הגברים: דקה ו-18.81 שניות"
+    ],
+    "sources": [
+      {
+        "title": "Bog snorkelling — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bog_snorkelling",
+        "evidence": [
+          "the men's world record was set by neil rutter in 2018, with a time of 1 min 18.81 seconds"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 2018,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "באליפות העולם ב״שנירקול בביצה״ שוחים פעמיים לאורך תעלה של 55 מטר, רק בעזרת סנפירים. כמה שניות לקח לשיאן העולם ב-2018?",
+    "unit": "שניות",
+    "answer": 79,
+    "explanation": "1 דקה ו-18.81 שניות – כ-79 שניות! בלי לשחות בידיים, בתוך מים של ביצת כבול בוויילס. השיא אצל הנשים: 1:22.56.",
+    "id": "world-216",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Extreme ironing — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Extreme_ironing",
+        "evidence": [
+          "the reported height was 5440 metres (17850 ft) above sea level"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ב״גיהוץ אקסטרים״ מגהצים בגדים במקומות הכי לא הגיוניים. באיזה גובה, במטרים, גיהצו דגל בריטניה ליד מחנה הבסיס של האוורסט?",
+    "unit": "מטר",
+    "answer": 5440,
+    "explanation": "5,440 מטר מעל פני הים! זה נחשב לשיא הגובה של הענף. אגב, באותה תקופה גיהצו גם מעל ערוץ בדרום אפריקה. חולצה מגוהצת זה דבר חשוב.",
+    "id": "world-217",
+    "origin": "editorial"
   }
 ]
