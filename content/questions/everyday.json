@@ -1992,5 +1992,58 @@
     "explanation": "כ-3.5 ק״מ בעיניים עצומות! ועדיין, איכשהו, אתם מגיעים. המוח פשוט ״מדביק״ את התמונה ולא שם לב.",
     "id": "everyday-073",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "תאוצה של 504g = פי 504 מכוח הכובד",
+      "1 ק״ג × 504 = 504"
+    ],
+    "assumptions": [
+      "תוף בקוטר 46 ס״מ שמסתובב 1,400 סיבובים בדקה בסחיטה: כ-504g"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (acceleration) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(acceleration)",
+        "evidence": [
+          "504 g clothes on washing machine, during dry spinning (46 cm drum at 1400 rpm)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בזמן סחיטה במכונת כביסה, כמה קילו ״שוקל״ בפועל זוג ג׳ינס שמשקלו קילו אחד?",
+    "unit": "ק\"ג",
+    "answer": 504,
+    "explanation": "כ-504 ק״ג! הבגדים חווים תאוצה של 504g – יותר מטייס קרב, יותר מפרעוש בקפיצה. ואחר כך אתם מתפלאים שהגרביים נעלמות.",
+    "id": "everyday-074",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (acceleration) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(acceleration)",
+        "evidence": [
+          "300 g soccer ball struck by foot"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "באיזו תאוצה, ביחידות g, נע כדור כדורגל ברגע הבעיטה?",
+    "unit": "g",
+    "answer": 300,
+    "explanation": "כ-300g! לשבריר שנייה, הכדור מאיץ חזק יותר מכל אדם שיכול לשרוד. אז אל תעמדו בחומה בלי סיבה טובה.",
+    "id": "everyday-075",
+    "origin": "editorial"
   }
 ]

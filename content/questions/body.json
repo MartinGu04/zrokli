@@ -2659,5 +2659,28 @@
     "explanation": "כ-4 נורות! המוח צורך 20–40 ואט – כמו מנורת לילה – ובכל זאת מחשב, זוכר, ומתווכח איתכם על מה להזמין לאכול.",
     "id": "body-095",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (frequency) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(frequency)",
+        "evidence": [
+          "a frequency known as the mosquito , which is generally only audible to those under the age of 2"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "עד בערך איזה גיל אפשר לשמוע את ״צליל היתוש״ – צפצוף בתדר של 17.4 קילו-הרץ?",
+    "unit": "גיל",
+    "answer": 25,
+    "explanation": "עד גיל 25 בערך! אחרי זה רוב האנשים פשוט לא שומעים אותו. בני נוער משתמשים בזה לצלצולים שהמורה לא שומעת.",
+    "id": "body-096",
+    "origin": "editorial"
   }
 ]

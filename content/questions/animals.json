@@ -2813,5 +2813,28 @@
     "explanation": "ב-5 מטר! לווייתן אחד לא היה נכנס במגרש, גם אם יעשה קצת דיאטה. והוא גם לא יודע לכדרר.",
     "id": "animals-106",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (acceleration) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(acceleration)",
+        "evidence": [
+          "320 g a jumping human flea"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בתאוצה של כמה g מזנק פרעוש כשהוא קופץ?",
+    "unit": "g",
+    "answer": 320,
+    "explanation": "כ-320g! טייס קרב מתעלף בסביבות 9–12g. הפרעוש? קופץ ככה כל היום, על הכלב שלכם, בלי לחשוב פעמיים.",
+    "id": "animals-107",
+    "origin": "editorial"
   }
 ]
