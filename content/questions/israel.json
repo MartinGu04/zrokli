@@ -4900,5 +4900,113 @@
     "explanation": "פי 2.1! אפשר להכניס שתי תל אביב בתוך פארק שעשועים אחד. והתורים, כנראה, ארוכים בדיוק אותו דבר.",
     "id": "israel-161",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "750,000 ÷ 494,900 ≈ 1.5"
+    ],
+    "assumptions": [
+      "750 אלף כלי רכב ביום בקטע המרכזי",
+      "494,900 תושבים בתל אביב-יפו"
+    ],
+    "sources": [
+      {
+        "title": "נתיבי איילון — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%A0%D7%AA%D7%99%D7%91%D7%99_%D7%90%D7%99%D7%99%D7%9C%D7%95%D7%9F",
+        "evidence": [
+          "עוברים 750000 כלי רכב ביום"
+        ]
+      },
+      {
+        "title": "Tel Aviv — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tel_Aviv",
+        "evidence": [
+          "with a population of 494900"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה יותר מכוניות עוברות ביום בנתיבי איילון מאשר יש תושבים בתל אביב-יפו?",
+    "unit": "פי",
+    "answer": 1.5,
+    "explanation": "פי 1.5! כל יום, כל העיר ועוד חצי – בתוך פח. אז כשאתם תקועים ליד השלום, תדעו שאתם חלק מהדמוגרפיה.",
+    "id": "israel-162",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "26,352 ÷ 22,072 ≈ 1.19 = 19%"
+    ],
+    "assumptions": [
+      "אזור כלכלי בלעדי בים: 26,352 קמ״ר",
+      "שטח ישראל: 22,072 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Geography of Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Israel",
+        "evidence": [
+          "it has an exclusive economic zone of 26352",
+          "( syrians ) 1154 22072"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בכמה אחוזים גדול השטח הימי הכלכלי של ישראל משטח היבשה שלה?",
+    "unit": "אחוזים",
+    "answer": 19,
+    "explanation": "בכ-19%! לישראל יש יותר ״מדינה״ בים מאשר על היבשה – ושם נמצאים, בין השאר, מאגרי הגז.",
+    "id": "israel-163",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "605 קמ״ר × 0.439 ק״מ ≈ 266 קמ״ק",
+      "266 ÷ 4 ≈ 66"
+    ],
+    "assumptions": [
+      "שטח ים המלח: כ-605 קמ״ר",
+      "המפלס 439 מטר מתחת לפני הים, ודפנות האגן ישרות (הנחה פשטנית)",
+      "נפח הכנרת: כ-4 קמ״ק"
+    ],
+    "sources": [
+      {
+        "title": "ים המלח — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%9D_%D7%94%D7%9E%D7%9C%D7%97",
+        "evidence": [
+          "שטח הים הצטמצם בשליש והגיע ל-605 קילומטרים רבועים",
+          "נכון לאוגוסט 2024 מפלס הים הוא כ-439 מטרים מתחת לפני הים"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "water volume 4 km 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה כנרות של מים היה צריך כדי ״למלא״ את ים המלח עד גובה פני הים?",
+    "unit": "כנרות",
+    "answer": 66,
+    "explanation": "כ-66 כנרות! ים המלח יושב בבור של כמעט חצי קילומטר. ממלאים אותו עד הסוף – ויש לנו ים חדש. מלוח, אבל קצת פחות.",
+    "id": "israel-164",
+    "origin": "editorial"
   }
 ]

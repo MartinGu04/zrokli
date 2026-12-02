@@ -2684,5 +2684,34 @@
     "explanation": "כ-27 ק״ג של צלולואיד – כמו שישה חתולי בית. מקרין שהיה צריך להחליף סלילים באמצע הסרט ידע בדיוק כמה זה שוקל.",
     "id": "everyday-096",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,500 מ״ל ÷ 5 מ״ל = 300"
+    ],
+    "assumptions": [
+      "כפית: 5 מ״ל"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "3.55–5 × 10 -6 one teaspoon"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה כפיות מים יש בבקבוק מים גדול של 1.5 ליטר?",
+    "unit": "כפיות",
+    "answer": 300,
+    "explanation": "300 כפיות! אז כשאומרים ״רק כפית סוכר״ לקפה – בבקבוק כזה זה היה 300 כפיות. בבקשה, לא.",
+    "id": "everyday-097",
+    "origin": "editorial"
   }
 ]
