@@ -14130,6 +14130,31 @@
    "notes": []
   }
  },
+ "israel-161": {
+  "ok": true,
+  "hash": "3e131a0737af5234",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Tel_Aviv",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "money-001": {
   "ok": true,
   "hash": "c19d64a3e1b4c177",
@@ -22076,6 +22101,71 @@
    "value": "ok",
    "unit": "n/a",
    "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-133": {
+  "ok": true,
+  "hash": "c0e91b500e82ea1d",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%91%D7%99%D7%A9_90",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-134": {
+  "ok": true,
+  "hash": "265e8bcbcc1f4cf8",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-135": {
+  "ok": true,
+  "hash": "a04fb78cda53eee4",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
    "year": "n/a",
    "evidence": "ok",
    "notes": []

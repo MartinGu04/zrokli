@@ -3497,5 +3497,105 @@
     "explanation": "כ-360 אלף הגדרות! ובכל זאת, אין אף מילה אנגלית אחת שמתרגמת כמו שצריך ״תכלס״ או ״סבבה״.",
     "id": "world-132",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2 מטר × 0.2 מטר = 0.4 מ״ר לכל מטר אורך",
+      "3,330,000 ÷ 0.4 = 8,325,000 מטר ≈ 8,300 ק״מ"
+    ],
+    "assumptions": [
+      "בטון בסכר הובר: 3.33 מיליון מ״ק",
+      "מדרכה ברוחב 2 מטר ובעובי 20 ס״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "volume of concrete in hoover dam"
+        ]
+      },
+      {
+        "title": "כביש 90 — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%91%D7%99%D7%A9_90",
+        "evidence": [
+          "הכביש הארוך במדינה – 478.7 קילומטר"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים של מדרכה, ברוחב 2 מטר ובעובי 20 ס״מ, אפשר לצקת מכל הבטון של סכר הובר?",
+    "unit": "ק\"מ",
+    "answer": 8300,
+    "explanation": "כ-8,300 ק״מ של מדרכה – יותר מ-17 פעמים מטולה–אילת! סכר אחד היה יכול לרצף טיילת מכאן ועד סין.",
+    "id": "world-133",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1.76 ÷ 2 = 0.88 = 88%"
+    ],
+    "assumptions": [
+      "שטח הרצפות הכולל בבניין: 1.76 קמ״ר",
+      "מונקו: כ-2 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "1.76 km 2 new century global center , chengdu, china (largest building by total floor area)",
+          "2 km 2 monaco"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "שטח הרצפות בבניין הגדול בעולם, בעיר צ׳נגדו שבסין, שווה לכמה אחוז מכל מדינת מונקו?",
+    "unit": "אחוזים",
+    "answer": 88,
+    "explanation": "כ-88%! בניין אחד, עם חנויות, מלונות ואפילו פארק מים עם חוף מלאכותי, כמעט בגודל של מדינה שלמה. רק בלי הפורמולה 1.",
+    "id": "world-134",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "887,800 ÷ 490,000 ≈ 1.8"
+    ],
+    "assumptions": [
+      "המבנה הראשי של אבטוואז בטוליאטי: 887,800 מ״ר",
+      "הוותיקן: 490,000 מ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "887800 m 2 avtovaz main assembly building, tolyatti, russia (largest building by footprint)",
+          "490000 m 2 vatican city"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה גדול שטח הבניין הגדול בעולם לפי שטח קרקע – מפעל רכב ברוסיה – מכל מדינת הוותיקן?",
+    "unit": "פי",
+    "answer": 1.8,
+    "explanation": "פי 1.8! תחת גג אחד של מפעל מכוניות נכנסות כמעט שתי מדינות ותיקן. בלי האפיפיור, אבל עם הרבה יותר חניה.",
+    "id": "world-135",
+    "origin": "editorial"
   }
 ]

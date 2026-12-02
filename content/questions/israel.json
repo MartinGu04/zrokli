@@ -4863,5 +4863,42 @@
     "explanation": "כ-2.8 ס״מ לכל אחד – פחות מרוחב של כף רגל! אז אם באוגוסט מרגיש לכם צפוף בחוף – זה לא דמיון.",
     "id": "israel-160",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "110 ÷ 52 ≈ 2.1"
+    ],
+    "assumptions": [
+      "דיסני וורלד: 110 קמ״ר",
+      "תל אביב-יפו: 52 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "110 km 2 walt disney world"
+        ]
+      },
+      {
+        "title": "Tel Aviv — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tel_Aviv",
+        "evidence": [
+          "land area of 52000 dunams (52 km 2 ; 20 sq mi)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה אתר דיסני וורלד בפלורידה גדול מכל העיר תל אביב-יפו?",
+    "unit": "פי",
+    "answer": 2.1,
+    "explanation": "פי 2.1! אפשר להכניס שתי תל אביב בתוך פארק שעשועים אחד. והתורים, כנראה, ארוכים בדיוק אותו דבר.",
+    "id": "israel-161",
+    "origin": "editorial"
   }
 ]
