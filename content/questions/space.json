@@ -3235,5 +3235,42 @@
     "explanation": "פי 1.4! הר אחד שהבסיס שלו מכסה את כל המדינה מהחרמון עד אילת, ועוד נשאר. והפסגה שלו גבוהה פי 2.5 מהאוורסט.",
     "id": "space-111",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,366 ÷ 7 ≈ 195"
+    ],
+    "assumptions": [
+      "אור השמש מחוץ לאטמוספרה: 1,366 ואט למ״ר",
+      "נורת LED: 7 ואט, וכל האנרגיה מנוצלת"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "power per square meter received from the su"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "the power consumption of a typical light-emitting diode (led) light bulb"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה נורות LED אפשר להדליק עם כל אור השמש שנופל על מטר רבוע אחד מחוץ לאטמוספרה?",
+    "unit": "נורות",
+    "answer": 195,
+    "explanation": "כ-195 נורות! מטר רבוע אחד של אור שמש בחלל – תאורה לבניין שלם. על הקרקע זה פחות, כי האוויר והעננים בולעים חלק. ועדיין, הרבה.",
+    "id": "space-112",
+    "origin": "editorial"
   }
 ]

@@ -3225,5 +3225,75 @@
     "explanation": "כ-25 צ׳יוואווה! ובשכונה – כולם, כמובן, ינבחו עליו כאילו הם הגדולים.",
     "id": "animals-120",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "7 mm – length of a paedophryne amauensis , the smallest-known vertebrate"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה מילימטרים אורכה של הצפרדע הקטנה בעולם – החולייתן הקטן ביותר שידוע?",
+    "unit": "מ\"מ",
+    "answer": 7,
+    "explanation": "7 מ״מ בלבד – פחות מאורך של שן אדם! צפרדע שלמה, עם עיניים ורגליים, שנכנסת בנוחות על ציפורן.",
+    "id": "animals-121",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "139 µm - the size of dicopomorpha echmepterygis , the smallest insect",
+          "200 μm – typical length of paramecium caudatum"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה מיקרון אורכו של החרק הקטן ביותר שידוע?",
+    "unit": "מיקרון",
+    "answer": 139,
+    "explanation": "139 מיקרון – קטן יותר מיצור חד-תאי כמו הפרמציום! חרק שלם, עם רגליים ואיברים, קטן מתא בודד. הטבע לא מפסיק להפתיע.",
+    "id": "animals-122",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "upper bound of the length of the largest bacteria, the thiomargarita magnifica"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה סנטימטרים אורכו של החיידק הגדול ביותר שהתגלה?",
+    "unit": "ס\"מ",
+    "answer": 2,
+    "explanation": "עד 2 ס״מ – חיידק שרואים בעין! הוא נראה כמו חוט קטן, ובכל זאת הוא תא אחד. רוב החיידקים קטנים ממנו פי עשרת אלפים.",
+    "id": "animals-123",
+    "origin": "editorial"
   }
 ]
