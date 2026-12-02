@@ -3100,5 +3100,95 @@
     "explanation": "כ-18 אנשים! הדלעת שקלה 1,246.9 ק״ג – בערך כמו מכונית קטנה. מספיק מרק לכל השכונה, לכמה חורפים.",
     "id": "food-109",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "יממה = 24 × 3,600 = 86,400 שניות",
+      "4,500,000 ÷ 86,400 ≈ 52"
+    ],
+    "assumptions": [
+      "יותר מ-4.5 מיליון עוגיות ביום"
+    ],
+    "sources": [
+      {
+        "title": "Fortune cookie — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fortune_cookie",
+        "evidence": [
+          "they make over 4.5 million fortune cookies per day"
+        ]
+      },
+      {
+        "title": "Fortune cookie — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fortune_cookie",
+        "evidence": [
+          "approximately 3 billion fortune cookies made each year globally, the majority of them consumed in the us"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "יצרנית עוגיות המזל הגדולה בעולם, בניו יורק, אופה יותר מ-4.5 מיליון עוגיות ביום. כמה עוגיות זה בכל שנייה?",
+    "unit": "עוגיות",
+    "answer": 52,
+    "explanation": "כ-52 עוגיות מזל בכל שנייה, יום ולילה! בעולם כולו נאפות כשלושה מיליארד בשנה – רובן נאכלות דווקא בארה״ב, לא בסין.",
+    "id": "food-110",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "שנה = 31,536,000 שניות",
+      "20,000,000,000 ÷ 31,536,000 ≈ 634"
+    ],
+    "assumptions": [
+      "20 מיליארד נקניקיות בשנה"
+    ],
+    "sources": [
+      {
+        "title": "Hot dog — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hot_dog",
+        "evidence": [
+          "annually, americans consume 20 billion hot dogs"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה נקניקיות אוכלים האמריקאים בכל שנייה?",
+    "unit": "נקניקיות",
+    "answer": 634,
+    "explanation": "כ-634 נקניקיות בכל שנייה – 20 מיליארד בשנה! רשת אחת, קוסטקו, מוכרת לבדה 135 מיליון בשנה בדוכני האוכל שלה.",
+    "id": "food-111",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Potato chip — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Potato_chip",
+        "evidence": [
+          "about 80% of salt on chips is not sensed by the tongue before being swallowed"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "איזה אחוז מהמלח שעל צ׳יפס תפוחי אדמה בכלל לא מורגש בלשון לפני שבולעים?",
+    "unit": "אחוז",
+    "answer": 80,
+    "explanation": "כ-80%, לפי מחקר של פפסיקו! לכן חברות מפתחות גבישי מלח קטנים יותר – אותו טעם, פחות מלח.",
+    "id": "food-112",
+    "origin": "editorial"
   }
 ]

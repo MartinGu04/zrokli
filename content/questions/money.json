@@ -1571,5 +1571,28 @@
     "explanation": "כ-1.4 מיליון דולר, על אבנים! הוא נעשה מיליונר. בשנה שאחרי הוא ניסה למכור אבן עם דגל אמריקה מצויר עליה – וזה כבר לא עבד.",
     "id": "money-057",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Ig Nobel Prize — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ig_Nobel_Prize",
+        "evidence": [
+          "reward a 10 trillion zimbabwean dollar banknote (us$0.04)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "הזוכים בפרס איג נובל – פרס על מחקרים מצחיקים – מקבלים שטר של 10 טריליון דולר זימבבואי. כמה דולר אמריקאי הוא שווה?",
+    "unit": "דולר",
+    "answer": 0.04,
+    "explanation": "4 סנט בלבד! השטר הודפס בזמן היפר-אינפלציה בזימבבואה, כשהמחירים זינקו בטירוף. טריליונר על הנייר, עני בקופה.",
+    "id": "money-058",
+    "origin": "editorial"
   }
 ]

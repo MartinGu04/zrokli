@@ -1,0 +1,48 @@
+# v1.1 batch 144 — improbable prizes and paradoxes
+
+@ money 2 fact
+s absurd
+? הזוכים בפרס איג נובל – פרס על מחקרים מצחיקים – מקבלים שטר של 10 טריליון דולר זימבבואי. כמה דולר אמריקאי הוא שווה?
+u דולר
+a 0.04
+e 4 סנט בלבד! השטר הודפס בזמן היפר-אינפלציה בזימבבואה, כשהמחירים זינקו בטירוף. טריליונר על הנייר, עני בקופה.
+w Ig_Nobel_Prize | reward a 10 trillion zimbabwean dollar banknote (us$0.04)
+
+@ everyday 2 fact
+s absurd
+? כמה אנשים, לכל הפחות, צריך שיהיו בחדר כדי שהסיכוי ששניים מהם חוגגים יום הולדת באותו יום יעבור 50%?
+u אנשים
+a 23
+e 23 בלבד! זה נשמע מעט מדי, אבל יש הרבה מאוד זוגות אפשריים ביניהם. בכיתה של 30, זה כמעט בטוח שיש ״תאומי יום הולדת״.
+w Birthday_problem | only 23 people are needed for that probability to exceed 50%
+
+@ food 2 estimate
+s absurd
+? יצרנית עוגיות המזל הגדולה בעולם, בניו יורק, אופה יותר מ-4.5 מיליון עוגיות ביום. כמה עוגיות זה בכל שנייה?
+u עוגיות
+a 52
+e כ-52 עוגיות מזל בכל שנייה, יום ולילה! בעולם כולו נאפות כשלושה מיליארד בשנה – רובן נאכלות דווקא בארה״ב, לא בסין.
+c יממה = 24 × 3,600 = 86,400 שניות
+c 4,500,000 ÷ 86,400 ≈ 52
+h יותר מ-4.5 מיליון עוגיות ביום
+w Fortune_cookie | they make over 4.5 million fortune cookies per day
+w Fortune_cookie | approximately 3 billion fortune cookies made each year globally, the majority of them consumed in the us
+
+@ food 2 estimate
+s absurd
+? כמה נקניקיות אוכלים האמריקאים בכל שנייה?
+u נקניקיות
+a 634
+e כ-634 נקניקיות בכל שנייה – 20 מיליארד בשנה! רשת אחת, קוסטקו, מוכרת לבדה 135 מיליון בשנה בדוכני האוכל שלה.
+c שנה = 31,536,000 שניות
+c 20,000,000,000 ÷ 31,536,000 ≈ 634
+h 20 מיליארד נקניקיות בשנה
+w Hot_dog | annually, americans consume 20 billion hot dogs
+
+@ food 3 fact
+s surprising
+? איזה אחוז מהמלח שעל צ׳יפס תפוחי אדמה בכלל לא מורגש בלשון לפני שבולעים?
+u אחוז
+a 80
+e כ-80%, לפי מחקר של פפסיקו! לכן חברות מפתחות גבישי מלח קטנים יותר – אותו טעם, פחות מלח.
+w Potato_chip | about 80% of salt on chips is not sensed by the tongue before being swallowed
