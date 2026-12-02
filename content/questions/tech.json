@@ -1872,5 +1872,100 @@
     "explanation": "כ-1.7 מיליון קומקומים, 24 שעות ביום! מספיק לתה לכל העולם. במקום זה – כרו מטבעות דיגיטליים.",
     "id": "tech-073",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5,890,000,000 ÷ 33,554,432 ≈ 176"
+    ],
+    "assumptions": [
+      "דיסק CD גדול: 5.89 מיליארד ביט",
+      "שיר MP3 ממוצע: 4 מביבייט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (data) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)",
+        "evidence": [
+          "capacity of a large regular compact disc",
+          "average size of a music track in mp3 format"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה שירי MP3 נכנסים בדיסק CD אחד?",
+    "unit": "שירים",
+    "answer": 176,
+    "explanation": "כ-176 שירים, במקום 15–20 של דיסק רגיל. בשנות ה-2000 זה היה ״דיסק צרוב של אחי״ – והוא החזיק את כל הקיץ.",
+    "id": "tech-074",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10 פטה-בייט = 80,000,000,000,000,000 ביט",
+      "80,000,000,000,000,000 ÷ 11,796,480 ≈ 6,780,000,000"
+    ],
+    "assumptions": [
+      "אוסף הספרייה (כולל לא-ספרים): כ-10 פטה-בייט, 2005",
+      "דיסקט 3.5 אינץ׳: 11,796,480 ביט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (data) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)",
+        "evidence": [
+          "estimated approximate size of the library of congress 's collection, including non-book materials, as of 2005",
+          "capacity of a 3.5 in floppy disk"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 2005,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה דיסקטים צריך כדי לשמור את כל האוסף של ספריית הקונגרס האמריקאית (2005)?",
+    "unit": "דיסקטים",
+    "answer": 6800000000,
+    "explanation": "כ-6.8 מיליארד דיסקטים – כמעט אחד לכל אדם על כדור הארץ. ואחד מהם, כמובן, יתקלקל.",
+    "id": "tech-075",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "845 ÷ 261 ≈ 3.2"
+    ],
+    "assumptions": [
+      "שטח הכנפיים של A380: 845 מ״ר",
+      "מגרש טניס: 261 מ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "845 m 2 wing area of airbus a380",
+          "261 m 2 size of a tennis court"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מגרשי טניס נכנסים על הכנפיים של מטוס איירבוס A380?",
+    "unit": "מגרשים",
+    "answer": 3.2,
+    "explanation": "יותר משלושה מגרשי טניס! אם יציעו לכם ״מקום בכנף״ – תביאו מחבט.",
+    "id": "tech-076",
+    "origin": "editorial"
   }
 ]

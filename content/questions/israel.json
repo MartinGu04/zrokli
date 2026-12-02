@@ -3912,5 +3912,42 @@
     "explanation": "כ-450 אלף חתולים – בערך חצי מחתולי הרחוב בישראל. אז תיאורטית, יש לנו מספיק חתולים לשתי מעבורות. מעשית, הם לא ייכנסו לחללית בלי ויכוח.",
     "id": "israel-135",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "166 ÷ 59.5 ≈ 2.8"
+    ],
+    "assumptions": [
+      "הכנרת: 166 קמ״ר",
+      "מנהטן (יבשה): 59.5 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "59.5 km 2 manhattan island (land area)"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "surface area 166 km 2"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה איים כמו מנהטן נכנסים בשטח של הכנרת?",
+    "unit": "איים",
+    "answer": 2.8,
+    "explanation": "כ-2.8 מנהטנים! כל גורדי השחקים של ניו יורק, פעמיים וחצי, בתוך הכנרת. והמפלס עדיין היה הנושא הראשון בחדשות.",
+    "id": "israel-136",
+    "origin": "editorial"
   }
 ]

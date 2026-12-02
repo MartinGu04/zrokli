@@ -2160,5 +2160,67 @@
     "explanation": "כ-172,800 תמונות! המוח שלכם מחבר אותן לתנועה רציפה. אז בעצם, כל סרט הוא ספר תמונות ענק שמדפדפים בו מהר מאוד.",
     "id": "everyday-079",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3,600,000 ג׳אול ÷ 9,000 ג׳אול = 400"
+    ],
+    "assumptions": [
+      "קילוואט-שעה = 3.6 מיליון ג׳אול",
+      "סוללת AA אלקליין: כ-9,000 ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "1 kwh (kilowatt-hour)",
+          "energy in an alkaline aa battery"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה סוללות AA צריך כדי לאגור קילוואט-שעה אחד של חשמל מהשקע?",
+    "unit": "סוללות",
+    "answer": 400,
+    "explanation": "כ-400 סוללות! קילוואט-שעה עולה בחשבון החשמל פחות מכמה סוללות. אז לא, אל תחליפו את השקע בחבילות מהסופר.",
+    "id": "everyday-080",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,000,000 ÷ 7 ≈ 285,700"
+    ],
+    "assumptions": [
+      "טורבינת רוח סטנדרטית בשיא: 2 מגה-ואט",
+      "נורת LED ביתית: 7 ואט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "peak power output of ge 's standard wind turbine",
+          "the power consumption of a typical light-emitting diode (led) light bulb"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה נורות LED יכולה להדליק טורבינת רוח אחת, כשהיא מסתובבת בכל הכוח?",
+    "unit": "נורות",
+    "answer": 286000,
+    "explanation": "כ-286 אלף נורות – תאורה לעיר קטנה, מטורבינה אחת. בתנאי, כמובן, שהרוח משתפת פעולה.",
+    "id": "everyday-081",
+    "origin": "editorial"
   }
 ]
