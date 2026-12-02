@@ -3677,5 +3677,44 @@
     "explanation": "כשמונה מגדלי אייפל! אור, שאין לו משקל, דוחף כל הזמן – אבל כדור הארץ כבד כל כך שהוא פשוט לא שם לב.",
     "id": "space-124",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "274 ÷ 9.81 ≈ 27.9",
+      "70 × 27.9 ≈ 1,950 ק״ג",
+      "1,950 ÷ 1,450 ≈ 1.35"
+    ],
+    "assumptions": [
+      "כוח המשיכה על פני השמש: 274 מטר לשנייה בריבוע",
+      "מכונית משפחתית: 1,450 ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Sun — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sun",
+        "evidence": [
+          "surface gravity 274 m/s 2"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "1300–1600 kg typical passenger cars"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אדם של 70 ק״ג שהיה עומד על ״פני״ השמש היה מרגיש כבד כמו כמה מכוניות משפחתיות?",
+    "unit": "מכוניות",
+    "answer": 1.35,
+    "explanation": "כמו מכונית וחצי בערך – כמעט שני טון של ״משקל״! כוח המשיכה על השמש חזק פי 28. כמובן, בעיית המשקל היא הבעיה הכי קטנה שלכם שם.",
+    "id": "space-125",
+    "origin": "editorial"
   }
 ]
