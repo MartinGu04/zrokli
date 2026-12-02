@@ -3190,5 +3190,104 @@
     "explanation": "כ-80%, לפי מחקר של פפסיקו! לכן חברות מפתחות גבישי מלח קטנים יותר – אותו טעם, פחות מלח.",
     "id": "food-112",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,615 + 2,026 − 1 = 3,640 (אין שנת אפס)"
+    ],
+    "assumptions": [
+      "מתוארכת עד 1615 לפנה״ס; ספירה לשנת 2026"
+    ],
+    "sources": [
+      {
+        "title": "Cheese — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cheese",
+        "evidence": [
+          "the earliest ever discovered preserved cheese was found on mummies in xiaohe cemetery in the taklamakan desert in xinjiang , china , dating back as early as 1615 bce"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "הגבינה העתיקה ביותר שנמצאה התגלתה על מומיות במדבר טקלמקאן בסין. בת כמה שנים היא?",
+    "unit": "שנים",
+    "answer": 3640,
+    "explanation": "כ-3,640 שנה! היא מתוארכת לשנת 1615 לפני הספירה בערך. ותאריך התפוגה? עבר מזמן.",
+    "id": "food-113",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Doughnut — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Doughnut",
+        "evidence": [
+          "yeast-raised doughnuts contain about 25% oil by weight"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "סופגנייה מבצק שמרים: איזה אחוז מהמשקל שלה הוא שמן?",
+    "unit": "אחוז",
+    "answer": 25,
+    "explanation": "כ-25% – רבע מהמשקל! סופגניות מבצק שמרים נשארות בטיגון זמן רב יותר, ולכן סופגות יותר שמן. ככה זה בחנוכה.",
+    "id": "food-114",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hamburger — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hamburger",
+        "evidence": [
+          "created five holes in each patty, which helped them cook evenly"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "רשת ההמבורגרים הוותיקה ״וייט קאסל״ ניקבה חורים בכל קציצה, כדי שתתבשל אחיד ומהר. כמה חורים?",
+    "unit": "חורים",
+    "answer": 5,
+    "explanation": "חמישה חורים בכל קציצה! הקציצות היו קטנות ומרובעות, והחורים עזרו להן להתבשל באופן אחיד. מכאן גם הכינוי שלהן בארה״ב: ״סליידרס״.",
+    "id": "food-115",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Cheese — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cheese",
+        "evidence": [
+          "france , iceland, finland, denmark and germany were the highest consumers of cheese in 2014, averaging 25 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2014,
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "במדינות שאוכלות הכי הרבה גבינה בעולם, כמו צרפת ודנמרק, כמה קילו גבינה אוכל אדם בשנה?",
+    "unit": "ק\"ג",
+    "answer": 25,
+    "explanation": "כ-25 ק״ג לאדם בשנה! זה בערך 70 גרם בכל יום – משולש גבינה צהובה גדול, כל יום, כל השנה.",
+    "id": "food-116",
+    "origin": "editorial"
   }
 ]

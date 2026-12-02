@@ -5727,5 +5727,35 @@
     "explanation": "40 ימים בשנה בדרך כלל. את שאר הזמן הוא העביר באחוזה שלו – בתנאי שלא פרצה מלחמה ארוכה יותר.",
     "id": "world-212",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "36 × 60 = 2,160"
+    ],
+    "assumptions": [
+      "36 קרונות; עד 60 איש בכל קרון"
+    ],
+    "sources": [
+      {
+        "title": "Ferris wheel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ferris_wheel",
+        "evidence": [
+          "there were 36 cars, each fitted with 40 revolving chairs and able to accommodate up to 60 people, giving a total capacity of 2160"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 1893,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "לגלגל הענק הראשון, משיקגו 1893, היו 36 קרונות, ובכל אחד מקום לעד 60 אנשים. כמה נוסעים הוא יכול היה להסיע בבת אחת?",
+    "unit": "נוסעים",
+    "answer": 2160,
+    "explanation": "2,160 נוסעים בבת אחת! כל ״קרון״ היה בעצם חדר קטן עם 40 כיסאות מסתובבים. הגלגל התנשא לגובה 80 מטר, והסיבוב הרצוף נמשך תשע דקות.",
+    "id": "world-213",
+    "origin": "editorial"
   }
 ]

@@ -1,0 +1,45 @@
+# v1.1 batch 145 — fairground wheels and ancient cheese
+
+@ world 3 estimate 1893
+s absurd
+? לגלגל הענק הראשון, משיקגו 1893, היו 36 קרונות, ובכל אחד מקום לעד 60 אנשים. כמה נוסעים הוא יכול היה להסיע בבת אחת?
+u נוסעים
+a 2160
+e 2,160 נוסעים בבת אחת! כל ״קרון״ היה בעצם חדר קטן עם 40 כיסאות מסתובבים. הגלגל התנשא לגובה 80 מטר, והסיבוב הרצוף נמשך תשע דקות.
+c 36 × 60 = 2,160
+h 36 קרונות; עד 60 איש בכל קרון
+w Ferris_wheel | there were 36 cars, each fitted with 40 revolving chairs and able to accommodate up to 60 people, giving a total capacity of 2160
+
+@ food 3 estimate
+s absurd
+? הגבינה העתיקה ביותר שנמצאה התגלתה על מומיות במדבר טקלמקאן בסין. בת כמה שנים היא?
+u שנים
+a 3640
+e כ-3,640 שנה! היא מתוארכת לשנת 1615 לפני הספירה בערך. ותאריך התפוגה? עבר מזמן.
+c 1,615 + 2,026 − 1 = 3,640 (אין שנת אפס)
+h מתוארכת עד 1615 לפנה״ס; ספירה לשנת 2026
+w Cheese | the earliest ever discovered preserved cheese was found on mummies in xiaohe cemetery in the taklamakan desert in xinjiang , china , dating back as early as 1615 bce
+
+@ food 2 fact
+s everyday
+? סופגנייה מבצק שמרים: איזה אחוז מהמשקל שלה הוא שמן?
+u אחוז
+a 25
+e כ-25% – רבע מהמשקל! סופגניות מבצק שמרים נשארות בטיגון זמן רב יותר, ולכן סופגות יותר שמן. ככה זה בחנוכה.
+w Doughnut | yeast-raised doughnuts contain about 25% oil by weight
+
+@ food 2 fact
+s absurd
+? רשת ההמבורגרים הוותיקה ״וייט קאסל״ ניקבה חורים בכל קציצה, כדי שתתבשל אחיד ומהר. כמה חורים?
+u חורים
+a 5
+e חמישה חורים בכל קציצה! הקציצות היו קטנות ומרובעות, והחורים עזרו להן להתבשל באופן אחיד. מכאן גם הכינוי שלהן בארה״ב: ״סליידרס״.
+w Hamburger | created five holes in each patty, which helped them cook evenly
+
+@ food 2 fact 2014
+s everyday
+? במדינות שאוכלות הכי הרבה גבינה בעולם, כמו צרפת ודנמרק, כמה קילו גבינה אוכל אדם בשנה?
+u ק"ג
+a 25
+e כ-25 ק״ג לאדם בשנה! זה בערך 70 גרם בכל יום – משולש גבינה צהובה גדול, כל יום, כל השנה.
+w Cheese | france , iceland, finland, denmark and germany were the highest consumers of cheese in 2014, averaging 25 kg
