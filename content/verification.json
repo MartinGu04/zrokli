@@ -10635,6 +10635,31 @@
    "notes": []
   }
  },
+ "everyday-137": {
+  "ok": true,
+  "hash": "e2fe63595c8a6035",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/IKEA",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Association_football_pitch",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "food-001": {
   "ok": true,
   "hash": "83c77df6df54c048",
@@ -23795,6 +23820,26 @@
    "unit": "n/a",
    "calc": "n/a",
    "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "tech-100": {
+  "ok": true,
+  "hash": "480308f9c287a11a",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Netflix",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "ok",
    "evidence": "ok",
    "notes": []
   }

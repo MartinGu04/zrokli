@@ -2637,5 +2637,29 @@
     "explanation": "52 פעמים! ממציאים שונים ניסו שוב ושוב לבנות מכונה שעובדת, לפעמים בלי לדעת זה על זה. המסחרית הראשונה נמכרה רק ב-1870.",
     "id": "tech-099",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Netflix — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Netflix",
+        "evidence": [
+          "in 2005, 35000 different films were available, and netflix shipped 1 million dvds out every day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2005,
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "לפני עידן הסטרימינג, נטפליקס שלחה סרטים על דיסקים בדואר. כמה דיסקים היא שלחה בכל יום, ב-2005?",
+    "unit": "דיסקים",
+    "answer": 1000000,
+    "explanation": "מיליון דיסקים ביום! אז היו בקטלוג כ-35,000 סרטים. בפברואר 2007 היא שלחה את הדיסק המיליארד.",
+    "id": "tech-100",
+    "origin": "editorial"
   }
 ]

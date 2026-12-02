@@ -3977,5 +3977,43 @@
     "explanation": "רק 2–5%! כל השאר הופך בעיקר לחום. לכן נורת להט חמה כל כך, ולכן עברו לנורות לד.",
     "id": "everyday-136",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "מגרש: 105 × 68 = 7,140 מ״ר",
+      "65,000 ÷ 7,140 ≈ 9.1"
+    ],
+    "assumptions": [
+      "החנות: 65,000 מ״ר; מגרש כדורגל: 105 × 68 מטר"
+    ],
+    "sources": [
+      {
+        "title": "IKEA — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/IKEA",
+        "evidence": [
+          "in november 2021, ikea opened its largest store in the world, measuring 65000 square metres"
+        ]
+      },
+      {
+        "title": "Association football pitch — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Association_football_pitch",
+        "evidence": [
+          "(105 by 68 metres)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2021,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "חנות איקאה הגדולה בעולם נפתחה ב-2021 בפיליפינים. כמה מגרשי כדורגל נכנסים בשטח שלה?",
+    "unit": "מגרשים",
+    "answer": 9.1,
+    "explanation": "כ-9 מגרשי כדורגל של רהיטים, חצים על הרצפה וכדורי בשר! 65,000 מ״ר – ובהצלחה למצוא את היציאה.",
+    "id": "everyday-137",
+    "origin": "editorial"
   }
 ]
