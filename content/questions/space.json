@@ -2067,5 +2067,73 @@
     "explanation": "כ-98% – רוסיה גדולה יותר מכל פלוטו! אז אם תרצו לראות ״כוכב לכת שלם״ – פשוט תיסעו מקלינינגרד לוולדיווסטוק.",
     "id": "space-079",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "38,000,000 ÷ 22,072 ≈ 1,722"
+    ],
+    "assumptions": [
+      "שטח הפנים של הירח: 38 מיליון קמ״ר",
+      "ישראל: 22,072 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "38 million km 2 surface area of the moon"
+        ]
+      },
+      {
+        "title": "Geography of Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Israel",
+        "evidence": [
+          "( syrians ) 1154 22072"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מדינות בגודל ישראל נכנסות בכל שטח הפנים של הירח?",
+    "unit": "מדינות",
+    "answer": 1720,
+    "explanation": "כ-1,720 מדינות ישראל. אז יש מקום, ואין שכנים. רק אין אוויר, אין מים, ואין חומוס.",
+    "id": "space-080",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "144 ÷ 150 = 0.96 = 96%"
+    ],
+    "assumptions": [
+      "שטח הפנים של מאדים: 144 מיליון קמ״ר",
+      "שטח היבשה של כדור הארץ: 150 מיליון קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "144 million km 2 surface area of mars",
+          "150 million km 2 land area of earth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כל שטח הפנים של מאדים שווה לכמה אחוז מכל היבשה על כדור הארץ?",
+    "unit": "אחוזים",
+    "answer": 96,
+    "explanation": "כ-96%! מאדים קטן מכדור הארץ, אבל אין לו ימים – אז כמעט כל השטח שלו ״יבשה״. מקום לנדל״ן יש.",
+    "id": "space-081",
+    "origin": "editorial"
   }
 ]

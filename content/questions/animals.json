@@ -2625,5 +2625,67 @@
     "explanation": "כ-1,360 ביג מקים ביום. וזה עוד לפני שהוא ביקש צ׳יפס. (פיל אמיתי, כמובן, מעדיף עשב.)",
     "id": "animals-100",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "86,000,000,000 ÷ 960,000 ≈ 89,600"
+    ],
+    "assumptions": [
+      "כ-86 מיליארד תאי עצב במוח האנושי",
+      "דבורת דבש: כ-960 אלף תאי עצב"
+    ],
+    "sources": [
+      {
+        "title": "Human brain — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_brain",
+        "evidence": [
+          "more than 86 billion neurons"
+        ]
+      },
+      {
+        "title": "List of animals by number of neurons — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_animals_by_number_of_neurons",
+        "evidence": [
+          "honey bee 960000"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מוחות של דבורים צריך כדי להגיע למספר תאי העצב במוח שלכם?",
+    "unit": "מוחות",
+    "answer": 90000,
+    "explanation": "כ-90 אלף מוחות של דבורים! ועדיין, דבורה אחת יודעת לנווט לפרח ולחזור לכוורת. אתם לא תמיד מוצאים את המפתחות.",
+    "id": "animals-101",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "List of animals by number of neurons — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_animals_by_number_of_neurons",
+        "evidence": [
+          "raven 2.171 × 10 ^ 9",
+          "dog 2.253 × 10 ^ 9"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה תאי עצב יש במוח של עורב?",
+    "unit": "תאי עצב",
+    "answer": 2171000000,
+    "explanation": "כ-2.2 מיליארד – כמעט כמו לכלב (2.25 מיליארד)! עורבים פותרים חידות, זוכרים פרצופים ומחזיקים טינה. אז תהיו נחמדים אליהם.",
+    "manualCheck": "Source table: \"raven 2.171 × 10^9\" and \"dog 2.253 × 10^9\" neurons.",
+    "id": "animals-102",
+    "origin": "editorial"
   }
 ]

@@ -2769,5 +2769,73 @@
     "explanation": "רק כ-3.6 דיסקטים! כל המחזות, כל השירים, כל ה״להיות או לא להיות״ – בערך כמו שיר אחד ב-MP3, ועוד קצת.",
     "id": "world-108",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "68,870 ÷ 166 ≈ 415"
+    ],
+    "assumptions": [
+      "אגם ויקטוריה: 68,870 קמ״ר",
+      "הכנרת: 166 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "68870 km 2 lake victoria"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "surface area 166 km 2"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה כנרות נכנסות באגם ויקטוריה שבאפריקה?",
+    "unit": "כנרות",
+    "answer": 415,
+    "explanation": "כ-415 כנרות! ואם המפלס שם יורד בסנטימטר, אף אחד לא מדווח על זה בחדשות.",
+    "id": "world-109",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "600,000 ÷ 490,000 ≈ 1.22"
+    ],
+    "assumptions": [
+      "שטח הרצפות הכולל בפנטגון: 600,000 מ״ר",
+      "הוותיקן: 490,000 מ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "600000 m 2 total floor area of the pentagon",
+          "490000 m 2 vatican city"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה שטח הרצפות בבניין הפנטגון גדול מכל מדינת הוותיקן?",
+    "unit": "פי",
+    "answer": 1.22,
+    "explanation": "פי 1.22 – בניין משרדים אחד גדול ממדינה שלמה! ובשתיהן, כנראה, יש מסדרונות שאף אחד לא יודע לאן הם מובילים.",
+    "id": "world-110",
+    "origin": "editorial"
   }
 ]

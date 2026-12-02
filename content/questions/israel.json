@@ -3320,5 +3320,66 @@
     "explanation": "כ-11 מיליון מקומות חניה – יותר ממקום לכל ישראלי. ובכל זאת, ביום שישי בבוקר, לא תמצאו אחד ליד החוף.",
     "id": "israel-119",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "240,000,000 ÷ 31,557,600 ≈ 7.6"
+    ],
+    "assumptions": [
+      "יותר מ-240 מיליון עצים",
+      "עץ אחד בשנייה, 24/7"
+    ],
+    "sources": [
+      {
+        "title": "Jewish National Fund — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jewish_National_Fund",
+        "evidence": [
+          "planting over 240 million trees in israel"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שנים ייקח לנטוע את כל העצים שנטעה קק״ל, עץ אחד בכל שנייה ובלי הפסקה?",
+    "unit": "שנים",
+    "answer": 7.6,
+    "explanation": "כ-7.6 שנים, בלי לישון ובלי ט״ו בשבט באמצע. מי שמתחיל עכשיו – יסיים אחרי כמה סבבי בחירות.",
+    "id": "israel-120",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "0.9 קמ״ר = 900,000 מ״ר",
+      "900,000 ÷ 0.25 = 3,600,000"
+    ],
+    "assumptions": [
+      "שטח העיר העתיקה: 0.9 קמ״ר",
+      "כ-4 אנשים לכל מטר רבוע (0.25 מ״ר לאדם)"
+    ],
+    "sources": [
+      {
+        "title": "Old City (Jerusalem) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Old_City_(Jerusalem)",
+        "evidence": [
+          "is a 0.9-square-kilometre"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה אנשים אפשר לדחוס, בעמידה צפופה, בכל שטח העיר העתיקה בירושלים?",
+    "unit": "אנשים",
+    "answer": 3600000,
+    "explanation": "כ-3.6 מיליון – יותר משליש ממדינת ישראל, בפחות מקילומטר רבוע. ותור לפלאפל, כמובן, עדיין יהיה.",
+    "id": "israel-121",
+    "origin": "editorial"
   }
 ]

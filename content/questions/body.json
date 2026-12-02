@@ -2240,5 +2240,36 @@
     "explanation": "דיסק אחד וקצת! כל ההוראות לבנות אתכם נכנסות בפחות מ-800 מגה-בייט. אלבום משפחתי בטלפון תופס יותר.",
     "id": "body-082",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3.5 מ״מ × 12 חודשים × 80 שנה = 3,360 מ״מ לציפורן",
+      "3,360 × 10 ציפורניים = 33,600 מ״מ ≈ 34 מטר"
+    ],
+    "assumptions": [
+      "ציפורן יד גדלה כ-3.5 מ״מ בחודש",
+      "עשר ציפורני ידיים, 80 שנה, בלי לשבור אף אחת"
+    ],
+    "sources": [
+      {
+        "title": "Nail (anatomy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nail_(anatomy)",
+        "evidence": [
+          "fingernails grow at an average rate of approx. 3.5 mm (0.14 in) a month"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר ציפורני ידיים תגדלו במשך 80 שנה, אם לא תגזרו אותן אף פעם?",
+    "unit": "מטרים",
+    "answer": 34,
+    "explanation": "כ-34 מטר של ציפורניים – בערך גובה של בניין בן 11 קומות. נסו לפתוח עם זה פחית.",
+    "id": "body-083",
+    "origin": "editorial"
   }
 ]
