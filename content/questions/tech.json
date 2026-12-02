@@ -2661,5 +2661,50 @@
     "explanation": "מיליון דיסקים ביום! אז היו בקטלוג כ-35,000 סרטים. בפברואר 2007 היא שלחה את הדיסק המיליארד.",
     "id": "tech-100",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "200,000,000,000 × 1.2 מ״מ = 240,000,000,000 מ״מ = 240,000 ק״מ",
+      "240,000 ÷ 384,399 ≈ 0.62 = 62 אחוז"
+    ],
+    "assumptions": [
+      "יותר מ-200 מיליארד דיסקים; עובי דיסק: 1.2 מ״מ; מרחק ממוצע לירח: 384,399 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Compact disc — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Compact_disc",
+        "evidence": [
+          "by 2007, over 200 billion cds (including audio cds, cd-roms, and cd-rs ) had been sold worldwide"
+        ]
+      },
+      {
+        "title": "Compact disc — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Compact_disc",
+        "evidence": [
+          "thickness: 1.2 mm (0.047 in)"
+        ]
+      },
+      {
+        "title": "Moon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moon",
+        "evidence": [
+          "semi-major axis 384399 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 2007,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם עורמים בערימה אחת את כל הדיסקים שנמכרו בעולם עד 2007, כמה אחוזים מהדרך לירח היא תעבור?",
+    "unit": "אחוז",
+    "answer": 62,
+    "explanation": "כ-62% מהדרך לירח – ערימה של 240,000 ק״מ! נמכרו יותר מ-200 מיליארד דיסקים, וכל אחד בעובי 1.2 מ״מ. עוד קצת מוזיקה, והיינו מגיעים.",
+    "id": "tech-101",
+    "origin": "editorial"
   }
 ]

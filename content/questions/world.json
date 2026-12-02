@@ -5014,5 +5014,52 @@
     "explanation": "כשש מאות מוניות! הן נאספו במרכז פריז, והסיעו חיילים לחזית בתחילת מלחמת העולם הראשונה. כנראה הנסיעה המשותפת הכי מפורסמת בהיסטוריה.",
     "id": "world-186",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "The Beatles — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Beatles",
+        "evidence": [
+          "the beatles are the best-selling music act of all time , with estimated sales of over 600 million units worldwide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה יחידות (תקליטים, דיסקים ושירים) מכרו הביטלס, לפי ההערכה?",
+    "unit": "יחידות",
+    "answer": 600000000,
+    "explanation": "יותר מ-600 מיליון – הלהקה הנמכרת ביותר בכל הזמנים. ובבריטניה לבד הם מכרו 21.9 מיליון סינגלים.",
+    "id": "world-187",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bohemian Rhapsody — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bohemian_Rhapsody",
+        "evidence": [
+          "may, mercury, and taylor reportedly sang their vocal parts continually for 10 to 12 hours a day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1975,
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כשהקליטו את ״בוהמיאן רפסודי״ ב-1975, כמה שעות ביום, לכל היותר, שרו חברי הלהקה את הקולות שלהם?",
+    "unit": "שעות",
+    "answer": 12,
+    "explanation": "10–12 שעות ביום! באולפן היו רק 24 ערוצי הקלטה, אז הם הקליטו את עצמם שוב ושוב, שכבה על שכבה, כדי ליצור את ״המקהלה״.",
+    "id": "world-188",
+    "origin": "editorial"
   }
 ]
