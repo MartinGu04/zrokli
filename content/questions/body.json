@@ -3731,5 +3731,119 @@
     "explanation": "166 ק״ג בממוצע – שיא של כל הזמנים! ב-1969 הממוצע היה ״רק״ 125 ק״ג.",
     "id": "body-130",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Laughter — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Laughter",
+        "evidence": [
+          "found they laughed an average of 18 times per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1999,
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "לפי מחקר מ-1999, כמה פעמים ביום צוחק אדם בממוצע?",
+    "unit": "פעמים",
+    "answer": 18,
+    "explanation": "כ-18 פעמים ביום! אבל הטווח היה עצום: היו משתתפים שצחקו 89 פעמים ביום, והיו כאלה שלא צחקו בכלל. אתם כבר צחקתם היום?",
+    "id": "body-131",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "נשים: (30 + 64) ÷ 2 = 47",
+      "גברים: (6 + 17) ÷ 2 = 11.5",
+      "47 ÷ 11.5 ≈ 4.1"
+    ],
+    "assumptions": [
+      "נשים: 30–64 פעמים בשנה; גברים: 6–17"
+    ],
+    "sources": [
+      {
+        "title": "Crying — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Crying",
+        "evidence": [
+          "the average woman cries between 30 and 64 times a year, and the average man cries between 6 and 17 times a year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה יותר פעמים בשנה בוכה אישה ממוצעת לעומת גבר ממוצע, לפי האגודה הגרמנית לרפואת עיניים?",
+    "unit": "פי",
+    "answer": 4.1,
+    "explanation": "בערך פי 4: אישה בוכה 30–64 פעמים בשנה, וגבר 6–17 פעמים. וגם המשך שונה: גברים בוכים 2–4 דקות, נשים כשש דקות.",
+    "id": "body-132",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "קצב ממוצע: 1.5 מיקרוליטר בדקה × 1,440 דקות = 2,160 מיקרוליטר ≈ 2.16 מ״ל ביום",
+      "30 ÷ 2.16 ≈ 13.9 → 14"
+    ],
+    "assumptions": [
+      "דמעות בסיסיות: 1–2 מיקרוליטר בדקה; ביממה יש 1,440 דקות"
+    ],
+    "sources": [
+      {
+        "title": "Crying — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Crying",
+        "evidence": [
+          "basal tears are produced at a rate of about 1 to 2 microliters a minute"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "העיניים מייצרות דמעות ״שגרתיות״ כל הזמן, גם בלי לבכות. כמה ימים ייקח להן למלא כוסית של 30 מ״ל?",
+    "unit": "ימים",
+    "answer": 14,
+    "explanation": "כשבועיים! הדמעות הקבועות נוצרות בקצב של 1–2 מיקרוליטר בדקה, רק כדי לשמור על העין לחה וחלקה.",
+    "id": "body-133",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,440 × 0.025 = 36"
+    ],
+    "assumptions": [
+      "פגים משהקים כ-2.5% מהזמן; ביממה יש 1,440 דקות"
+    ],
+    "sources": [
+      {
+        "title": "Hiccup — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hiccup",
+        "evidence": [
+          "premature infants spend 2.5% of their time hiccuping"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פגים מבלים חלק מהזמן שלהם בשיהוקים. כמה דקות ביום, בממוצע?",
+    "unit": "דקות",
+    "answer": 36,
+    "explanation": "כ-36 דקות ביום! פגים משהקים כ-2.5% מהזמן. לפי אחת ההשערות, זה שריד מה״גמיעה״ של דו-חיים, כי הריאות שלהם עוד לא התפתחו לגמרי.",
+    "id": "body-134",
+    "origin": "editorial"
   }
 ]
