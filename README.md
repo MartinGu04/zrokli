@@ -109,9 +109,20 @@ importable JSON. Moderators import it as a draft, add evidence, and verify it li
 
 ## Question bank status
 
-See [`content/COVERAGE.md`](content/COVERAGE.md). At v1.0.0: **507 live questions** (417 documented facts,
-90 calculated estimates) across all 10 categories, every one source-verified by the pipeline. The long-term target
-is 2,000; new batches go through the same `batch → validate → verify` flow.
+See [`content/COVERAGE.md`](content/COVERAGE.md) for live counts, the editorial mix and verification depth.
+
+- **v1.0.0:** 507 live questions.
+- **v1.1 (in review):** every existing question went through a Hebrew editorial review (rewritten in short,
+  natural Israeli Hebrew; boring, textbook and template-clone questions retired). The bank now leans on
+  absurd hypotheticals: real, sourced inputs, written assumptions and a reproducible calculation
+  (schnitzels to the Moon, a snail crawling Route 90, the world's gold in Olympic pools).
+- Each question carries an internal editorial `style` (`absurd` / `surprising` / `everyday` / `other`).
+  The target mix is 50/25/15/10. Categories stay internal: players never pick them.
+- Immediate goal: 1,000 live questions. Long-term goal: 2,000.
+
+Batch authoring tags (see `scripts/batch.ts`): `s <style>` sets the editorial style, `m <note>` records a
+`manualCheck` for values a human confirmed in the source (for example a unit conversion), and `h` / `c` hold
+the assumptions and calculation steps that the reveal screen shows.
 
 ## Testing
 
