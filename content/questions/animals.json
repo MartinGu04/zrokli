@@ -4007,5 +4007,52 @@
     "explanation": "פי 31 בערך! לולונג, התנין הארוך ביותר שנלכד חי, נמדד באורך 6.17 מטר ושקל יותר מטון.",
     "id": "animals-148",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Horse — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Horse",
+        "evidence": [
+          "sugar puff , who had been listed in guinness world records as the world's oldest living pony, died in 2007 at age 56"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2007,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בגיל כמה מת הפוני הזקן בעולם לפי ספר השיאים של גינס, ב-2007?",
+    "unit": "שנים",
+    "answer": 56,
+    "explanation": "בגיל 56! סוס בית חי בדרך כלל 25–30 שנה, אז שוגר פאף חי כמעט פי שניים.",
+    "id": "animals-149",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Chicken — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chicken",
+        "evidence": [
+          "the world's oldest known chicken lived for 16 years"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה שנים חייתה התרנגולת הזקנה ביותר שידוע עליה?",
+    "unit": "שנים",
+    "answer": 16,
+    "explanation": "16 שנה! תרנגולת חיה בדרך כלל 5–10 שנים, תלוי בגזע. רוב התרנגולות בעולם, כמובן, לא מגיעות לזה.",
+    "id": "animals-150",
+    "origin": "editorial"
   }
 ]

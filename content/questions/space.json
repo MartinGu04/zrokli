@@ -3776,5 +3776,29 @@
     "explanation": "בערך בני 2.5! שנה על צדק נמשכת 11.86 שנים שלנו. כלומר, מי שגר על צדק חוגג יום הולדת פעם בכמעט 12 שנה.",
     "id": "space-127",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Fe, Fi, Fo, Fum, and Phooey — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fe,_Fi,_Fo,_Fum,_and_Phooey",
+        "evidence": [
+          "were five mice who orbited the moon a record 75 times on the 1972 apollo 17 mission"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1972,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "חמישה עכברים טסו לירח ב-1972, במשימת אפולו 17. כמה פעמים הם הקיפו אותו?",
+    "unit": "הקפות",
+    "answer": 75,
+    "explanation": "75 פעמים – שיא של יצורים חיים! לעכברים קראו פי, פיי, פו, פאם ופוּאי, והם בילו יותר משישה ימים במסלול סביב הירח.",
+    "id": "space-128",
+    "origin": "editorial"
   }
 ]
