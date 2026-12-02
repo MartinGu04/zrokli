@@ -2916,5 +2916,81 @@
     "explanation": "כ-23 ש״ח לקילו בממוצע – 250 מיליון שקל על 11,000 טון. מחירים בפועל, כמובן, משתנים לפי מותג וגודל אריזה.",
     "id": "food-103",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Popcorn — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Popcorn",
+        "evidence": [
+          "a pressure of approximately 930 kpa (135 psi) and a temperature of 180 °c"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "באיזו טמפרטורה, במעלות צלזיוס, מתפוצץ גרעין של פופקורן?",
+    "unit": "מעלות",
+    "answer": 180,
+    "explanation": "בערך 180 מעלות. המים שבתוך הגרעין הופכים לאדים, הלחץ עולה עד שהקליפה נקרעת – והגרעין מתנפח פי 20 עד 50.",
+    "id": "food-104",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "24 ק״ג = 24,000 גרם",
+      "24,000 ÷ 365 ≈ 65.8 → 66"
+    ],
+    "assumptions": [
+      "צריכה עולמית ממוצעת: כ-24 ק״ג לאדם בשנה"
+    ],
+    "sources": [
+      {
+        "title": "Sugar — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sugar",
+        "evidence": [
+          "globally, on average, a person consumes about 24 kilograms (53 pounds) of sugar each year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה גרם סוכר אוכל בממוצע אדם בעולם בכל יום?",
+    "unit": "גרם",
+    "answer": 66,
+    "explanation": "כ-66 גרם ביום – 24 ק״ג בשנה. ביבשת אמריקה אוכלים עד 50 ק״ג בשנה לאדם, ובאפריקה פחות מ-20.",
+    "id": "food-105",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Bread — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bread",
+        "evidence": [
+          "more than 99 percent of the acrylamide in bread is found in the crust"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "איזה אחוז מהאקרילאמיד – חומר שנוצר באפייה – נמצא בקרום של הלחם, ולא בתוכו?",
+    "unit": "אחוז",
+    "answer": 99,
+    "explanation": "יותר מ-99%! האקרילאמיד נוצר במאכלים עמילניים שמתחממים מעל 120 מעלות, ואת החום הזה מקבל בעיקר הקרום.",
+    "id": "food-106",
+    "origin": "editorial"
   }
 ]

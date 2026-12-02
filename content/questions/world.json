@@ -5232,5 +5232,29 @@
     "explanation": "פי 25! בתקופת ההתיישבות כ-25% מהאי היו מכוסים ביער, והיום רק כ-1%. מי שמחפש צל באיסלנד – שיביא מטרייה.",
     "id": "world-194",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Ice cream — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ice_cream",
+        "evidence": [
+          "records, kept by a merchant from chatham street, new york, show george washington spending approximately $200 on ice cream in the summer of 1790"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 1790,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה דולר הוציא ג׳ורג׳ וושינגטון על גלידה בקיץ אחד, ב-1790?",
+    "unit": "דולר",
+    "answer": 200,
+    "explanation": "כ-200 דולר בקיץ אחד – כך לפי פנקסי החשבונות של סוחר מניו יורק. הנשיא הראשון של ארה״ב, מסתבר, אהב גלידה.",
+    "id": "world-195",
+    "origin": "editorial"
   }
 ]
