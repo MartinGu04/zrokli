@@ -10495,6 +10495,26 @@
    "notes": []
   }
  },
+ "everyday-133": {
+  "ok": true,
+  "hash": "be64b7a9edc5b3d8",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Book",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "food-001": {
   "ok": true,
   "hash": "83c77df6df54c048",
@@ -18783,6 +18803,26 @@
    "notes": []
   }
  },
+ "money-056": {
+  "ok": true,
+  "hash": "605b011bbf29a78e",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Pyramid_scheme",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "space-001": {
   "ok": true,
   "hash": "cf6e7a8911bfdae9",
@@ -23599,6 +23639,26 @@
    "notes": []
   }
  },
+ "tech-099": {
+  "ok": true,
+  "hash": "bae949dd8f5131d9",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Typewriter",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "world-001": {
   "ok": true,
   "hash": "97513aa0ffb23782",
@@ -27379,6 +27439,26 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-181": {
+  "ok": true,
+  "hash": "b9567f1abeb6c2e2",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Printing_press",
     "status": 200,
     "missing": []
    }

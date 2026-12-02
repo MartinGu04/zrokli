@@ -4860,5 +4860,29 @@
     "explanation": "12 איש! כל תאודוליט כזה שקל כ-500 ק״ג. והמודדים עבדו ממרחק של יותר מ-170 ק״מ מההר.",
     "id": "world-180",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Printing press — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Printing_press",
+        "evidence": [
+          "by 1500, printing presses throughout western europe had produced over 20 million copies"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 1500,
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה עותקים הספיקו בתי הדפוס במערב אירופה להדפיס עד שנת 1500, כחמישים שנה אחרי גוטנברג?",
+    "unit": "עותקים",
+    "answer": 20000000,
+    "explanation": "יותר מ-20 מיליון! ועד שנת 1600 כבר 150–200 מיליון. מכונת הדפוס של גוטנברג הומצאה בסביבות 1440.",
+    "id": "world-181",
+    "origin": "editorial"
   }
 ]

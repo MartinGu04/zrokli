@@ -1519,5 +1519,28 @@
     "explanation": "7.75 מיליארד – כמעט אחד לכל אדם על פני כדור הארץ באותה תקופה. בפועל, כמובן, יש אנשים עם ארנק מלא כרטיסים ואחרים בלי אף אחד.",
     "id": "money-055",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Pyramid scheme — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_scheme",
+        "evidence": [
+          "the 2.2 billion people in the 12th layer would be required to recruit 13.1 billion more people for the 13th layer"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בשיטת פירמידה שבה כל משתתף מגייס שישה חדשים: באיזו ״שכבה״ כבר אין מספיק בני אדם בעולם כדי להמשיך?",
+    "unit": "שכבה",
+    "answer": 13,
+    "explanation": "בשכבה ה-13! בשכבה ה-12 יש כבר 2.2 מיליארד איש, והם צריכים לגייס עוד 13.1 מיליארד – יותר מכל האנושות. לכן שיטות פירמידה תמיד קורסות.",
+    "id": "money-056",
+    "origin": "editorial"
   }
 ]

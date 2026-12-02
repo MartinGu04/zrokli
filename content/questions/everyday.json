@@ -3872,5 +3872,35 @@
     "explanation": "כ-32 קמ״ש – בערך כמו אופניים בירידה. טיפה זעירה של טפטוף פוגעת רק ב-7 קמ״ש בערך.",
     "id": "everyday-132",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "130,000,000 ÷ 52 = 2,500,000 שנים ≈ 2.5 מיליון"
+    ],
+    "assumptions": [
+      "כ-130 מיליון ספרים שונים; 52 שבועות בשנה"
+    ],
+    "sources": [
+      {
+        "title": "Book — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Book",
+        "evidence": [
+          "google books estimated in 2010 that roughly 130 million total unique books have been published"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם קוראים ספר אחד בשבוע, כמה מיליוני שנים ייקח לקרוא את כל הספרים השונים שיצאו לאור אי פעם (לפי הערכה מ-2010)?",
+    "unit": "מיליון שנים",
+    "answer": 2.5,
+    "explanation": "כ-2.5 מיליון שנים! לפי הערכה של גוגל, יצאו לאור כ-130 מיליון ספרים שונים. כדאי להתחיל היום.",
+    "id": "everyday-133",
+    "origin": "editorial",
+    "year": 2010
   }
 ]
