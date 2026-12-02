@@ -4586,5 +4586,52 @@
     "explanation": "כ-167 ק״מ ביום, 21 ימי מרוץ בתוך 23–24 ימים – כלומר רק שניים או שלושה ימי מנוחה. נסו לרכוב את זה פעם אחת, ואז דמיינו שלושה שבועות.",
     "id": "world-170",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Great Wall of China — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+        "evidence": [
+          "in 2019, a daily limit of 65000 visitors was instated"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2019,
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה מבקרים ביום, לכל היותר, מותר להכניס מאז 2019 לקטע באדאלינג של החומה הסינית?",
+    "unit": "מבקרים",
+    "answer": 65000,
+    "explanation": "עד 65,000 ביום! ב-2018 עברו בקטע הזה כמעט עשרה מיליון מבקרים – והתור לסלפי ליד המגדלים בהתאם.",
+    "id": "world-171",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Great Pyramid of Giza — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+        "evidence": [
+          "about 3500 quarry-men could have produced the 250 blocks/day needed to complete the great pyramid in 27 years"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה אבנים ביום היה צריך לחצוב כדי לבנות את הפירמידה הגדולה בגיזה ב-27 שנה, לפי ניסוי ארכאולוגי?",
+    "unit": "אבנים",
+    "answer": 250,
+    "explanation": "כ-250 אבנים ביום, כל אחת שוקלת בממוצע כ-2.5 טון. לפי החישוב, כ-3,500 חוצבים היו מספיקים לעבודה.",
+    "id": "world-172",
+    "origin": "editorial"
   }
 ]
