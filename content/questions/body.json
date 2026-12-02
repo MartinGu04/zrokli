@@ -3314,5 +3314,34 @@
     "explanation": "כ-1.37 טון – כמו מכונית קטנה! ובשווי שלא נעים להגיד. מצד שני, קשה מאוד לרקוד ככה בחתונות.",
     "id": "body-115",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "0.033 × 1,000 = 33"
+    ],
+    "assumptions": [
+      "ההסתברות ללידת תאומים: 3.3×10⁻²"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (probability) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(probability)",
+        "evidence": [
+          "probability of a human giving birth to twins"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "מתוך 1,000 לידות, בכמה בערך נולדים תאומים?",
+    "unit": "לידות",
+    "answer": 33,
+    "explanation": "בכ-33 לידות מכל אלף – בערך פעם בשלושים. אז בשכבה של 150 ילדים בבית הספר, סביר שיהיו כמה זוגות שהמורים מתבלבלים ביניהם.",
+    "id": "body-116",
+    "origin": "editorial"
   }
 ]

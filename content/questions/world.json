@@ -4390,5 +4390,34 @@
     "explanation": "רק כ-11%! כל השאר – כמעט תשע עשיריות – מתחת לים. מכאן ״קצה הקרחון״. ומכאן גם מה שקרה לטיטאניק.",
     "id": "world-163",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1 ÷ 0.0000014 ≈ 714,000"
+    ],
+    "assumptions": [
+      "הסתברות שנתית להתפרצות יוצרת-קלדרה: 1.4×10⁻⁶ (לפי שלוש ההתפרצויות האחרונות)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (probability) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(probability)",
+        "evidence": [
+          "annual probability of a caldera-forming eruption by the yellowstone supervolcano"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "לפי הקצב של שלוש ההתפרצויות האחרונות, כל כמה שנים בממוצע מתפרץ סופר-הר-הגעש ילוסטון?",
+    "unit": "שנים",
+    "answer": 714000,
+    "explanation": "כ-714 אלף שנה, בממוצע. אז לא צריך לבטל את הטיול לארה״ב. אבל זה הר געש שיכול לכסות חצי יבשת באפר – טוב שהוא עצלן.",
+    "id": "world-164",
+    "origin": "editorial"
   }
 ]
