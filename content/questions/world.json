@@ -3810,5 +3810,37 @@
     "explanation": "כ-16.5 פירמידות! מצרים העתיקה בנתה פירמידה אחת לפרעה. מצרים המודרנית בנתה שש-עשרה וחצי – בסכר אחד, על אותו נילוס.",
     "id": "world-143",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "132,000,000 ÷ 525,960 דקות בשנה ≈ 251 תינוקות בדקה",
+      "251 × 5 ≈ 1,255"
+    ],
+    "assumptions": [
+      "כ-132 מיליון לידות בשנה (2024)",
+      "סבב של 5 דקות"
+    ],
+    "sources": [
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "the total number of births globally, as of 2024, is approximately 132 million/year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2024,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בזמן שאתם משחקים סבב של 20 שאלות בזרוקלי (בערך 5 דקות), כמה תינוקות נולדים בעולם?",
+    "unit": "תינוקות",
+    "answer": 1260,
+    "explanation": "כ-1,260 תינוקות! עד שתסיימו את הסבב, נולדה כיתה שלמה של אנשים שגם הם, יום אחד, ינחשו כמה שניצלים צריך כדי להגיע לירח.",
+    "id": "world-144",
+    "origin": "editorial"
   }
 ]

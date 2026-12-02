@@ -9181,6 +9181,28 @@
    "notes": []
   }
  },
+ "everyday-111": {
+  "ok": true,
+  "hash": "99e8c72ae4d0f058",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "manual",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": [
+    "unit verified manually: Source row: \"31.5576 Ms (365.25 d): the length of the Julian year\" = 31,557,600 seconds."
+   ]
+  }
+ },
  "food-001": {
   "ok": true,
   "hash": "83c77df6df54c048",
@@ -23786,6 +23808,26 @@
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-144": {
+  "ok": true,
+  "hash": "92ff363e0e183359",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/World_population",
     "status": 200,
     "missing": []
    }

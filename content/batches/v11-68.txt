@@ -1,0 +1,22 @@
+# v1.1 batch 68 — babies during a round of ZROKLI, seconds in a year
+
+@ world 2 estimate 2024
+s absurd
+? בזמן שאתם משחקים סבב של 20 שאלות בזרוקלי (בערך 5 דקות), כמה תינוקות נולדים בעולם?
+u תינוקות
+a 1260
+e כ-1,260 תינוקות! עד שתסיימו את הסבב, נולדה כיתה שלמה של אנשים שגם הם, יום אחד, ינחשו כמה שניצלים צריך כדי להגיע לירח.
+c 132,000,000 ÷ 525,960 דקות בשנה ≈ 251 תינוקות בדקה
+c 251 × 5 ≈ 1,255
+h כ-132 מיליון לידות בשנה (2024)
+h סבב של 5 דקות
+w World_population | the total number of births globally, as of 2024, is approximately 132 million/year
+
+@ everyday 1 fact
+s everyday
+? כמה שניות יש בשנה אחת?
+u שניות
+a 31557600
+e כ-31.5 מיליון שניות! וכל אחת מהן הזדמנות לנחש מספר מטורף. (שנה ״ממוצעת״, כולל רבע יום של שנה מעוברת.)
+m Source row: "31.5576 Ms (365.25 d): the length of the Julian year" = 31,557,600 seconds.
+w Orders_of_magnitude_(time) | the length of the julian year

@@ -3151,5 +3151,29 @@
     "explanation": "כ-1,740 שנה! שש לבנים פשוטות – ואפשרויות לכמעט שני אלף שנה של בנייה בלי הפסקה. ואז מגיע האח הקטן ומפרק הכול.",
     "id": "everyday-110",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "the length of the julian year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה שניות יש בשנה אחת?",
+    "unit": "שניות",
+    "answer": 31557600,
+    "explanation": "כ-31.5 מיליון שניות! וכל אחת מהן הזדמנות לנחש מספר מטורף. (שנה ״ממוצעת״, כולל רבע יום של שנה מעוברת.)",
+    "manualCheck": "Source row: \"31.5576 Ms (365.25 d): the length of the Julian year\" = 31,557,600 seconds.",
+    "id": "everyday-111",
+    "origin": "editorial"
   }
 ]
