@@ -1808,5 +1808,69 @@
     "manualCheck": "Source: \"wikipedia contains a total of around 68 million articles in 364 languages as of december 2026\".",
     "id": "tech-071",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,030,000 ÷ 100 = 10,300"
+    ],
+    "assumptions": [
+      "מנוע פורמולה 1 (BMW, 1,400 כ״ס): כ-1.03 מגה-ואט",
+      "קצב חילוף חומרים בסיסי של אדם: כ-100 ואט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "approximate maximum power output of bmw m12/13/1 formula one engine in qualifying trim (1400 hp )",
+          "approximate basal metabolic rate of an adult human body"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה בני אדם במנוחה מפיקים ביחד חום כמו מנוע פורמולה 1 בשיא ההספק?",
+    "unit": "אנשים",
+    "answer": 10300,
+    "explanation": "כ-10,300 איש – אולם כנסים מלא, רק בשביל מנוע אחד. כנראה בגלל זה בקהל באירועי פורמולה 1 כל כך חם.",
+    "id": "tech-072",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(1,000 + 3,000) ÷ 2 = 2,000 ואט לקומקום",
+      "3,400,000,000 ÷ 2,000 = 1,700,000"
+    ],
+    "assumptions": [
+      "רשת הביטקוין ב-2017: כ-3.4 ג׳יגה-ואט",
+      "קומקום ביתי: 2,000 ואט (אמצע הטווח)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "estimated power consumption of the bitcoin network in 2017",
+          "heat output of a domestic electric kettle"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 2017,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "רשת הביטקוין ב-2017 צרכה חשמל כמו כמה קומקומים חשמליים שרותחים בלי הפסקה?",
+    "unit": "קומקומים",
+    "answer": 1700000,
+    "explanation": "כ-1.7 מיליון קומקומים, 24 שעות ביום! מספיק לתה לכל העולם. במקום זה – כרו מטבעות דיגיטליים.",
+    "id": "tech-073",
+    "origin": "editorial"
   }
 ]

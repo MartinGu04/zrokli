@@ -2415,5 +2415,36 @@
     "explanation": "רק כ-4 שעות! פחות מנסיעה לאילת ביום שישי. החלל ממש קרוב – הבעיה היא רק המהירות שצריך כדי להישאר שם.",
     "id": "space-089",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "11,700,000,000 ÷ 2,074,000,000 ≈ 5.6"
+    ],
+    "assumptions": [
+      "מעבורת חלל בהמראה: כ-11.7 ג׳יגה-ואט",
+      "סכר הובר בשיא: 2.074 ג׳יגה-ואט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "power produced by the space shuttle in liftoff configuration",
+          "peak power generation of hoover dam"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "מעבורת חלל בהמראה הפיקה הספק כמו כמה סכרי הובר בשיא?",
+    "unit": "סכרים",
+    "answer": 5.6,
+    "explanation": "כמו 5.6 סכרי הובר! לכמה דקות, מעבורת אחת ייצרה יותר אנרגיה מתחנות כוח שמספקות חשמל לערים שלמות.",
+    "id": "space-090",
+    "origin": "editorial"
   }
 ]

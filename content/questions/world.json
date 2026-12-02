@@ -3026,5 +3026,42 @@
     "manualCheck": "Source: \"the british library holds more than 150 million items\".",
     "id": "world-116",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "458 − 330 = 128"
+    ],
+    "assumptions": [
+      "אורך המכלית נוק נוויס: 458 מטר",
+      "מגדל אייפל: 330 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "458 metres – length of the knock nevis"
+        ]
+      },
+      {
+        "title": "Eiffel Tower — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+        "evidence": [
+          "the tower is 330 metres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם המכלית הגדולה בהיסטוריה הייתה נעמדת על הקצה, בכמה מטרים היא הייתה גבוהה ממגדל אייפל?",
+    "unit": "מטרים",
+    "answer": 128,
+    "explanation": "ב-128 מטר! ספינה אחת, באורך 458 מטר, גבוהה יותר מהאמפייר סטייט בילדינג. ואי אפשר היה לעבור איתה בתעלת סואץ.",
+    "id": "world-117",
+    "origin": "editorial"
   }
 ]

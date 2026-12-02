@@ -2522,5 +2522,142 @@
     "explanation": "כ-28 דפים בלבד! כל העור שלכם – פחות מחצי חבילה של נייר מדפסת. (תלבושת לפורים, מישהו?)",
     "id": "body-091",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3,100,000,000 ÷ 304,805 ≈ 10,170"
+    ],
+    "assumptions": [
+      "כ-3.1 מיליארד זוגות בסיסים בגנום",
+      "כל זוג בסיסים = ״אות״ אחת",
+      "בספר תורה יש 304,805 אותיות"
+    ],
+    "sources": [
+      {
+        "title": "Human genome — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_genome",
+        "evidence": [
+          "it contains approximately 3.1 billion base pairs"
+        ]
+      },
+      {
+        "title": "Torah — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Torah",
+        "evidence": [
+          "the 304805 stylized letters"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כותבים את כל הגנום שלכם באותיות, כמה ספרי תורה הוא ימלא?",
+    "unit": "ספרי תורה",
+    "answer": 10000,
+    "explanation": "כ-10,000 ספרי תורה! 3.1 מיליארד ״אותיות״ (זוגות בסיסים) בכל תא בגוף. סופר סת״ם היה צריך כמה אלפי שנים.",
+    "id": "body-092",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "150 × 2 = 300"
+    ],
+    "assumptions": [
+      "כ-150 ריסים בכל עפעף עליון"
+    ],
+    "sources": [
+      {
+        "title": "Eyelash — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eyelash",
+        "evidence": [
+          "typically have 150 lash hairs on the upper lids"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה ריסים יש לכם בעפעפיים העליונים של שתי העיניים ביחד?",
+    "unit": "ריסים",
+    "answer": 300,
+    "explanation": "בערך 300 – כ-150 בכל עפעף עליון. ובכל פעם שאחד נושר, מישהו מבקש ממכם משאלה.",
+    "id": "body-093",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "100,000 ÷ 100 = 1,000 ימים",
+      "1,000 ÷ 365 ≈ 2.7"
+    ],
+    "assumptions": [
+      "כ-100 אלף שערות על הראש",
+      "עד 100 שערות ביום נחשב נשירה רגילה"
+    ],
+    "sources": [
+      {
+        "title": "Hair — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hair",
+        "evidence": [
+          "a black-haired person has 100000"
+        ]
+      },
+      {
+        "title": "Hair loss — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hair_loss",
+        "evidence": [
+          "when more than 100 hairs fall out per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "אם נושרות לכם 100 שערות ביום, תוך כמה שנים נושר מספר שערות כמו כל מה שיש לכם על הראש?",
+    "unit": "שנים",
+    "answer": 2.7,
+    "explanation": "כ-2.7 שנים! השיער שלכם מתחדש כל הזמן, בשקט. הבעיה מתחילה רק כשהחדשות מפסיקות לצמוח.",
+    "id": "body-094",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(20 + 40) ÷ 2 = 30 ואט",
+      "30 ÷ 7 ≈ 4.3"
+    ],
+    "assumptions": [
+      "המוח: 30 ואט (אמצע הטווח)",
+      "נורת LED ביתית: 7 ואט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "approximate power consumption of the human brain",
+          "the power consumption of a typical light-emitting diode (led) light bulb"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה נורות LED אפשר להדליק בהספק שהמוח שלכם צורך?",
+    "unit": "נורות",
+    "answer": 4.3,
+    "explanation": "כ-4 נורות! המוח צורך 20–40 ואט – כמו מנורת לילה – ובכל זאת מחשב, זוכר, ומתווכח איתכם על מה להזמין לאכול.",
+    "id": "body-095",
+    "origin": "editorial"
   }
 ]
