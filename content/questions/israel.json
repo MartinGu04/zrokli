@@ -3949,5 +3949,118 @@
     "explanation": "כ-2.8 מנהטנים! כל גורדי השחקים של ניו יורק, פעמיים וחצי, בתוך הכנרת. והמפלס עדיין היה הנושא הראשון בחדשות.",
     "id": "israel-136",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "160 קלוריות ÷ 28 גרם ≈ 5.7 קלוריות לגרם",
+      "10,000 ÷ 5.7 ≈ 1,750 גרם ≈ 1.75 ק״ג"
+    ],
+    "assumptions": [
+      "פלפס אכל כ-10,000 קלוריות ביום אימונים (4.2×10⁷ ג׳אול)",
+      "במבה: 160 קלוריות ל-28 גרם"
+    ],
+    "sources": [
+      {
+        "title": "Bamba (snack) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bamba_(snack)",
+        "evidence": [
+          "the energy content is 160 calories per 28 grams"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "caloric energy consumed by olympian michael phelps on a daily basis during olympic training"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילו במבה הייתם צריכים לאכול כדי לקבל את כל הקלוריות שאכל מייקל פלפס ביום אימונים?",
+    "unit": "ק\"ג",
+    "answer": 1.75,
+    "explanation": "כ-1.75 ק״ג במבה ביום! כלומר יותר מעשרים שקיות. מדליית זהב – אולי. כאב בטן – בטוח.",
+    "id": "israel-137",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "פיתה בקוטר 20 ס״מ: ‎π × 0.1² ≈ 0.0314 מ״ר",
+      "166,000,000 ÷ 0.0314 ≈ 5,290,000,000"
+    ],
+    "assumptions": [
+      "פיתה גדולה בקוטר 8 אינץ׳ (כ-20 ס״מ)",
+      "הכנרת: 166 קמ״ר, בלי חפיפות ובלי רווחים"
+    ],
+    "sources": [
+      {
+        "title": "Pita — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pita",
+        "evidence": [
+          "large (eight or more inches in diameter)"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "surface area 166 km 2"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה פיתות גדולות צריך כדי לכסות את כל הכנרת?",
+    "unit": "פיתות",
+    "answer": 5300000000,
+    "explanation": "כ-5.3 מיליארד פיתות – כמעט פיתה לכל שני אנשים על כדור הארץ. הבעיה האמיתית: איפה מוצאים כל כך הרבה חומוס למלא אותן?",
+    "id": "israel-138",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,800,000,000 ÷ 50,000,000 = 36"
+    ],
+    "assumptions": [
+      "יותר מ-1.8 מיליארד מנות של משקאות קוקה-קולה ביום",
+      "יותר מ-50 מיליון קרמבו בשנה"
+    ],
+    "sources": [
+      {
+        "title": "Coca-Cola — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+        "evidence": [
+          "more than 1.8 billion company beverage servings each day"
+        ]
+      },
+      {
+        "title": "Krembo — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krembo",
+        "evidence": [
+          "over 50 million krembos sold each year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "מנות הקוקה-קולה שנשתות בעולם ביום אחד שוות לכמה שנים של קרמבו בישראל?",
+    "unit": "שנים",
+    "answer": 36,
+    "explanation": "לכ-36 שנים של קרמבו! מה שישראל אוכלת בשלושה עשורים וחצי, העולם שותה בקולה ביום אחד. וזה עוד בלי לספור קרח.",
+    "id": "israel-139",
+    "origin": "editorial"
   }
 ]

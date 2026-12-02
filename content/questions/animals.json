@@ -2964,5 +2964,42 @@
     "explanation": "כ-76 ימים בשנה – כל השאר שינה! עטלף ישן 18–20 שעות ביממה. חופשה ארוכה במיוחד, עם הפסקות קצרות לארוחת ערב.",
     "id": "animals-111",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "20,000,000,000,000,000 ÷ 26,500,000,000 ≈ 755,000"
+    ],
+    "assumptions": [
+      "כ-20 קוודריליון נמלים (הערכה שמרנית)",
+      "יותר מ-26.5 מיליארד תרנגולות"
+    ],
+    "sources": [
+      {
+        "title": "Ant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ant",
+        "evidence": [
+          "a conservative estimate of the ants at about 20 × 10 15 (20 quadrillion)"
+        ]
+      },
+      {
+        "title": "Chicken — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chicken",
+        "evidence": [
+          "the global live population of chicken exceeded 26.5 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה נמלים יש בעולם על כל תרנגולת?",
+    "unit": "נמלים",
+    "answer": 755000,
+    "explanation": "כ-755 אלף נמלים לכל תרנגולת! אז אם התרנגולות יום אחד יחליטו להתנקם – אין להן סיכוי.",
+    "id": "animals-112",
+    "origin": "editorial"
   }
 ]

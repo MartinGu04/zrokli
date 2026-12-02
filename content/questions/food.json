@@ -2399,5 +2399,42 @@
     "explanation": "295 דולר להמבורגר אחד! עם כמהין, קוויאר ועלי זהב. מה שבטוח – הוא לא הגיע עם צ׳יפס בחינם.",
     "id": "food-088",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "450,000,000,000 ÷ 120,000,000,000 = 3.75"
+    ],
+    "assumptions": [
+      "יותר מ-450 מיליארד אוראו שנמכרו",
+      "כ-120 מיליארד בני אדם שנולדו אי פעם"
+    ],
+    "sources": [
+      {
+        "title": "Oreo — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oreo",
+        "evidence": [
+          "over 450 billion oreos had been sold worldwide"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "number of humans that have ever lived"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה עוגיות אוראו נמכרו על כל אדם שחי אי פעם על כדור הארץ?",
+    "unit": "עוגיות",
+    "answer": 3.75,
+    "explanation": "כ-3.75 לכל אחד – כולל קליאופטרה, יוליוס קיסר וסבא של סבא שלכם. רובם, כמובן, פספסו את ההזדמנות.",
+    "id": "food-089",
+    "origin": "editorial"
   }
 ]

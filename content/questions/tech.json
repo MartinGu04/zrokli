@@ -1967,5 +1967,36 @@
     "explanation": "יותר משלושה מגרשי טניס! אם יציעו לכם ״מקום בכנף״ – תביאו מחבט.",
     "id": "tech-076",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,170.8 ÷ 1,200 ≈ 1.8"
+    ],
+    "assumptions": [
+      "קונקורד: 2,170.8 קמ״ש",
+      "קליע 22 טיפוסי: כ-1,200 קמ״ש"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "speed of the concorde airliner",
+          "the speed of a typical .22 lr bullet"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה טס הקונקורד מהר יותר מכדור של רובה 22?",
+    "unit": "פי",
+    "answer": 1.8,
+    "explanation": "פי 1.8! מטוס נוסעים עם שמפניה ומפות לבנות – מהיר יותר מקליע. הנוסעים, כנראה, לא שמו לב.",
+    "id": "tech-077",
+    "origin": "editorial"
   }
 ]

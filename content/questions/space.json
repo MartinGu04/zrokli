@@ -2620,5 +2620,36 @@
     "explanation": "כ-870 פסנתרי כנף שמרחפים מעל הראש שלכם. מספיק לתזמורת שמנגנת בחוסר משקל – רק שאף צליל לא יגיע אליכם.",
     "id": "space-095",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,170.8 ÷ 1,670 ≈ 1.3"
+    ],
+    "assumptions": [
+      "קונקורד: 2,170.8 קמ״ש",
+      "סיבוב כדור הארץ בקו המשווה: כ-1,670 קמ״ש"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "speed of the concorde airliner",
+          "speed of earth 's rotation at the equator"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה טס הקונקורד מהר יותר מהמהירות שבה כדור הארץ מסתובב בקו המשווה?",
+    "unit": "פי",
+    "answer": 1.3,
+    "explanation": "פי 1.3! כלומר בטיסה מערבה, הקונקורד יכול היה ״לברוח״ מהשקיעה – ולראות את השמש עולה מהמערב. ככה עושים חופשה ארוכה.",
+    "id": "space-096",
+    "origin": "editorial"
   }
 ]
