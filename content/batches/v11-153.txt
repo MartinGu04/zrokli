@@ -1,0 +1,44 @@
+# v1.1 batch 153 — tough threads and wild winds
+
+@ animals 3 fact
+s absurd
+? המשי של העכביש ״קרוסטריס דרוויני״ הוא החזק שהתגלה. פי כמה יותר עמיד הוא מקוולר – החומר של אפודים חסיני כדורים?
+u פי
+a 10
+e פי 10 ויותר! הוא גם עמיד פי שניים מכל משי עכביש שתואר לפניו, ונמתח עד 65% לפני שהוא נקרע. לפחות לא צריך לכבס אותו.
+w Spider_silk | over 10 times tougher than kevlar
+
+@ animals 3 fact
+s absurd
+? דובון מים מיובש יכול לשרוד קור עצום. עד כמה מעלות מתחת לאפס, לפחות לזמן קצר?
+u מעלות מתחת לאפס
+a 272
+e עד מינוס 272 מעלות – כמעט האפס המוחלט! והוא שורד גם חום של 149 מעלות. היצור הקטן הזה פשוט לא מתרגש מכלום.
+w Tardigrade | temperatures from as low as -272 °c (-458 °f) to as much as +149 °c
+
+@ world 3 fact
+s surprising
+? באיזו מהירות, בקמ״ש, יכולות לנשוב הרוחות בטורנדו הקיצוניים ביותר?
+u קמ"ש
+a 480
+e יותר מ-480 קמ״ש! והם יכולים להיות ברוחב של יותר משלושה קילומטרים. רוב הטורנדו ״רק״ פחות מ-180 קמ״ש, ברוחב של כ-80 מטר.
+w Tornado | the most extreme tornadoes can attain wind speeds of more than 480 kilometers per hour
+
+@ world 3 fact 2021
+s absurd
+? טורנדו בקנטקי ב-2021 נשאר צמוד לקרקע ברצף, בלי להתרומם. כמה קילומטרים הוא עבר כך?
+u ק"מ
+a 266.5
+e 266.5 ק״מ ברצף! טורנדו ממוצע בארה״ב עובר על הקרקע רק כ-8 ק״מ לפני שהוא מתפוגג.
+w Tornado | the 2021 western kentucky tornado was on the ground continuously for 165.6 miles (266.5 km)
+
+@ animals 2 estimate
+s absurd
+? פי כמה ארוך הג׳וק הארוך בעולם מהג׳וק הקטן בעולם?
+u פי
+a 28
+e פי 28 בערך! הארוך מגיע ל-97 מ״מ, כמעט עשרה סנטימטרים, והקטנטנים – כ-3.5 מ״מ, והם חיים בתוך קיני נמלים. שניהם, כמובן, לא מוזמנים למטבח.
+c 97 ÷ 3.5 ≈ 27.7 → 28
+h הארוך: 97 מ״מ; הקטן: כ-3.5 מ״מ
+w Cockroach | the longest cockroach species is megaloblatta longipennis , which can reach 97 mm
+w Cockroach | growing to about 3.5 mm in length

@@ -4885,5 +4885,87 @@
     "explanation": "כ-80 שעות של הליכה בתנאי חורף אנטארקטי! המרחק מגיע עד 120 ק״מ. זה הפינגווין היחיד שמקנן דווקא בחורף.",
     "id": "animals-183",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Spider silk — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Spider_silk",
+        "evidence": [
+          "over 10 times tougher than kevlar"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "המשי של העכביש ״קרוסטריס דרוויני״ הוא החזק שהתגלה. פי כמה יותר עמיד הוא מקוולר – החומר של אפודים חסיני כדורים?",
+    "unit": "פי",
+    "answer": 10,
+    "explanation": "פי 10 ויותר! הוא גם עמיד פי שניים מכל משי עכביש שתואר לפניו, ונמתח עד 65% לפני שהוא נקרע. לפחות לא צריך לכבס אותו.",
+    "id": "animals-184",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tardigrade — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tardigrade",
+        "evidence": [
+          "temperatures from as low as -272 °c (-458 °f) to as much as +149 °c"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "דובון מים מיובש יכול לשרוד קור עצום. עד כמה מעלות מתחת לאפס, לפחות לזמן קצר?",
+    "unit": "מעלות מתחת לאפס",
+    "answer": 272,
+    "explanation": "עד מינוס 272 מעלות – כמעט האפס המוחלט! והוא שורד גם חום של 149 מעלות. היצור הקטן הזה פשוט לא מתרגש מכלום.",
+    "id": "animals-185",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "97 ÷ 3.5 ≈ 27.7 → 28"
+    ],
+    "assumptions": [
+      "הארוך: 97 מ״מ; הקטן: כ-3.5 מ״מ"
+    ],
+    "sources": [
+      {
+        "title": "Cockroach — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cockroach",
+        "evidence": [
+          "the longest cockroach species is megaloblatta longipennis , which can reach 97 mm"
+        ]
+      },
+      {
+        "title": "Cockroach — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cockroach",
+        "evidence": [
+          "growing to about 3.5 mm in length"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה ארוך הג׳וק הארוך בעולם מהג׳וק הקטן בעולם?",
+    "unit": "פי",
+    "answer": 28,
+    "explanation": "פי 28 בערך! הארוך מגיע ל-97 מ״מ, כמעט עשרה סנטימטרים, והקטנטנים – כ-3.5 מ״מ, והם חיים בתוך קיני נמלים. שניהם, כמובן, לא מוזמנים למטבח.",
+    "id": "animals-186",
+    "origin": "editorial"
   }
 ]

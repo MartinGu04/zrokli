@@ -5886,5 +5886,52 @@
     "explanation": "52 שנה, ו-5,500 ק״מ מהמקום שבו נזרק! נקווה שזה לא היה מכתב דחוף.",
     "id": "world-218",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tornado — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tornado",
+        "evidence": [
+          "the most extreme tornadoes can attain wind speeds of more than 480 kilometers per hour"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "באיזו מהירות, בקמ״ש, יכולות לנשוב הרוחות בטורנדו הקיצוניים ביותר?",
+    "unit": "קמ\"ש",
+    "answer": 480,
+    "explanation": "יותר מ-480 קמ״ש! והם יכולים להיות ברוחב של יותר משלושה קילומטרים. רוב הטורנדו ״רק״ פחות מ-180 קמ״ש, ברוחב של כ-80 מטר.",
+    "id": "world-219",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Tornado — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tornado",
+        "evidence": [
+          "the 2021 western kentucky tornado was on the ground continuously for 165.6 miles (266.5 km)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2021,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "טורנדו בקנטקי ב-2021 נשאר צמוד לקרקע ברצף, בלי להתרומם. כמה קילומטרים הוא עבר כך?",
+    "unit": "ק\"מ",
+    "answer": 266.5,
+    "explanation": "266.5 ק״מ ברצף! טורנדו ממוצע בארה״ב עובר על הקרקע רק כ-8 ק״מ לפני שהוא מתפוגג.",
+    "id": "world-220",
+    "origin": "editorial"
   }
 ]
