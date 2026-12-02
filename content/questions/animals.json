@@ -3447,5 +3447,36 @@
     "explanation": "כ-65 צנצנות! הדבורים לא מייצרות דבש בשבילנו – הן מכינות לעצמן מזווה לחורף. אנחנו פשוט לוקחים את העודף.",
     "id": "animals-128",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,524 ÷ 26 ≈ 59"
+    ],
+    "assumptions": [
+      "הסוס הגדול בהיסטוריה (״ממות״): 1,524 ק״ג",
+      "הסוסה הקטנה בעולם: 26 ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Horse — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Horse",
+        "evidence": [
+          "his peak weight was estimated at 1524 kilograms",
+          "she was 43 centimetres; 4.1 hands (17 in) tall and weighed 26 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה היה כבד הסוס הגדול בהיסטוריה מהסוסה הקטנה בעולם?",
+    "unit": "פי",
+    "answer": 59,
+    "explanation": "פי 59! ״ממות״, סוס עבודה מהמאה ה-19, שקל כ-1.5 טון. הסוסה הקטנה בעולם – 26 ק״ג, בגובה 43 ס״מ. כמו כלב בינוני, רק עם פרסות.",
+    "id": "animals-129",
+    "origin": "editorial"
   }
 ]

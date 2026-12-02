@@ -2700,5 +2700,52 @@
     "explanation": "כ-38 גרם – כמעט חצי טבלה! אז אם השוקולד ״מעורר״ אתכם – זה לא רק הסוכר. אבל כוס קפה, כמובן, עדיין מנצחת.",
     "id": "food-096",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "842,000,000,000 ק״ג ÷ 0.5 ק״ג = 1,684,000,000,000 כיכרות בשנה",
+      "1,684,000,000,000 ÷ 8,300,000,000 ÷ 365 ≈ 0.55"
+    ],
+    "assumptions": [
+      "יבול חיטה עולמי: כ-842 מיליון טון (2025/2026)",
+      "כיכר לחם: 500 גרם קמח (וקמח ≈ חיטה במשקל)",
+      "כ-8.3 מיליארד בני אדם"
+    ],
+    "sources": [
+      {
+        "title": "Wheat and chessboard problem — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wheat_and_chessboard_problem",
+        "evidence": [
+          "842.12 million tonnes in 2025/2026"
+        ]
+      },
+      {
+        "title": "Bread — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bread",
+        "evidence": [
+          "dough recipes commonly call for 500 grams (about 1.1 pounds) of flour, which yields a single loaf of bread"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2025,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כל החיטה שהעולם מגדל בשנה הייתה הופכת ללחם, כמה כיכרות ליום היו לכל אדם?",
+    "unit": "כיכרות",
+    "answer": 0.55,
+    "explanation": "כחצי כיכר ליום לכל אדם בעולם! מספיק לסנדוויץ׳ טוב בבוקר. השאר, כמובן, הולך גם לפסטה, לעוגות – ולבורקס.",
+    "id": "food-097",
+    "origin": "editorial"
   }
 ]

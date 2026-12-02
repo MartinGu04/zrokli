@@ -1,0 +1,37 @@
+# v1.1 batch 103 — trees falling, bread for everyone, tiny and giant horses
+
+@ world 2 estimate
+s absurd
+? כמה עצים נכרתים בעולם בכל שנייה, בממוצע?
+u עצים
+a 475
+e כ-475 עצים בכל שנייה! ובאותה שנייה נוטעים רק כ-160. כלומר, עד שסיימתם לקרוא את התשובה – נעלם חורשה קטנה.
+c 15,000,000,000 ÷ 31,557,600 ≈ 475
+h כ-15 מיליארד עצים נכרתים בשנה (וכ-5 מיליארד ניטעים)
+w Tree | about 15 billion trees are cut down annually and about 5 billion are planted
+
+@ food 2 estimate 2025
+s absurd
+? אם כל החיטה שהעולם מגדל בשנה הייתה הופכת ללחם, כמה כיכרות ליום היו לכל אדם?
+u כיכרות
+a 0.55
+e כחצי כיכר ליום לכל אדם בעולם! מספיק לסנדוויץ׳ טוב בבוקר. השאר, כמובן, הולך גם לפסטה, לעוגות – ולבורקס.
+c 842,000,000,000 ק״ג ÷ 0.5 ק״ג = 1,684,000,000,000 כיכרות בשנה
+c 1,684,000,000,000 ÷ 8,300,000,000 ÷ 365 ≈ 0.55
+h יבול חיטה עולמי: כ-842 מיליון טון (2025/2026)
+h כיכר לחם: 500 גרם קמח (וקמח ≈ חיטה במשקל)
+h כ-8.3 מיליארד בני אדם
+w Wheat_and_chessboard_problem | 842.12 million tonnes in 2025/2026
+w Bread | dough recipes commonly call for 500 grams (about 1.1 pounds) of flour, which yields a single loaf of bread
+w World_population | approximately 8.3 billion
+
+@ animals 2 estimate
+s surprising
+? פי כמה היה כבד הסוס הגדול בהיסטוריה מהסוסה הקטנה בעולם?
+u פי
+a 59
+e פי 59! ״ממות״, סוס עבודה מהמאה ה-19, שקל כ-1.5 טון. הסוסה הקטנה בעולם – 26 ק״ג, בגובה 43 ס״מ. כמו כלב בינוני, רק עם פרסות.
+c 1,524 ÷ 26 ≈ 59
+h הסוס הגדול בהיסטוריה (״ממות״): 1,524 ק״ג
+h הסוסה הקטנה בעולם: 26 ק״ג
+w Horse | his peak weight was estimated at 1524 kilograms | she was 43 centimetres; 4.1 hands (17 in) tall and weighed 26 kg

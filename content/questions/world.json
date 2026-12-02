@@ -4458,5 +4458,34 @@
     "explanation": "תוך כשעתיים בלבד – בערך משחק כדורגל עם הארכה! עד שהשופט שורק לסיום, יש קהל חדש לגמרי. רק שהוא בוכה הרבה יותר.",
     "id": "world-165",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "15,000,000,000 ÷ 31,557,600 ≈ 475"
+    ],
+    "assumptions": [
+      "כ-15 מיליארד עצים נכרתים בשנה (וכ-5 מיליארד ניטעים)"
+    ],
+    "sources": [
+      {
+        "title": "Tree — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tree",
+        "evidence": [
+          "about 15 billion trees are cut down annually and about 5 billion are planted"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה עצים נכרתים בעולם בכל שנייה, בממוצע?",
+    "unit": "עצים",
+    "answer": 475,
+    "explanation": "כ-475 עצים בכל שנייה! ובאותה שנייה נוטעים רק כ-160. כלומר, עד שסיימתם לקרוא את התשובה – נעלם חורשה קטנה.",
+    "id": "world-166",
+    "origin": "editorial"
   }
 ]
