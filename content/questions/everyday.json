@@ -3595,5 +3595,81 @@
     "explanation": "כ-44 שעות – בערך שבוע עבודה של קריאה, בלי הפסקות. אז מי שאומר ״קראתי את כל זה״ – כנראה השקיע.",
     "id": "everyday-123",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "9,000 ג׳אול ÷ 8 ואט = 1,125 שניות",
+      "1,125 ÷ 60 ≈ 19"
+    ],
+    "assumptions": [
+      "מחולל ידני: כ-8 ואט",
+      "סוללת AA: כ-9,000 ג׳אול, בלי הפסדים"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "human-powered equipment using a hand crank"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "energy in an alkaline aa battery"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה דקות צריך לסובב מחולל ידני (8 ואט) כדי לייצר את האנרגיה של סוללת AA אחת?",
+    "unit": "דקות",
+    "answer": 19,
+    "explanation": "כ-19 דקות של סיבוב רצוף, בלי הפסקה! בפעם הבאה שהשלט נגמר – תעריכו את הסוללה. היא עבדה קשה.",
+    "id": "everyday-124",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5 ואט לק״ג × 65 ק״ג = 325 ואט",
+      "325 ÷ 7 ≈ 46"
+    ],
+    "assumptions": [
+      "רוכב של 65 ק״ג ב-5 ואט לכל ק״ג (קצב הטור)",
+      "נורת LED: 7 ואט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "1 tour de france , or ~90 hours ridden at 5 w/kg by a 65 kg rider"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "the power consumption of a typical light-emitting diode (led) light bulb"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "רוכב טור דה פראנס בקצב מרוץ יכול להדליק בהספק שלו כמה נורות LED?",
+    "unit": "נורות",
+    "answer": 46,
+    "explanation": "כ-46 נורות! אדם אחד על אופניים מאיר בית שלם. אבל רק כל עוד הוא מדווש – ואחרי חמש שעות הוא ירצה פסטה.",
+    "id": "everyday-125",
+    "origin": "editorial"
   }
 ]
