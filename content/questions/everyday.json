@@ -3212,5 +3212,104 @@
     "explanation": "כ-35 ס״מ – עד הברכיים בערך. משחק כזה היה נגמר בתיקו 0–0, וכל השחקנים היו חוזרים הביתה עם גרביים רטובות.",
     "id": "everyday-112",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5 × 6 × 365 = 10,950"
+    ],
+    "assumptions": [
+      "הורדת מים מלאה: כ-6 ליטר",
+      "חמש פעמים ביום, כל יום"
+    ],
+    "sources": [
+      {
+        "title": "Flush toilet — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Flush_toilet",
+        "evidence": [
+          "compared to about six litres (1.6 us gal) the feces flush"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה ליטר מים יורדים באסלה בשנה, אם מורידים את המים חמש פעמים ביום במיכל של 6 ליטר?",
+    "unit": "ליטר",
+    "answer": 11000,
+    "explanation": "כ-11 אלף ליטר בשנה – בערך 70 אמבטיות, רק בשביל ללחוץ על הכפתור. לכן יש כפתור קטן וכפתור גדול. תשתמשו בקטן.",
+    "id": "everyday-113",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "60 ÷ 7 ≈ 8.6"
+    ],
+    "assumptions": [
+      "נורת להט ביתית: 60 ואט",
+      "נורת LED ביתית: 7 ואט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "the power consumption of a typical household incandescent light bulb",
+          "the power consumption of a typical light-emitting diode (led) light bulb"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה נורות LED צורכות ביחד חשמל כמו נורת להט ישנה אחת של 60 ואט?",
+    "unit": "נורות",
+    "answer": 8.6,
+    "explanation": "כמעט 9 נורות LED! אז ההחלפה לנורות חדשות היא לא רק טרנד – זה בערך תשע פעמים פחות חשמל לאותו חדר.",
+    "id": "everyday-114",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,200,000 ג׳אול ÷ 60 ואט = 20,000 שניות",
+      "20,000 ÷ 3,600 ≈ 5.6"
+    ],
+    "assumptions": [
+      "סניקרס: כ-1.2 מיליון ג׳אול, בלי הפסדים",
+      "נורת להט: 60 ואט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "approximate food energy of a snack such as a snickers bar (280 food calories)"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "the power consumption of a typical household incandescent light bulb"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שעות יכולה נורת להט ישנה של 60 ואט לדלוק על האנרגיה של חטיף סניקרס אחד?",
+    "unit": "שעות",
+    "answer": 5.6,
+    "explanation": "כ-5.6 שעות – ערב שלם של אור, מחטיף אחד! ונורת LED הייתה דולקת על אותו חטיף כמעט יומיים.",
+    "id": "everyday-115",
+    "origin": "editorial"
   }
 ]

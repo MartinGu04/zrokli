@@ -1,0 +1,36 @@
+# v1.1 batch 76 — flushing, light bulbs, chocolate-powered lamps
+
+@ everyday 2 estimate
+s everyday
+? כמה ליטר מים יורדים באסלה בשנה, אם מורידים את המים חמש פעמים ביום במיכל של 6 ליטר?
+u ליטר
+a 11000
+e כ-11 אלף ליטר בשנה – בערך 70 אמבטיות, רק בשביל ללחוץ על הכפתור. לכן יש כפתור קטן וכפתור גדול. תשתמשו בקטן.
+c 5 × 6 × 365 = 10,950
+h הורדת מים מלאה: כ-6 ליטר
+h חמש פעמים ביום, כל יום
+w Flush_toilet | compared to about six litres (1.6 us gal) the feces flush
+
+@ everyday 1 estimate
+s everyday
+? כמה נורות LED צורכות ביחד חשמל כמו נורת להט ישנה אחת של 60 ואט?
+u נורות
+a 8.6
+e כמעט 9 נורות LED! אז ההחלפה לנורות חדשות היא לא רק טרנד – זה בערך תשע פעמים פחות חשמל לאותו חדר.
+c 60 ÷ 7 ≈ 8.6
+h נורת להט ביתית: 60 ואט
+h נורת LED ביתית: 7 ואט
+w Orders_of_magnitude_(power) | the power consumption of a typical household incandescent light bulb | the power consumption of a typical light-emitting diode (led) light bulb
+
+@ everyday 2 estimate
+s absurd
+? כמה שעות יכולה נורת להט ישנה של 60 ואט לדלוק על האנרגיה של חטיף סניקרס אחד?
+u שעות
+a 5.6
+e כ-5.6 שעות – ערב שלם של אור, מחטיף אחד! ונורת LED הייתה דולקת על אותו חטיף כמעט יומיים.
+c 1,200,000 ג׳אול ÷ 60 ואט = 20,000 שניות
+c 20,000 ÷ 3,600 ≈ 5.6
+h סניקרס: כ-1.2 מיליון ג׳אול, בלי הפסדים
+h נורת להט: 60 ואט
+w Orders_of_magnitude_(energy) | approximate food energy of a snack such as a snickers bar (280 food calories)
+w Orders_of_magnitude_(power) | the power consumption of a typical household incandescent light bulb
