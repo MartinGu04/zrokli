@@ -1,0 +1,64 @@
+# v1.1 batch 39 — the solar system in a living room
+
+@ space 2 estimate
+s absurd
+? אם כדור הארץ היה בגודל של כדור כדורסל, כמה מילימטרים מעל פני הכדור הייתה טסה תחנת החלל?
+u מ"מ
+a 7.8
+e פחות מסנטימטר! כ-7.8 מ״מ מעל הכדור. אז ״חלל״ זה בעצם ממש מעל הראש – רק שצריך לטוס שם 27 אלף קמ״ש כדי לא ליפול.
+c 413 ÷ 12,756 ≈ 0.0324
+c 0.0324 × 240 מ״מ ≈ 7.8
+h כדור כדורסל בקוטר 24 ס״מ
+h תחנת החלל בגובה כ-413 ק״מ
+w International_Space_Station | perigee altitude 413 km (256.6 mi) amsl
+w Earth | equatorial diameter of 12756 km
+w Orders_of_magnitude_(area) | basketball (diameter 24 cm)
+
+@ world 2 estimate
+s surprising
+? אם כדור הארץ היה בגודל של כדור כדורסל, כמה מילימטרים היה בולט האוורסט מעל פני הכדור?
+u מ"מ
+a 0.17
+e כ-0.17 מ״מ – פחות מעובי של דף נייר! כדור הארץ, עם כל ההרים שלו, חלק יותר מכדור כדורסל אמיתי.
+c 8.849 ÷ 12,756 ≈ 0.000694
+c 0.000694 × 240 מ״מ ≈ 0.17
+h כדור כדורסל בקוטר 24 ס״מ
+h האוורסט: 8,849 מטר
+w Mount_Everest | elevation 8848.86 m
+w Earth | equatorial diameter of 12756 km
+w Orders_of_magnitude_(area) | basketball (diameter 24 cm)
+
+@ space 2 estimate
+s absurd
+? אם השמש הייתה בגודל של כדור כדורסל, כמה מטר ממנה היה כדור הארץ?
+u מטרים
+a 26
+e כ-26 מטר – בקצה של מגרש כדורסל, וקצת מעבר. ואתם? גרגר פלפל שמסתובב סביב הכדור פעם בשנה.
+c קוטר השמש: 12,756 × 109 ≈ 1,390,000 ק״מ
+c 8.3 × 60 × 299,792 ≈ 149,000,000 ק״מ
+c 149,000,000 ÷ 1,390,000 ≈ 107 קטרים × 0.24 מטר ≈ 25.7
+h כדור כדורסל בקוטר 24 ס״מ
+h המרחק לשמש מחושב מזמן ההגעה של האור (8.3 דקות)
+w Sun | around 109 times that of earth
+w Earth | equatorial diameter of 12756 km
+w Sunlight | sunlight takes about 8.3 minutes to reach earth
+w Speed_of_light | 299792458 metres per second
+w Orders_of_magnitude_(area) | basketball (diameter 24 cm)
+
+@ space 3 estimate
+s absurd
+? אם השמש הייתה בגודל של כדור כדורסל, כמה קילומטרים ממנה היה הכוכב הקרוב ביותר?
+u ק"מ
+a 6900
+e כ-6,900 ק״מ – בערך מישראל ועד תאילנד! ובאמצע: כלום. ככה נראה ״השכונה״ שלנו בגלקסיה.
+c 4.25 × 9,460,000,000,000 ≈ 40,200,000,000,000 ק״מ
+c קוטר השמש ≈ 1,390,000 ק״מ
+c 40,200,000,000,000 ÷ 1,390,000 ≈ 28,900,000 קטרים × 0.24 מטר ≈ 6,940,000 מטר ≈ 6,940
+h פרוקסימה קנטאורי, 4.25 שנות אור
+h קוטר השמש: פי 109 מזה של כדור הארץ
+h כדור כדורסל בקוטר 24 ס״מ
+w Proxima_Centauri | located 4.25 light-years
+w Light-year | approximately 9.46 trillion kilometres
+w Sun | around 109 times that of earth
+w Earth | equatorial diameter of 12756 km
+w Orders_of_magnitude_(area) | basketball (diameter 24 cm)

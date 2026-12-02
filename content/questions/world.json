@@ -3202,5 +3202,50 @@
     "explanation": "כמו פיל ורבע על בול דואר! זה הלחץ שצוללות מיוחדות צריכות לעמוד בו. וגם הדגים שם נראים בהתאם.",
     "id": "world-121",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8.849 ÷ 12,756 ≈ 0.000694",
+      "0.000694 × 240 מ״מ ≈ 0.17"
+    ],
+    "assumptions": [
+      "כדור כדורסל בקוטר 24 ס״מ",
+      "האוורסט: 8,849 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Mount Everest — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+        "evidence": [
+          "elevation 8848.86 m"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "equatorial diameter of 12756 km"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "basketball (diameter 24 cm)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "אם כדור הארץ היה בגודל של כדור כדורסל, כמה מילימטרים היה בולט האוורסט מעל פני הכדור?",
+    "unit": "מ\"מ",
+    "answer": 0.17,
+    "explanation": "כ-0.17 מ״מ – פחות מעובי של דף נייר! כדור הארץ, עם כל ההרים שלו, חלק יותר מכדור כדורסל אמיתי.",
+    "id": "world-122",
+    "origin": "editorial"
   }
 ]
