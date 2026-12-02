@@ -2060,5 +2060,36 @@
     "explanation": "כ-500 דיסקטים! וכל אחד נכנס לכונן עם הרעש המוכר. רק להחליף 500 דיסקטים – זה כבר אימון כושר.",
     "id": "tech-079",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "128,000,000,000 בייט × 8 = 1,024,000,000,000 ביט",
+      "1,024,000,000,000 ÷ 8,343,400 ≈ 122,700"
+    ],
+    "assumptions": [
+      "זיכרון של 128 ג׳יגה-בייט, כולו פנוי לתמונות",
+      "תמונה ״טיפוסית״: 8,343,400 ביט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (data) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)",
+        "evidence": [
+          "one \"typical\" sized photograph with reasonably good quality"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה תמונות ״רגילות״ באיכות טובה (1024×768) נכנסות בטלפון עם 128 ג׳יגה-בייט?",
+    "unit": "תמונות",
+    "answer": 123000,
+    "explanation": "כ-123 אלף תמונות – מספיק כדי לצלם 33 תמונות ביום, כל יום, עשר שנים. ועדיין הטלפון יגיד ״אין מקום״.",
+    "id": "tech-080",
+    "origin": "editorial"
   }
 ]

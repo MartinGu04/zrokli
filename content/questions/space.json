@@ -3046,5 +3046,89 @@
     "explanation": "כ-6,900 ק״מ – בערך מישראל ועד תאילנד! ובאמצע: כלום. ככה נראה ״השכונה״ שלנו בגלקסיה.",
     "id": "space-105",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Voyager 1 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Voyager_1",
+        "evidence": [
+          "signals from voyager 1 take 24 hours to reach earth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2026,
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה שעות לוקח לאות רדיו לעבור מהחללית וויאג׳ר 1 לכדור הארץ (2026)?",
+    "unit": "שעות",
+    "answer": 24,
+    "explanation": "יממה שלמה! וויאג׳ר נמצאת כבר כ-26 מיליארד ק״מ מאיתנו. כל ״הלו?״ שנאס״א שולחת – התשובה מגיעה רק למחרת.",
+    "id": "space-106",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4,000 ÷ 478.7 ≈ 8.4"
+    ],
+    "assumptions": [
+      "אורך הקניון: יותר מ-4,000 ק״מ",
+      "כביש 90: 478.7 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Valles Marineris — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Valles_Marineris",
+        "evidence": [
+          "length over 4000 km (2500 mi)"
+        ]
+      },
+      {
+        "title": "כביש 90 — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%91%D7%99%D7%A9_90",
+        "evidence": [
+          "הכביש הארוך במדינה – 478.7 קילומטר"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים כביש 90 כולו נכנס לאורך הקניון הגדול של מאדים, ואלס מרינריס?",
+    "unit": "פעמים",
+    "answer": 8.4,
+    "explanation": "כ-8.4 פעמים! קניון אחד ארוך יותר מכל ישראל פי שמונה. אם היה שם כביש, הנסיעה הייתה לוקחת שבוע. בלי תחנת דלק אחת.",
+    "id": "space-107",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Great Red Spot — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Red_Spot",
+        "evidence": [
+          "it produces wind speeds up to 496 km/h (308 mph)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "באיזו מהירות, בקמ״ש, נושבות הרוחות בכתם האדום הגדול שעל צדק?",
+    "unit": "קמ\"ש",
+    "answer": 496,
+    "explanation": "עד 496 קמ״ש! סופה שמסתובבת כבר לפחות מאז 1831 – ונראית מכדור הארץ בטלסקופ ביתי. מטריה לא תעזור.",
+    "id": "space-108",
+    "origin": "editorial"
   }
 ]

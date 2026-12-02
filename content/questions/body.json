@@ -2956,5 +2956,71 @@
     "explanation": "כ-36 פעמים ביום! 180 ליטר עוברים סינון, ורובם חוזרים לגוף. הכליות הן מכון טיהור קטן שעובד בלי חופש.",
     "id": "body-104",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "72 × 2 דקות = 144"
+    ],
+    "assumptions": [
+      "דופק של 72 בדקה",
+      "צחצוח של שתי דקות, כמו שממליצים"
+    ],
+    "sources": [
+      {
+        "title": "Heart — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Heart",
+        "evidence": [
+          "close to 72 beats per minute"
+        ]
+      },
+      {
+        "title": "Tooth brushing — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tooth_brushing",
+        "evidence": [
+          "brushing twice a day for two minutes each time"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים הלב שלכם פועם בזמן שאתם מצחצחים שיניים כמו שצריך?",
+    "unit": "פעימות",
+    "answer": 144,
+    "explanation": "כ-144 פעימות. אם יצא לכם פחות – כנראה צחצחתם מהר מדי. (או שאתם בכושר מטורף.)",
+    "id": "body-105",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "128 גרם × 365 ≈ 46,700 גרם ≈ 47"
+    ],
+    "assumptions": [
+      "128 גרם ביום"
+    ],
+    "sources": [
+      {
+        "title": "Human feces — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_feces",
+        "evidence": [
+          "healthy humans eliminate 128 g of fresh feces per person per day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילו קקי מייצר אדם ממוצע בשנה?",
+    "unit": "ק\"ג",
+    "answer": 47,
+    "explanation": "כ-47 ק״ג בשנה – בערך כמו משקל של אדם קטן. כל שנה מחדש. תודו שלא חשבתם על זה אף פעם.",
+    "id": "body-106",
+    "origin": "editorial"
   }
 ]

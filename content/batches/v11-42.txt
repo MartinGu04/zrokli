@@ -1,0 +1,82 @@
+# v1.1 batch 42 — deep space and everyday arithmetic
+
+@ space 2 fact 2026
+s surprising
+? כמה שעות לוקח לאות רדיו לעבור מהחללית וויאג׳ר 1 לכדור הארץ (2026)?
+u שעות
+a 24
+e יממה שלמה! וויאג׳ר נמצאת כבר כ-26 מיליארד ק״מ מאיתנו. כל ״הלו?״ שנאס״א שולחת – התשובה מגיעה רק למחרת.
+w Voyager_1 | signals from voyager 1 take 24 hours to reach earth
+
+@ space 2 estimate
+s absurd
+? כמה פעמים כביש 90 כולו נכנס לאורך הקניון הגדול של מאדים, ואלס מרינריס?
+u פעמים
+a 8.4
+e כ-8.4 פעמים! קניון אחד ארוך יותר מכל ישראל פי שמונה. אם היה שם כביש, הנסיעה הייתה לוקחת שבוע. בלי תחנת דלק אחת.
+c 4,000 ÷ 478.7 ≈ 8.4
+h אורך הקניון: יותר מ-4,000 ק״מ
+h כביש 90: 478.7 ק״מ
+w Valles_Marineris | length over 4000 km (2500 mi)
+hw כביש_90 | הכביש הארוך במדינה – 478.7 קילומטר
+
+@ space 2 fact
+s surprising
+? באיזו מהירות, בקמ״ש, נושבות הרוחות בכתם האדום הגדול שעל צדק?
+u קמ"ש
+a 496
+e עד 496 קמ״ש! סופה שמסתובבת כבר לפחות מאז 1831 – ונראית מכדור הארץ בטלסקופ ביתי. מטריה לא תעזור.
+w Great_Red_Spot | it produces wind speeds up to 496 km/h (308 mph)
+
+@ body 1 estimate
+s everyday
+? כמה פעמים הלב שלכם פועם בזמן שאתם מצחצחים שיניים כמו שצריך?
+u פעימות
+a 144
+e כ-144 פעימות. אם יצא לכם פחות – כנראה צחצחתם מהר מדי. (או שאתם בכושר מטורף.)
+c 72 × 2 דקות = 144
+h דופק של 72 בדקה
+h צחצוח של שתי דקות, כמו שממליצים
+w Heart | close to 72 beats per minute
+w Tooth_brushing | brushing twice a day for two minutes each time
+
+@ everyday 1 estimate
+s everyday
+? כמה קילומטרים הולכים בשבוע, אם עושים 10,000 צעדים בכל יום?
+u ק"מ
+a 56
+e כ-56 ק״מ בשבוע – יותר ממרתון! ובשנה – כמעט 3,000 ק״מ, בלי לשים לב.
+c 8 ק״מ × 7 = 56
+h 10,000 צעדים הם כ-8 ק״מ
+w Pedometer | a total of 10000 steps per day, equivalent to 8 kilometres
+
+@ everyday 1 fact
+s everyday
+? כמה דקות לוקח, בממוצע, ללכת קילומטר אחד ברגל?
+u דקות
+a 11.8
+e כ-12 דקות. אז אם וייז אומר ״הליכה של 5 דקות״ – בדרך כלל זה 400 מטר. ואם זה בעלייה בירושלים – תוסיפו.
+m Source row: "7.1 hs (11 min 50 s): the time for a human walking at average speed of 1.4 m/s to walk 1 kilometre" = 11.8 minutes.
+w Orders_of_magnitude_(time) | the time for a human walking at average speed of 1.4 m/s to walk 1 kilometre
+
+@ body 1 estimate
+s everyday
+? כמה קילו קקי מייצר אדם ממוצע בשנה?
+u ק"ג
+a 47
+e כ-47 ק״ג בשנה – בערך כמו משקל של אדם קטן. כל שנה מחדש. תודו שלא חשבתם על זה אף פעם.
+c 128 גרם × 365 ≈ 46,700 גרם ≈ 47
+h 128 גרם ביום
+w Human_feces | healthy humans eliminate 128 g of fresh feces per person per day
+
+@ tech 2 estimate
+s everyday
+? כמה תמונות ״רגילות״ באיכות טובה (1024×768) נכנסות בטלפון עם 128 ג׳יגה-בייט?
+u תמונות
+a 123000
+e כ-123 אלף תמונות – מספיק כדי לצלם 33 תמונות ביום, כל יום, עשר שנים. ועדיין הטלפון יגיד ״אין מקום״.
+c 128,000,000,000 בייט × 8 = 1,024,000,000,000 ביט
+c 1,024,000,000,000 ÷ 8,343,400 ≈ 122,700
+h זיכרון של 128 ג׳יגה-בייט, כולו פנוי לתמונות
+h תמונה ״טיפוסית״: 8,343,400 ביט
+w Orders_of_magnitude_(data) | one "typical" sized photograph with reasonably good quality
