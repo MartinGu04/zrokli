@@ -4698,5 +4698,170 @@
     "id": "israel-156",
     "origin": "editorial",
     "year": 2011
+  },
+  {
+    "calculation": [
+      "10,000,000 ÷ 304,805 ≈ 32.8"
+    ],
+    "assumptions": [
+      "כל תושב כותב אות אחת בדיוק",
+      "בספר תורה יש 304,805 אותיות"
+    ],
+    "sources": [
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      },
+      {
+        "title": "Torah — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Torah",
+        "evidence": [
+          "the 304805 stylized letters"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כל תושב בישראל יכתוב אות אחת בלבד, כמה ספרי תורה שלמים ייכתבו?",
+    "unit": "ספרי תורה",
+    "answer": 33,
+    "explanation": "כ-33 ספרי תורה! מבצע לאומי מושלם – בתנאי שאף אחד לא יטעה באות שלו, כי אות אחת שגויה פוסלת ספר שלם.",
+    "id": "israel-157",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1.75 × 0.5 = 0.875 מ״ר לאדם",
+      "10,000,000 × 0.875 = 8,750,000 מ״ר ≈ 8.75 קמ״ר",
+      "8.75 ÷ 166 ≈ 0.053 = 5.3%"
+    ],
+    "assumptions": [
+      "כל אדם תופס 1.75 על 0.5 מטר כשהוא צף",
+      "הכנרת: 166 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "surface area 166 km 2"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "1.75 m – (5 feet 8 inches) – height of average us male human"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כל תושבי ישראל ישכבו לצוף על הגב בכנרת, צמודים אחד לשני, איזה אחוז מהכנרת הם יכסו?",
+    "unit": "אחוזים",
+    "answer": 5.3,
+    "explanation": "רק כ-5%! כל המדינה צפה בכנרת – ועדיין יש מקום לסירות, לקייאקים ולמי שבא רק לשבת על החוף עם אבטיח.",
+    "id": "israel-158",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10,000,000 × 70 ק״ג = 700,000,000 ק״ג = 700,000 טון",
+      "700,000 ÷ 7,300 ≈ 96"
+    ],
+    "assumptions": [
+      "70 ק״ג לאדם בממוצע (כולל ילדים – הנחה נדיבה)",
+      "שלד מגדל אייפל: 7,300 טון"
+    ],
+    "sources": [
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "70 kg adult human"
+        ]
+      },
+      {
+        "title": "Eiffel Tower — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+        "evidence": [
+          "the puddle iron (wrought iron) of the eiffel tower weighs 7300 tonnes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כל תושבי ישראל ביחד שוקלים כמו כמה מגדלי אייפל?",
+    "unit": "מגדלים",
+    "answer": 96,
+    "explanation": "כ-96 מגדלי אייפל! 700 אלף טון של ישראלים. ואם כולם קופצים ביחד – פריז, תחזיקו חזק.",
+    "id": "israel-159",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "14,000 מטר ÷ 494,900 ≈ 0.028 מטר = 2.8"
+    ],
+    "assumptions": [
+      "כ-14 ק״מ של חוף",
+      "494,900 תושבים בעיר"
+    ],
+    "sources": [
+      {
+        "title": "חוף תל אביב — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%97%D7%95%D7%A3_%D7%AA%D7%9C_%D7%90%D7%91%D7%99%D7%91",
+        "evidence": [
+          "מתמשכת לאורך כ-14 קילומטרים"
+        ]
+      },
+      {
+        "title": "Tel Aviv — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tel_Aviv",
+        "evidence": [
+          "with a population of 494900"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם מחלקים את חופי תל אביב שווה בשווה בין כל תושבי העיר, כמה סנטימטרים של חוף יקבל כל אחד?",
+    "unit": "ס\"מ",
+    "answer": 2.8,
+    "explanation": "כ-2.8 ס״מ לכל אחד – פחות מרוחב של כף רגל! אז אם באוגוסט מרגיש לכם צפוף בחוף – זה לא דמיון.",
+    "id": "israel-160",
+    "origin": "editorial"
   }
 ]
