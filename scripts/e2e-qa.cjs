@@ -84,7 +84,7 @@ async function waitReveal(p) {
     const h2 = await p.textContent('section[aria-label="תוצאה"] h2');
     ok('free extreme ×1e9', h2.trim() === 'עפת מהמשחק!', h2);
     const dirText = await p.textContent('section[aria-label="תוצאה"] h2 + span');
-    ok('direction text extreme', /פי .* יותר מדי/.test(dirText), dirText);
+    ok('direction text extreme', /גבוה פי /.test(dirText), dirText);
     await p.screenshot({ path: out('d-free-extreme'), fullPage: true });
     // details expand
     await p.click('summary');
@@ -110,7 +110,7 @@ async function waitReveal(p) {
     const id2 = await currentId(p);
     await guess(p, String(ans[id2] / 1e7));
     await waitReveal(p);
-    ok('extreme low', /פחות מדי/.test(await p.textContent('section[aria-label="תוצאה"] h2 + span')));
+    ok('extreme low', /נמוך פי /.test(await p.textContent('section[aria-label="תוצאה"] h2 + span')));
     await p.screenshot({ path: out('d-free-extreme-low') });
     // reload after a revealed loss: a NEW question, and the loss stays lost (streak 0)
     const lostId = await currentId(p);

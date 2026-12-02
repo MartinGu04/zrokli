@@ -1,11 +1,11 @@
 import { formatFactor } from "./format";
 import type { Assessment, Direction, Tier } from "./scoring";
 
-/** "פי 2.4 יותר מדי" / "פי 3.7 פחות מדי" / "בדיוק בול". */
+/** "גבוה פי 2.4" / "נמוך פי 3.7" / "בדיוק על המספר". */
 export function directionText(a: Pick<Assessment, "factor" | "direction">): string {
   if (a.direction === "exact") return "בדיוק על המספר";
   const f = formatFactor(a.factor);
-  return a.direction === "high" ? `פי ${f} יותר מדי` : `פי ${f} פחות מדי`;
+  return a.direction === "high" ? `גבוה פי ${f}` : `נמוך פי ${f}`;
 }
 
 type Bucket = Tier | "wild"; // wild = off by more than ×1000
@@ -43,7 +43,7 @@ const REACTIONS: Record<Bucket, Partial<Record<Direction | "any", string[]>>> = 
       "ניפחת קצת, אבל עדיין בפנים.",
     ],
     low: [
-      "קמצנת, אבל נשארת בחיים.",
+      "קימצת, אבל נשארת בחיים.",
       "נמוך מדי, אבל עדיין במשחק.",
       "קצת צנוע מדי, אבל זה עובר.",
       "ניחוש בתקציב מצומצם. עברת.",

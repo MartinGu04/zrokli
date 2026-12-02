@@ -28,7 +28,7 @@ export const ACHIEVEMENTS: Achievement[] = [
   { id: "overconfident", name: "ביטחון עצמי מופרז", emoji: "🦚", description: "ניחשת פי 100 יותר מהתשובה.", test: (_s, c) => !!c && c.assessment.direction === "high" && c.assessment.factor >= 100 },
   { id: "stingy", name: "קמצן", emoji: "🪙", description: "ניחשת פי 100 פחות מהתשובה.", test: (_s, c) => !!c && c.assessment.direction === "low" && c.assessment.factor >= 100 },
   { id: "unstoppable", name: "בלתי ניתן לעצירה", emoji: "🚂", description: "רצף של 15 בזרוק חופשי.", test: (s) => s.bestStreak.free >= 15 },
-  { id: "bluff", name: "מלך החרטוטים", emoji: "🤥", description: "שרדת 8 שאלות ברצף בלי אף ניחוש קרוב מפי 2.", test: (s) => s.bestBluffRun >= 8 },
+  { id: "bluff", name: "מלך החרטוטים", emoji: "🤥", description: "שרדת 8 שאלות ברצף, ואף ניחוש לא היה קרוב מפי 2.", test: (s) => s.bestBluffRun >= 8 },
   { id: "israeli", name: "ישראלי מלידה", emoji: "🇮🇱", description: "10 שאלות על ישראל בטווח של פי 2.", test: (s) => (s.byCategory.israel?.close ?? 0) >= 10 },
   { id: "absurd", name: "חובב הזיות", emoji: "🤪", description: "ענית על 25 שאלות הזויות.", test: (s) => (s.byCategory.absurd?.answered ?? 0) >= 25 },
   { id: "hardcore", name: "ללא רחמים", emoji: "💀", description: "רצף של 5 במצב ללא רחמים.", test: (s) => s.bestStreak.hardcore >= 5 },

@@ -70,11 +70,11 @@ describe("daily score", () => {
 
 describe("assessment and copy", () => {
   it("direction text in Hebrew", () => {
-    expect(directionText(assess(240, 100))).toBe("פי 2.4 יותר מדי");
-    expect(directionText(assess(100, 370))).toBe("פי 3.7 פחות מדי");
+    expect(directionText(assess(240, 100))).toBe("גבוה פי 2.4");
+    expect(directionText(assess(100, 370))).toBe("נמוך פי 3.7");
     expect(directionText(assess(100, 100))).toBe("בדיוק על המספר");
-    expect(directionText(assess(147500, 100))).toBe("פי 1,475 יותר מדי");
-    expect(directionText(assess(1.05, 1))).toBe("פי 1.05 יותר מדי");
+    expect(directionText(assess(147500, 100))).toBe("גבוה פי 1,475");
+    expect(directionText(assess(1.05, 1))).toBe("גבוה פי 1.05");
   });
   it("direction", () => {
     expect(directionOf(5, 1)).toBe("high");
