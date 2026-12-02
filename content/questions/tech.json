@@ -2344,5 +2344,103 @@
     "explanation": "רק 7 פיתות! מכונית שלמה באורך של שבע פיתות. ונו, חניה היא כבר לא בעיה – מרימים אותה ומכניסים לסלון.",
     "id": "tech-089",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "68,000,000 שעות ÷ 8,766 ≈ 7,760"
+    ],
+    "assumptions": [
+      "כ-68 מיליון ערכים (דצמבר 2026)",
+      "ערך אחד בשעה, 24/7"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "wikipedia contains a total of around 68 million articles in 364"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2026,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם קוראים ערך אחד בוויקיפדיה בכל שעה, בלי הפסקה, כמה שנים ייקח לקרוא את כל הערכים בכל השפות?",
+    "unit": "שנים",
+    "answer": 7760,
+    "explanation": "כ-7,760 שנה! כשתסיימו, כנראה שיהיו כבר כמה מיליוני ערכים חדשים – וחצי מהישנים ישתנו. אז אין טעם להתחיל.",
+    "id": "tech-090",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "113,900,000 × 200 שניות ≈ 22,780,000,000 שניות",
+      "22,780,000,000 ÷ 31,557,600 ≈ 722"
+    ],
+    "assumptions": [
+      "כ-113.9 מיליון ערוצים",
+      "סרטון פופולרי ממוצע: 3 דקות ו-20 שניות (2017)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "the number of youtube channels is estimated to be 113.9 million"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "the average length of the most popular youtube videos as of january 2017"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם צופים בסרטון אחד מכל ערוץ ביוטיוב, באורך של סרטון פופולרי ממוצע, כמה שנים זה ייקח?",
+    "unit": "שנים",
+    "answer": 720,
+    "explanation": "כ-720 שנה של צפייה רצופה – ורק סרטון אחד מכל ערוץ! אם התחלתם בימי הביניים, הייתם מסיימים בערך עכשיו.",
+    "id": "tech-091",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,025 ÷ 365 ≈ 2.8"
+    ],
+    "assumptions": [
+      "1,025 פוקימונים בפוקדקס הלאומי"
+    ],
+    "sources": [
+      {
+        "title": "List of Pokémon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_Pok%C3%A9mon",
+        "evidence": [
+          "the 1025 pokémon are organized by their number in the national pokédex"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "אם תופסים פוקימון חדש בכל יום, כמה שנים לוקח להשלים את כל הפוקדקס?",
+    "unit": "שנים",
+    "answer": 2.8,
+    "explanation": "כ-2.8 שנים, בלי לפספס יום. ועד שתסיימו – כנראה כבר יצא דור חדש עם עוד מאה.",
+    "id": "tech-092",
+    "origin": "editorial"
   }
 ]

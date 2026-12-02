@@ -3121,5 +3121,35 @@
     "explanation": "יותר מחצי בריכה אולימפית בשנה – לכל אחד! ורובה בכלל לא יוצאת מהברז, אלא מסתתרת בלחם, בבשר ובקפה.",
     "id": "everyday-109",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "915,103,765 ÷ 525,960 דקות בשנה ≈ 1,740"
+    ],
+    "assumptions": [
+      "915,103,765 צירופים של שש לבנים 2×4",
+      "צירוף אחד בדקה, בלי הפסקות"
+    ],
+    "sources": [
+      {
+        "title": "Lego — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lego",
+        "evidence": [
+          "six bricks of 2 × 4 studs can be combined in 915103765 ways"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם בונים צירוף חדש של שש לבני לגו (2×4) בכל דקה, כמה שנים ייקח לנסות את כל הצירופים?",
+    "unit": "שנים",
+    "answer": 1740,
+    "explanation": "כ-1,740 שנה! שש לבנים פשוטות – ואפשרויות לכמעט שני אלף שנה של בנייה בלי הפסקה. ואז מגיע האח הקטן ומפרק הכול.",
+    "id": "everyday-110",
+    "origin": "editorial"
   }
 ]
