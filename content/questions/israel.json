@@ -6366,5 +6366,81 @@
     "explanation": "כ-13 מדינות ישראל בשנה! 132 מיליון תינוקות – וכל אחד מהם יצטרך, בסוף, לנחש כמה שניצלים צריך כדי להגיע לירח.",
     "id": "israel-200",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "22,072 קמ״ר = 22,072,000,000 מ״ר",
+      "20,000,000,000,000,000 ÷ 22,072,000,000 ≈ 906,000"
+    ],
+    "assumptions": [
+      "כ-20 קוודריליון נמלים (הערכה שמרנית)",
+      "שטח ישראל: 22,072 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Ant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ant",
+        "evidence": [
+          "a conservative estimate of the ants at about 20 × 10 15 (20 quadrillion)"
+        ]
+      },
+      {
+        "title": "Geography of Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Israel",
+        "evidence": [
+          "( syrians ) 1154 22072"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כל הנמלים בעולם היו עוברות לגור בישראל, כמה נמלים היו בכל מטר רבוע?",
+    "unit": "נמלים",
+    "answer": 906000,
+    "explanation": "כ-906 אלף נמלים על כל מטר רבוע! פיקניק בפארק הירקון היה נגמר בשנייה וחצי. ונמלה אחת, כמובן, הייתה מוצאת את הסוכר.",
+    "id": "israel-201",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "מי הכנרת: 4 קמ״ק = 4,000,000,000 מ״ק ≈ 4,000,000,000,000 ק״ג",
+      "4,000,000,000,000 ÷ 4,000,000,000,000 = 1"
+    ],
+    "assumptions": [
+      "ייצור מזון עולמי שנתי: כ-4×10¹² ק״ג",
+      "מטר מעוקב של מים שוקל טון"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "global annual human food production"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "water volume 4 km 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כל המזון שהאנושות מייצרת בשנה שוקל כמו כמה כנרות של מים?",
+    "unit": "כנרות",
+    "answer": 1,
+    "explanation": "בדיוק כנרת אחת, בערך! כל האוכל של כל בני האדם בשנה – כל האורז, הלחם, הפלאפל והשוקולד – שוקל כמו המים באגם אחד בגליל.",
+    "id": "israel-202",
+    "origin": "editorial"
   }
 ]
