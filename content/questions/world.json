@@ -3063,5 +3063,36 @@
     "explanation": "ב-128 מטר! ספינה אחת, באורך 458 מטר, גבוהה יותר מהאמפייר סטייט בילדינג. ואי אפשר היה לעבור איתה בתעלת סואץ.",
     "id": "world-117",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "31,415,926,535,897 ÷ 31,557,600 ≈ 995,000"
+    ],
+    "assumptions": [
+      "כל הספרות הידועות ב-2019: כ-31.4 טריליון",
+      "ספרה בשנייה, בלי הפסקה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "the number of known digits of π is 31415926535897"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 2019,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שנים ייקח להקריא בקול את כל הספרות הידועות של פאי (נכון ל-2019), ספרה אחת בכל שנייה?",
+    "unit": "שנים",
+    "answer": 1000000,
+    "explanation": "כמיליון שנה! 31 טריליון ספרות, ואף אחת לא חוזרת על עצמה בסדר קבוע. ואחרי כל זה – עדיין לא תגיעו לסוף.",
+    "id": "world-118",
+    "origin": "editorial"
   }
 ]

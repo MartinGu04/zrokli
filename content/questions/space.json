@@ -2446,5 +2446,104 @@
     "explanation": "כמו 5.6 סכרי הובר! לכמה דקות, מעבורת אחת ייצרה יותר אנרגיה מתחנות כוח שמספקות חשמל לערים שלמות.",
     "id": "space-090",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "9.81 ÷ 1.622 ≈ 6.05",
+      "70 ÷ 6.05 ≈ 11.6"
+    ],
+    "assumptions": [
+      "כוח המשיכה בירח: 1.622 מטר לשנייה בריבוע",
+      "המשקל מראה מסה לפי כוח המשיכה של כדור הארץ (9.81)"
+    ],
+    "sources": [
+      {
+        "title": "Moon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moon",
+        "evidence": [
+          "surface gravity 1.622 m/s 2"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילו תראה המשקל על הירח, אם על כדור הארץ אתם שוקלים 70 ק״ג?",
+    "unit": "ק\"ג",
+    "answer": 11.6,
+    "explanation": "כ-11.6 ק״ג! הדיאטה הכי טובה בעולם: לטוס לירח. הבעיה היחידה – אין שם מסעדות.",
+    "id": "space-091",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "9.81 ÷ 1.622 ≈ 6.05",
+      "2.45 × 6.05 ≈ 14.8"
+    ],
+    "assumptions": [
+      "גובה הקפיצה גדל ביחס הפוך לכוח המשיכה (הנחה פשטנית)",
+      "שיא העולם: 2.45 מטר, בלי חליפת חלל"
+    ],
+    "sources": [
+      {
+        "title": "Moon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moon",
+        "evidence": [
+          "surface gravity 1.622 m/s 2"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "2.45 m – highest high jump by a human ( javier sotomayor )"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "לאיזה גובה, במטרים, היה מגיע שיאן העולם בקפיצה לגובה אם היה קופץ על הירח?",
+    "unit": "מטרים",
+    "answer": 14.8,
+    "explanation": "כ-14.8 מטר – מעל בניין של ארבע קומות! בחליפת חלל, כמובן, זה היה הרבה פחות מרשים. ובנחיתה – לאט מאוד.",
+    "id": "space-092",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "15.5 × 182 ≈ 2,820"
+    ],
+    "assumptions": [
+      "תחנת החלל מקיפה את כדור הארץ 15.5 פעמים ביום, זריחה בכל הקפה",
+      "משימה של 182 ימים"
+    ],
+    "sources": [
+      {
+        "title": "International Space Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+        "evidence": [
+          "orbits per day 15.5"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה זריחות רואה אסטרונאוט במשימה של חצי שנה בתחנת החלל?",
+    "unit": "זריחות",
+    "answer": 2800,
+    "explanation": "כ-2,800 זריחות! 15.5 בכל יום. אסטרונאוטים אומרים שזה לא נמאס אף פעם. הבעיה היא רק לדעת מתי ללכת לישון.",
+    "id": "space-093",
+    "origin": "editorial"
   }
 ]

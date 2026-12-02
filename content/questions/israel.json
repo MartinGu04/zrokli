@@ -3731,5 +3731,81 @@
     "explanation": "כ-7.7 ותיקנים! מבחינת שטח, פארק הירקון יכול להכיל כמעט שמונה מדינות. מבחינת מנגלים בשבת – אולי אפילו יותר.",
     "id": "israel-130",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "7.088 קמ״ר = 7,088,000 מ״ר",
+      "10,000,000 ÷ 7,088,000 ≈ 1.4"
+    ],
+    "assumptions": [
+      "שטח בני ברק: 7,088 דונם",
+      "10 מיליון תושבים, כולם בבת אחת"
+    ],
+    "sources": [
+      {
+        "title": "Bnei Brak — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bnei_Brak",
+        "evidence": [
+          "total 7088 dunams (7.088 km 2 ; 2.737 sq mi)"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כל תושבי ישראל ינסו לעמוד בתוך העיר בני ברק, כמה אנשים יהיו בכל מטר רבוע?",
+    "unit": "אנשים",
+    "answer": 1.4,
+    "explanation": "כ-1.4 אנשים למטר רבוע – צפוף, אבל אפשרי! כל המדינה נכנסת לבני ברק, בעמידה. רק אל תבקשו מקום לשבת.",
+    "id": "israel-131",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10,000,000 × 0.5 מטר = 5,000,000 מטר = 5,000 ק״מ",
+      "5,000 ÷ 14 ≈ 357"
+    ],
+    "assumptions": [
+      "כל אדם תופס כחצי מטר לרוחב",
+      "כ-14 ק״מ של חוף"
+    ],
+    "sources": [
+      {
+        "title": "חוף תל אביב — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%97%D7%95%D7%A3_%D7%AA%D7%9C_%D7%90%D7%91%D7%99%D7%91",
+        "evidence": [
+          "מתמשכת לאורך כ-14 קילומטרים"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כל תושבי ישראל יעמדו כתף אל כתף לאורך כל חופי תל אביב, כמה שורות יהיו?",
+    "unit": "שורות",
+    "answer": 360,
+    "explanation": "כ-360 שורות של אנשים, מיפו ועד הירקון. סוף סוף, תור לגלידה שבאמת מצדיק את ההמתנה.",
+    "id": "israel-132",
+    "origin": "editorial"
   }
 ]
