@@ -2300,5 +2300,73 @@
     "explanation": "פחות מחצי שנייה! אז ״לשמור מרחק״ זה נחמד – אבל עדיף פשוט להתעטש לתוך המרפק.",
     "id": "body-084",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "25,000,000,000,000 × 0.000007 מטר = 175,000,000 מטר = 175,000 ק״מ",
+      "175,000 ÷ 40,075 ≈ 4.4"
+    ],
+    "assumptions": [
+      "כ-25 טריליון תאי דם אדומים",
+      "קוטר תא: כ-7 מיקרון"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "the average human body is estimated to have (2.5 ± .5) × 10 13 red blood cells"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "about 7 μm – diameter of human red blood cells"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "circumference 40075 .017 km equatorial"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם מסדרים בשורה את כל תאי הדם האדומים שבגוף שלכם, כמה פעמים השורה תקיף את כדור הארץ?",
+    "unit": "פעמים",
+    "answer": 4.4,
+    "explanation": "כ-4.4 פעמים! 25 טריליון תאים זעירים, כל אחד בקוטר של 7 מיקרון – ו-175 אלף ק״מ של שורה. כולם בתוככם, עכשיו.",
+    "id": "body-085",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Blood vessel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blood_vessel",
+        "evidence": [
+          "the total length of capillaries in human muscles could reach approximately 100000 kilometres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים אורכם של כל כלי הדם הנימיים בשרירים של מפתח גוף, לפי ההערכה?",
+    "unit": "ק\"מ",
+    "answer": 100000,
+    "explanation": "כ-100 אלף ק״מ – פעמיים וחצי מסביב לכדור הארץ! צינורות דקים כל כך שתאי דם עוברים בהם בטור, אחד-אחד.",
+    "id": "body-086",
+    "origin": "editorial"
   }
 ]

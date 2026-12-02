@@ -2687,5 +2687,37 @@
     "manualCheck": "Source table: \"raven 2.171 × 10^9\" and \"dog 2.253 × 10^9\" neurons.",
     "id": "animals-102",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "600,000,000 × 13.5 שעות = 8,100,000,000 שעות",
+      "8,100,000,000 ÷ 8,760 ≈ 925,000"
+    ],
+    "assumptions": [
+      "כ-600 מיליון חתולי בית",
+      "חתול ישן 13.5 שעות ביום (אמצע הממוצע 13–14)"
+    ],
+    "sources": [
+      {
+        "title": "Cat — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cat",
+        "evidence": [
+          "estimated 600 million domestic cats worldwide",
+          "with 13 to 14 being the average"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שנים של שינה מצטברות בכל יום אצל כל חתולי הבית בעולם?",
+    "unit": "שנים",
+    "answer": 925000,
+    "explanation": "כ-925 אלף שנים של שינה – בכל יום! חתולי העולם ישנים ביום אחד יותר מכל ההיסטוריה של המין האנושי.",
+    "id": "animals-103",
+    "origin": "editorial"
   }
 ]

@@ -2837,5 +2837,74 @@
     "explanation": "פי 1.22 – בניין משרדים אחד גדול ממדינה שלמה! ובשתיהן, כנראה, יש מסדרונות שאף אחד לא יודע לאן הם מובילים.",
     "id": "world-110",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏2 × 9.81 × 8,849 ≈ 173,600",
+      "‏√173,600 ≈ 417 מטר בשנייה",
+      "417 × 3.6 ≈ 1,500"
+    ],
+    "assumptions": [
+      "נפילה חופשית בלי התנגדות אוויר: מהירות = שורש (2 × 9.81 × גובה)"
+    ],
+    "sources": [
+      {
+        "title": "Mount Everest — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+        "evidence": [
+          "elevation 8848.86 m"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "maximum speed a human can attain during a face-down free-fall"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם הייתם נופלים מגובה פסגת האוורסט בלי אוויר שמאט אתכם, באיזו מהירות, בקמ״ש, הייתם מגיעים לגובה פני הים?",
+    "unit": "קמ\"ש",
+    "answer": 1500,
+    "explanation": "כ-1,500 קמ״ש – מהר יותר מהקול! למזלנו יש אוויר: בנפילה חופשית על הבטן, אדם מגיע לכ-195 קמ״ש ולא יותר.",
+    "id": "world-111",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "12,756 ק״מ = 12,756,000 מטר = 12,756,000 ימים",
+      "12,756,000 ÷ 365 ≈ 34,900"
+    ],
+    "assumptions": [
+      "קוטר כדור הארץ בקו המשווה: 12,756 ק״מ",
+      "מטר ביום, בלי סופי שבוע"
+    ],
+    "sources": [
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "equatorial diameter of 12756 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שנים ייקח לחפור עד הצד השני של כדור הארץ, אם חופרים מטר אחד ביום?",
+    "unit": "שנים",
+    "answer": 35000,
+    "explanation": "כ-35 אלף שנה. כשתגיעו, הם כבר ידברו שפה אחרת. וגם החום בדרך קצת מעיק – 5,000 מעלות בגלעין.",
+    "id": "world-112",
+    "origin": "editorial"
   }
 ]

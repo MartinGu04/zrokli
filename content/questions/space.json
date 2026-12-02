@@ -2183,5 +2183,67 @@
     "explanation": "כ-4.4 ימים של סערת ברקים עולמית בלי הפסקה. ואחרי זה – הכנרת חמימה בדיוק במעלה אחת. שווה את זה?",
     "id": "space-082",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Gravity train — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gravity_train",
+        "evidence": [
+          "the travel time equals 2530.30 seconds (nearly 42.2 minutes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם חופרים מנהרה ישר דרך מרכז כדור הארץ וקופצים פנימה, כמה דקות תיקח הנפילה עד הצד השני?",
+    "unit": "דקות",
+    "answer": 42,
+    "explanation": "כ-42 דקות בלבד (בלי חיכוך ובלי אוויר) – פחות מפרק של סדרה. והכי מוזר: זה יוצא אותו זמן בערך לכל מנהרה ישרה בין שתי נקודות על כדור הארץ.",
+    "manualCheck": "Source: \"the travel time equals 2530.30 seconds (nearly 42.2 minutes...)\" for a straight gravity train through Earth.",
+    "id": "space-083",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8.3 דקות ≈ 498 שניות",
+      "7.7 ק״מ בשנייה × 498 ≈ 3,830"
+    ],
+    "assumptions": [
+      "האור מהשמש מגיע אחרי כ-8.3 דקות",
+      "תחנת החלל טסה כ-7.7 ק״מ בשנייה"
+    ],
+    "sources": [
+      {
+        "title": "Sunlight — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sunlight",
+        "evidence": [
+          "sunlight takes about 8.3 minutes to reach earth"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "speed of international space station and typical speed of other satellites"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בזמן שהאור יוצא מהשמש ומגיע אלינו, כמה קילומטרים עוברת תחנת החלל הבינלאומית?",
+    "unit": "ק\"מ",
+    "answer": 3800,
+    "explanation": "כ-3,800 ק״מ – בערך מתל אביב ללונדון, בזמן שהאור עושה מסע של 150 מיליון ק״מ. עדיין, לא רע בשביל מעבדה מעופפת.",
+    "id": "space-084",
+    "origin": "editorial"
   }
 ]

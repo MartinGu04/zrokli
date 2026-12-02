@@ -1919,5 +1919,45 @@
     "explanation": "כ-40 שנה, בלי לישון ובלי לנגב את הזיעה. רוב הקוביות האלה, כאמור, לא נפתרו מאז שיצאו מהאריזה.",
     "id": "everyday-071",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "384,399 ק״מ = 384,399,000,000 מ״מ",
+      "384,399,000,000 ÷ 0.1 ≈ 3,840,000,000,000 עוביים של דף",
+      "‏2⁴¹ ≈ 2,200,000,000,000 – עוד לא מספיק; ‏2⁴² ≈ 4,400,000,000,000 – כבר עבר",
+      "מספר הקיפולים: log₂ 3,840,000,000,000 ≈ 41.8 → 42"
+    ],
+    "assumptions": [
+      "דף בעובי 0.1 מ״מ (בתוך הטווח 70–180 מיקרון)",
+      "מתעלמים מהעובדה שאי אפשר באמת לקפל כל כך הרבה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "70 to 180 μm – thickness of paper"
+        ]
+      },
+      {
+        "title": "Moon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moon",
+        "evidence": [
+          "semi-major axis 384399 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים צריך לקפל דף נייר לחצי, שוב ושוב, כדי שהעובי שלו יגיע עד הירח?",
+    "unit": "קיפולים",
+    "answer": 42,
+    "explanation": "רק 42 קיפולים! כל קיפול מכפיל את העובי, והכפלות יוצאות משליטה מהר. בפועל, אגב, השיא הוא 12 קיפולים. אז הירח עוד מחכה.",
+    "id": "everyday-072",
+    "origin": "editorial"
   }
 ]
