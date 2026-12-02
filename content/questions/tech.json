@@ -2029,5 +2029,36 @@
     "explanation": "תמונה אחת וקצת! בשנות ה-90 העברתם עבודה שלמה על דיסקט. היום הטלפון מצלם תמונה אחת שלא נכנסת בעשרה.",
     "id": "tech-078",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5,890,000,000 ÷ 11,796,480 ≈ 499"
+    ],
+    "assumptions": [
+      "דיסק CD גדול: 5.89 מיליארד ביט",
+      "דיסקט 3.5 אינץ׳: 11,796,480 ביט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (data) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)",
+        "evidence": [
+          "capacity of a large regular compact disc",
+          "capacity of a 3.5 in floppy disk"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה דיסקטים צריך כדי להעתיק דיסק CD אחד?",
+    "unit": "דיסקטים",
+    "answer": 500,
+    "explanation": "כ-500 דיסקטים! וכל אחד נכנס לכונן עם הרעש המוכר. רק להחליף 500 דיסקטים – זה כבר אימון כושר.",
+    "id": "tech-079",
+    "origin": "editorial"
   }
 ]

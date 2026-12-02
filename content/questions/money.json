@@ -1336,5 +1336,42 @@
     "explanation": "כ-600 מטבעות – כלומר החתול שלכם ״שווה את משקלו״ בכ-600 יורו. הוא, כמובן, חושב שהוא שווה הרבה יותר.",
     "id": "money-049",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "292,201,338 ÷ 16,273,488 ≈ 18"
+    ],
+    "assumptions": [
+      "פאוורבול: סיכוי של 1 ל-292,201,338",
+      "לוטו ישראלי: סיכוי של 1 ל-16,273,488"
+    ],
+    "sources": [
+      {
+        "title": "Powerball — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Powerball",
+        "evidence": [
+          "odds = 292201338 to 1"
+        ]
+      },
+      {
+        "title": "לוטו — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9C%D7%95%D7%98%D7%95",
+        "evidence": [
+          "בקירוב 1 ל-16 מיליון (16273488 ליתר דיוק)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה קשה יותר לזכות בפרס הגדול בפאוורבול האמריקאי מאשר בלוטו הישראלי?",
+    "unit": "פי",
+    "answer": 18,
+    "explanation": "פי 18 בערך! 1 ל-292 מיליון שם, מול 1 ל-16 מיליון כאן. אז מבחינה סטטיסטית, כדאי להמר בבית. (או לא להמר בכלל.)",
+    "id": "money-050",
+    "origin": "editorial"
   }
 ]

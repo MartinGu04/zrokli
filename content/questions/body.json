@@ -2820,5 +2820,141 @@
     "explanation": "רק כ-2.2 בולים! על משטח כזה קטן נוחתת כל התמונה של העולם – השקיעה, הים והמסך שאתם מסתכלים עליו עכשיו.",
     "id": "body-100",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "7.5 ÷ 1.75 ≈ 4.3"
+    ],
+    "assumptions": [
+      "מערכת עיכול: כ-7.5 מטר",
+      "גובה: 1.75 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "7.5 m – approximate length of the human gastrointestinal tract",
+          "1.75 m – (5 feet 8 inches) – height of average us male human"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה מהגובה שלכם ארוכה מערכת העיכול שלכם?",
+    "unit": "פי",
+    "answer": 4.3,
+    "explanation": "פי 4.3 בערך! כ-7.5 מטר של צינור, מקופל בתוך הבטן. בגלל זה ארוחת שישי לוקחת כל כך הרבה זמן ״לעבור״.",
+    "id": "body-101",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5 ÷ 71 ≈ 0.07 = 7%"
+    ],
+    "assumptions": [
+      "כ-5 ליטר דם",
+      "נפח גוף ממוצע: כ-71 ליטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "approximate volume of the blood in one adult human",
+          "average volume of an adult human"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "איזה אחוז מהנפח של הגוף שלכם הוא דם?",
+    "unit": "אחוזים",
+    "answer": 7,
+    "explanation": "רק כ-7%! חמישה ליטר דם מתוך גוף של כ-71 ליטר. ובכל זאת, הם מגיעים לכל תא – כל דקה מחדש.",
+    "id": "body-102",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5 ÷ 1.5 ≈ 3.3"
+    ],
+    "assumptions": [
+      "ייצור רוק: כ-1.5 ליטר ביום",
+      "כ-5 ליטר דם בגוף"
+    ],
+    "sources": [
+      {
+        "title": "Saliva — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Saliva",
+        "evidence": [
+          "production is estimated at 1500 ml per day"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "approximate volume of the blood in one adult human"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "תוך כמה ימים הפה שלכם מייצר רוק בכמות של כל הדם שבגוף?",
+    "unit": "ימים",
+    "answer": 3.3,
+    "explanation": "תוך כ-3.3 ימים בלבד! עד יום רביעי בבוקר, ייצרתם ״גוף שלם״ של רוק. אל תספרו את זה בארוחת ערב.",
+    "id": "body-103",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "180 ÷ 5 = 36"
+    ],
+    "assumptions": [
+      "הכליות מסננות כ-180 ליטר ביום",
+      "כ-5 ליטר דם בגוף"
+    ],
+    "sources": [
+      {
+        "title": "Kidney — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kidney",
+        "evidence": [
+          "approximately 180 liters of filtrate a day"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "approximate volume of the blood in one adult human"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים ביום הכליות שלכם מסננות כמות נוזל כמו כל הדם שבגוף?",
+    "unit": "פעמים",
+    "answer": 36,
+    "explanation": "כ-36 פעמים ביום! 180 ליטר עוברים סינון, ורובם חוזרים לגוף. הכליות הן מכון טיהור קטן שעובד בלי חופש.",
+    "id": "body-104",
+    "origin": "editorial"
   }
 ]
