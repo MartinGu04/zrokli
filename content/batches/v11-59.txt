@@ -1,0 +1,51 @@
+# v1.1 batch 59 — fences, cables, leagues, moons bigger than planets
+
+@ animals 2 estimate
+s absurd
+? פי כמה ארוכה ״גדר הדינגו״ באוסטרליה מכל כביש 90?
+u פי
+a 11.7
+e פי 11.7! גדר אחת, 5,614 ק״מ, שנבנתה כדי להרחיק כלבי בר מהכבשים. אצלנו כל גדר כזאת הייתה נתקעת בוועדה.
+c 5,614 ÷ 478.7 ≈ 11.7
+h גדר הדינגו: 5,614 ק״מ
+h כביש 90: 478.7 ק״מ
+w Orders_of_magnitude_(length) | 5.614 mm – length of the australian dingo fence
+hw כביש_90 | הכביש הארוך במדינה – 478.7 קילומטר
+
+@ tech 2 fact
+s surprising
+? כמה קילומטרים אורכו של כבל האינטרנט התת-ימי SEA-ME-WE 3, שמחבר בין גרמניה ליפן?
+u ק"מ
+a 39000
+e כ-39,000 ק״מ – כמעט הקפה שלמה של כדור הארץ, על קרקעית הים! כשאתם שולחים הודעה לחו״ל, היא כנראה שוחה.
+m Source row: "39.000 Mm – length of the SEA-ME-WE 3 optical submarine telecommunications cable" = 39,000 km.
+w Orders_of_magnitude_(length) | length of the sea-me-we 3 optical submarine telecommunications cable
+
+@ world 2 fact
+s surprising
+? כמה קילומטרים הם ״עשרים אלף מיל מתחת לים״ – בליגות הצרפתיות של ז׳ול ורן?
+u ק"מ
+a 80000
+e 80,000 ק״מ – פעמיים מסביב לכדור הארץ! והכותרת מתכוונת למרחק שהצוללת עברה, לא לעומק. עשרים אלף ליגות בעומק היו יוצאות בצד השני של כדור הארץ, פי כמה.
+m Source row: "80.000 Mm – 20000 (metric, French) leagues (see Jules Verne, Twenty Thousand Leagues Under the Seas)" = 80,000 km.
+w Orders_of_magnitude_(length) | 20000 (metric, french) leagues
+
+@ world 2 fact
+s other
+? כמה קילומטרים יש מהקוטב הצפוני ועד קו המשווה – המרחק שעליו הגדירו פעם את המטר?
+u ק"מ
+a 10001
+e כ-10,000 ק״מ! במאה ה-18 החליטו שמטר יהיה עשר-מיליונית מהמרחק הזה. כמעט הצליחו – טעו בערך במאית האחוז.
+m Source row: "10.001 Mm – length of the meridian arc from the North Pole to the Equator (the original definition of the metre was based on this length)" = 10,001 km.
+w Orders_of_magnitude_(length) | length of the meridian arc from the north pole to the equator
+
+@ space 2 estimate
+s surprising
+? בכמה קילומטרים קוטרו של גנימד, הירח הגדול של צדק, גדול מקוטר כוכב הלכת חמה?
+u ק"מ
+a 383
+e ב-383 ק״מ! ירח גדול יותר מכוכב לכת שלם. אם גנימד היה מקיף את השמש לבד, אולי היינו קוראים לו כוכב לכת.
+c 5,262 − 4,879 = 383
+h קוטר גנימד: 5,262 ק״מ
+h קוטר כוכב חמה: 4,879 ק״מ
+w Orders_of_magnitude_(length) | 5.262 mm – diameter of jupiter's moon ganymede | 4.879 mm – diameter of mercury

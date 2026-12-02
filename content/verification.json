@@ -4458,6 +4458,31 @@
    "notes": []
   }
  },
+ "animals-124": {
+  "ok": true,
+  "hash": "7a90c913e85f3b98",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%91%D7%99%D7%A9_90",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "body-001": {
   "ok": true,
   "hash": "39f4cbf59e55f0ee",
@@ -18269,6 +18294,26 @@
    "notes": []
   }
  },
+ "space-115": {
+  "ok": true,
+  "hash": "70df091e581f2871",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "tech-001": {
   "ok": true,
   "hash": "823150a47344561c",
@@ -20027,6 +20072,28 @@
    "year": "n/a",
    "evidence": "ok",
    "notes": []
+  }
+ },
+ "tech-087": {
+  "ok": true,
+  "hash": "3022ee1417e4e842",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "manual",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": [
+    "unit verified manually: Source row: \"39.000 Mm – length of the SEA-ME-WE 3 optical submarine telecommunications cable\" = 39,000 km."
+   ]
   }
  },
  "world-001": {
@@ -22926,6 +22993,50 @@
    "year": "n/a",
    "evidence": "ok",
    "notes": []
+  }
+ },
+ "world-139": {
+  "ok": true,
+  "hash": "f279e6bd09a0730d",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "manual",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": [
+    "unit verified manually: Source row: \"80.000 Mm – 20000 (metric, French) leagues (see Jules Verne, Twenty Thousand Leagues Under the Seas)\" = 80,000 km."
+   ]
+  }
+ },
+ "world-140": {
+  "ok": true,
+  "hash": "67aa579955617f5c",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "manual",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": [
+    "unit verified manually: Source row: \"10.001 Mm – length of the meridian arc from the North Pole to the Equator (the original definition of the metre was based on this length)\" = 10,001 km."
+   ]
   }
  }
 }

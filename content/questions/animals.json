@@ -3295,5 +3295,42 @@
     "explanation": "עד 2 ס״מ – חיידק שרואים בעין! הוא נראה כמו חוט קטן, ובכל זאת הוא תא אחד. רוב החיידקים קטנים ממנו פי עשרת אלפים.",
     "id": "animals-123",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5,614 ÷ 478.7 ≈ 11.7"
+    ],
+    "assumptions": [
+      "גדר הדינגו: 5,614 ק״מ",
+      "כביש 90: 478.7 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "5.614 mm – length of the australian dingo fence"
+        ]
+      },
+      {
+        "title": "כביש 90 — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%91%D7%99%D7%A9_90",
+        "evidence": [
+          "הכביש הארוך במדינה – 478.7 קילומטר"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה ארוכה ״גדר הדינגו״ באוסטרליה מכל כביש 90?",
+    "unit": "פי",
+    "answer": 11.7,
+    "explanation": "פי 11.7! גדר אחת, 5,614 ק״מ, שנבנתה כדי להרחיק כלבי בר מהכבשים. אצלנו כל גדר כזאת הייתה נתקעת בוועדה.",
+    "id": "animals-124",
+    "origin": "editorial"
   }
 ]

@@ -3667,5 +3667,53 @@
     "explanation": "כ-450 ק״מ – כמעט כמו כל כביש 90, ממטולה לאילת! תחשבו על נסיעה של כמעט חמש שעות לאורך תהום אחת.",
     "id": "world-138",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "20000 (metric, french) leagues"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים הם ״עשרים אלף מיל מתחת לים״ – בליגות הצרפתיות של ז׳ול ורן?",
+    "unit": "ק\"מ",
+    "answer": 80000,
+    "explanation": "80,000 ק״מ – פעמיים מסביב לכדור הארץ! והכותרת מתכוונת למרחק שהצוללת עברה, לא לעומק. עשרים אלף ליגות בעומק היו יוצאות בצד השני של כדור הארץ, פי כמה.",
+    "manualCheck": "Source row: \"80.000 Mm – 20000 (metric, French) leagues (see Jules Verne, Twenty Thousand Leagues Under the Seas)\" = 80,000 km.",
+    "id": "world-139",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "length of the meridian arc from the north pole to the equator"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים יש מהקוטב הצפוני ועד קו המשווה – המרחק שעליו הגדירו פעם את המטר?",
+    "unit": "ק\"מ",
+    "answer": 10001,
+    "explanation": "כ-10,000 ק״מ! במאה ה-18 החליטו שמטר יהיה עשר-מיליונית מהמרחק הזה. כמעט הצליחו – טעו בערך במאית האחוז.",
+    "manualCheck": "Source row: \"10.001 Mm – length of the meridian arc from the North Pole to the Equator (the original definition of the metre was based on this length)\" = 10,001 km.",
+    "id": "world-140",
+    "origin": "editorial"
   }
 ]

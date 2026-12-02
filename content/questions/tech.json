@@ -2252,5 +2252,29 @@
     "explanation": "כ-2.15 מיליארד (2,147,483,647 בדיוק)! כשהקליפ עבר את המספר הזה ב-2014, יוטיוב היה צריך לשדרג את המונה. מי חשב שמישהו יצפה ככה בריקוד סוסים.",
     "id": "tech-086",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "length of the sea-me-we 3 optical submarine telecommunications cable"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים אורכו של כבל האינטרנט התת-ימי SEA-ME-WE 3, שמחבר בין גרמניה ליפן?",
+    "unit": "ק\"מ",
+    "answer": 39000,
+    "explanation": "כ-39,000 ק״מ – כמעט הקפה שלמה של כדור הארץ, על קרקעית הים! כשאתם שולחים הודעה לחו״ל, היא כנראה שוחה.",
+    "manualCheck": "Source row: \"39.000 Mm – length of the SEA-ME-WE 3 optical submarine telecommunications cable\" = 39,000 km.",
+    "id": "tech-087",
+    "origin": "editorial"
   }
 ]

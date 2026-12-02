@@ -3332,5 +3332,36 @@
     "explanation": "פי 2.3! אסטרואיד אחד, ובו מקום לשתי מדינות ישראל לאורך – ועוד שוליים. רק אין שם חומוס, ואין כוח משיכה כמעט.",
     "id": "space-114",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5,262 − 4,879 = 383"
+    ],
+    "assumptions": [
+      "קוטר גנימד: 5,262 ק״מ",
+      "קוטר כוכב חמה: 4,879 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "5.262 mm – diameter of jupiter's moon ganymede",
+          "4.879 mm – diameter of mercury"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בכמה קילומטרים קוטרו של גנימד, הירח הגדול של צדק, גדול מקוטר כוכב הלכת חמה?",
+    "unit": "ק\"מ",
+    "answer": 383,
+    "explanation": "ב-383 ק״מ! ירח גדול יותר מכוכב לכת שלם. אם גנימד היה מקיף את השמש לבד, אולי היינו קוראים לו כוכב לכת.",
+    "id": "space-115",
+    "origin": "editorial"
   }
 ]
