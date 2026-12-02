@@ -2708,5 +2708,35 @@
     "id": "tech-101",
     "origin": "editorial",
     "retiredReason": "v1.1 audit: overused frame — moon (stack template)"
+  },
+  {
+    "calculation": [
+      "7,473 ÷ 365 ≈ 20.5"
+    ],
+    "assumptions": [
+      "7,473 כרכים; כרך אחד ביום"
+    ],
+    "sources": [
+      {
+        "title": "Print Wikipedia — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Print_Wikipedia",
+        "evidence": [
+          "represented a portion of the 7473 total volumes needed to print the encyclopedia's text"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 2015,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "מישהו הדפיס את ויקיפדיה האנגלית כפי שהייתה ב-2015: צריך 7,473 כרכים. אם קוראים כרך אחד ביום, כמה שנים זה ייקח?",
+    "unit": "שנים",
+    "answer": 20.5,
+    "explanation": "כ-20 וחצי שנים, כרך ביום, בלי חופש! כל כרך – 700 עמודים. ובינתיים ויקיפדיה כמובן ממשיכה לגדול, אז לא תסיימו אף פעם.",
+    "id": "tech-102",
+    "origin": "editorial"
   }
 ]

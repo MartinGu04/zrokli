@@ -4276,5 +4276,35 @@
     "explanation": "יותר מאלף פרחים! זה יכול לקחת לה יותר משעה של עבודה בלי הפסקה – רק כדי למלא ״מיכל״ אחד. תחשבו על זה כשאתם מורחים דבש על חלה.",
     "id": "animals-159",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "100 ק״ג = 100,000 גרם",
+      "100,000 ÷ 365 ≈ 274"
+    ],
+    "assumptions": [
+      "כל פרה מגהקת כ-100 ק״ג מתאן בשנה"
+    ],
+    "sources": [
+      {
+        "title": "Cow — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cow",
+        "evidence": [
+          "with each cow belching out 100kg a year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פרה פולטת מתאן בעיקר בגיהוקים. כמה גרם מתאן, בממוצע, היא ״מגהקת״ ביום?",
+    "unit": "גרם",
+    "answer": 274,
+    "explanation": "כ-274 גרם ביום – 100 ק״ג בשנה לכל פרה! ומתאן הוא גז חממה חזק, אז הגיהוקים האלה הם עניין רציני מאוד לאקלים.",
+    "id": "animals-160",
+    "origin": "editorial"
   }
 ]

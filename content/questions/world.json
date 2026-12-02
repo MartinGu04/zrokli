@@ -5466,5 +5466,29 @@
     "explanation": "כ-11 ימים של הליכה רצופה, יום ולילה! המדפים שם משתרעים על כ-1,349 ק״מ, ועליהם יותר מ-167 מיליון פריטים.",
     "id": "world-202",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "China National Highway 110 traffic jam — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/China_National_Highway_110_traffic_jam",
+        "evidence": [
+          "the traffic jam slowed thousands of vehicles for more than 100 kilometers (60 mi) and lasted for 12 days"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2010,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ימים נמשך הפקק הארוך ביותר בהיסטוריה, בכביש מהיר בסין ב-2010?",
+    "unit": "ימים",
+    "answer": 12,
+    "explanation": "12 ימים! הפקק השתרע על יותר מ-100 ק״מ, והיו נהגים שהתקדמו קילומטר אחד ביום. חלק דיווחו שנתקעו בו חמישה ימים.",
+    "id": "world-203",
+    "origin": "editorial"
   }
 ]

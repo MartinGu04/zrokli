@@ -3070,5 +3070,35 @@
     "explanation": "כ-9 שניות לנקניקייה, כולל הלחמנייה! התחרות נמשכת עשר דקות בדיוק. רוב האנשים צריכים יותר זמן רק כדי לבחור רוטב.",
     "id": "food-108",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,246.9 ÷ 70 ≈ 17.8 → 18"
+    ],
+    "assumptions": [
+      "הדלעת: 1,246.9 ק״ג; אדם: 70 ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Pumpkin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pumpkin",
+        "evidence": [
+          "in october 2023, the record for heaviest pumpkin was set at 1246.9 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2023,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "הדלעת הכבדה בעולם נשקלה ב-2023. כמה אנשים של 70 ק״ג ביחד שוקלים כמוה?",
+    "unit": "אנשים",
+    "answer": 18,
+    "explanation": "כ-18 אנשים! הדלעת שקלה 1,246.9 ק״ג – בערך כמו מכונית קטנה. מספיק מרק לכל השכונה, לכמה חורפים.",
+    "id": "food-109",
+    "origin": "editorial"
   }
 ]
