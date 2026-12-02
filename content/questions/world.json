@@ -3428,5 +3428,74 @@
     "explanation": "תוך כ-21 דקות בלבד! בכל דקה מספר היודעים גדל פי 3 – וזה מתפוצץ מהר מאוד. בגלל זה קבוצות הוואטסאפ של ההורים עובדות כל כך טוב.",
     "id": "world-129",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "930000 words in the king james version of the bible"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מילים יש בתרגום האנגלי הקלאסי של כל כתבי הקודש הנוצריים (קינג ג׳יימס)?",
+    "unit": "מילים",
+    "answer": 930000,
+    "explanation": "כ-930 אלף מילים – בערך פי 1.6 מ״מלחמה ושלום״. תרגום מ-1611 שעדיין מצוטט בכל סרט אמריקאי שני.",
+    "id": "world-130",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "11206310 words in devta by mohiuddin nawab"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מילים יש ב״דבטה״ – הסיפור הארוך ביותר שפורסם ברציפות בעולם?",
+    "unit": "מילים",
+    "answer": 11206310,
+    "explanation": "כ-11.2 מיליון מילים – פי 20 בערך מ״מלחמה ושלום״! הוא פורסם בהמשכים במגזין בפקיסטן במשך יותר משלושה עשורים. ספוילר: לא נקרא בטיסה אחת.",
+    "id": "world-131",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "the new oxford dictionary of english contains about 360000 definitions for english words"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה הגדרות למילים יש במילון האוקספורד החדש לאנגלית?",
+    "unit": "הגדרות",
+    "answer": 360000,
+    "explanation": "כ-360 אלף הגדרות! ובכל זאת, אין אף מילה אנגלית אחת שמתרגמת כמו שצריך ״תכלס״ או ״סבבה״.",
+    "id": "world-132",
+    "origin": "editorial"
   }
 ]

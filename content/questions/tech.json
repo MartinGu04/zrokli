@@ -2114,5 +2114,52 @@
     "explanation": "1.4 מטר – פחות מאורך של אופניים! ל״פיל P50״ אין בכלל הילוך אחורי. רוצים לחנות? מרימים אותה ביד ומסובבים.",
     "id": "tech-081",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "there are 4981760 processor cores in the final configuration of the tianhe-2 supercomputer"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה ליבות מעבד היו במחשב-העל הסיני טיאנהה-2 בתצורה הסופית שלו?",
+    "unit": "ליבות",
+    "answer": 4981760,
+    "explanation": "כמעט 5 מיליון ליבות! למחשב נייד רגיל יש כמה בודדות. ועדיין, גם לטיאנהה היה לוקח זמן להבין מה רציתם לחפש בגוגל.",
+    "id": "tech-082",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "the netcraft web survey estimates that there are 525998433 (526 million) distinct websites"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2011,
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה אתרי אינטרנט שונים היו בעולם בנובמבר 2011, לפי ההערכה?",
+    "unit": "אתרים",
+    "answer": 526000000,
+    "explanation": "כ-526 מיליון אתרים – רובם, כנראה, עם עמוד ״בבנייה״ שמעולם לא הושלם.",
+    "id": "tech-083",
+    "origin": "editorial"
   }
 ]

@@ -3086,5 +3086,51 @@
     "explanation": "יותר משתי קומות! הראש בקומה השנייה, הרגליים בקומת הקרקע. ועדיין היא תבקש שיפתחו לה חלון.",
     "id": "animals-115",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "there are approximately 17500 distinct butterfly species known"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מיני פרפרים שונים מוכרים למדע?",
+    "unit": "מינים",
+    "answer": 17500,
+    "explanation": "כ-17,500 מינים! ובכל אחד מהם – זחל רעב שהופך, בסוף, ליצור עם כנפיים צבעוניות. תהליך שעדיין מרגש גם ביולוגים.",
+    "id": "animals-116",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "there are approximately 390000 distinct plant species known"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מיני צמחים מוכרים למדע, לפי ההערכה?",
+    "unit": "מינים",
+    "answer": 390000,
+    "explanation": "כ-390 אלף מינים, וכחמישית מהם בסכנת הכחדה. כל קקטוס שמת לכם על אדן החלון – בבקשה, תשקו.",
+    "id": "animals-117",
+    "origin": "editorial"
   }
 ]
