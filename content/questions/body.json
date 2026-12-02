@@ -4075,5 +4075,35 @@
     "explanation": "5.33 מטר – כמעט כמו שתי קומות! הוא התחיל לגדל אותו בגיל 19 ולא התגלח יותר אף פעם, 62 שנה. היום הזקן שמור במוזיאון סמית׳סוניאן בוושינגטון.",
     "id": "body-143",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "ממוצע: (31 + 44) ÷ 2 = 37.5%",
+      "70 × 0.375 ≈ 26"
+    ],
+    "assumptions": [
+      "שרירי הכנפיים של יונה: 31%–44% ממשקל הגוף; אדם של 70 ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Pigeon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pigeon",
+        "evidence": [
+          "wing muscles comprise 31–44% of their body weight"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "שרירי הכנפיים של יונה הם 31%–44% ממשקל הגוף שלה. אם לאדם של 70 ק״ג היו ״שרירי כנפיים״ באותו יחס, כמה קילו הם היו שוקלים?",
+    "unit": "ק\"ג",
+    "answer": 26,
+    "explanation": "כ-26 ק״ג של שרירי כנפיים! זה מה שצריך כדי להמריא. ועדיין לא היה מספיק: לבני אדם פשוט אין את המבנה הנכון.",
+    "id": "body-144",
+    "origin": "editorial"
   }
 ]

@@ -1,0 +1,50 @@
+# v1.1 batch 152 — eggs, terns and pigeon arms
+
+@ animals 3 estimate
+s absurd
+? כמה ביצים של יונק-דבש דבורה – הביצה הקטנה של ציפור – שוקלות ביחד כמו ביצת יען אחת?
+u ביצים
+a 3000
+e כ-3,000 ביצים! ביצת יען שוקלת כ-1.5 ק״ג, וביצת יונק-דבש דבורה רק חצי גרם. חביתה אחת מיען = שלושת אלפים חביתות מיניאטוריות.
+c 1.5 ק״ג = 1,500 גרם
+c 1,500 ÷ 0.5 = 3,000
+h ביצת יען: כ-1.5 ק״ג; ביצת יונק-דבש דבורה: כחצי גרם
+w Egg | at 1.5 kg (3.3 lb) and up to 17.8 cm × 14 cm (7.0 in × 5.5 in) , the ostrich egg is the largest egg of any living bird
+w Egg | the bee hummingbird produces the smallest known bird egg, which measures between 6.35–11.4 millimetres (0.250–0.449 in) long and weighs half of a gram
+
+@ animals 3 fact
+s absurd
+? דגים גדולים יכולים להטיל כמות עצומה של ביצים בהטלה אחת. יותר מכמה?
+u ביצים
+a 100000000
+e יותר ממאה מיליון ביצים בהטלה אחת! הן נשארות לגורלן בלי שום השגחה של ההורים, ולכן צריך כל כך הרבה.
+w Egg | large fish are capable of producing over 100 million eggs in one spawning
+
+@ animals 3 fact
+s absurd
+? כמה קילומטרים, בממוצע, עפה שחפית קוטב שמקננת בגרינלנד או באיסלנד בשנה אחת?
+u ק"מ
+a 70900
+e כ-70,900 ק״מ בשנה! היא חיה כ-30 שנה, ובמהלך החיים עפה כ-2.4 מיליון ק״מ. כל זה בגוף של כ-100 גרם.
+w Arctic_tern | eleven birds that bred in greenland or iceland covered 70900 km (38300 nmi) on average in a year
+
+@ body 3 estimate
+s absurd
+? שרירי הכנפיים של יונה הם 31%–44% ממשקל הגוף שלה. אם לאדם של 70 ק״ג היו ״שרירי כנפיים״ באותו יחס, כמה קילו הם היו שוקלים?
+u ק"ג
+a 26
+e כ-26 ק״ג של שרירי כנפיים! זה מה שצריך כדי להמריא. ועדיין לא היה מספיק: לבני אדם פשוט אין את המבנה הנכון.
+c ממוצע: (31 + 44) ÷ 2 = 37.5%
+c 70 × 0.375 ≈ 26
+h שרירי הכנפיים של יונה: 31%–44% ממשקל הגוף; אדם של 70 ק״ג
+w Pigeon | wing muscles comprise 31–44% of their body weight
+
+@ animals 2 estimate
+s absurd
+? פינגווין קיסרי הולך ברגל אל מושבת הקינון שלו על הקרח. אם הוא הולך בקצב של 1.5 קמ״ש, כמה שעות הליכה יש לו בדרך הארוכה ביותר?
+u שעות
+a 80
+e כ-80 שעות של הליכה בתנאי חורף אנטארקטי! המרחק מגיע עד 120 ק״מ. זה הפינגווין היחיד שמקנן דווקא בחורף.
+c 120 ÷ 1.5 = 80
+h מרחק: 50–120 ק״מ על הקרח; הנחה: קצב הליכה של 1.5 קמ״ש
+w Emperor_penguin | emperor penguins trek 50–120 km (31–75 mi) over the ice to breeding colonies

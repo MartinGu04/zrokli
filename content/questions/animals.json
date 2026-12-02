@@ -4773,5 +4773,117 @@
     "explanation": "כ-11,000 ק״מ בלי הפסקה מעל האוקיינוס השקט – הטיסה הרצופה הארוכה ביותר של ציפור, והמסע הארוך ביותר של חיה בלי לעצור לאכול!",
     "id": "animals-179",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1.5 ק״ג = 1,500 גרם",
+      "1,500 ÷ 0.5 = 3,000"
+    ],
+    "assumptions": [
+      "ביצת יען: כ-1.5 ק״ג; ביצת יונק-דבש דבורה: כחצי גרם"
+    ],
+    "sources": [
+      {
+        "title": "Egg — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Egg",
+        "evidence": [
+          "at 1.5 kg (3.3 lb) and up to 17.8 cm × 14 cm (7.0 in × 5.5 in) , the ostrich egg is the largest egg of any living bird"
+        ]
+      },
+      {
+        "title": "Egg — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Egg",
+        "evidence": [
+          "the bee hummingbird produces the smallest known bird egg, which measures between 6.35–11.4 millimetres (0.250–0.449 in) long and weighs half of a gram"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ביצים של יונק-דבש דבורה – הביצה הקטנה של ציפור – שוקלות ביחד כמו ביצת יען אחת?",
+    "unit": "ביצים",
+    "answer": 3000,
+    "explanation": "כ-3,000 ביצים! ביצת יען שוקלת כ-1.5 ק״ג, וביצת יונק-דבש דבורה רק חצי גרם. חביתה אחת מיען = שלושת אלפים חביתות מיניאטוריות.",
+    "id": "animals-180",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Egg — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Egg",
+        "evidence": [
+          "large fish are capable of producing over 100 million eggs in one spawning"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "דגים גדולים יכולים להטיל כמות עצומה של ביצים בהטלה אחת. יותר מכמה?",
+    "unit": "ביצים",
+    "answer": 100000000,
+    "explanation": "יותר ממאה מיליון ביצים בהטלה אחת! הן נשארות לגורלן בלי שום השגחה של ההורים, ולכן צריך כל כך הרבה.",
+    "id": "animals-181",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Arctic tern — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Arctic_tern",
+        "evidence": [
+          "eleven birds that bred in greenland or iceland covered 70900 km (38300 nmi) on average in a year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים, בממוצע, עפה שחפית קוטב שמקננת בגרינלנד או באיסלנד בשנה אחת?",
+    "unit": "ק\"מ",
+    "answer": 70900,
+    "explanation": "כ-70,900 ק״מ בשנה! היא חיה כ-30 שנה, ובמהלך החיים עפה כ-2.4 מיליון ק״מ. כל זה בגוף של כ-100 גרם.",
+    "id": "animals-182",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "120 ÷ 1.5 = 80"
+    ],
+    "assumptions": [
+      "מרחק: 50–120 ק״מ על הקרח; הנחה: קצב הליכה של 1.5 קמ״ש"
+    ],
+    "sources": [
+      {
+        "title": "Emperor penguin — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emperor_penguin",
+        "evidence": [
+          "emperor penguins trek 50–120 km (31–75 mi) over the ice to breeding colonies"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פינגווין קיסרי הולך ברגל אל מושבת הקינון שלו על הקרח. אם הוא הולך בקצב של 1.5 קמ״ש, כמה שעות הליכה יש לו בדרך הארוכה ביותר?",
+    "unit": "שעות",
+    "answer": 80,
+    "explanation": "כ-80 שעות של הליכה בתנאי חורף אנטארקטי! המרחק מגיע עד 120 ק״מ. זה הפינגווין היחיד שמקנן דווקא בחורף.",
+    "id": "animals-183",
+    "origin": "editorial"
   }
 ]
