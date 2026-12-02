@@ -18598,6 +18598,86 @@
    "notes": []
   }
  },
+ "money-052": {
+  "ok": true,
+  "hash": "8b32ff00c7fc0c0b",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tooth_fairy",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "money-053": {
+  "ok": true,
+  "hash": "d259bdcc84fec224",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Tooth_fairy",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "money-054": {
+  "ok": true,
+  "hash": "709c115c4821c24b",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Coin",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "money-055": {
+  "ok": true,
+  "hash": "e92056ad345f1673",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Credit_card",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "space-001": {
   "ok": true,
   "hash": "cf6e7a8911bfdae9",

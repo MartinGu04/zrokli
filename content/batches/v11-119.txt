@@ -1,0 +1,37 @@
+# v1.1 batch 119 — tooth fairy economics, coins and cards
+
+@ money 2 estimate 2023
+s absurd
+? פיית השיניים בארה״ב: פי כמה עלה התשלום הממוצע לשן מ-1998 עד 2023?
+u פי
+a 4.8
+e כמעט פי 5: מ-1.30 דולר לשן ב-1998 ל-6.23 דולר ב-2023. שיניים חלביות הן, מסתבר, השקעה לא רעה בכלל.
+c 6.23 ÷ 1.30 ≈ 4.8
+h ממוצע לשן: 1.30$ ב-1998; 6.23$ ב-2023
+w Tooth_fairy | the average payout per tooth in the united states rose from $1.30 in 1998 to $6.23 in 2023
+
+@ money 2 fact 2025
+s absurd
+? ב-2025 הבורסה האמריקאית עלתה ב-26%. בכמה אחוזים ירד באותה שנה ״ערך השן״ – התשלום הממוצע של פיית השיניים?
+u אחוז
+a 14
+e ב-14% – מ-5.84 ל-5.01 דולר לשן! בדרך כלל ״מדד השן״ זז יחד עם הבורסה, אבל הפעם הוא הלך לכיוון ההפוך.
+w Tooth_fairy | an exception was 2024 to 2025 when the s&p 500 rose 26 percent while the tooth's value fell 14 percent
+
+@ money 2 estimate
+s everyday
+? פי כמה זמן מחזיק מטבע בשימוש לעומת שטר כסף?
+u פי
+a 7.5
+e פי 7.5 בערך: שטר מחזיק כארבע שנים, ומטבע כ-30 שנה. לכן לפעמים כדאי למדינות להפוך שטר נמוך למטבע.
+c 30 ÷ 4 = 7.5
+h שטר: כארבע שנים; מטבע: כ-30 שנה
+w Coin | banknotes last only about four years, compared with 30 years for a coin
+
+@ money 2 fact 2018
+s surprising
+? כמה כרטיסי אשראי היו בעולם ביוני 2018?
+u כרטיסים
+a 7750000000
+e 7.75 מיליארד – כמעט אחד לכל אדם על פני כדור הארץ באותה תקופה. בפועל, כמובן, יש אנשים עם ארנק מלא כרטיסים ואחרים בלי אף אחד.
+w Credit_card | in june 2018, there were 7.75 billion credit cards in the world
