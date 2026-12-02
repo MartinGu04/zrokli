@@ -3087,5 +3087,200 @@
     "explanation": "רק כ-200 סמ״ר – בערך גודל של גלויה. אפילו בתור לסופר לפני חג יש יותר מקום.",
     "id": "israel-113",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10,452 ק״ג = 10,452,000 גרם",
+      "10,452,000 ÷ 100 ≈ 104,500"
+    ],
+    "assumptions": [
+      "צלחת השיא: 10,452 ק״ג חומוס",
+      "מנה של 100 גרם לאדם"
+    ],
+    "sources": [
+      {
+        "title": "חומוס — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%97%D7%95%D7%9E%D7%95%D7%A1",
+        "evidence": [
+          "שהגיש 10452 קילוגרם של חומוס על צלחת קרמיקה"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "אם מחלקים את צלחת החומוס של שיא העולם, 100 גרם לאדם, כמה אנשים יקבלו מנה?",
+    "unit": "אנשים",
+    "answer": 104500,
+    "explanation": "כ-104 אלף איש – בערך אחוז מכל תושבי ישראל, מצלחת אחת. רק תביאו פיתות.",
+    "id": "israel-114",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8,300,000,000 ÷ 32,450 ≈ 255,800 קמ״ר",
+      "255,800 ÷ 22,072 ≈ 11.6"
+    ],
+    "assumptions": [
+      "צפיפות בני ברק: כ-32,450 תושבים לקמ״ר",
+      "שטח ישראל: 22,072 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Bnei Brak — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bnei_Brak",
+        "evidence": [
+          "density 32450/km 2"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      },
+      {
+        "title": "Geography of Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Israel",
+        "evidence": [
+          "( syrians ) 1154 22072"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כל בני האדם בעולם היו גרים בצפיפות של בני ברק, כמה פעמים שטח ישראל הם היו צריכים?",
+    "unit": "פעמים",
+    "answer": 11.6,
+    "explanation": "כ-11.6 פעמים שטח ישראל – בערך גודל של בריטניה, לכל האנושות. שאר כדור הארץ היה פנוי לגמרי. חניה, לעומת זאת, עדיין לא הייתה.",
+    "id": "israel-115",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "187 מטר ÷ 1 מטר בשנה ≈ 187"
+    ],
+    "assumptions": [
+      "ירידה של כמטר בשנה (העשור האחרון)",
+      "גובה המגדל העגול: 187 מטר"
+    ],
+    "sources": [
+      {
+        "title": "ים המלח — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%9D_%D7%94%D7%9E%D7%9C%D7%97",
+        "evidence": [
+          "קצב הירידה השנתי של מפלס מי הים בעשור האחרון הוא מעט יותר ממטר לשנה"
+        ]
+      },
+      {
+        "title": "Azrieli Center — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Azrieli_Center",
+        "evidence": [
+          "height roof circular: 187 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בקצב של השנים האחרונות, כמה שנים ייקח לים המלח לרדת בעוד גובה של מגדל עזריאלי העגול?",
+    "unit": "שנים",
+    "answer": 187,
+    "explanation": "כ-187 שנה, בקצב של קצת יותר ממטר בשנה. כלומר ים המלח ״מאבד קומה״ בכל שלוש שנים בערך.",
+    "id": "israel-116",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5 מ״מ − 1 מ״מ = 4 מ״מ בשנה",
+      "4 × 80 = 320 מ״מ = 32"
+    ],
+    "assumptions": [
+      "הלוח הערבי נע כ-5 מ״מ בשנה, הלוח הלבנטיני כ-1 מ״מ בשנה"
+    ],
+    "sources": [
+      {
+        "title": "ים המלח — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%9D_%D7%94%D7%9E%D7%9C%D7%97",
+        "evidence": [
+          "נע במהירות של כ-5 מילימטרים לשנה בעוד שהלוח הלבנטיני (ממערב לבקע) נע כ-1 מילימטר בשנה"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בכמה סנטימטרים זזים הלוחות הטקטוניים של ירדן וישראל זה ביחס לזה במשך 80 שנה?",
+    "unit": "ס\"מ",
+    "answer": 32,
+    "explanation": "כ-32 ס״מ! הלוח הערבי זוחל צפונה מהר יותר מהלוח שלנו, ולאורך בקע ים המלח הם מחליקים זה ליד זה. לאט, אבל בלי הפסקה.",
+    "id": "israel-117",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3,800 ליטר × 10,000,000 = 38,000,000,000 ליטר ביום",
+      "4,000,000,000,000 ÷ 38,000,000,000 ≈ 105"
+    ],
+    "assumptions": [
+      "טביעת מים ממוצעת לאדם: כ-3,800 ליטר ביום",
+      "נפח הכנרת: כ-4 קמ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Water footprint — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Water_footprint",
+        "evidence": [
+          "liters per person per day"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "water volume 4 km 3"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "לכמה ימים הייתה מספיקה כל הכנרת, אם הייתה צריכה לספק את כל ״טביעת המים״ של תושבי ישראל?",
+    "unit": "ימים",
+    "answer": 105,
+    "explanation": "כ-105 ימים בלבד! כל המים שמושקעים באוכל ובמוצרים שלנו גדולים פי כמה מהכנרת. רוב המים שלנו מגיעים בעצם מחו״ל – בתוך האוכל.",
+    "id": "israel-118",
+    "origin": "editorial"
   }
 ]

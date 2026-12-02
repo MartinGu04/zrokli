@@ -2156,5 +2156,35 @@
     "manualCheck": "Source: \"the surface of the human body houses roughly 10^12 bacteria\" (rendered \"10 12\") = one trillion.",
     "id": "body-079",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5 ליטר בדקה = 5 ליטר ב-60 שניות",
+      "1.5 ÷ 5 × 60 = 18"
+    ],
+    "assumptions": [
+      "תפוקת לב במנוחה: כ-5 ליטר בדקה"
+    ],
+    "sources": [
+      {
+        "title": "Cardiac output — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cardiac_output",
+        "evidence": [
+          "the cardiac output at rest averages about 5 l/min"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה שניות לוקח ללב שלכם, במנוחה, לשאוב כמות דם של בקבוק מים גדול (1.5 ליטר)?",
+    "unit": "שניות",
+    "answer": 18,
+    "explanation": "כ-18 שניות! הלב שלכם מעביר בקבוק וחצי כל חצי דקה – גם עכשיו, גם כשאתם ישנים.",
+    "id": "body-080",
+    "origin": "editorial"
   }
 ]

@@ -1714,5 +1714,43 @@
     "explanation": "כ-114 מיליון ערוצים. ורובם, סטטיסטית, העלו סרטון אחד של חתול ונעלמו.",
     "id": "tech-068",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "0.0476 מטר בשנייה × 2,700 שניות ≈ 128.5 מטר סרט בקלטת",
+      "384,399,000 ÷ 128.5 ≈ 2,990,000"
+    ],
+    "assumptions": [
+      "סרט מגנטי זז ב-4.76 ס״מ בשנייה, 45 דקות לכל צד (שני הצדדים על אותו סרט)",
+      "המרחק הממוצע לירח"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (speed) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(speed)",
+        "evidence": [
+          "compact cassette tape speed"
+        ]
+      },
+      {
+        "title": "Moon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moon",
+        "evidence": [
+          "semi-major axis 384399 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קלטות של 90 דקות צריך כדי למתוח סרט מגנטי מכאן ועד הירח?",
+    "unit": "קלטות",
+    "answer": 3000000,
+    "explanation": "כ-3 מיליון קלטות. ומישהו יצטרך לגלגל את כולן חזרה עם עיפרון.",
+    "id": "tech-069",
+    "origin": "editorial"
   }
 ]

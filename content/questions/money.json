@@ -1083,5 +1083,42 @@
     "explanation": "2,781 – בערך אחד לכל שלושה מיליון בני אדם. כלומר בישראל, סטטיסטית, היו צריכים להיות שלושה. מי מכיר?",
     "id": "money-042",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "275,000,000 × 15,140 ≈ 4,160,000,000,000"
+    ],
+    "assumptions": [
+      "275 מיליון קופסאות שנמכרו",
+      "15,140 דולר מונופול בכל קופסה אמריקאית קלאסית"
+    ],
+    "sources": [
+      {
+        "title": "Monopoly (game) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Monopoly_(game)",
+        "evidence": [
+          "the game had sold 275 million copies worldwide"
+        ]
+      },
+      {
+        "title": "Monopoly (game) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Monopoly_(game)",
+        "evidence": [
+          "included a total of $15140 in the following denominations"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה דולר של כסף מונופול יש בסך הכול בכל קופסאות המונופול שנמכרו אי פעם?",
+    "unit": "דולר",
+    "answer": 4200000000000,
+    "explanation": "כ-4.2 טריליון ״דולר״ – ובכל משחק, איכשהו, הכסף נגמר דווקא לכם. ודווקא כשנוחתים על הרחוב היקר.",
+    "id": "money-043",
+    "origin": "editorial"
   }
 ]

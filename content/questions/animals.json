@@ -2588,5 +2588,42 @@
     "explanation": "פי 3.8 בערך – 5 ק״ג מול כ-1.3 ק״ג. ובכל זאת, אתם אלה שקוראים את השאלה. (טוב, הפיל זוכר יותר טוב.)",
     "id": "animals-099",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "300 ק״ג ÷ 0.22 ק״ג ≈ 1,364"
+    ],
+    "assumptions": [
+      "פיל אוכל עד 300 ק״ג ביום",
+      "ביג מק שוקל 220 גרם"
+    ],
+    "sources": [
+      {
+        "title": "Elephant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elephant",
+        "evidence": [
+          "they can eat as much as 300 kg (660 lb) of food"
+        ]
+      },
+      {
+        "title": "Big Mac — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Big_Mac",
+        "evidence": [
+          "per 1 sandwich 7.6 oz (220 g)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ביג מקים ביום צריך כדי להאכיל פיל רעב, לפי משקל?",
+    "unit": "ביג מקים",
+    "answer": 1360,
+    "explanation": "כ-1,360 ביג מקים ביום. וזה עוד לפני שהוא ביקש צ׳יפס. (פיל אמיתי, כמובן, מעדיף עשב.)",
+    "id": "animals-100",
+    "origin": "editorial"
   }
 ]

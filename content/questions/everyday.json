@@ -1680,5 +1680,68 @@
     "explanation": "כ-84 שעות – שלושה וחצי ימים בלי לישון. בערך כמו לראות שלוש עונות של סדרה. רק בלי פרסומות, ועם הרבה יותר נסיכים רוסים.",
     "id": "everyday-064",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Lego — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lego",
+        "evidence": [
+          "which represents a stack 3591 metres (11781 ft) in height"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "לאיזה גובה, במטרים, אפשר לערום לבני לגו לפני שהלבנה התחתונה תתמוטט מהמשקל?",
+    "unit": "מטרים",
+    "answer": 3591,
+    "explanation": "3,591 מטר – גבוה יותר מהחרמון! אז הבעיה עם מגדל לגו עד השמיים היא לא הלבנים. זה הסבלנות.",
+    "id": "everyday-065",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4,000,000,000 × 4 ס״מ = 16,000,000,000 ס״מ = 160,000 ק״מ",
+      "160,000 ÷ 40,075 ≈ 4"
+    ],
+    "assumptions": [
+      "יותר מ-4 מיליארד דמויות לגו",
+      "דמות לגו בגובה 4 ס״מ"
+    ],
+    "sources": [
+      {
+        "title": "Lego minifigure — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lego_minifigure",
+        "evidence": [
+          "with over 4 billion produced worldwide as of 2020",
+          "the height of a typical minifigure is 4 centimetres"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "circumference 40075 .017 km equatorial"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם מסדרים בשורה, ראש לרגליים, את כל דמויות הלגו שיוצרו עד 2020, כמה פעמים השורה תקיף את כדור הארץ?",
+    "unit": "פעמים",
+    "answer": 4,
+    "explanation": "בערך 4 פעמים! 160 אלף ק״מ של אנשים קטנים מפלסטיק, עם חיוך מצויר ושיער שאפשר להוריד.",
+    "id": "everyday-066",
+    "origin": "editorial",
+    "year": 2020
   }
 ]
