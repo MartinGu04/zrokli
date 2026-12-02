@@ -5088,6 +5088,126 @@
    "notes": []
   }
  },
+ "animals-154": {
+  "ok": true,
+  "hash": "0342fb990ccdc5f3",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Dung_beetle",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "animals-155": {
+  "ok": true,
+  "hash": "dcdf528897912bcf",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sloth",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "animals-156": {
+  "ok": true,
+  "hash": "e9ed4c1bb4727bfe",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Alpheidae",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "animals-157": {
+  "ok": true,
+  "hash": "918091d968e9a4c7",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Mantis_shrimp",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "animals-158": {
+  "ok": true,
+  "hash": "1197186e3390f06b",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Koala",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "animals-159": {
+  "ok": true,
+  "hash": "18e0e458f07a444c",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Honey",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "body-001": {
   "ok": true,
   "hash": "39f4cbf59e55f0ee",
@@ -7931,6 +8051,26 @@
    "value": "n/a",
    "unit": "n/a",
    "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "body-135": {
+  "ok": true,
+  "hash": "ae29857078fcf287",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Randy_Gardner_sleep_deprivation_experiment",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
    "year": "n/a",
    "evidence": "ok",
    "notes": []
@@ -13190,6 +13330,56 @@
    "unit": "n/a",
    "calc": "n/a",
    "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "food-107": {
+  "ok": true,
+  "hash": "80bb17a11a503c65",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Carolina_Reaper",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Tabasco_sauce",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "food-108": {
+  "ok": true,
+  "hash": "311801a1f46a3ad5",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Nathan's_Hot_Dog_Eating_Contest",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Nathan's_Hot_Dog_Eating_Contest",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "ok",
    "evidence": "ok",
    "notes": []
   }
@@ -28447,6 +28637,26 @@
    "value": "ok",
    "unit": "n/a",
    "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-202": {
+  "ok": true,
+  "hash": "62e27b249684ab88",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Library_of_Congress",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
    "year": "n/a",
    "evidence": "ok",
    "notes": []

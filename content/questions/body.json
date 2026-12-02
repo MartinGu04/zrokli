@@ -3847,5 +3847,28 @@
     "explanation": "כ-36 דקות ביום! פגים משהקים כ-2.5% מהזמן. לפי אחת ההשערות, זה שריד מה״גמיעה״ של דו-חיים, כי הריאות שלהם עוד לא התפתחו לגמרי.",
     "id": "body-134",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Randy Gardner sleep deprivation experiment — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Randy_Gardner_sleep_deprivation_experiment",
+        "evidence": [
+          "gardner stayed awake for 11 days and 25 minutes (264.4 hours)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בניסוי מפורסם בשנות ה-60, נער בן 17 נשאר ער ברצף, בלי לישון בכלל. כמה שעות?",
+    "unit": "שעות",
+    "answer": 264,
+    "explanation": "264.4 שעות – 11 ימים ו-25 דקות! השיא שלו נשבר מאז כמה פעמים, אבל אל תנסו את זה בבית: זה מסוכן.",
+    "id": "body-135",
+    "origin": "editorial"
   }
 ]

@@ -5436,5 +5436,35 @@
     "explanation": "בערך פי 35 – כ-12,000 מטר בשנייה! יהלום קשיח מאוד, וזה בערך הכי מהר שקול יכול לנוע בתנאים רגילים.",
     "id": "world-201",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,349 ÷ 5 ≈ 270 שעות",
+      "270 ÷ 24 ≈ 11.2 → 11"
+    ],
+    "assumptions": [
+      "אורך המדפים: כ-1,349 ק״מ; הליכה רצופה ב-5 קמ״ש"
+    ],
+    "sources": [
+      {
+        "title": "Library of Congress — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Library_of_Congress",
+        "evidence": [
+          "its collection fills about 838 mi (1349 km) of bookshelves"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ספריית הקונגרס בוושינגטון: אם הולכים לאורך כל המדפים שלה בהליכה רגילה של 5 קמ״ש, בלי לעצור, כמה ימים זה ייקח?",
+    "unit": "ימים",
+    "answer": 11,
+    "explanation": "כ-11 ימים של הליכה רצופה, יום ולילה! המדפים שם משתרעים על כ-1,349 ק״מ, ועליהם יותר מ-167 מיליון פריטים.",
+    "id": "world-202",
+    "origin": "editorial"
   }
 ]

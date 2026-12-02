@@ -4138,5 +4138,143 @@
     "explanation": "יותר מ-3,200 שנה! וסקוויות הן לא רק זקנות: הן מגיעות בממוצע לגובה של 50–85 מטר, עם גזע בקוטר של 6–8 מטר.",
     "id": "animals-153",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Dung beetle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dung_beetle",
+        "evidence": [
+          "can pull 1141 times their own body weight, the equivalent of an average person pulling six double-decker buses full of people"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "חיפושית זבל זכר מושכת פי 1,141 ממשקל הגוף שלה. אם אדם ממוצע היה חזק כמוה, כמה אוטובוסים דו-קומתיים מלאים באנשים הוא היה גורר?",
+    "unit": "אוטובוסים",
+    "answer": 6,
+    "explanation": "שישה אוטובוסים דו-קומתיים, מלאים בנוסעים! והכול בשביל לגרור כדור של צואה. לכל אחד יש את התחביבים שלו.",
+    "id": "animals-154",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sloth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sloth",
+        "evidence": [
+          "sloths descend about once every eight days to defecate on the ground"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "עצלן יורד מהעץ רק כדי לעשות את צרכיו על הקרקע. אחת לכמה ימים, בערך?",
+    "unit": "ימים",
+    "answer": 8,
+    "explanation": "פעם בשמונה ימים בערך! זה מסע מסוכן ואיטי, ומדענים עדיין מתווכחים למה הוא בכלל טורח לרדת.",
+    "id": "animals-155",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Alpheidae — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alpheidae",
+        "evidence": [
+          "a temperature of the emitter over 5000 k (4700 °c) would be required"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "שרימפס האקדח סוגר את הצבת כל כך מהר שנוצרת בועה שמבזיקה באור. לפי ההבזק, לכמה מעלות צלזיוס היא מגיעה?",
+    "unit": "מעלות",
+    "answer": 4700,
+    "explanation": "כ-4,700 מעלות – כמעט כמו פני השמש (כ-5,500)! והכול מצבת של שרימפס קטן מתחת למים.",
+    "id": "animals-156",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Mantis shrimp — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mantis_shrimp",
+        "evidence": [
+          "speeds of 23 m/s (83 km/h ; 51 mph ) from a standing start"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "באיזו מהירות, בקמ״ש, מכה שרימפס גמל-שלמה בטרף שלו?",
+    "unit": "קמ\"ש",
+    "answer": 83,
+    "explanation": "83 קמ״ש, מעמידה! התאוצה של המכה גדולה פי 10,400 מכוח המשיכה. בזכותה הוא מנפץ קונכיות של חלזונות וסרטנים.",
+    "id": "animals-157",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Koala — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Koala",
+        "evidence": [
+          "koalas are largely sedentary and sleep up to twenty hours a day"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה שעות ביממה, לכל היותר, ישנה קואלה?",
+    "unit": "שעות",
+    "answer": 20,
+    "explanation": "עד 20 שעות ביום! עלי האקליפטוס שהיא אוכלת מזינים מעט ורעילים, אז היא חוסכת אנרגיה. בעצם, היא כל הזמן בשבת.",
+    "id": "animals-158",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Honey — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Honey",
+        "evidence": [
+          "collecting this quantity in nectar can require visits to more than one thousand flowers"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "דבורה ממלאת את ״קיבת הדבש״ שלה בצוף. לביקור בכמה פרחים היא עשויה להזדקק כדי למלא אותה פעם אחת?",
+    "unit": "פרחים",
+    "answer": 1000,
+    "explanation": "יותר מאלף פרחים! זה יכול לקחת לה יותר משעה של עבודה בלי הפסקה – רק כדי למלא ״מיכל״ אחד. תחשבו על זה כשאתם מורחים דבש על חלה.",
+    "id": "animals-159",
+    "origin": "editorial"
   }
 ]

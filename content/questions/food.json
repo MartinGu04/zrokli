@@ -2995,5 +2995,80 @@
     "explanation": "יותר מ-99%! האקרילאמיד נוצר במאכלים עמילניים שמתחממים מעל 120 מעלות, ואת החום הזה מקבל בעיקר הקרום.",
     "id": "food-106",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "טבסקו בממוצע: (2,500 + 5,000) ÷ 2 = 3,750",
+      "1,641,183 ÷ 3,750 ≈ 438"
+    ],
+    "assumptions": [
+      "קרולינה ריפר: 1,641,183 SHU בממוצע; טבסקו: 2,500–5,000 SHU"
+    ],
+    "sources": [
+      {
+        "title": "Carolina Reaper — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Carolina_Reaper",
+        "evidence": [
+          "scoville scale 1641183 average shu"
+        ]
+      },
+      {
+        "title": "Tabasco sauce — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tabasco_sauce",
+        "evidence": [
+          "scoville scale 2500–5000 shu"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה חריף הפלפל ״קרולינה ריפר״ מרוטב טבסקו רגיל?",
+    "unit": "פי",
+    "answer": 438,
+    "explanation": "בערך פי 438! לפי סולם סקוביל, קרולינה ריפר מגיע בממוצע ל-1.64 מיליון יחידות, וטבסקו ל-2,500–5,000 בלבד. מומלץ להחזיק כוס חלב קרוב.",
+    "id": "food-107",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10 דקות = 600 שניות",
+      "600 ÷ 66 ≈ 9.1"
+    ],
+    "assumptions": [
+      "66 נקניקיות ב-10 דקות"
+    ],
+    "sources": [
+      {
+        "title": "Nathan's Hot Dog Eating Contest — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nathan's_Hot_Dog_Eating_Contest",
+        "evidence": [
+          "joey chestnut, who ate 66 hot dogs in the 2026 contest"
+        ]
+      },
+      {
+        "title": "Nathan's Hot Dog Eating Contest — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nathan's_Hot_Dog_Eating_Contest",
+        "evidence": [
+          "since 2008, 10 minutes"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2026,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בתחרות אכילת הנקניקיות המפורסמת בניו יורק, האלוף אכל 66 נקניקיות בלחמנייה ב-2026. כמה שניות, בממוצע, לקחה לו כל אחת?",
+    "unit": "שניות",
+    "answer": 9.1,
+    "explanation": "כ-9 שניות לנקניקייה, כולל הלחמנייה! התחרות נמשכת עשר דקות בדיוק. רוב האנשים צריכים יותר זמן רק כדי לבחור רוטב.",
+    "id": "food-108",
+    "origin": "editorial"
   }
 ]

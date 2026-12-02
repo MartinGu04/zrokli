@@ -1,0 +1,92 @@
+# v1.1 batch 135 — absurd champions of the animal and human world
+
+@ animals 2 fact
+s absurd
+? חיפושית זבל זכר מושכת פי 1,141 ממשקל הגוף שלה. אם אדם ממוצע היה חזק כמוה, כמה אוטובוסים דו-קומתיים מלאים באנשים הוא היה גורר?
+u אוטובוסים
+a 6
+e שישה אוטובוסים דו-קומתיים, מלאים בנוסעים! והכול בשביל לגרור כדור של צואה. לכל אחד יש את התחביבים שלו.
+w Dung_beetle | can pull 1141 times their own body weight, the equivalent of an average person pulling six double-decker buses full of people
+
+@ body 3 fact
+s absurd
+? בניסוי מפורסם בשנות ה-60, נער בן 17 נשאר ער ברצף, בלי לישון בכלל. כמה שעות?
+u שעות
+a 264
+e 264.4 שעות – 11 ימים ו-25 דקות! השיא שלו נשבר מאז כמה פעמים, אבל אל תנסו את זה בבית: זה מסוכן.
+w Randy_Gardner_sleep_deprivation_experiment | gardner stayed awake for 11 days and 25 minutes (264.4 hours)
+
+@ food 3 estimate
+s absurd
+? פי כמה חריף הפלפל ״קרולינה ריפר״ מרוטב טבסקו רגיל?
+u פי
+a 438
+e בערך פי 438! לפי סולם סקוביל, קרולינה ריפר מגיע בממוצע ל-1.64 מיליון יחידות, וטבסקו ל-2,500–5,000 בלבד. מומלץ להחזיק כוס חלב קרוב.
+c טבסקו בממוצע: (2,500 + 5,000) ÷ 2 = 3,750
+c 1,641,183 ÷ 3,750 ≈ 438
+h קרולינה ריפר: 1,641,183 SHU בממוצע; טבסקו: 2,500–5,000 SHU
+w Carolina_Reaper | scoville scale 1641183 average shu
+w Tabasco_sauce | scoville scale 2500–5000 shu
+
+@ food 2 estimate 2026
+s absurd
+? בתחרות אכילת הנקניקיות המפורסמת בניו יורק, האלוף אכל 66 נקניקיות בלחמנייה ב-2026. כמה שניות, בממוצע, לקחה לו כל אחת?
+u שניות
+a 9.1
+e כ-9 שניות לנקניקייה, כולל הלחמנייה! התחרות נמשכת עשר דקות בדיוק. רוב האנשים צריכים יותר זמן רק כדי לבחור רוטב.
+c 10 דקות = 600 שניות
+c 600 ÷ 66 ≈ 9.1
+h 66 נקניקיות ב-10 דקות
+w Nathan's_Hot_Dog_Eating_Contest | joey chestnut, who ate 66 hot dogs in the 2026 contest
+w Nathan's_Hot_Dog_Eating_Contest | since 2008, 10 minutes
+
+@ animals 2 fact
+s absurd
+? עצלן יורד מהעץ רק כדי לעשות את צרכיו על הקרקע. אחת לכמה ימים, בערך?
+u ימים
+a 8
+e פעם בשמונה ימים בערך! זה מסע מסוכן ואיטי, ומדענים עדיין מתווכחים למה הוא בכלל טורח לרדת.
+w Sloth | sloths descend about once every eight days to defecate on the ground
+
+@ animals 3 fact
+s absurd
+? שרימפס האקדח סוגר את הצבת כל כך מהר שנוצרת בועה שמבזיקה באור. לפי ההבזק, לכמה מעלות צלזיוס היא מגיעה?
+u מעלות
+a 4700
+e כ-4,700 מעלות – כמעט כמו פני השמש (כ-5,500)! והכול מצבת של שרימפס קטן מתחת למים.
+w Alpheidae | a temperature of the emitter over 5000 k (4700 °c) would be required
+
+@ animals 2 fact
+s absurd
+? באיזו מהירות, בקמ״ש, מכה שרימפס גמל-שלמה בטרף שלו?
+u קמ"ש
+a 83
+e 83 קמ״ש, מעמידה! התאוצה של המכה גדולה פי 10,400 מכוח המשיכה. בזכותה הוא מנפץ קונכיות של חלזונות וסרטנים.
+w Mantis_shrimp | speeds of 23 m/s (83 km/h ; 51 mph ) from a standing start
+
+@ animals 1 fact
+s absurd
+? כמה שעות ביממה, לכל היותר, ישנה קואלה?
+u שעות
+a 20
+e עד 20 שעות ביום! עלי האקליפטוס שהיא אוכלת מזינים מעט ורעילים, אז היא חוסכת אנרגיה. בעצם, היא כל הזמן בשבת.
+w Koala | koalas are largely sedentary and sleep up to twenty hours a day
+
+@ world 3 estimate
+s absurd
+? ספריית הקונגרס בוושינגטון: אם הולכים לאורך כל המדפים שלה בהליכה רגילה של 5 קמ״ש, בלי לעצור, כמה ימים זה ייקח?
+u ימים
+a 11
+e כ-11 ימים של הליכה רצופה, יום ולילה! המדפים שם משתרעים על כ-1,349 ק״מ, ועליהם יותר מ-167 מיליון פריטים.
+c 1,349 ÷ 5 ≈ 270 שעות
+c 270 ÷ 24 ≈ 11.2 → 11
+h אורך המדפים: כ-1,349 ק״מ; הליכה רצופה ב-5 קמ״ש
+w Library_of_Congress | its collection fills about 838 mi (1349 km) of bookshelves
+
+@ animals 2 fact
+s absurd
+? דבורה ממלאת את ״קיבת הדבש״ שלה בצוף. לביקור בכמה פרחים היא עשויה להזדקק כדי למלא אותה פעם אחת?
+u פרחים
+a 1000
+e יותר מאלף פרחים! זה יכול לקחת לה יותר משעה של עבודה בלי הפסקה – רק כדי למלא ״מיכל״ אחד. תחשבו על זה כשאתם מורחים דבש על חלה.
+w Honey | collecting this quantity in nectar can require visits to more than one thousand flowers
