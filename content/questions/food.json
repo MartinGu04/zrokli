@@ -2351,5 +2351,53 @@
     "explanation": "פי 72! קילו עגבניות – כ-214 ליטר. קילו בקר – כ-15,400. אז שקשוקה היא לא רק טעימה, היא גם חסכונית.",
     "id": "food-086",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hot dog — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hot_dog",
+        "evidence": [
+          "the world's longest hot dog stretched 60 meters (197 ft)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2006,
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר אורכה של הנקניקייה הארוכה בעולם, שהוכנה ב-2006?",
+    "unit": "מטרים",
+    "answer": 60,
+    "explanation": "60 מטר של נקניקייה, בלחמנייה של 60.3 מטר! בערך חצי מגרש כדורגל. החרדל, כנראה, הגיע במשאית.",
+    "id": "food-087",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hamburger — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hamburger",
+        "evidence": [
+          "the $295 le burger extravagant"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2012,
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה דולר עלה ההמבורגר היקר בעולם לפי שיא גינס ב-2012?",
+    "unit": "דולר",
+    "answer": 295,
+    "explanation": "295 דולר להמבורגר אחד! עם כמהין, קוויאר ועלי זהב. מה שבטוח – הוא לא הגיע עם צ׳יפס בחינם.",
+    "id": "food-088",
+    "origin": "editorial"
   }
 ]

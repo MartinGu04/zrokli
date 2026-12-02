@@ -4043,6 +4043,46 @@
    "notes": []
   }
  },
+ "animals-104": {
+  "ok": true,
+  "hash": "0501107f9bc3a04f",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "animals-105": {
+  "ok": true,
+  "hash": "da0f74df21ad4be5",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "body-001": {
   "ok": true,
   "hash": "39f4cbf59e55f0ee",
@@ -9229,6 +9269,46 @@
    "unit": "n/a",
    "calc": "ok",
    "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "food-087": {
+  "ok": true,
+  "hash": "d8739237868da357",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hot_dog",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "food-088": {
+  "ok": true,
+  "hash": "25670fc96cdb5de3",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hamburger",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "ok",
    "evidence": "ok",
    "notes": []
   }
@@ -14709,6 +14789,51 @@
    "notes": []
   }
  },
+ "space-087": {
+  "ok": true,
+  "hash": "5a9fd9a3b9dc4a8a",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "space-088": {
+  "ok": true,
+  "hash": "5c1602a8c2c551f5",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "tech-001": {
   "ok": true,
   "hash": "823150a47344561c",
@@ -18471,6 +18596,71 @@
    "unit": "n/a",
    "calc": "ok",
    "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-113": {
+  "ok": true,
+  "hash": "b679ff856c92d2bc",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-114": {
+  "ok": true,
+  "hash": "c18ed78b7f48ae34",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-115": {
+  "ok": true,
+  "hash": "13aba5a2b1447c29",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "ok",
    "evidence": "ok",
    "notes": []
   }

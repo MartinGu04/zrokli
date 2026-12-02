@@ -2318,5 +2318,72 @@
     "explanation": "כ-37,500 ק״מ – כמעט הקפה שלמה של כדור הארץ, בזמן שעצמתם את העיניים. אז לא, לא פספסתם כלום. האור כן.",
     "id": "space-086",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3,664,883 ÷ 2,500 ≈ 1,466"
+    ],
+    "assumptions": [
+      "נפח בניין ההרכבה (VAB) בפלורידה: כ-3.66 מיליון מ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "volume of the nasa 's vehicle assembly building"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה בריכות אולימפיות נכנסות בבניין הענק שבו נאס״א הרכיבה את הטילים לירח?",
+    "unit": "בריכות",
+    "answer": 1470,
+    "explanation": "כ-1,470 בריכות! הבניין כל כך גדול שלפעמים נוצרים בו עננים מתחת לתקרה. ממש מזג אוויר פנימי.",
+    "id": "space-087",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4,500,000,000 ÷ 250,000,000 = 18"
+    ],
+    "assumptions": [
+      "גיל כדור הארץ: כ-4.5 מיליארד שנה",
+      "שנה גלקטית: כ-250 מיליון שנה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "the length of one galactic year or cosmic year",
+          "the age of the earth by our best estimates"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בת כמה ״שנים גלקטיות״ היא כדור הארץ – כמה פעמים השמש הקיפה את מרכז הגלקסיה מאז שנוצר?",
+    "unit": "סיבובים",
+    "answer": 18,
+    "explanation": "רק כ-18 סיבובים! כל ״שנה גלקטית״ נמשכת כ-250 מיליון שנה. בפעם הקודמת שהיינו באותה נקודה בגלקסיה – עוד לא היו דינוזאורים.",
+    "id": "space-088",
+    "origin": "editorial"
   }
 ]

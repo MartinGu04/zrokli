@@ -1,0 +1,96 @@
+# v1.1 batch 24 — oil pools, dinosaurs vs whales, galactic years
+
+@ world 3 estimate 2009
+s absurd
+? כמה בריכות אולימפיות של נפט שאב העולם בכל יום, בשנת 2009?
+u בריכות
+a 4950
+e כ-4,950 בריכות נפט ביום. אם הייתם שוחים בכל אחת שעה, הייתם צריכים יותר מחצי שנה בשביל יום אחד של נפט.
+c 3,843,000,000,000 ק״ג ÷ 850 ק״ג למ״ק ≈ 4,520,000,000 מ״ק בשנה
+c 4,520,000,000 ÷ 365 ≈ 12,400,000 מ״ק ביום
+c 12,400,000 ÷ 2,500 ≈ 4,950
+h הפקת נפט עולמית ב-2009: 3,843 מיליון טון
+h צפיפות נפט גולמי: כ-850 ק״ג למ״ק
+w Orders_of_magnitude_(mass) | world crude oil production in 2009 (3843 mt)
+w Olympic-size_swimming_pool | volume 2500000 l (2500 m 3
+
+@ animals 2 estimate
+s surprising
+? פי כמה הלווייתן הכחול הגדול ביותר כבד מהדינוזאור הכבד ביותר שידוע לנו?
+u פי
+a 2.5
+e פי 2.5! הלווייתן הכחול – 180 טון, הארגנטינוזאורוס – 73 טון. כלומר החיה הכי כבדה שחיה אי פעם שוחה איתנו בים, עכשיו.
+c 180 ÷ 73 ≈ 2.5
+h לווייתן כחול: 180 טון
+h ארגנטינוזאורוס: 73 טון
+w Orders_of_magnitude_(mass) | largest dinosaur , argentinosaurus (73 tonnes) | largest animal ever, a blue whale (180 tonnes)
+
+@ animals 3 estimate
+s surprising
+? פי כמה כל הדגים באוקיינוסים כבדים, ביחד, מכל בני האדם בעולם?
+u פי
+a 2.4
+e בערך פי 2.4! ויש עוד הרבה מקום לוויכוח, כי ההערכה לדגים נעה בין 0.8 ל-2.1 מיליארד טון. אבל בכל מקרה – הדגים מנצחים.
+c (0.8 + 2.1) ÷ 2 ≈ 1.45 × 10¹² ק״ג
+c 1,450,000,000,000 ÷ 600,000,000,000 ≈ 2.4
+h ביומסה עולמית של דגים: 0.8–2.1 טריליון ק״ג (אמצע הטווח)
+h מסה של כל בני האדם: 6×10¹¹ ק״ג
+w Orders_of_magnitude_(mass) | global biomass of fish | total mass of the world's human population
+
+@ world 2 estimate
+s surprising
+? כמה פירמידות גיזה של בטון יצקו בסכר הגדול בעולם, סכר שלושת הנקיקים בסין?
+u פירמידות
+a 10
+e כ-10 פירמידות של בטון! הפרעונים בנו אחת בעשרים שנה. סין יצקה עשר בסכר אחד.
+c 60,000,000,000 ÷ 6,000,000,000 = 10
+h בטון בסכר: כ-6×10¹⁰ ק״ג
+h הפירמידה הגדולה: כ-6×10⁹ ק״ג
+w Orders_of_magnitude_(mass) | amount of concrete in the three gorges dam , the world's largest concrete structure | 6 × 10 9 kg great pyramid of giza
+
+@ space 2 estimate
+s absurd
+? כמה בריכות אולימפיות נכנסות בבניין הענק שבו נאס״א הרכיבה את הטילים לירח?
+u בריכות
+a 1470
+e כ-1,470 בריכות! הבניין כל כך גדול שלפעמים נוצרים בו עננים מתחת לתקרה. ממש מזג אוויר פנימי.
+c 3,664,883 ÷ 2,500 ≈ 1,466
+h נפח בניין ההרכבה (VAB) בפלורידה: כ-3.66 מיליון מ״ק
+w Orders_of_magnitude_(volume) | volume of the nasa 's vehicle assembly building
+w Olympic-size_swimming_pool | volume 2500000 l (2500 m 3
+
+@ space 3 estimate
+s surprising
+? בת כמה ״שנים גלקטיות״ היא כדור הארץ – כמה פעמים השמש הקיפה את מרכז הגלקסיה מאז שנוצר?
+u סיבובים
+a 18
+e רק כ-18 סיבובים! כל ״שנה גלקטית״ נמשכת כ-250 מיליון שנה. בפעם הקודמת שהיינו באותה נקודה בגלקסיה – עוד לא היו דינוזאורים.
+c 4,500,000,000 ÷ 250,000,000 = 18
+h גיל כדור הארץ: כ-4.5 מיליארד שנה
+h שנה גלקטית: כ-250 מיליון שנה
+w Orders_of_magnitude_(time) | the length of one galactic year or cosmic year | the age of the earth by our best estimates
+
+@ world 2 fact 1940
+s other
+? באיזו שנה אמורה להיפתח ״קריפטת הציוויליזציה״ – קפסולת זמן שנאטמה בארה״ב ב-1940?
+u שנה
+a 8113
+e בשנת 8113! בפנים יש, בין השאר, תסריט של ״חלף עם הרוח״ ובקבוק בירה. נקווה שמישהו עוד יזכור לפתוח.
+m Source: "the approximate lifespan of time capsule crypt of civilization, 28 may 1940 – 28 may 8113".
+w Orders_of_magnitude_(time) | the approximate lifespan of time capsule crypt of civilization , 28 may 1940 – 28 may 8113
+
+@ food 2 fact 2006
+s other
+? כמה מטר אורכה של הנקניקייה הארוכה בעולם, שהוכנה ב-2006?
+u מטרים
+a 60
+e 60 מטר של נקניקייה, בלחמנייה של 60.3 מטר! בערך חצי מגרש כדורגל. החרדל, כנראה, הגיע במשאית.
+w Hot_dog | the world's longest hot dog stretched 60 meters (197 ft)
+
+@ food 2 fact 2012
+s other
+? כמה דולר עלה ההמבורגר היקר בעולם לפי שיא גינס ב-2012?
+u דולר
+a 295
+e 295 דולר להמבורגר אחד! עם כמהין, קוויאר ועלי זהב. מה שבטוח – הוא לא הגיע עם צ׳יפס בחינם.
+w Hamburger | the $295 le burger extravagant

@@ -2719,5 +2719,68 @@
     "explanation": "כ-925 אלף שנים של שינה – בכל יום! חתולי העולם ישנים ביום אחד יותר מכל ההיסטוריה של המין האנושי.",
     "id": "animals-103",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "180 ÷ 73 ≈ 2.5"
+    ],
+    "assumptions": [
+      "לווייתן כחול: 180 טון",
+      "ארגנטינוזאורוס: 73 טון"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "largest dinosaur , argentinosaurus (73 tonnes)",
+          "largest animal ever, a blue whale (180 tonnes)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה הלווייתן הכחול הגדול ביותר כבד מהדינוזאור הכבד ביותר שידוע לנו?",
+    "unit": "פי",
+    "answer": 2.5,
+    "explanation": "פי 2.5! הלווייתן הכחול – 180 טון, הארגנטינוזאורוס – 73 טון. כלומר החיה הכי כבדה שחיה אי פעם שוחה איתנו בים, עכשיו.",
+    "id": "animals-104",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(0.8 + 2.1) ÷ 2 ≈ 1.45 × 10¹² ק״ג",
+      "1,450,000,000,000 ÷ 600,000,000,000 ≈ 2.4"
+    ],
+    "assumptions": [
+      "ביומסה עולמית של דגים: 0.8–2.1 טריליון ק״ג (אמצע הטווח)",
+      "מסה של כל בני האדם: 6×10¹¹ ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "global biomass of fish",
+          "total mass of the world's human population"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה כל הדגים באוקיינוסים כבדים, ביחד, מכל בני האדם בעולם?",
+    "unit": "פי",
+    "answer": 2.4,
+    "explanation": "בערך פי 2.4! ויש עוד הרבה מקום לוויכוח, כי ההערכה לדגים נעה בין 0.8 ל-2.1 מיליארד טון. אבל בכל מקרה – הדגים מנצחים.",
+    "id": "animals-105",
+    "origin": "editorial"
   }
 ]

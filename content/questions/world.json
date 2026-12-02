@@ -2906,5 +2906,101 @@
     "explanation": "כ-35 אלף שנה. כשתגיעו, הם כבר ידברו שפה אחרת. וגם החום בדרך קצת מעיק – 5,000 מעלות בגלעין.",
     "id": "world-112",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3,843,000,000,000 ק״ג ÷ 850 ק״ג למ״ק ≈ 4,520,000,000 מ״ק בשנה",
+      "4,520,000,000 ÷ 365 ≈ 12,400,000 מ״ק ביום",
+      "12,400,000 ÷ 2,500 ≈ 4,950"
+    ],
+    "assumptions": [
+      "הפקת נפט עולמית ב-2009: 3,843 מיליון טון",
+      "צפיפות נפט גולמי: כ-850 ק״ג למ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "world crude oil production in 2009 (3843 mt)"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "year": 2009,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה בריכות אולימפיות של נפט שאב העולם בכל יום, בשנת 2009?",
+    "unit": "בריכות",
+    "answer": 4950,
+    "explanation": "כ-4,950 בריכות נפט ביום. אם הייתם שוחים בכל אחת שעה, הייתם צריכים יותר מחצי שנה בשביל יום אחד של נפט.",
+    "id": "world-113",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "60,000,000,000 ÷ 6,000,000,000 = 10"
+    ],
+    "assumptions": [
+      "בטון בסכר: כ-6×10¹⁰ ק״ג",
+      "הפירמידה הגדולה: כ-6×10⁹ ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "amount of concrete in the three gorges dam , the world's largest concrete structure",
+          "6 × 10 9 kg great pyramid of giza"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה פירמידות גיזה של בטון יצקו בסכר הגדול בעולם, סכר שלושת הנקיקים בסין?",
+    "unit": "פירמידות",
+    "answer": 10,
+    "explanation": "כ-10 פירמידות של בטון! הפרעונים בנו אחת בעשרים שנה. סין יצקה עשר בסכר אחד.",
+    "id": "world-114",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "the approximate lifespan of time capsule crypt of civilization , 28 may 1940 – 28 may 8113"
+        ]
+      }
+    ],
+    "status": "reviewed",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "באיזו שנה אמורה להיפתח ״קריפטת הציוויליזציה״ – קפסולת זמן שנאטמה בארה״ב ב-1940?",
+    "unit": "שנה",
+    "answer": 8113,
+    "explanation": "בשנת 8113! בפנים יש, בין השאר, תסריט של ״חלף עם הרוח״ ובקבוק בירה. נקווה שמישהו עוד יזכור לפתוח.",
+    "manualCheck": "Source: \"the approximate lifespan of time capsule crypt of civilization, 28 may 1940 – 28 may 8113\".",
+    "id": "world-115",
+    "origin": "editorial",
+    "year": 1940
   }
 ]
