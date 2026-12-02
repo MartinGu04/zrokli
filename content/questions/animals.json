@@ -4583,5 +4583,97 @@
     "explanation": "פי 350! רוב השממיות פעילות בלילה, ובזכות זה הן רואות צבעים גם כשאנחנו כבר רואים רק אפור. אז השממית על התקרה רואה אתכם מצוין.",
     "id": "animals-171",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Cow tipping — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cow_tipping",
+        "evidence": [
+          "at least four and possibly as many as fourteen people would be required to achieve this"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "לפי הערכות של חוקרים, לפחות כמה אנשים צריך כדי ״להפיל פרה״ שעומדת, בדחיפה?",
+    "unit": "אנשים",
+    "answer": 4,
+    "explanation": "לפחות ארבעה, ואולי אפילו 14! צריך כוח של 3,000 עד 4,000 ניוטון. וחוץ מזה, פרות לא קל להפתיע – הן פשוט מתנגדות. אז ״הפלת פרות״ היא בעיקר אגדה אורבנית.",
+    "id": "animals-172",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Goldfish — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Goldfish",
+        "evidence": [
+          "goldfish have a memory span of at least three months"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "לפי האגדה, לדג זהב יש זיכרון של שלוש שניות. בפועל, לפחות כמה חודשים הוא זוכר?",
+    "unit": "חודשים",
+    "answer": 3,
+    "explanation": "לפחות שלושה חודשים! דגי זהב גם יודעים להבחין בין צורות שונות, ולומדים לאכול מהיד של מי שמאכיל אותם. אז הוא כנראה זוכר גם אתכם.",
+    "id": "animals-173",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Cat righting reflex — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cat_righting_reflex",
+        "evidence": [
+          "one cat fell 40 stories without injury, having apparently bounced off a canopy and into a planter"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "במחקר על חתולים שנפלו מבניינים בניו יורק, חתול אחד נפל מגובה עצום – ולא נפצע בכלל. מכמה קומות הוא נפל?",
+    "unit": "קומות",
+    "answer": 40,
+    "explanation": "40 קומות! הוא כנראה ניתר מסוכך ונחת בעציץ. ומוזר עוד יותר: במחקר, מעל שבע קומות החתולים נפצעו פחות – אולי כי הם מספיקים להירגע ולהתפרש כמו מצנח.",
+    "id": "animals-174",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "High-rise syndrome — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/High-rise_syndrome",
+        "evidence": [
+          "the overall survival rate is 90 percent of those treated"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "מבין החתולים שנפלו מגובה של שתיים עד 32 קומות והגיעו חיים לווטרינר, איזה אחוז שרדו אחרי טיפול?",
+    "unit": "אחוז",
+    "answer": 90,
+    "explanation": "כ-90%! חתולים מסתובבים באוויר כך שינחתו על הרגליים. ובכל זאת – רשת על החלון עדיפה על כל הסטטיסטיקה הזאת.",
+    "id": "animals-175",
+    "origin": "editorial"
   }
 ]
