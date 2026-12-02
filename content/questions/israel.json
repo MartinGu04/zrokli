@@ -6769,5 +6769,42 @@
     "explanation": "כ-27,400 ביום – כמעט אצטדיון בלומפילד מלא, כל יום, כל השנה! ובין אבני הכותל – פתקים של כמעט כל אחד מהם.",
     "id": "israel-211",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,370,000,000 ÷ 4 ≈ 342,500,000"
+    ],
+    "assumptions": [
+      "נפח האוקיינוסים: כ-1.37 מיליארד קמ״ק",
+      "הכנרת: כ-4 קמ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Ocean — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ocean",
+        "evidence": [
+          "water volume 1370000000 km 3"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "water volume 4 km 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה כנרות של מים יש בכל האוקיינוסים בעולם ביחד?",
+    "unit": "כנרות",
+    "answer": 342000000,
+    "explanation": "כ-342 מיליון כנרות! ועדיין, בכל קיץ מישהו בטלוויזיה מודאג שהיא יורדת בעוד סנטימטר. פרופורציות.",
+    "id": "israel-212",
+    "origin": "editorial"
   }
 ]

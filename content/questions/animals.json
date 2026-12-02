@@ -3416,5 +3416,36 @@
     "explanation": "פי 23! תנין אחד נושך בכוח של 1.7 טון. אתם, בטוחנות, בערך 73 ק״ג. אז אם תנין מבקש ביס מהסנדוויץ׳ – תנו לו את כולו.",
     "id": "animals-127",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(15 + 50) ÷ 2 = 32.5 ק״ג דבש בחורף",
+      "32.5 ÷ 0.5 = 65"
+    ],
+    "assumptions": [
+      "כוורת אוכלת 15–50 ק״ג דבש בחורף (באקלים ממוזג)",
+      "צנצנת: חצי קילו"
+    ],
+    "sources": [
+      {
+        "title": "Honey bee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Honey_bee",
+        "evidence": [
+          "ranges in temperate climates from 15 to 50 kilograms"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה צנצנות דבש של חצי קילו אוכלת כוורת אחת במשך חורף אחד?",
+    "unit": "צנצנות",
+    "answer": 65,
+    "explanation": "כ-65 צנצנות! הדבורים לא מייצרות דבש בשבילנו – הן מכינות לעצמן מזווה לחורף. אנחנו פשוט לוקחים את העודף.",
+    "id": "animals-128",
+    "origin": "editorial"
   }
 ]

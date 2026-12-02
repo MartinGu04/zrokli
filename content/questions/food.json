@@ -2662,5 +2662,43 @@
     "explanation": "על כ-14 ביצים! זה תרגיל מפורסם בשיעורי פיזיקה – וזה עובד, כל עוד אף אחד לא זז. מומלץ לנסות עם ניילון מתחת.",
     "id": "food-095",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "22.4 מ״ג ב-25 גרם → כ-0.9 מ״ג לגרם",
+      "34 ÷ 0.9 ≈ 38"
+    ],
+    "assumptions": [
+      "מנה של 25 גרם שוקולד מריר: 22.4 מ״ג קפאין",
+      "פחית קולה: 34 מ״ג קפאין"
+    ],
+    "sources": [
+      {
+        "title": "Chocolate — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chocolate",
+        "evidence": [
+          "a 25-g single serving of dark chocolate has 22.4 mg of caffeine"
+        ]
+      },
+      {
+        "title": "Coca-Cola — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+        "evidence": [
+          "34 mg of caffeine"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "food",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה גרם שוקולד מריר צריך לאכול כדי לקבל אותה כמות קפאין כמו בפחית קולה?",
+    "unit": "גרם",
+    "answer": 38,
+    "explanation": "כ-38 גרם – כמעט חצי טבלה! אז אם השוקולד ״מעורר״ אתכם – זה לא רק הסוכר. אבל כוס קפה, כמובן, עדיין מנצחת.",
+    "id": "food-096",
+    "origin": "editorial"
   }
 ]
