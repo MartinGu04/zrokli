@@ -1752,5 +1752,36 @@
     "explanation": "כ-3 מיליון קלטות. ומישהו יצטרך לגלגל את כולן חזרה עם עיפרון.",
     "id": "tech-069",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "6,710,886,400 ÷ 11,796,480 ≈ 569"
+    ],
+    "assumptions": [
+      "סרט ממוצע: כ-6.7 מיליארד ביט",
+      "דיסקט 3.5 אינץ׳: 1.44 מגה-בייט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (data) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)",
+        "evidence": [
+          "average size of a movie in",
+          "capacity of a 3.5 in floppy disk"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה דיסקטים צריך כדי לשמור סרט קולנוע ממוצע?",
+    "unit": "דיסקטים",
+    "answer": 570,
+    "explanation": "כ-570 דיסקטים! ואם אחד מהם נפגם באמצע – תראו רק את ההתחלה ואת הסוף.",
+    "id": "tech-070",
+    "origin": "editorial"
   }
 ]

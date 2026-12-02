@@ -2036,5 +2036,36 @@
     "manualCheck": "Source: \"there are 100 billion planets located in the milky way\".",
     "id": "space-078",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "16.6 ÷ 17 ≈ 0.976 = 98%"
+    ],
+    "assumptions": [
+      "שטח הפנים של פלוטו: 16.6 מיליון קמ״ר",
+      "רוסיה: כ-17 מיליון קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "16.6 million km 2 surface area of pluto",
+          "17 million km 2 russia ( country ranked 1st by area )"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כל שטח הפנים של פלוטו שווה לכמה אחוז מהשטח של רוסיה?",
+    "unit": "אחוזים",
+    "answer": 98,
+    "explanation": "כ-98% – רוסיה גדולה יותר מכל פלוטו! אז אם תרצו לראות ״כוכב לכת שלם״ – פשוט תיסעו מקלינינגרד לוולדיווסטוק.",
+    "id": "space-079",
+    "origin": "editorial"
   }
 ]

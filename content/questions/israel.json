@@ -3282,5 +3282,43 @@
     "explanation": "כ-105 ימים בלבד! כל המים שמושקעים באוכל ובמוצרים שלנו גדולים פי כמה מהכנרת. רוב המים שלנו מגיעים בעצם מחו״ל – בתוך האוכל.",
     "id": "israel-118",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(10 + 20) ÷ 2 = 15 מ״ר לחניה",
+      "166,000,000 ÷ 15 ≈ 11,070,000"
+    ],
+    "assumptions": [
+      "שטח הכנרת: 166 קמ״ר",
+      "מקום חניה: 15 מ״ר (אמצע הטווח 10–20)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "10–20 m 2 a parking space"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "surface area 166 km 2"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם הופכים את כל הכנרת לחניון אחד ענק, כמה מקומות חניה יהיו בו?",
+    "unit": "מקומות",
+    "answer": 11000000,
+    "explanation": "כ-11 מיליון מקומות חניה – יותר ממקום לכל ישראלי. ובכל זאת, ביום שישי בבוקר, לא תמצאו אחד ליד החוף.",
+    "id": "israel-119",
+    "origin": "editorial"
   }
 ]

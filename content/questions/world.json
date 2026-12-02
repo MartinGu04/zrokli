@@ -2682,5 +2682,92 @@
     "explanation": "כ-5,200 חיילים – בערך כמו עיירה קטנה שהולכת ברגל, עם מגינים ומסמרים בסנדלים.",
     "id": "world-105",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "490,000 מ״ר = 490,000,000,000 מ״מ²",
+      "490,000,000,000 ÷ 500 = 980,000,000"
+    ],
+    "assumptions": [
+      "שטח הוותיקן: 490,000 מ״ר",
+      "בול דואר טיפוסי: 500 מ״מ²"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "490000 m 2 vatican city",
+          "500 mm 2 area of a typical postage stamp"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה בולי דואר צריך כדי לרצף את כל מדינת הוותיקן?",
+    "unit": "בולים",
+    "answer": 980000000,
+    "explanation": "כמיליארד בולים. והוותיקן, אגב, באמת מוציא בולים משלו – אז יש מאיפה להתחיל.",
+    "id": "world-106",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "110 km 2 walt disney world",
+          "105 km 2 paris (inner city only)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה קמ״ר שטחו של אתר דיסני וורלד בפלורידה?",
+    "unit": "קמ\"ר",
+    "answer": 110,
+    "explanation": "110 קמ״ר – גדול יותר מהעיר פריז עצמה (105 קמ״ר)! אז כשהילדים אומרים ״הלכנו לאיבוד בדיסני״ – זה מובן.",
+    "id": "world-107",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "41,943,040 ÷ 11,796,480 ≈ 3.6"
+    ],
+    "assumptions": [
+      "כל כתבי שייקספיר: כ-5 מביבייט",
+      "דיסקט 3.5 אינץ׳: 11,796,480 ביט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (data) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)",
+        "evidence": [
+          "approximate size of the complete works of shakespeare",
+          "capacity of a 3.5 in floppy disk"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה דיסקטים צריך כדי לשמור את כל הכתבים של שייקספיר?",
+    "unit": "דיסקטים",
+    "answer": 3.6,
+    "explanation": "רק כ-3.6 דיסקטים! כל המחזות, כל השירים, כל ה״להיות או לא להיות״ – בערך כמו שיר אחד ב-MP3, ועוד קצת.",
+    "id": "world-108",
+    "origin": "editorial"
   }
 ]

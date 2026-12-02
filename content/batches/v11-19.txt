@@ -1,0 +1,97 @@
+# v1.1 batch 19 — areas and data
+
+@ body 2 fact
+s surprising
+? כמה מטר רבוע שטח הפנים של הריאות שלכם, אם פורשים אותן?
+u מ"ר
+a 70
+e כ-70 מ״ר – בערך כמו דירת שלושה חדרים! מיליוני שקיקי אוויר זעירים, מקופלים בתוך החזה שלכם.
+w Orders_of_magnitude_(area) | 70 m 2 approximate surface area of a human lung
+
+@ everyday 2 estimate
+s absurd
+? כמה דפי A4 צריך כדי לרצף מגרש כדורגל שלם?
+u דפים
+a 114000
+e כ-114 אלף דפים – בערך 230 חבילות של נייר למדפסת. והשופט עוד יבקש לא להחליק.
+c 7,140 ÷ 0.06237 ≈ 114,500
+h מגרש כדורגל טיפוסי: 7,140 מ״ר
+h דף A4: 0.06237 מ״ר
+w Orders_of_magnitude_(area) | 62370 mm 2 international a4 paper (210 × 297 mm) | 7140 m 2 size of a typical football (soccer) field
+
+@ world 2 estimate
+s absurd
+? כמה בולי דואר צריך כדי לרצף את כל מדינת הוותיקן?
+u בולים
+a 980000000
+e כמיליארד בולים. והוותיקן, אגב, באמת מוציא בולים משלו – אז יש מאיפה להתחיל.
+c 490,000 מ״ר = 490,000,000,000 מ״מ²
+c 490,000,000,000 ÷ 500 = 980,000,000
+h שטח הוותיקן: 490,000 מ״ר
+h בול דואר טיפוסי: 500 מ״מ²
+w Orders_of_magnitude_(area) | 490000 m 2 vatican city | 500 mm 2 area of a typical postage stamp
+
+@ world 2 fact
+s surprising
+? כמה קמ״ר שטחו של אתר דיסני וורלד בפלורידה?
+u קמ"ר
+a 110
+e 110 קמ״ר – גדול יותר מהעיר פריז עצמה (105 קמ״ר)! אז כשהילדים אומרים ״הלכנו לאיבוד בדיסני״ – זה מובן.
+w Orders_of_magnitude_(area) | 110 km 2 walt disney world | 105 km 2 paris (inner city only)
+
+@ space 2 estimate
+s surprising
+? כל שטח הפנים של פלוטו שווה לכמה אחוז מהשטח של רוסיה?
+u אחוזים
+a 98
+e כ-98% – רוסיה גדולה יותר מכל פלוטו! אז אם תרצו לראות ״כוכב לכת שלם״ – פשוט תיסעו מקלינינגרד לוולדיווסטוק.
+c 16.6 ÷ 17 ≈ 0.976 = 98%
+h שטח הפנים של פלוטו: 16.6 מיליון קמ״ר
+h רוסיה: כ-17 מיליון קמ״ר
+w Orders_of_magnitude_(area) | 16.6 million km 2 surface area of pluto | 17 million km 2 russia ( country ranked 1st by area )
+
+@ israel 2 estimate
+s absurd
+? אם הופכים את כל הכנרת לחניון אחד ענק, כמה מקומות חניה יהיו בו?
+u מקומות
+a 11000000
+e כ-11 מיליון מקומות חניה – יותר ממקום לכל ישראלי. ובכל זאת, ביום שישי בבוקר, לא תמצאו אחד ליד החוף.
+c (10 + 20) ÷ 2 = 15 מ״ר לחניה
+c 166,000,000 ÷ 15 ≈ 11,070,000
+h שטח הכנרת: 166 קמ״ר
+h מקום חניה: 15 מ״ר (אמצע הטווח 10–20)
+w Orders_of_magnitude_(area) | 10–20 m 2 a parking space
+w Sea_of_Galilee | surface area 166 km 2
+
+@ body 2 estimate
+s surprising
+? כמה דיסקים צריך כדי לשמור את כל הגנום האנושי שלכם?
+u דיסקים
+a 1.1
+e דיסק אחד וקצת! כל ההוראות לבנות אתכם נכנסות בפחות מ-800 מגה-בייט. אלבום משפחתי בטלפון תופס יותר.
+c 6,400,000,000 ÷ 5,890,000,000 ≈ 1.09
+h הגנום האנושי: 6.4 מיליארד ביט (2 ביט לכל זוג בסיסים)
+h דיסק CD גדול: 5.89 מיליארד ביט
+w Orders_of_magnitude_(data) | capacity of the human genome (assuming 2 bits for each base pair ) | capacity of a large regular compact disc
+
+@ tech 2 estimate
+s absurd
+? כמה דיסקטים צריך כדי לשמור סרט קולנוע ממוצע?
+u דיסקטים
+a 570
+e כ-570 דיסקטים! ואם אחד מהם נפגם באמצע – תראו רק את ההתחלה ואת הסוף.
+c 6,710,886,400 ÷ 11,796,480 ≈ 569
+h סרט ממוצע: כ-6.7 מיליארד ביט
+h דיסקט 3.5 אינץ׳: 1.44 מגה-בייט
+w Orders_of_magnitude_(data) | average size of a movie in | capacity of a 3.5 in floppy disk
+
+@ world 2 estimate
+s surprising
+? כמה דיסקטים צריך כדי לשמור את כל הכתבים של שייקספיר?
+u דיסקטים
+a 3.6
+e רק כ-3.6 דיסקטים! כל המחזות, כל השירים, כל ה״להיות או לא להיות״ – בערך כמו שיר אחד ב-MP3, ועוד קצת.
+c 41,943,040 ÷ 11,796,480 ≈ 3.6
+h כל כתבי שייקספיר: כ-5 מביבייט
+h דיסקט 3.5 אינץ׳: 11,796,480 ביט
+w Orders_of_magnitude_(data) | approximate size of the complete works of shakespeare | capacity of a 3.5 in floppy disk

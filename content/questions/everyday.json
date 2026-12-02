@@ -1743,5 +1743,36 @@
     "id": "everyday-066",
     "origin": "editorial",
     "year": 2020
+  },
+  {
+    "calculation": [
+      "7,140 ÷ 0.06237 ≈ 114,500"
+    ],
+    "assumptions": [
+      "מגרש כדורגל טיפוסי: 7,140 מ״ר",
+      "דף A4: 0.06237 מ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "62370 mm 2 international a4 paper (210 × 297 mm)",
+          "7140 m 2 size of a typical football (soccer) field"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה דפי A4 צריך כדי לרצף מגרש כדורגל שלם?",
+    "unit": "דפים",
+    "answer": 114000,
+    "explanation": "כ-114 אלף דפים – בערך 230 חבילות של נייר למדפסת. והשופט עוד יבקש לא להחליק.",
+    "id": "everyday-067",
+    "origin": "editorial"
   }
 ]

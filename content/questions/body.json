@@ -2186,5 +2186,59 @@
     "explanation": "כ-18 שניות! הלב שלכם מעביר בקבוק וחצי כל חצי דקה – גם עכשיו, גם כשאתם ישנים.",
     "id": "body-080",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "70 m 2 approximate surface area of a human lung"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר רבוע שטח הפנים של הריאות שלכם, אם פורשים אותן?",
+    "unit": "מ\"ר",
+    "answer": 70,
+    "explanation": "כ-70 מ״ר – בערך כמו דירת שלושה חדרים! מיליוני שקיקי אוויר זעירים, מקופלים בתוך החזה שלכם.",
+    "id": "body-081",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "6,400,000,000 ÷ 5,890,000,000 ≈ 1.09"
+    ],
+    "assumptions": [
+      "הגנום האנושי: 6.4 מיליארד ביט (2 ביט לכל זוג בסיסים)",
+      "דיסק CD גדול: 5.89 מיליארד ביט"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (data) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)",
+        "evidence": [
+          "capacity of the human genome (assuming 2 bits for each base pair )",
+          "capacity of a large regular compact disc"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה דיסקים צריך כדי לשמור את כל הגנום האנושי שלכם?",
+    "unit": "דיסקים",
+    "answer": 1.1,
+    "explanation": "דיסק אחד וקצת! כל ההוראות לבנות אתכם נכנסות בפחות מ-800 מגה-בייט. אלבום משפחתי בטלפון תופס יותר.",
+    "id": "body-082",
+    "origin": "editorial"
   }
 ]
