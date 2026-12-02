@@ -6665,5 +6665,72 @@
     "explanation": "כ-340 בלומפילדים מלאים! ואם כולם צועקים ״גול!״ באותו רגע – כנראה שגם בקפריסין ישמעו.",
     "id": "israel-208",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3,000 × 12 מטר = 36,000 מטר = 36"
+    ],
+    "assumptions": [
+      "כ-3,000 אוטובוסים",
+      "אוטובוס עירוני: 12 מטר"
+    ],
+    "sources": [
+      {
+        "title": "אגד — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%90%D7%92%D7%93",
+        "evidence": [
+          "אגד מפעילה כ-3000 אוטובוסים בישראל ומסיעה כמיליון"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "12 metres — length of a school bus and city bus"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם מעמידים את כל האוטובוסים של אגד בשורה אחת, פגוש לפגוש, כמה קילומטרים אורכה?",
+    "unit": "ק\"מ",
+    "answer": 36,
+    "explanation": "כ-36 ק״מ – יותר משני חופי תל אביב, מקצה לקצה! ובטוח שבאמצע השורה, אחד מהם יעצור פתאום לאסוף נוסע.",
+    "id": "israel-209",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,000,000 ÷ 3,000 ≈ 333"
+    ],
+    "assumptions": [
+      "כמיליון נוסעים ביום",
+      "כ-3,000 אוטובוסים"
+    ],
+    "sources": [
+      {
+        "title": "אגד — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%90%D7%92%D7%93",
+        "evidence": [
+          "אגד מפעילה כ-3000 אוטובוסים בישראל ומסיעה כמיליון"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה נוסעים, בממוצע, עולים ביום על כל אוטובוס של אגד?",
+    "unit": "נוסעים",
+    "answer": 333,
+    "explanation": "כ-333 נוסעים ביום לכל אוטובוס! כלומר בממוצע, כל אוטובוס מתמלא ומתרוקן כמה וכמה פעמים ביום. והנהג? עדיין זוכר מי לא אמר שלום.",
+    "id": "israel-210",
+    "origin": "editorial"
   }
 ]
