@@ -3481,5 +3481,43 @@
     "explanation": "כ-52 ימים בלי לישון! ואז מישהו מתעטש ליד האבן הראשונה. בשיא האמיתי, כמובן, עבדו צוותים שלמים במשך שבועות.",
     "id": "everyday-120",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "36,000,000,000 ÷ 132,000,000 ≈ 273"
+    ],
+    "assumptions": [
+      "כ-36 מיליארד לבני לגו בשנה",
+      "כ-132 מיליון לידות בשנה (2024)"
+    ],
+    "sources": [
+      {
+        "title": "Lego — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lego",
+        "evidence": [
+          "annual production of the bricks averages approximately 36 billion"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "the total number of births globally, as of 2024, is approximately 132 million/year"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2024,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה לבני לגו מייצרים בשנה על כל תינוק שנולד בעולם?",
+    "unit": "לבנים",
+    "answer": 270,
+    "explanation": "כ-270 לבנים לכל תינוק! מספיק כדי שכל ילד בעולם ידרוך על לבנה בחושך כמה מאות פעמים בחייו.",
+    "id": "everyday-121",
+    "origin": "editorial"
   }
 ]

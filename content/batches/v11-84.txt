@@ -1,0 +1,53 @@
+# v1.1 batch 84 — the world's stuff in Israeli units
+
+@ israel 3 estimate
+s absurd
+? כמה ״מדינות ישראל״ של שטח צריך כדי להחנות את כל המכוניות בעולם?
+u מדינות
+a 1.09
+e יותר מישראל אחת שלמה! כל המדינה – מהחרמון ועד אילת – חניון אחד ענק, ועדיין חסרים מקומות. וזה בלי לדבר על הדרך החוצה.
+c 1,600,000,000 × 15 מ״ר = 24,000,000,000 מ״ר = 24,000 קמ״ר
+c 24,000 ÷ 22,072 ≈ 1.09
+h יותר מ-1.6 מיליארד מכוניות בשימוש
+h מקום חניה: 15 מ״ר (אמצע הטווח 10–20)
+h ישראל: 22,072 קמ״ר
+w Car | there are over 1.6 billion cars in use worldwide
+w Orders_of_magnitude_(area) | 10–20 m 2 a parking space
+w Geography_of_Israel | ( syrians ) 1154 22072
+
+@ space 2 estimate
+s absurd
+? אם מסדרים את כל האופניים בעולם בשורה אחת, כמה פעמים השורה תגיע עד הירח?
+u פעמים
+a 4.6
+e כ-4.6 פעמים! מיליארד אופניים, שורה של 1.75 מיליון ק״מ. הדרך לירח, בפדלים. רק שיש בעיה קטנה עם העלייה.
+c 1,000,000,000 × 1.75 מטר = 1,750,000,000 מטר = 1,750,000 ק״מ
+c 1,750,000 ÷ 384,399 ≈ 4.6
+h יותר ממיליארד אופניים בעולם
+h אופניים באורך 1.75 מטר
+w Bicycle | there were more than 1 billion bicycles
+w Moon | semi-major axis 384399 km
+
+@ israel 2 estimate 2024
+s absurd
+? כמה ״מדינות ישראל״ של תינוקות נולדות בעולם בכל שנה?
+u מדינות
+a 13.2
+e כ-13 מדינות ישראל בשנה! 132 מיליון תינוקות – וכל אחד מהם יצטרך, בסוף, לנחש כמה שניצלים צריך כדי להגיע לירח.
+c 132,000,000 ÷ 10,000,000 = 13.2
+h כ-132 מיליון לידות בשנה (2024)
+h ישראל: 10 מיליון תושבים
+w World_population | the total number of births globally, as of 2024, is approximately 132 million/year
+hw ישראל | מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים
+
+@ everyday 2 estimate 2024
+s absurd
+? כמה לבני לגו מייצרים בשנה על כל תינוק שנולד בעולם?
+u לבנים
+a 270
+e כ-270 לבנים לכל תינוק! מספיק כדי שכל ילד בעולם ידרוך על לבנה בחושך כמה מאות פעמים בחייו.
+c 36,000,000,000 ÷ 132,000,000 ≈ 273
+h כ-36 מיליארד לבני לגו בשנה
+h כ-132 מיליון לידות בשנה (2024)
+w Lego | annual production of the bricks averages approximately 36 billion
+w World_population | the total number of births globally, as of 2024, is approximately 132 million/year

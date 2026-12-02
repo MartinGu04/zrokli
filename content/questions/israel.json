@@ -6282,5 +6282,89 @@
     "explanation": "כ-70 בריכות של בירה! הרבה פחות מצ׳כיה, ובכל זאת – מספיק לפתוח פארק מים עם קצף.",
     "id": "israel-198",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,600,000,000 × 15 מ״ר = 24,000,000,000 מ״ר = 24,000 קמ״ר",
+      "24,000 ÷ 22,072 ≈ 1.09"
+    ],
+    "assumptions": [
+      "יותר מ-1.6 מיליארד מכוניות בשימוש",
+      "מקום חניה: 15 מ״ר (אמצע הטווח 10–20)",
+      "ישראל: 22,072 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Car — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Car",
+        "evidence": [
+          "there are over 1.6 billion cars in use worldwide"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "10–20 m 2 a parking space"
+        ]
+      },
+      {
+        "title": "Geography of Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Israel",
+        "evidence": [
+          "( syrians ) 1154 22072"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ״מדינות ישראל״ של שטח צריך כדי להחנות את כל המכוניות בעולם?",
+    "unit": "מדינות",
+    "answer": 1.09,
+    "explanation": "יותר מישראל אחת שלמה! כל המדינה – מהחרמון ועד אילת – חניון אחד ענק, ועדיין חסרים מקומות. וזה בלי לדבר על הדרך החוצה.",
+    "id": "israel-199",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "132,000,000 ÷ 10,000,000 = 13.2"
+    ],
+    "assumptions": [
+      "כ-132 מיליון לידות בשנה (2024)",
+      "ישראל: 10 מיליון תושבים"
+    ],
+    "sources": [
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "the total number of births globally, as of 2024, is approximately 132 million/year"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2024,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ״מדינות ישראל״ של תינוקות נולדות בעולם בכל שנה?",
+    "unit": "מדינות",
+    "answer": 13.2,
+    "explanation": "כ-13 מדינות ישראל בשנה! 132 מיליון תינוקות – וכל אחד מהם יצטרך, בסוף, לנחש כמה שניצלים צריך כדי להגיע לירח.",
+    "id": "israel-200",
+    "origin": "editorial"
   }
 ]

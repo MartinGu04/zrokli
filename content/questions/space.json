@@ -3509,5 +3509,43 @@
     "explanation": "כ-18 ימים של טיסה רצופה! כלומר הרבה סרטים, הרבה ארוחות של עוף או פסטה, ותור ארוך מאוד לשירותים.",
     "id": "space-119",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,000,000,000 × 1.75 מטר = 1,750,000,000 מטר = 1,750,000 ק״מ",
+      "1,750,000 ÷ 384,399 ≈ 4.6"
+    ],
+    "assumptions": [
+      "יותר ממיליארד אופניים בעולם",
+      "אופניים באורך 1.75 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Bicycle — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bicycle",
+        "evidence": [
+          "there were more than 1 billion bicycles"
+        ]
+      },
+      {
+        "title": "Moon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moon",
+        "evidence": [
+          "semi-major axis 384399 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם מסדרים את כל האופניים בעולם בשורה אחת, כמה פעמים השורה תגיע עד הירח?",
+    "unit": "פעמים",
+    "answer": 4.6,
+    "explanation": "כ-4.6 פעמים! מיליארד אופניים, שורה של 1.75 מיליון ק״מ. הדרך לירח, בפדלים. רק שיש בעיה קטנה עם העלייה.",
+    "id": "space-120",
+    "origin": "editorial"
   }
 ]
