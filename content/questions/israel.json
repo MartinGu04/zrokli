@@ -4295,5 +4295,87 @@
     "explanation": "כ-2.3 שעות. בפועל, עם עצירה לקפה בעין גב ולטבילה – אפשר להפוך את זה ליום שלם.",
     "id": "israel-145",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "54.4 − (−89.2) = 143.6"
+    ],
+    "assumptions": [
+      "השיא בטירת צבי: 54.4 מעלות (1942)",
+      "הקור הקיצוני ביותר שנמדד: מינוס 89.2 מעלות, תחנת ווסטוק, 1983"
+    ],
+    "sources": [
+      {
+        "title": "Tirat Zvi — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tirat_Zvi",
+        "evidence": [
+          "the highest daytime temperature in asia (54.4 °c"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (temperature) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(temperature)",
+        "evidence": [
+          "coldest officially recorded air temperature on earth, at vostok station"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בכמה מעלות גבוה שיא החום שנמדד בטירת צבי מהטמפרטורה הקרה ביותר שנמדדה אי פעם על כדור הארץ?",
+    "unit": "מעלות",
+    "answer": 143.6,
+    "explanation": "ב-143.6 מעלות! מ-89.2 מינוס בתחנת ווסטוק באנטארקטיקה ועד 54.4 פלוס בעמק בית שאן. כדור הארץ יודע לעשות קיצוניות.",
+    "id": "israel-146",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏22,072 קמ״ר ÷ 7,140 מ״ר ≈ 3,090,000 → יחס האורכים ≈ ‏√3,090,000 ≈ 1,760",
+      "21,000 מטר ÷ 1,760 ≈ 11.9"
+    ],
+    "assumptions": [
+      "כיווץ אחיד של כל המדינה לשטח של 7,140 מ״ר",
+      "אורך הכנרת: 21 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Geography of Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Israel",
+        "evidence": [
+          "( syrians ) 1154 22072"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "7140 m 2 size of a typical football (soccer) field"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "max. length 21 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כל מדינת ישראל הייתה מתכווצת לגודל של מגרש כדורגל, כמה מטר אורך הייתה הכנרת?",
+    "unit": "מטרים",
+    "answer": 12,
+    "explanation": "כ-12 מטר – בגודל של רחבת הפנדל, פחות או יותר. וים המלח? שלולית קטנה ליד הקורנר.",
+    "id": "israel-147",
+    "origin": "editorial"
   }
 ]

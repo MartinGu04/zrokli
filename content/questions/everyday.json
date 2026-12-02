@@ -2501,5 +2501,28 @@
     "explanation": "כמו צילום חזה אחד ועוד קצת! בגובה של מטוס יש יותר קרינה קוסמית. אבל אל דאגה – זו עדיין כמות קטנה מאוד.",
     "id": "everyday-090",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (temperature) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(temperature)",
+        "evidence": [
+          "average temperature of a sauna"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה מעלות צלזיוס חם, בממוצע, בתוך סאונה?",
+    "unit": "מעלות",
+    "answer": 80,
+    "explanation": "כ-80 מעלות – החום שבו אלכוהול כבר רותח! ובכל זאת יושבים שם בכיף, כי האוויר יבש. במים בחום כזה – לא הייתם מחזיקים שנייה.",
+    "id": "everyday-091",
+    "origin": "editorial"
   }
 ]

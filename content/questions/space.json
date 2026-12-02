@@ -2745,5 +2745,140 @@
     "explanation": "פי 320 בערך! שדה כדור הארץ חלש מאוד – אבל הוא עוטף את כל הכוכב, מגן עלינו מקרינה מהשמש ומכוון כל מצפן בעולם.",
     "id": "space-099",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "384,399 ÷ 12,756 ≈ 30.1 קטרים של כדור הארץ",
+      "30.1 × 0.24 מטר ≈ 7.2"
+    ],
+    "assumptions": [
+      "כדור כדורסל בקוטר 24 ס״מ",
+      "קוטר כדור הארץ: 12,756 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Moon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moon",
+        "evidence": [
+          "semi-major axis 384399 km"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "equatorial diameter of 12756 km"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "basketball (diameter 24 cm)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כדור הארץ היה בגודל של כדור כדורסל, כמה מטר מאיתנו היה הירח?",
+    "unit": "מטרים",
+    "answer": 7.2,
+    "explanation": "רק כ-7 מטר – בערך שני צדדים של סלון. וכל אנשי אפולו טסו בסך הכול את המרחק הזה, בקנה מידה. ועדיין, זה הדבר הכי רחוק שבני אדם הגיעו אליו.",
+    "id": "space-100",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8.3 דקות × 60 × 299,792 ק״מ בשנייה ≈ 149,000,000 ק״מ",
+      "149,000,000 ÷ 12,756 ≈ 11,700 קטרים של כדור הארץ",
+      "11,700 × 0.24 מטר ≈ 2,800 מטר ≈ 2.8"
+    ],
+    "assumptions": [
+      "המרחק לשמש מחושב מזמן ההגעה של האור (8.3 דקות)",
+      "כדור כדורסל בקוטר 24 ס״מ"
+    ],
+    "sources": [
+      {
+        "title": "Sunlight — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sunlight",
+        "evidence": [
+          "sunlight takes about 8.3 minutes to reach earth"
+        ]
+      },
+      {
+        "title": "Speed of light — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Speed_of_light",
+        "evidence": [
+          "299792458 metres per second"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "equatorial diameter of 12756 km"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "basketball (diameter 24 cm)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כדור הארץ היה בגודל של כדור כדורסל, כמה קילומטרים מאיתנו הייתה השמש?",
+    "unit": "ק\"מ",
+    "answer": 2.8,
+    "explanation": "כ-2.8 ק״מ – הליכה של חצי שעה! ובקצה השני מחכה כדור אש ענק בקוטר של 26 מטר. מבחינת קנה מידה, החלל בעיקר… ריק.",
+    "id": "space-101",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "240 מ״מ ÷ 109 ≈ 2.2"
+    ],
+    "assumptions": [
+      "קוטר השמש גדול פי 109 מזה של כדור הארץ",
+      "כדור כדורסל בקוטר 24 ס״מ"
+    ],
+    "sources": [
+      {
+        "title": "Sun — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sun",
+        "evidence": [
+          "around 109 times that of earth"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "basketball (diameter 24 cm)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם השמש הייתה בגודל של כדור כדורסל, מה היה הקוטר של כדור הארץ, במילימטרים?",
+    "unit": "מ\"מ",
+    "answer": 2.2,
+    "explanation": "כ-2.2 מ״מ – בערך גרגר פלפל שחור! כל מה שאתם מכירים, כל ההיסטוריה – על גרגר פלפל ליד כדור כדורסל.",
+    "id": "space-102",
+    "origin": "editorial"
   }
 ]
