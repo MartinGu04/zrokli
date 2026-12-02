@@ -18,7 +18,7 @@ export default function About() {
         <h1 className="text-3xl font-black tracking-tight">איך משחקים</h1>
         <ol className="mt-4 list-decimal space-y-2 ps-5 text-ink-2">
           <li>מופיעה שאלה שאין לך מושג מה התשובה עליה. זה בסדר. זו הנקודה.</li>
-          <li>זורקים מספר ולוחצים Enter. אפשר לכתוב 2.5 מיליון, 12k, 3×10^6 ואפילו 8 מיליארד × 0.3.</li>
+          <li>זורקים מספר ולוחצים Enter. אפשר לכתוב 2.5 מיליון, <bdi dir="ltr">12k</bdi>, <bdi dir="ltr">3×10^6</bdi> ואפילו 8 מיליארד × 0.3.</li>
           <li>רואים את התשובה, כמה רחוק היית (פי כמה), ואיך הגענו למספר.</li>
           <li>Enter שוב – לשאלה הבאה.</li>
         </ol>

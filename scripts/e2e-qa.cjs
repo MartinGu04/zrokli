@@ -34,6 +34,21 @@ async function setup(ctx) {
   });
 }
 
+async function toastCheck(p, label) {
+  // the first answer unlocks an achievement: its toast must not cover the game card or the header controls
+  const t = await p.waitForSelector('[data-toast]', { timeout: 5000 }).catch(() => null);
+  if (!t) return ok(`${label}: achievement toast shown`, false);
+  await p.screenshot({ path: out(`${label}-toast`) });
+  const hit = await p.evaluate(() => {
+    const r = document.querySelector('[data-toast]').getBoundingClientRect();
+    return [...document.querySelectorAll('[data-no-cover], [data-header-controls], #guess')].filter((n) => {
+      const b = n.getBoundingClientRect();
+      return b.bottom > r.top && b.top < r.bottom && b.right > r.left && b.left < r.right;
+    }).map((n) => n.tagName + (n.id ? '#' + n.id : ''));
+  });
+  ok(`${label}: toast covers nothing protected`, hit.length === 0, hit.join(','));
+}
+
 async function guess(p, text) {
   await p.waitForSelector('#guess:not([disabled])');
   await p.fill('#guess', text);
@@ -150,6 +165,8 @@ async function waitReveal(p) {
     }
     const uniq = new Set(firsts).size;
     ok('12 independent sessions start on different questions', uniq >= 10, `(${uniq}/12 unique: ${firsts.join(',')})`);
+    const styleOf = Object.fromEntries(bank.questions.map((q) => [q.id, q.style]));
+    ok('every fresh session opens with an absurd question', firsts.every((id) => styleOf[id] === 'absurd'), `(${firsts.map((id) => styleOf[id]).join(',')})`);
     const cats = new Set(firsts.map((id) => id.split('-')[0]));
     ok('first questions span several topics', cats.size >= 4, `(${[...cats].join(',')})`);
     const ctx = await b.newContext();
@@ -166,6 +183,93 @@ async function waitReveal(p) {
     await ctx.close();
   }
 
+  // ---------- free-play voice via the API: absurd share and no back-to-back anchors ----------
+  {
+    const styleOf = Object.fromEntries(bank.questions.map((q) => [q.id, q.style]));
+    const share = bank.questions.filter((q) => q.style === 'absurd').length / bank.questions.length;
+    let absurd = 0;
+    const seen = [];
+    const N = 200;
+    for (let i = 0; i < N; i++) {
+      const r = await fetch(BASE + '/api/free/next', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ mode: 'free', seen, streak: 4 }) });
+      const j = await r.json();
+      if (styleOf[j.question.id] === 'absurd') absurd++;
+      seen.push(j.question.id);
+    }
+    ok('absurd questions over-represented in a 200-question run', absurd / N > share, `(${Math.round((absurd / N) * 100)}% drawn vs ${Math.round(share * 100)}% of bank)`);
+    ok('200-question run has no repeats', new Set(seen).size === N);
+    const textOf = Object.fromEntries(bank.questions.map((q) => [q.id, q.question]));
+    const kin = seen.map((id) => /כנרת/.test(textOf[id]));
+    let close = 0;
+    for (let i = 0; i < kin.length; i++) if (kin[i] && kin.slice(Math.max(0, i - 8), i).some(Boolean)) close++;
+    ok('Kinneret never appears twice within 8 questions', close === 0, `(${close})`);
+  }
+
+  // ---------- AUDIO, accuracy-bar direction and desktop toast ----------
+  {
+    const ctx = await b.newContext({ viewport: { width: 1280, height: 900 } });
+    await setup(ctx);
+    await ctx.addInitScript(() => {
+      const AC = window.AudioContext;
+      window.__audio = { ctx: 0, osc: 0 };
+      if (AC) {
+        window.AudioContext = class extends AC {
+          constructor(...a) { super(...a); window.__audio.ctx++; }
+          createOscillator() { window.__audio.osc++; return super.createOscillator(); }
+          createBufferSource() { window.__audio.osc++; return super.createBufferSource(); }
+        };
+      }
+    });
+    const p = await ctx.newPage();
+    p.on('pageerror', (e) => errors.push('audio: ' + e));
+    await p.goto(BASE + '/', { waitUntil: 'networkidle' });
+    await p.waitForSelector('#guess');
+    ok('audio: no AudioContext before any gesture', (await p.evaluate(() => window.__audio.ctx)) === 0);
+    const sampleBar = async () => {
+      await p.waitForSelector('[data-marker="you"]');
+      const xs = [];
+      const t0 = Date.now();
+      while (Date.now() - t0 < 1700) {
+        xs.push(await p.evaluate(() => { const g = document.querySelector('[data-marker="you"]'); return g ? Number(g.dataset.x) - Number(g.dataset.center) : null; }));
+        await p.waitForTimeout(50);
+      }
+      return xs.filter((v) => v !== null);
+    };
+    let id = await currentId(p);
+    await p.fill('#guess', String(ans[id] * 3.7));
+    await p.keyboard.press('Enter');
+    let d = await sampleBar();
+    ok('bar: too-high guess travels right from the answer line', d[d.length - 1] > 20 && d.every((v, i) => i === 0 || v >= d[i - 1] - 0.5), `(end ${d[d.length - 1]?.toFixed(0)}px)`);
+    ok('bar: marker is animated, not teleported', new Set(d.map((v) => Math.round(v))).size >= 5, `(${new Set(d.map((v) => Math.round(v))).size} positions)`);
+    const a1 = await p.evaluate(() => window.__audio);
+    ok('audio: exactly one AudioContext, created by the gesture', a1.ctx === 1, `(${a1.ctx})`);
+    ok('audio: effects/music produced sound nodes', a1.osc > 3, `(${a1.osc})`);
+    await waitReveal(p);
+    await toastCheck(p, 'desktop');
+    const o1 = await p.evaluate(() => window.__audio.osc);
+    await p.waitForTimeout(3000);
+    const o2 = await p.evaluate(() => window.__audio.osc);
+    ok('audio: background music keeps scheduling notes', o2 > o1, `(${o1}→${o2})`);
+    // next question, too-low guess: the marker must travel left
+    await p.keyboard.press('Enter');
+    await p.waitForSelector('#guess:not([disabled])');
+    id = await currentId(p);
+    await p.fill('#guess', String(ans[id] / 3.7));
+    await p.keyboard.press('Enter');
+    d = await sampleBar();
+    ok('bar: too-low guess travels left from the answer line', d[d.length - 1] < -20, `(end ${d[d.length - 1]?.toFixed(0)}px)`);
+    await waitReveal(p);
+    // mute everything: no new sound nodes afterwards
+    await p.click('button[aria-label="צלילים ומוזיקה"]');
+    await p.click('button[aria-pressed]');
+    await p.waitForTimeout(800);
+    const m1 = await p.evaluate(() => window.__audio.osc);
+    await p.waitForTimeout(3000);
+    const m2 = await p.evaluate(() => window.__audio.osc);
+    ok('audio: mute silences music and effects', m2 === m1, `(${m1}→${m2})`);
+    await ctx.close();
+  }
+
   // ---------- MOBILE free + reveal screenshots ----------
   {
     const ctx = await b.newContext({ ...devices['iPhone 13'] });
@@ -179,6 +283,7 @@ async function waitReveal(p) {
     await guess(p, String(ans[id] * 3.7));
     await waitReveal(p);
     await p.screenshot({ path: out('m-reveal') });
+    await toastCheck(p, 'mobile');
     await p.screenshot({ path: out('m-reveal-full'), fullPage: true });
     const overflow = await p.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
     ok('mobile no horizontal overflow', !overflow);

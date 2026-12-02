@@ -118,7 +118,10 @@ See [`content/COVERAGE.md`](content/COVERAGE.md) for live counts, the editorial 
   (schnitzels to the Moon, a snail crawling Route 90, the world's gold in Olympic pools).
 - Each question carries an internal editorial `style` (`absurd` / `surprising` / `everyday` / `other`).
   The target mix is 50/25/15/10. Categories stay internal: players never pick them.
-- Immediate goal: 1,000 live questions. Long-term goal: 2,000.
+- **v1.1 (in review): 1,009 live questions** — absurd 41%, surprising 35%, everyday 14%, other 10%.
+  Long-term goal: 2,000, moving the mix toward 50% absurd.
+- Free play favours absurd questions, always opens a run with one, and keeps recurring comparison
+  objects (Moon, Kinneret, pools…) apart (`src/lib/anchors.ts`, `pickNext` in `src/server/bank.ts`).
 
 Batch authoring tags (see `scripts/batch.ts`): `s <style>` sets the editorial style, `m <note>` records a
 `manualCheck` for values a human confirmed in the source (for example a unit conversion), and `h` / `c` hold
@@ -127,10 +130,12 @@ the assumptions and calculation steps that the reveal screen shows.
 ## Testing
 
 ```bash
-npm test                       # 61 unit tests
+npm test                       # 89 unit tests
 npm run build && npm start &   # then:
 npm run test:e2e               # Playwright: gameplay, every scoring boundary, daily restore, challenges,
-                               # tamper rejection, spoiler-free sharing, mobile overflow, axe WCAG 2 AA
+                               # tamper rejection, spoiler-free sharing, mobile overflow, axe WCAG 2 AA,
+                               # randomness/streak rules, absurd openers, anchor spacing, toast overlap,
+                               # audio (gesture-only context, music, mute) and accuracy-bar direction
 BASE_URL=https://zrokli.vercel.app npm run test:e2e   # same suite against production
 ```
 

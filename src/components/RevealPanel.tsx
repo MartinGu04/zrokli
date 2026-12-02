@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { directionText } from "@/lib/copy";
+import { MathText } from "./MathText";
 import { formatHuman } from "@/lib/format";
 import { survives, verdictFor, type Tier } from "@/lib/scoring";
 import type { Reveal } from "@/lib/types";
@@ -131,7 +132,7 @@ export function RevealPanel({
                 <ol className="list-decimal space-y-1 ps-5">
                   {reveal.calculation.map((c, i) => (
                     <li key={i} className="num">
-                      {c}
+                      <MathText text={c} />
                     </li>
                   ))}
                 </ol>
@@ -142,7 +143,9 @@ export function RevealPanel({
                 <h3 className="mb-1 font-bold text-ink">הנחות</h3>
                 <ul className="list-disc space-y-1 ps-5">
                   {reveal.assumptions.map((c, i) => (
-                    <li key={i}>{c}</li>
+                    <li key={i}>
+                      <MathText text={c} />
+                    </li>
                   ))}
                 </ul>
               </div>

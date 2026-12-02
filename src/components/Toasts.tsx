@@ -14,8 +14,10 @@ export function toast(text: string, emoji?: string) {
 const SHOW_MS = 2600;
 
 /**
- * One toast at a time, over the header strip: it never covers the question,
- * the answer cards or the "next" button. Further toasts wait in a short queue.
+ * One toast at a time, shown in the logo's slot of the header (rendered inside it by Shell).
+ * It sits in normal page layout, not over it: it can never cover the question, the answer
+ * cards, the accuracy bar, the input, the next button or the header controls, and it causes
+ * no layout shift. Further toasts wait in a short queue.
  */
 export function Toasts() {
   const [current, setCurrent] = useState<Toast | null>(null);
@@ -43,11 +45,15 @@ export function Toasts() {
   }, []);
 
   return (
-    <div aria-live="polite" className="pointer-events-none fixed inset-x-0 top-2 z-50 flex justify-center px-4">
+    <div aria-live="polite" className="pointer-events-none absolute inset-0 flex items-center">
       {current && (
-        <div key={current.id} className="anim-toast flex max-w-[560px] items-center gap-2 rounded-full border border-line bg-card px-4 py-2.5 text-sm font-medium text-ink shadow-[var(--shadow)]">
-          {current.emoji && <span className="text-lg">{current.emoji}</span>}
-          <span>{current.text}</span>
+        <div
+          key={current.id}
+          data-toast
+          className="anim-toast flex max-h-full min-w-0 items-center gap-1.5 rounded-2xl border border-line bg-card px-3 py-1.5 text-[13px] leading-tight font-semibold text-ink shadow-[var(--shadow)]"
+        >
+          {current.emoji && <span className="shrink-0 text-base">{current.emoji}</span>}
+          <span className="line-clamp-2">{current.text}</span>
         </div>
       )}
     </div>

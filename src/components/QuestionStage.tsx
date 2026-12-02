@@ -26,7 +26,7 @@ export function QuestionStage(props: {
   const { question: q, phase, reveal } = props;
   const showReveal = phase === "revealed" && reveal;
   return (
-    <article className="relative rounded-[28px] border border-line bg-card p-5 shadow-[var(--shadow)] sm:p-7">
+    <article data-no-cover className="relative rounded-[28px] border border-line bg-card p-5 shadow-[var(--shadow)] sm:p-7">
       <div className="num flex min-h-5 items-center justify-between gap-3 text-sm font-medium text-ink-2">{props.status}</div>
 
       {q ? (

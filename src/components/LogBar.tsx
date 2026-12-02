@@ -296,7 +296,7 @@ export function LogBar({
             const color = TIER_VAR[m.tier];
             const by = -row * 26;
             return (
-              <g key={m.key}>
+              <g key={m.key} data-marker={m.key} data-x={mx.toFixed(1)} data-center={(W / 2).toFixed(1)}>
                 {landed && (m.tier === "bul" || m.tier === "direct") && (
                   <circle cx={mx} cy={cy} r={10} fill="none" stroke={color} strokeWidth={2} style={{ transformOrigin: `${mx}px ${cy}px`, animation: "pulse-ring 900ms ease-out 2" }} />
                 )}

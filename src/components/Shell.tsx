@@ -78,10 +78,14 @@ export function Shell({ children }: { children: ReactNode }) {
   return (
     <div className="mx-auto flex min-h-dvh w-full max-w-[620px] flex-col px-4 pb-10">
       <header className="mb-4 flex items-center justify-between gap-2 pt-4 pb-1">
-        <Link href="/" className="rounded-lg text-[28px] text-ink" aria-label="זרוקלי – משחק חופשי" aria-current={path === "/" ? "page" : undefined}>
-          <Wordmark />
-        </Link>
-        <div className="flex items-center gap-1 text-ink-2">
+        {/* toasts live in the logo's slot: they never cover the game card or the header controls */}
+        <div className="relative flex min-w-0 flex-1 items-center self-stretch">
+          <Link href="/" className="rounded-lg text-[28px] text-ink" aria-label="זרוקלי – משחק חופשי" aria-current={path === "/" ? "page" : undefined}>
+            <Wordmark />
+          </Link>
+          <Toasts />
+        </div>
+        <div data-header-controls className="flex shrink-0 items-center gap-1 text-ink-2">
           <Link
             href={onDaily ? "/" : "/daily"}
             className={`relative me-1 rounded-full border px-3 py-1.5 text-sm font-bold whitespace-nowrap transition ${
@@ -107,7 +111,6 @@ export function Shell({ children }: { children: ReactNode }) {
       </header>
       <main className="flex flex-1 flex-col">{children}</main>
       <footer className="mt-12 text-center text-xs text-ink-3">אין לך מושג? זרוק מספר.</footer>
-      <Toasts />
     </div>
   );
 }

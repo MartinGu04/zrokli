@@ -30,7 +30,7 @@ export function AudioControls() {
     const onGesture = () => {
       setTimeout(() => {
         if (!audioUnlocked()) return;
-        toast("יש מוזיקה ואפקטים 🎵 אפשר לכוון או להשתיק למעלה", "🔊");
+        toast("יש מוזיקה! להשתקה – כאן ←", "🔊");
         setStore((s) => ({ ...s, settings: { ...s.settings, audioHintShown: true } }));
       }, 600);
       window.removeEventListener("pointerdown", onGesture);

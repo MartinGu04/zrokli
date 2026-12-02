@@ -112,7 +112,7 @@ export const GuessInput = forwardRef<
         </div>
       </div>
       <div id="guess-help" aria-live="polite" className="num mt-2 min-h-6 text-center text-sm">
-        {error ? <span className="text-t-out">{error}</span> : preview ? <span className="text-ink-2">= {preview}</span> : <span className="text-ink-3">אפשר גם 2.5 מיליון, 12k או 3×10^6</span>}
+        {error ? <span className="text-t-out">{error}</span> : preview ? <span className="text-ink-2">= {preview}</span> : <span className="text-ink-3">אפשר גם 2.5 מיליון, <bdi dir="ltr">12k</bdi> או <bdi dir="ltr">3×10^6</bdi></span>}
       </div>
       <div className="mt-3 flex items-stretch gap-2">
         {CHIPS.map((c) => (
