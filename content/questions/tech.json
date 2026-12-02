@@ -2161,5 +2161,96 @@
     "explanation": "כ-526 מיליון אתרים – רובם, כנראה, עם עמוד ״בבנייה״ שמעולם לא הושלם.",
     "id": "tech-083",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4,294,967,296 ÷ 8,300,000,000 ≈ 0.52"
+    ],
+    "assumptions": [
+      "‏2³² כתובות IPv4 אפשריות",
+      "כ-8.3 מיליארד בני אדם"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "4294967296 (2 32 ) possible unique ip addresses"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה כתובות אינטרנט מהסוג הוותיק (IPv4) יש בעולם על כל בן אדם?",
+    "unit": "כתובות",
+    "answer": 0.52,
+    "explanation": "רק כחצי כתובת לאדם! לכן נגמרו הכתובות כבר לפני שנים, ולכן הומצא IPv6 – שבו יש מספיק כתובות לכל גרגר חול על כדור הארץ, ועוד הרבה.",
+    "id": "tech-084",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "16,777,216 ÷ 1,000,000 ≈ 16.8"
+    ],
+    "assumptions": [
+      "‏16,777,216 צבעים אפשריים בקוד HEX",
+      "העין מבחינה בכמיליון צבעים"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "16777216 different colors can be generated using the hex code system in html",
+          "the human eye can only distinguish between about an estimated 1000000 different colors"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה יותר צבעים אפשר לכתוב בקוד צבע של אתר אינטרנט מאשר העין שלנו מסוגלת להבחין?",
+    "unit": "פי",
+    "answer": 16.8,
+    "explanation": "פי 16.8 בערך! 16.7 מיליון קודי צבע, מול כמיליון גוונים שהעין מבדילה. אז מעצבים שמתווכחים על #FF0000 מול #FE0000 – אתם לא רואים את ההבדל. וגם הם לא.",
+    "id": "tech-085",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "2147483647 is equal to 2 31 -1, and as such is the largest number which can fit into a signed ( two's complement ) 32-bit integer"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "מה המספר הגדול ביותר שנכנס במשתנה של 32 ביט במחשב – המספר ש״גנגנם סטייל״ עבר ושבר את מונה הצפיות של יוטיוב?",
+    "unit": "מספר",
+    "answer": 2147483647,
+    "explanation": "כ-2.15 מיליארד (2,147,483,647 בדיוק)! כשהקליפ עבר את המספר הזה ב-2014, יוטיוב היה צריך לשדרג את המונה. מי חשב שמישהו יצפה ככה בריקוד סוסים.",
+    "id": "tech-086",
+    "origin": "editorial"
   }
 ]

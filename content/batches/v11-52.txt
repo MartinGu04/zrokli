@@ -1,0 +1,32 @@
+# v1.1 batch 52 — internet addresses, colours, overflowing counters
+
+@ tech 2 estimate
+s absurd
+? כמה כתובות אינטרנט מהסוג הוותיק (IPv4) יש בעולם על כל בן אדם?
+u כתובות
+a 0.52
+e רק כחצי כתובת לאדם! לכן נגמרו הכתובות כבר לפני שנים, ולכן הומצא IPv6 – שבו יש מספיק כתובות לכל גרגר חול על כדור הארץ, ועוד הרבה.
+c 4,294,967,296 ÷ 8,300,000,000 ≈ 0.52
+h ‏2³² כתובות IPv4 אפשריות
+h כ-8.3 מיליארד בני אדם
+w Orders_of_magnitude_(numbers) | 4294967296 (2 32 ) possible unique ip addresses
+w World_population | approximately 8.3 billion
+
+@ tech 2 estimate
+s surprising
+? פי כמה יותר צבעים אפשר לכתוב בקוד צבע של אתר אינטרנט מאשר העין שלנו מסוגלת להבחין?
+u פי
+a 16.8
+e פי 16.8 בערך! 16.7 מיליון קודי צבע, מול כמיליון גוונים שהעין מבדילה. אז מעצבים שמתווכחים על #FF0000 מול #FE0000 – אתם לא רואים את ההבדל. וגם הם לא.
+c 16,777,216 ÷ 1,000,000 ≈ 16.8
+h ‏16,777,216 צבעים אפשריים בקוד HEX
+h העין מבחינה בכמיליון צבעים
+w Orders_of_magnitude_(numbers) | 16777216 different colors can be generated using the hex code system in html | the human eye can only distinguish between about an estimated 1000000 different colors
+
+@ tech 3 fact
+s surprising
+? מה המספר הגדול ביותר שנכנס במשתנה של 32 ביט במחשב – המספר ש״גנגנם סטייל״ עבר ושבר את מונה הצפיות של יוטיוב?
+u מספר
+a 2147483647
+e כ-2.15 מיליארד (2,147,483,647 בדיוק)! כשהקליפ עבר את המספר הזה ב-2014, יוטיוב היה צריך לשדרג את המונה. מי חשב שמישהו יצפה ככה בריקוד סוסים.
+w Orders_of_magnitude_(numbers) | 2147483647 is equal to 2 31 -1, and as such is the largest number which can fit into a signed ( two's complement ) 32-bit integer
