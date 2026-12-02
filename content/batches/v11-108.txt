@@ -1,0 +1,37 @@
+# v1.1 batch 108 — hummingbirds and an ostrich
+
+@ animals 2 estimate
+s absurd
+? יונק דבש זעיר מרחף מול המסך כל הסרט. כמה פעמים הוא מנפנף בכנפיים במהלך סרט של שעתיים?
+u נפנופים
+a 712800
+e כ-712,800 נפנופים – 99 בשנייה! עד הכתוביות הוא כבר רעב. יונקי דבש צריכים לאכול כל הזמן כדי לממן את הקצב הזה.
+c שעתיים = 2 × 3,600 = 7,200 שניות
+c 99 × 7,200 = 712,800
+h יונק דבש קטן: עד 99 נפנופים בשנייה בריחוף
+w Hummingbird | has a wing-beat frequency of 99 per second during hovering
+
+@ animals 2 estimate
+s absurd
+? יען שומר על המהירות המרבית שלו לאורך כל המרתון. בכמה דקות הוא מסיים?
+u דקות
+a 36
+e כ-36 דקות – פחות מחצי מהזמן של שיאן העולם, שרץ קצת יותר משעתיים. בפועל יען לא מחזיק את המהירות הזאת זמן רב, אז המדליה בטוחה.
+c 42.195 ÷ 70 ≈ 0.603 שעות
+c 0.603 × 60 ≈ 36
+h מרתון: 42.195 ק״מ; יען רץ עד 70 קמ״ש
+w Ostrich | with the ability to run at 70 km/h (43 mph) , they are the fastest birds on land
+w Marathon | the marathon is a long-distance foot race with a distance of 42.195 kilometres
+
+@ animals 3 estimate
+s absurd
+? יונק דבש אדמוני נודד בין אלסקה למקסיקו. כמה פעמים אורך הגוף שלו הוא עובר בכיוון אחד (במיליונים)?
+u מיליון
+a 79
+e כ-79 מיליון פעמים אורך הגוף שלו! אדם שהיה עושה מסע כזה ביחס לגובה שלו היה מקיף את כדור הארץ יותר משלוש פעמים. וכל זה בגוף של 3–4 גרם.
+c 6,300 ק״מ = 630,000,000 ס״מ
+c אורך גוף ממוצע: (7 + 9) ÷ 2 = 8 ס״מ
+c 630,000,000 ÷ 8 = 78,750,000 ≈ 79 מיליון
+h מסלול נדידה: כ-6,300 ק״מ; אורך הגוף: 7–9 ס״מ
+w Hummingbird | traveling twice per year between alaska and mexico , a distance of about 3900 miles (6300 km)
+w Rufous_hummingbird | measures 7–9 cm

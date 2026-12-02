@@ -3721,5 +3721,110 @@
     "explanation": "1,157 ק״ג! ״ביג ביל״ היה בגובה של 1.5 מטר בכתפיים. כלומר, חזיר בגודל של פרה גדולה במיוחד.",
     "id": "animals-138",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "שעתיים = 2 × 3,600 = 7,200 שניות",
+      "99 × 7,200 = 712,800"
+    ],
+    "assumptions": [
+      "יונק דבש קטן: עד 99 נפנופים בשנייה בריחוף"
+    ],
+    "sources": [
+      {
+        "title": "Hummingbird — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hummingbird",
+        "evidence": [
+          "has a wing-beat frequency of 99 per second during hovering"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "יונק דבש זעיר מרחף מול המסך כל הסרט. כמה פעמים הוא מנפנף בכנפיים במהלך סרט של שעתיים?",
+    "unit": "נפנופים",
+    "answer": 712800,
+    "explanation": "כ-712,800 נפנופים – 99 בשנייה! עד הכתוביות הוא כבר רעב. יונקי דבש צריכים לאכול כל הזמן כדי לממן את הקצב הזה.",
+    "id": "animals-139",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "42.195 ÷ 70 ≈ 0.603 שעות",
+      "0.603 × 60 ≈ 36"
+    ],
+    "assumptions": [
+      "מרתון: 42.195 ק״מ; יען רץ עד 70 קמ״ש"
+    ],
+    "sources": [
+      {
+        "title": "Ostrich — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ostrich",
+        "evidence": [
+          "with the ability to run at 70 km/h (43 mph) , they are the fastest birds on land"
+        ]
+      },
+      {
+        "title": "Marathon — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Marathon",
+        "evidence": [
+          "the marathon is a long-distance foot race with a distance of 42.195 kilometres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "יען שומר על המהירות המרבית שלו לאורך כל המרתון. בכמה דקות הוא מסיים?",
+    "unit": "דקות",
+    "answer": 36,
+    "explanation": "כ-36 דקות – פחות מחצי מהזמן של שיאן העולם, שרץ קצת יותר משעתיים. בפועל יען לא מחזיק את המהירות הזאת זמן רב, אז המדליה בטוחה.",
+    "id": "animals-140",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "6,300 ק״מ = 630,000,000 ס״מ",
+      "אורך גוף ממוצע: (7 + 9) ÷ 2 = 8 ס״מ",
+      "630,000,000 ÷ 8 = 78,750,000 ≈ 79 מיליון"
+    ],
+    "assumptions": [
+      "מסלול נדידה: כ-6,300 ק״מ; אורך הגוף: 7–9 ס״מ"
+    ],
+    "sources": [
+      {
+        "title": "Hummingbird — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hummingbird",
+        "evidence": [
+          "traveling twice per year between alaska and mexico , a distance of about 3900 miles (6300 km)"
+        ]
+      },
+      {
+        "title": "Rufous hummingbird — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rufous_hummingbird",
+        "evidence": [
+          "measures 7–9 cm"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "יונק דבש אדמוני נודד בין אלסקה למקסיקו. כמה פעמים אורך הגוף שלו הוא עובר בכיוון אחד (במיליונים)?",
+    "unit": "מיליון",
+    "answer": 79,
+    "explanation": "כ-79 מיליון פעמים אורך הגוף שלו! אדם שהיה עושה מסע כזה ביחס לגובה שלו היה מקיף את כדור הארץ יותר משלוש פעמים. וכל זה בגוף של 3–4 גרם.",
+    "id": "animals-141",
+    "origin": "editorial"
   }
 ]
