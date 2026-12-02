@@ -1,7 +1,8 @@
 import "server-only";
 import bankData from "@/generated/bank.json";
 import { DAILY_SIZE, hash32, mulberry32, seededShuffle } from "@/lib/daily";
-import type { CategoryId, Difficulty, PublicQuestion, Question, RevealedInfo } from "@/lib/types";
+import { anchorsOf } from "@/lib/anchors";
+import type { CategoryId, Difficulty, PublicQuestion, Question, QuestionStyle, RevealedInfo } from "@/lib/types";
 
 interface Bank {
   version: string;
@@ -12,6 +13,15 @@ interface Bank {
 
 const bank = bankData as unknown as Bank;
 const byId = new Map(bank.questions.map((q) => [q.id, q]));
+const anchorMap = new Map(bank.questions.map((q) => [q.id, anchorsOf(q.question)]));
+
+/**
+ * Editorial voice in free play: ZROKLI is weird first. Absurd hypotheticals are drawn more
+ * often than their share of the bank; "other" (plain trivia) a bit less.
+ */
+export const STYLE_WEIGHT: Record<QuestionStyle, number> = { absurd: 1.7, surprising: 1, everyday: 1, other: 0.6 };
+/** How many recent questions are checked for a repeated anchor (Moon, Kinneret, …). */
+export const ANCHOR_WINDOW = 8;
 
 export const BANK_VERSION = bank.version;
 export const ID_RE = /^[a-z]+-\d{3,4}$/;
@@ -74,6 +84,9 @@ export function difficultyWeight(difficulty: number, streak: number): number {
  * - Difficulty ramps softly (easy → hard) but every difficulty stays possible.
  * - Questions from the last couple of categories are down-weighted, never excluded, so there
  *   are no category streaks and no predictable alternation.
+ * - Absurd hypotheticals are favoured (STYLE_WEIGHT) and always open a session.
+ * - A recurring comparison object (Moon, Kinneret, Eiffel…) is strongly down-weighted while
+ *   it is still in the last ANCHOR_WINDOW questions.
  * - Uses an unseeded random source: every session, device and refresh gets an independent draw.
  */
 export function pickNext(opts: {
@@ -83,6 +96,8 @@ export function pickNext(opts: {
   filter: PoolFilter;
   lastCategory?: string;
   recentCategories?: string[];
+  /** First draw of a fresh run: restrict to absurd questions. */
+  opening?: boolean;
   rand?: () => number;
 }): { question: Question; exhausted: boolean } | null {
   const rand = opts.rand ?? Math.random;
@@ -95,8 +110,20 @@ export function pickNext(opts: {
     candidates = pool.filter((q) => !keepOut.has(q.id));
     if (!candidates.length) candidates = pool;
   }
+  // The very first question of a session is always an absurd one: it sets the tone.
+  if (opts.opening) {
+    const absurd = candidates.filter((q) => q.style === "absurd");
+    if (absurd.length) candidates = absurd;
+  }
   const recentCats = new Set([...(opts.recentCategories ?? []), ...(opts.lastCategory ? [opts.lastCategory] : [])]);
-  const weights = candidates.map((q) => difficultyWeight(q.difficulty, opts.streak) * (recentCats.has(q.category) ? 0.35 : 1));
+  const recentAnchors = new Set((opts.recent ?? []).slice(-ANCHOR_WINDOW).flatMap((id) => anchorMap.get(id) ?? []));
+  const weights = candidates.map(
+    (q) =>
+      difficultyWeight(q.difficulty, opts.streak) *
+      (recentCats.has(q.category) ? 0.35 : 1) *
+      (q.style ? STYLE_WEIGHT[q.style] : 1) *
+      ((anchorMap.get(q.id) ?? []).some((a) => recentAnchors.has(a)) ? 0.08 : 1),
+  );
   const total = weights.reduce((a, b) => a + b, 0);
   let r = rand() * total;
   for (let k = 0; k < candidates.length; k++) {

@@ -3,6 +3,7 @@ import { allQuestions, dailyIds, decodeSet, pickNext, pickSet, toPublic } from "
 import { answerRun, readResult, sanitizeName, startRun } from "@/server/runs";
 import { sign, verify } from "@/server/sign";
 import { hash32, mulberry32 } from "@/lib/daily";
+import { anchorsOf } from "@/lib/anchors";
 
 describe("signing", () => {
   it("round-trips and rejects tampering", () => {
@@ -141,5 +142,36 @@ describe("survival selection (whole-pool weighted random)", () => {
     const a = pickNext({ seen: new Set(), streak: 0, filter: {}, rand: mulberry32(1) })!.question.id;
     const b = pickNext({ seen: new Set(), streak: 0, filter: {}, rand: mulberry32(1) })!.question.id;
     expect(a).toBe(b);
+  });
+});
+
+describe("free play voice: absurd first, anchors spread out", () => {
+  it("a fresh run always opens with an absurd question", () => {
+    for (let i = 0; i < 200; i++) {
+      const q = pickNext({ seen: new Set(), streak: 0, filter: {}, opening: true })!.question;
+      expect(q.style).toBe("absurd");
+    }
+  });
+
+  it("absurd questions are over-represented in free play", () => {
+    const pool = allQuestions();
+    const share = pool.filter((q) => q.style === "absurd").length / pool.length;
+    let absurd = 0;
+    const N = 3000;
+    for (let i = 0; i < N; i++) if (pickNext({ seen: new Set(), streak: 4, filter: {} })!.question.style === "absurd") absurd++;
+    expect(absurd / N).toBeGreaterThan(share + 0.05);
+  });
+
+  it("a recurring anchor (e.g. the Kinneret) rarely comes back within the window", () => {
+    const kin = allQuestions().filter((q) => anchorsOf(q.question).includes("kinneret"));
+    expect(kin.length).toBeGreaterThan(1);
+    let again = 0;
+    const N = 2000;
+    for (let i = 0; i < N; i++) {
+      const p = pickNext({ seen: new Set([kin[0].id]), recent: [kin[0].id], streak: 4, filter: {} })!;
+      if (anchorsOf(p.question.question).includes("kinneret")) again++;
+    }
+    const base = (kin.length - 1) / allQuestions().length;
+    expect(again / N).toBeLessThan(base * 0.5);
   });
 });

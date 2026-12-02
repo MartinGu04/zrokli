@@ -386,7 +386,7 @@ function build() {
   const version = createHash("sha256").update(JSON.stringify(ship)).digest("hex").slice(0, 10);
   mkdirSync(path.dirname(BANK_FILE), { recursive: true });
   // Ship only what the server needs; evidence snippets stay in the repo.
-  const questions = ship.map(({ id, category, difficulty, question, unit, answer, kind, explanation, calculation, assumptions, sources, year }) => ({
+  const questions = ship.map(({ id, category, difficulty, question, unit, answer, kind, explanation, calculation, assumptions, sources, year, style }) => ({
     id,
     category,
     difficulty,
@@ -399,6 +399,7 @@ function build() {
     assumptions,
     sources: sources.map(({ title, url }) => ({ title, url })),
     year,
+    style,
   }));
   writeFileSync(BANK_FILE, JSON.stringify({ version, builtAt: new Date().toISOString(), questions, schedule }) + "\n");
   console.log(`Bank ${version}: ${ship.length} published questions (of ${all.length} total). Schedule: ${Object.keys(schedule).length} days.`);

@@ -68,9 +68,9 @@ export function FreePlay({ mode, first }: { mode: FreeModeId; first?: PublicQues
   );
 
   const fetchNext = useCallback(
-    async (s: number, last?: string): Promise<PublicQuestion> => {
+    async (s: number, last?: string, opening = false): Promise<PublicQuestion> => {
       const seen = getStore().seen[info.pool] ?? [];
-      const res = await api.next({ mode, seen, streak: s, last, recentCats: recentCats.current });
+      const res = await api.next({ mode, seen, streak: s, last, recentCats: recentCats.current, opening });
       // bank exhausted: start a new cycle but remember the most recent ones so they don't repeat right away
       if (res.exhausted) setStore((st) => ({ ...st, seen: { ...st.seen, [info.pool]: (st.seen[info.pool] ?? []).slice(-60) } }));
       recentCats.current = [...recentCats.current, res.question.category].slice(-3);
@@ -115,7 +115,8 @@ export function FreePlay({ mode, first }: { mode: FreeModeId; first?: PublicQues
       showQuestion(first, s0);
       return;
     }
-    fetchNext(s0, saved?.question?.category)
+    // a fresh run opens with an absurd question; a continued streak just carries on
+    fetchNext(s0, saved?.question?.category, s0 === 0)
       .then((q) => showQuestion(q, s0))
       .catch((e) => setFatal(e instanceof ApiError ? e.message : "משהו השתבש"));
   }, [hydrated, mode, first, fetchNext, showQuestion]);
@@ -155,7 +156,7 @@ export function FreePlay({ mode, first }: { mode: FreeModeId; first?: PublicQues
       setAnimate(true);
       setPhase("revealed");
       announceUnlocks(unlocked, beatRecord ? 2200 : 1400);
-      prefetch.current = fetchNext(ok ? s : 0, question.category);
+      prefetch.current = fetchNext(ok ? s : 0, question.category, !ok);
       prefetch.current.catch(() => {});
     } catch (e) {
       setError(e instanceof ApiError ? e.message : "משהו השתבש");
@@ -192,7 +193,7 @@ export function FreePlay({ mode, first }: { mode: FreeModeId; first?: PublicQues
     setPhase("loading");
     setQuestion(null);
     try {
-      const q = await (prefetch.current ?? fetchNext(s, question.category));
+      const q = await (prefetch.current ?? fetchNext(s, question.category, !alive));
       prefetch.current = null;
       showQuestion(q, s);
       window.scrollTo({ top: 0, behavior: "smooth" });

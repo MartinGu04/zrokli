@@ -24,7 +24,7 @@ async function post<T>(url: string, body: unknown, retries = 1): Promise<T> {
 }
 
 export const api = {
-  next: (b: { mode: string; seen: string[]; streak: number; last?: string; first?: string; recentCats?: string[] }) =>
+  next: (b: { mode: string; seen: string[]; streak: number; last?: string; first?: string; recentCats?: string[]; opening?: boolean }) =>
     post<{ question: PublicQuestion; exhausted: boolean }>("/api/free/next", b),
   reveal: (b: { id: string; guess: string }) => post<{ reveal: Reveal }>("/api/free/reveal", b, 0),
   startRun: (b: { kind: "daily" | "challenge"; set?: string }) =>
