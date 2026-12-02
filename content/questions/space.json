@@ -3426,5 +3426,50 @@
     "manualCheck": "Source row: \"814 Gs (25.8 ka): the approximate time for the cycle of precession of the Earth's axis\" = 25,800 years.",
     "id": "space-117",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "100 ÷ 12,756 ≈ 0.0078",
+      "0.0078 × 200 מ״מ ≈ 1.6"
+    ],
+    "assumptions": [
+      "גבול החלל (קו קרמן): 100 ק״מ",
+      "כדור הארץ מתכווץ לקוטר 20 ס״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "100 km – the kármán line"
+        ]
+      },
+      {
+        "title": "Earth — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth",
+        "evidence": [
+          "equatorial diameter of 12756 km"
+        ]
+      },
+      {
+        "title": "Pita — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pita",
+        "evidence": [
+          "large (eight or more inches in diameter)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כדור הארץ היה בגודל של פיתה (20 ס״מ), כמה מילימטרים עובי הייתה שכבת האוויר עד גבול החלל?",
+    "unit": "מ\"מ",
+    "answer": 1.6,
+    "explanation": "כ-1.6 מ״מ – דק יותר מהפיתה עצמה! כל מה שאנחנו נושמים, העננים ומזג האוויר – שכבה דקיקה סביב כדור עצום.",
+    "id": "space-118",
+    "origin": "editorial"
   }
 ]

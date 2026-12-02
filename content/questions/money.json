@@ -1373,5 +1373,44 @@
     "explanation": "פי 18 בערך! 1 ל-292 מיליון שם, מול 1 ל-16 מיליון כאן. אז מבחינה סטטיסטית, כדאי להמר בבית. (או לא להמר בכלל.)",
     "id": "money-050",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "201,296 טון ÷ 19.3 טון למ״ק ≈ 10,430 מ״ק",
+      "10,430 ÷ 7,140 ≈ 1.46"
+    ],
+    "assumptions": [
+      "כל הזהב מעל פני האדמה: כ-201,296 טון, צפיפות 19.3",
+      "מגרש כדורגל טיפוסי: 7,140 מ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Gold — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gold",
+        "evidence": [
+          "a total of around 201296 tonnes of gold exist above ground",
+          "gold has a density of 19.3 g/cm 3"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "7140 m 2 size of a typical football (soccer) field"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם פורשים את כל הזהב שבני האדם כרו אי פעם על מגרש כדורגל אחד, לאיזה גובה, במטרים, הוא יגיע?",
+    "unit": "מטרים",
+    "answer": 1.46,
+    "explanation": "כמטר וחצי בלבד – בערך עד הכתפיים! כל הזהב בהיסטוריה של האנושות, על מגרש אחד. השוער, לפחות, יהיה מרוצה.",
+    "id": "money-051",
+    "origin": "editorial"
   }
 ]

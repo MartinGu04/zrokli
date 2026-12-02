@@ -5742,5 +5742,128 @@
     "explanation": "כ-3 ילדים – הרבה יותר מכל מדינה מפותחת אחרת, שבהן הממוצע קרוב יותר ל-1.5. לכן גני הילדים כאן מלאים, והחניה ליד הגן – בלתי אפשרית.",
     "id": "israel-184",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4 קמ״ק ÷ 22,072 קמ״ר ≈ 0.00018 ק״מ = 0.18 מטר = 18"
+    ],
+    "assumptions": [
+      "נפח הכנרת: כ-4 קמ״ק",
+      "שטח ישראל: 22,072 קמ״ר, שטוח לגמרי (בלי ספיגה, בלי אידוי)"
+    ],
+    "sources": [
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "water volume 4 km 3"
+        ]
+      },
+      {
+        "title": "Geography of Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Israel",
+        "evidence": [
+          "( syrians ) 1154 22072"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם שופכים את כל מי הכנרת על כל שטח מדינת ישראל, לאיזה גובה יגיעו המים, בסנטימטרים?",
+    "unit": "ס\"מ",
+    "answer": 18,
+    "explanation": "רק כ-18 ס״מ – עד הקרסול, בערך! כל האגם הכי חשוב בישראל, מפוזר על כל המדינה, בקושי מרטיב את הגרביים.",
+    "id": "israel-185",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "כ-48,300,000,000 טון מלח ÷ 2.17 טון למ״ק ≈ 22,300,000,000 מ״ק = 22.3 קמ״ק",
+      "22.3 ÷ 22,072 ≈ 0.001 ק״מ = 1"
+    ],
+    "assumptions": [
+      "ים המלח: 114 קמ״ק, 1.24 ק״ג לליטר, 34.2% מלח → כ-48 מיליארד טון מלח",
+      "צפיפות מלח מוצק: 2.17 גרם לסמ״ק",
+      "שטח ישראל: 22,072 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Dead Sea — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dead_Sea",
+        "evidence": [
+          "with a salinity of 342 g/kg, or 34.2%",
+          "has a density of 1.24 kg/l",
+          "water volume 114 km 3"
+        ]
+      },
+      {
+        "title": "Sodium chloride — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sodium_chloride",
+        "evidence": [
+          "density 2.17 g/cm 3"
+        ]
+      },
+      {
+        "title": "Geography of Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Israel",
+        "evidence": [
+          "( syrians ) 1154 22072"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם פורשים את כל המלח שבים המלח על כל שטח ישראל, לאיזה גובה, במטרים, תגיע שכבת המלח?",
+    "unit": "מטרים",
+    "answer": 1,
+    "explanation": "כמטר שלם של מלח על כל המדינה! מהחרמון ועד אילת – אפשר היה לגלוש עליו כמו על שלג. רק בלי ההנאה של השלג.",
+    "id": "israel-186",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8,300,000,000 × 0.25 ליטר ≈ 2,080,000,000 ליטר",
+      "2,080,000,000 ÷ 4,000,000,000,000 ≈ 0.0005 = 0.05%"
+    ],
+    "assumptions": [
+      "כוס: 250 מ״ל",
+      "הכנרת: כ-4 קמ״ק (4 טריליון ליטר)"
+    ],
+    "sources": [
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "water volume 4 km 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כל בני האדם בעולם ישתו כוס מים אחת מהכנרת, איזה אחוז מהמים שבה ייגמר?",
+    "unit": "אחוזים",
+    "answer": 0.05,
+    "explanation": "רק כ-0.05% – חצי פרומיל! כל האנושות שותה כוס, והכנרת בקושי מרגישה. אז הבעיה עם הכנרת היא לא כוס אחת. זה כל השאר.",
+    "id": "israel-187",
+    "origin": "editorial"
   }
 ]
