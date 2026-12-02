@@ -1,0 +1,23 @@
+# v1.1 batch 114 — pianos, races
+
+@ everyday 3 estimate
+s absurd
+? כל המיתרים בפסנתר מושכים יחד את המסגרת שלו. בכוח שקול למשקל של כמה פילים אסייתיים?
+u פילים
+a 5
+e בערך חמישה פילים! מתיחת המיתרים בפסנתר יכולה לעבור 20 טון. לכן יש בתוכו מסגרת ברזל כבדה – בלעדיה הוא היה מתקפל לתוך עצמו.
+c משקל זכר אסייתי ממוצע: (3.5 + 4.6) ÷ 2 ≈ 4.05 טון
+c 20 ÷ 4.05 ≈ 4.9 → 5
+h מתיחת מיתרים כוללת: יותר מ-20 טון; פיל אסייתי זכר: 3.5–4.6 טון
+w Piano | string tension that can exceed 20 tons ( 180 kilonewtons ) in total
+w Elephant | asian elephant ( elephas maximus ) male : 261–289 cm (8 ft 7 in – 9 ft 6 in) (shoulder height), 3.5–4.6 t
+
+@ world 2 estimate
+s everyday
+? כמה קילומטרים, בממוצע, רוכבים ביום אחד של הטור דה פראנס?
+u ק"מ
+a 167
+e כ-167 ק״מ ביום, 21 ימי מרוץ בתוך 23–24 ימים – כלומר רק שניים או שלושה ימי מנוחה. נסו לרכוב את זה פעם אחת, ואז דמיינו שלושה שבועות.
+c 3,500 ÷ 21 ≈ 167
+h 21 שלבים, כ-3,500 ק״מ בסך הכול
+w Tour_de_France | 21 day-long stages over a 23- or 24-day period and cover approximately 3500 kilometres

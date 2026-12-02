@@ -3812,5 +3812,42 @@
     "explanation": "כ-444 עפרונות בשנייה – יותר מ-14 מיליארד בשנה. גם בעידן המסכים, העיפרון עוד מחזיק מעמד.",
     "id": "everyday-130",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "משקל זכר אסייתי ממוצע: (3.5 + 4.6) ÷ 2 ≈ 4.05 טון",
+      "20 ÷ 4.05 ≈ 4.9 → 5"
+    ],
+    "assumptions": [
+      "מתיחת מיתרים כוללת: יותר מ-20 טון; פיל אסייתי זכר: 3.5–4.6 טון"
+    ],
+    "sources": [
+      {
+        "title": "Piano — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Piano",
+        "evidence": [
+          "string tension that can exceed 20 tons ( 180 kilonewtons ) in total"
+        ]
+      },
+      {
+        "title": "Elephant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elephant",
+        "evidence": [
+          "asian elephant ( elephas maximus ) male : 261–289 cm (8 ft 7 in – 9 ft 6 in) (shoulder height), 3.5–4.6 t"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כל המיתרים בפסנתר מושכים יחד את המסגרת שלו. בכוח שקול למשקל של כמה פילים אסייתיים?",
+    "unit": "פילים",
+    "answer": 5,
+    "explanation": "בערך חמישה פילים! מתיחת המיתרים בפסנתר יכולה לעבור 20 טון. לכן יש בתוכו מסגרת ברזל כבדה – בלעדיה הוא היה מתקפל לתוך עצמו.",
+    "id": "everyday-131",
+    "origin": "editorial"
   }
 ]

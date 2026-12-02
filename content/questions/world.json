@@ -4557,5 +4557,34 @@
     "explanation": "כ-25 מעליות! כל אחת הרימה כ-270 ק״ג – בערך שני אריות – לגובה של שבעה מטרים, בכוח של עד שמונה אנשים שסובבו אותה.",
     "id": "world-169",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3,500 ÷ 21 ≈ 167"
+    ],
+    "assumptions": [
+      "21 שלבים, כ-3,500 ק״מ בסך הכול"
+    ],
+    "sources": [
+      {
+        "title": "Tour de France — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tour_de_France",
+        "evidence": [
+          "21 day-long stages over a 23- or 24-day period and cover approximately 3500 kilometres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים, בממוצע, רוכבים ביום אחד של הטור דה פראנס?",
+    "unit": "ק\"מ",
+    "answer": 167,
+    "explanation": "כ-167 ק״מ ביום, 21 ימי מרוץ בתוך 23–24 ימים – כלומר רק שניים או שלושה ימי מנוחה. נסו לרכוב את זה פעם אחת, ואז דמיינו שלושה שבועות.",
+    "id": "world-170",
+    "origin": "editorial"
   }
 ]
