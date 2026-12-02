@@ -4930,5 +4930,89 @@
     "explanation": "כ-1,637 שנה! הוא נבט בערך במאה הרביעית לספירה, כשהאימפריה הרומית עוד הייתה קיימת.",
     "id": "world-183",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Speed limit — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Speed_limit",
+        "evidence": [
+          "who was fined 1 shilling plus costs for speeding at 8 mph (13 km/h)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1896,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ב-1896 הורשע באנגליה האדם הראשון בנהיגה במהירות מופרזת. באיזו מהירות, בקמ״ש, הוא נסע?",
+    "unit": "קמ\"ש",
+    "answer": 13,
+    "explanation": "13 קמ״ש – בערך כמו ריצה קלה! לפי החוק של אז, בתוך עיירות היה מותר לנסוע רק 3 קמ״ש. העונש: קנס של שילינג אחד.",
+    "id": "world-184",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "14,500 ÷ 478.7 ≈ 30.3 → 30"
+    ],
+    "assumptions": [
+      "כביש 1 באוסטרליה: יותר מ-14,500 ק״מ; כביש 90: 478.7 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Highway — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Highway",
+        "evidence": [
+          "australia's highway 1 is the longest national highway in the world at over 14500 kilometres"
+        ]
+      },
+      {
+        "title": "כביש 90 — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%91%D7%99%D7%A9_90",
+        "evidence": [
+          "הכביש הארוך במדינה – 478.7 קילומטר"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "הכביש הלאומי הארוך בעולם מקיף כמעט את כל אוסטרליה. כמה פעמים כביש 90 כולו נכנס בו?",
+    "unit": "פעמים",
+    "answer": 30,
+    "explanation": "כ-30 פעמים! כביש 1 באוסטרליה ארוך מ-14,500 ק״מ, ומקיף כמעט את כל היבשת. כביש 90, הארוך בישראל, ״רק״ 478.7 ק״מ.",
+    "id": "world-185",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Taxicab — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Taxicab",
+        "evidence": [
+          "gathered about six hundred taxicabs at les invalides in central paris to carry soldiers to the front"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 1914,
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "ב-1914 גייס המושל הצבאי של פריז מוניות כדי להסיע חיילים לחזית. כמה מוניות בערך הוא אסף?",
+    "unit": "מוניות",
+    "answer": 600,
+    "explanation": "כשש מאות מוניות! הן נאספו במרכז פריז, והסיעו חיילים לחזית בתחילת מלחמת העולם הראשונה. כנראה הנסיעה המשותפת הכי מפורסמת בהיסטוריה.",
+    "id": "world-186",
+    "origin": "editorial"
   }
 ]

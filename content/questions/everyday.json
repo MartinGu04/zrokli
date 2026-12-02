@@ -4015,5 +4015,34 @@
     "explanation": "כ-9 מגרשי כדורגל של רהיטים, חצים על הרצפה וכדורי בשר! 65,000 מ״ר – ובהצלחה למצוא את היציאה.",
     "id": "everyday-137",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "24 × 0.95 = 22.8"
+    ],
+    "assumptions": [
+      "מכונית עומדת כ-95% מהזמן"
+    ],
+    "sources": [
+      {
+        "title": "Parking — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parking",
+        "evidence": [
+          "cars are typically stationary around 95 percent of the time"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "מכונית ממוצעת עומדת במקום רוב הזמן. כמה שעות ביממה, בממוצע, היא לא זזה?",
+    "unit": "שעות",
+    "answer": 22.8,
+    "explanation": "כ-22.8 שעות ביממה! מכוניות עומדות כ-95% מהזמן. אז בעצם קניתם רהיט יקר שיודע לנסוע.",
+    "id": "everyday-138",
+    "origin": "editorial"
   }
 ]
