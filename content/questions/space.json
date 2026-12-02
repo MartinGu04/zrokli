@@ -3716,5 +3716,65 @@
     "explanation": "כמו מכונית וחצי בערך – כמעט שני טון של ״משקל״! כוח המשיכה על השמש חזק פי 28. כמובן, בעיית המשקל היא הבעיה הכי קטנה שלכם שם.",
     "id": "space-125",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2 דקות = 120 שניות",
+      "600,000,000,000 × 120 = 72,000,000,000,000 ק״ג",
+      "72,000,000,000,000 ק״ג ÷ 1,000 = 72,000,000,000 טון ≈ 72 מיליארד טון"
+    ],
+    "assumptions": [
+      "בכל שנייה, ליבת השמש מתיכה כ-600 מיליארד ק״ג מימן"
+    ],
+    "sources": [
+      {
+        "title": "Sun — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sun",
+        "evidence": [
+          "every second, the sun's core fuses about 600 billion kilograms (kg) of hydrogen into helium"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מיליארד טון מימן ״שורפת״ השמש בזמן שאתם מצחצחים שיניים שתי דקות?",
+    "unit": "מיליארד טון",
+    "answer": 72,
+    "explanation": "כ-72 מיליארד טון – בשתי דקות בלבד! ואל דאגה: יש לה מספיק דלק לעוד מיליארדי שנים.",
+    "id": "space-126",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "30 ÷ 11.86 ≈ 2.5"
+    ],
+    "assumptions": [
+      "צדק מקיף את השמש פעם ב-11.86 שנים"
+    ],
+    "sources": [
+      {
+        "title": "Jupiter — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jupiter",
+        "evidence": [
+          "with an orbital period of 11.86 years"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ביום ההולדת ה-30 שלכם, בני כמה אתם ב״שנות צדק״?",
+    "unit": "שנים",
+    "answer": 2.5,
+    "explanation": "בערך בני 2.5! שנה על צדק נמשכת 11.86 שנים שלנו. כלומר, מי שגר על צדק חוגג יום הולדת פעם בכמעט 12 שנה.",
+    "id": "space-127",
+    "origin": "editorial"
   }
 ]
