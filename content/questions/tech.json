@@ -2442,5 +2442,35 @@
     "explanation": "כ-2.8 שנים, בלי לפספס יום. ועד שתסיימו – כנראה כבר יצא דור חדש עם עוד מאה.",
     "id": "tech-092",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1.0 ק״ג למ״ק × 1 מ״ק = 1"
+    ],
+    "assumptions": [
+      "צפיפות אירוג׳ל: כ-1 ק״ג למ״ק (בלי האוויר שבתוכו)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (density) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(density)",
+        "evidence": [
+          "aerogel 1.0",
+          "air 1.2 at sea level"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה שוקל ״בלוק״ של אירוג׳ל – מהמוצקים הקלים בעולם – בגודל של מטר מעוקב (כמו מקרר גדול)?",
+    "unit": "ק\"ג",
+    "answer": 1,
+    "explanation": "רק כקילו אחד! פחות מהאוויר שבתוך אותו נפח (1.2 ק״ג). חומר מוצק שנראה כמו ״עשן קפוא״ – ואפשר להחזיק מקרר שלם ממנו ביד אחת.",
+    "id": "tech-093",
+    "origin": "editorial"
   }
 ]

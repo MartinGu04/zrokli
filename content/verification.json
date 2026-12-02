@@ -6944,6 +6944,31 @@
    "notes": []
   }
  },
+ "body-115": {
+  "ok": true,
+  "hash": "11f0763f376bd032",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(density)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "everyday-001": {
   "ok": true,
   "hash": "748f6c2591e47681",
@@ -9585,6 +9610,26 @@
    },
    {
     "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "everyday-126": {
+  "ok": true,
+  "hash": "087fd5336c7dac7f",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(density)",
     "status": 200,
     "missing": []
    }
@@ -21873,6 +21918,26 @@
    "notes": []
   }
  },
+ "tech-093": {
+  "ok": true,
+  "hash": "abe2b1fc3becc582",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(density)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "world-001": {
   "ok": true,
   "hash": "97513aa0ffb23782",
@@ -25271,6 +25336,26 @@
     "status": 200,
     "missing": []
    },
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(density)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-163": {
+  "ok": true,
+  "hash": "cc3cef6b08c5fbfe",
+  "checkedAt": "2026-12-02",
+  "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(density)",
     "status": 200,

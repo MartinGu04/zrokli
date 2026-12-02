@@ -3277,5 +3277,42 @@
     "explanation": "כ-7.5 מטר של ציפורניים – יותר מגובה של ג׳ירפה! היא גידלה אותן כמעט 30 שנה. ולא, לא היה לה קל לפתוח קופסת שימורים.",
     "id": "body-114",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "0.071 מ״ק × 19,320 ק״ג למ״ק ≈ 1,372 ק״ג ≈ 1.37"
+    ],
+    "assumptions": [
+      "נפח גוף ממוצע: 71 ליטר",
+      "צפיפות זהב: 19,320 ק״ג למ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "average volume of an adult human"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (density) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(density)",
+        "evidence": [
+          "gold 19320"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם הייתם עשויים מזהב טהור – באותו נפח בדיוק – כמה טון הייתם שוקלים?",
+    "unit": "טונות",
+    "answer": 1.37,
+    "explanation": "כ-1.37 טון – כמו מכונית קטנה! ובשווי שלא נעים להגיד. מצד שני, קשה מאוד לרקוד ככה בחתונות.",
+    "id": "body-115",
+    "origin": "editorial"
   }
 ]

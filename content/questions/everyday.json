@@ -3671,5 +3671,34 @@
     "explanation": "כ-46 נורות! אדם אחד על אופניים מאיר בית שלם. אבל רק כל עוד הוא מדווש – ואחרי חמש שעות הוא ירצה פסטה.",
     "id": "everyday-125",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "22,570 ק״ג למ״ק × 0.0015 מ״ק ≈ 33.9"
+    ],
+    "assumptions": [
+      "צפיפות אוסמיום: 22,570 ק״ג למ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (density) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(density)",
+        "evidence": [
+          "osmium 22570 densest natural element on earth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילו היה שוקל בקבוק של 1.5 ליטר, אם היה מלא באוסמיום – היסוד הצפוף ביותר בטבע?",
+    "unit": "ק\"ג",
+    "answer": 34,
+    "explanation": "כ-34 ק״ג – כמו שבעה חתולי בית בתוך בקבוק אחד! שימו לב: לא להרים מהמדף העליון בסופר.",
+    "id": "everyday-126",
+    "origin": "editorial"
   }
 ]

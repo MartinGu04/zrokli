@@ -4358,5 +4358,37 @@
     "explanation": "רק כ-19 טון – כמו ארבעה פילים, בספינה באורך 245 מטר! מימן הוא הגז הקל ביותר, ולכן הוא הרים את כל הענק הזה לשמיים. (והוא גם בוער מצוין. עצוב.)",
     "id": "world-162",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "916.7 ÷ 1,030 ≈ 0.89 מתחת למים",
+      "1 − 0.89 = 0.11 = 11%"
+    ],
+    "assumptions": [
+      "צפיפות קרח: 916.7 ק״ג למ״ק",
+      "צפיפות מי ים (מליחות 3%): 1,030"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (density) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(density)",
+        "evidence": [
+          "ice 916.7",
+          "water (salt) 1030"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "איזה אחוז מקרחון שצף בים נמצא מעל פני המים?",
+    "unit": "אחוזים",
+    "answer": 11,
+    "explanation": "רק כ-11%! כל השאר – כמעט תשע עשיריות – מתחת לים. מכאן ״קצה הקרחון״. ומכאן גם מה שקרה לטיטאניק.",
+    "id": "world-163",
+    "origin": "editorial"
   }
 ]
