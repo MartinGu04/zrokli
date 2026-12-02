@@ -1,0 +1,37 @@
+# v1.1 batch 93 — Disney Worlds, reefs and rivers measured in Israel
+
+@ israel 2 estimate
+s absurd
+? כמה אתרי דיסני וורלד היו נכנסים בכל שטח מדינת ישראל?
+u אתרים
+a 200
+e כ-200 דיסני וורלדים! מדינה שלמה של רכבות הרים ותורים לבובות. ועדיין, הכנרת הייתה האטרקציה עם הכי הרבה ויכוחים.
+c 22,072 ÷ 110 ≈ 200
+h ישראל: 22,072 קמ״ר
+h דיסני וורלד: 110 קמ״ר
+w Geography_of_Israel | ( syrians ) 1154 22072
+w Orders_of_magnitude_(area) | 110 km 2 walt disney world
+
+@ israel 2 estimate
+s absurd
+? פי כמה שונית המחסום הגדולה באוסטרליה ארוכה מכל מדינת ישראל?
+u פי
+a 5.4
+e פי 5.4! שונית אלמוגים אחת, שאפשר לראות מהחלל, ארוכה מחמש ישראלים. אצלנו יש שונית קטנה באילת – גם היא יפה, רק קצת פחות.
+c 2,300 ÷ 424 ≈ 5.4
+h אורך השונית: כ-2,300 ק״מ
+h ישראל מצפון לדרום: 424 ק״מ
+w Orders_of_magnitude_(length) | length of the great barrier reef
+w Geography_of_Israel | 424 km (263 mi) from north to south
+
+@ israel 2 estimate
+s absurd
+? פי כמה נהר הנילוס ארוך מנהר הירדן?
+u פי
+a 27
+e פי 27! הירדן – 251 ק״מ, והנילוס – 6,758. אבל בשירים, בסיפורים ובהיסטוריה, הירדן לגמרי מחזיק את עצמו.
+c 6,758 ÷ 251 ≈ 27
+h מערכת הנילוס: 6,758 ק״מ
+h הירדן: 251 ק״מ
+w Orders_of_magnitude_(length) | 6.758 mm – length of the nile system
+w Jordan_River | length 251 km (156 mi)

@@ -6517,5 +6517,116 @@
     "explanation": "כ-7,900 קרמבו – כמות שישראל מחסלת בפחות מחצי שעה! ואז היה צריך להחליט, ברמה האפיפיורית: קודם הקצף או קודם הביסקוויט.",
     "id": "israel-204",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "22,072 ÷ 110 ≈ 200"
+    ],
+    "assumptions": [
+      "ישראל: 22,072 קמ״ר",
+      "דיסני וורלד: 110 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Geography of Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Israel",
+        "evidence": [
+          "( syrians ) 1154 22072"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "110 km 2 walt disney world"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה אתרי דיסני וורלד היו נכנסים בכל שטח מדינת ישראל?",
+    "unit": "אתרים",
+    "answer": 200,
+    "explanation": "כ-200 דיסני וורלדים! מדינה שלמה של רכבות הרים ותורים לבובות. ועדיין, הכנרת הייתה האטרקציה עם הכי הרבה ויכוחים.",
+    "id": "israel-205",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,300 ÷ 424 ≈ 5.4"
+    ],
+    "assumptions": [
+      "אורך השונית: כ-2,300 ק״מ",
+      "ישראל מצפון לדרום: 424 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "length of the great barrier reef"
+        ]
+      },
+      {
+        "title": "Geography of Israel — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Israel",
+        "evidence": [
+          "424 km (263 mi) from north to south"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה שונית המחסום הגדולה באוסטרליה ארוכה מכל מדינת ישראל?",
+    "unit": "פי",
+    "answer": 5.4,
+    "explanation": "פי 5.4! שונית אלמוגים אחת, שאפשר לראות מהחלל, ארוכה מחמש ישראלים. אצלנו יש שונית קטנה באילת – גם היא יפה, רק קצת פחות.",
+    "id": "israel-206",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "6,758 ÷ 251 ≈ 27"
+    ],
+    "assumptions": [
+      "מערכת הנילוס: 6,758 ק״מ",
+      "הירדן: 251 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "6.758 mm – length of the nile system"
+        ]
+      },
+      {
+        "title": "Jordan River — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jordan_River",
+        "evidence": [
+          "length 251 km (156 mi)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה נהר הנילוס ארוך מנהר הירדן?",
+    "unit": "פי",
+    "answer": 27,
+    "explanation": "פי 27! הירדן – 251 ק״מ, והנילוס – 6,758. אבל בשירים, בסיפורים ובהיסטוריה, הירדן לגמרי מחזיק את עצמו.",
+    "id": "israel-207",
+    "origin": "editorial"
   }
 ]
