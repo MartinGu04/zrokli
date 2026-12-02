@@ -1059,5 +1059,29 @@
     "explanation": "כ-7 מיליון דולר, לאדם של 70 ק״ג. עכשיו ברור למה אף אחד לא מציע לשלם לכם לפי משקל.",
     "id": "money-041",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "there are 2781 billionaires worldwide as of april 2024"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2024,
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מיליארדרים היו בעולם באפריל 2024?",
+    "unit": "מיליארדרים",
+    "answer": 2781,
+    "explanation": "2,781 – בערך אחד לכל שלושה מיליון בני אדם. כלומר בישראל, סטטיסטית, היו צריכים להיות שלושה. מי מכיר?",
+    "id": "money-042",
+    "origin": "editorial"
   }
 ]

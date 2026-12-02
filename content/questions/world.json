@@ -2576,5 +2576,111 @@
     "manualCheck": "Source: \"a quarter of a million black or white blobs of chewing gum were stuck to its pavement\" (Oxford Street study, 2000) = 250,000.",
     "id": "world-101",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "120,000,000,000 ÷ 8,300,000,000 ≈ 14.5"
+    ],
+    "assumptions": [
+      "כ-120 מיליארד לידות של בני אדם מודרניים מאז ומעולם",
+      "כ-8.3 מיליארד חיים היום"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "number of humans that have ever lived"
+        ]
+      },
+      {
+        "title": "World population — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/World_population",
+        "evidence": [
+          "approximately 8.3 billion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "על כל אדם שחי היום, כמה בני אדם חיו אי פעם על כדור הארץ?",
+    "unit": "אנשים",
+    "answer": 14.5,
+    "explanation": "כ-14.5. כלומר רוב בני האדם בהיסטוריה כבר לא כאן – אבל אנחנו, החיים, הם בערך 7% מכל מי שנולד אי פעם. לא מעט בכלל.",
+    "id": "world-102",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "each regular verb in cherokee can have 21262 inflected forms"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה צורות שונות יכולות להיות לפועל רגיל אחד בשפת הצ׳רוקי?",
+    "unit": "צורות",
+    "answer": 21262,
+    "explanation": "21,262 צורות לפועל אחד! ואתם חשבתם שבניינים בעברית זה מסובך.",
+    "id": "world-103",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "1128: number of known extant works by johann sebastian bach"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה יצירות של יוהאן סבסטיאן באך שרדו ומוכרות היום?",
+    "unit": "יצירות",
+    "answer": 1128,
+    "explanation": "1,128 יצירות! אם תשמעו אחת ביום, תסיימו בעוד שלוש שנים. ובאך, אגב, גם הספיק להביא 20 ילדים.",
+    "id": "world-104",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "4200 (republic) or 5200 (empire) was the standard size of a roman legion"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה חיילים היו בלגיון רומי בתקופת הקיסרות?",
+    "unit": "חיילים",
+    "answer": 5200,
+    "explanation": "כ-5,200 חיילים – בערך כמו עיירה קטנה שהולכת ברגל, עם מגינים ומסמרים בסנדלים.",
+    "id": "world-105",
+    "origin": "editorial"
   }
 ]

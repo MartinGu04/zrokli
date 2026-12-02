@@ -2085,5 +2085,76 @@
     "explanation": "כ-450 ליטר – שלוש אמבטיות של דם, רק בשביל לצפות. ואם יש פנדל בדקה ה-90, הרבה יותר.",
     "id": "body-076",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "the human eye can only distinguish between about an estimated 1000000 different colors"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה צבעים שונים יכולה העין האנושית להבחין, לפי ההערכה?",
+    "unit": "צבעים",
+    "answer": 1000000,
+    "explanation": "כמיליון צבעים! ובכל זאת, חצי מהוויכוחים בבית הם על ״זה כחול או ירוק?״.",
+    "manualCheck": "Source: \"the trichromatic color vision of the human eye can only distinguish between about an estimated 1000000 different colors\".",
+    "id": "body-077",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "each neuron in the human brain is estimated to connect to 10000 others"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "לכמה תאי עצב אחרים מחובר, בממוצע, כל תא עצב במוח שלכם?",
+    "unit": "תאים",
+    "answer": 10000,
+    "explanation": "לכ-10,000! כל תא הוא כמו מישהו עם 10,000 חברים בקבוצת וואטסאפ. ויש לכם כ-86 מיליארד כאלה.",
+    "id": "body-078",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "the surface of the human body houses roughly 10 12 bacteria"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה חיידקים חיים על פני העור של כל אחד מאיתנו?",
+    "unit": "חיידקים",
+    "answer": 1000000000000,
+    "explanation": "כטריליון! יותר מכל הכוכבים בשביל החלב. אז אתם אף פעם לא באמת לבד במקלחת.",
+    "manualCheck": "Source: \"the surface of the human body houses roughly 10^12 bacteria\" (rendered \"10 12\") = one trillion.",
+    "id": "body-079",
+    "origin": "editorial"
   }
 ]

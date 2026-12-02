@@ -1666,5 +1666,53 @@
     "explanation": "כ-49 בכל שנייה. בזמן שקראתם את השאלה, עוד מאה ומשהו אנשים קיבלו טלפון חדש – ושכחו אותו בשירותים.",
     "id": "tech-066",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "video games have been created as of 2019"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2019,
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה משחקי וידאו נוצרו בעולם עד 2019, לפי ההערכה?",
+    "unit": "משחקים",
+    "answer": 1180000,
+    "explanation": "כ-1.18 מיליון משחקים. אם תשחקו שעה בכל אחד, תצטרכו יותר מ-130 שנה. ואמא עדיין תקרא לכם לארוחת ערב.",
+    "manualCheck": "Source: \"approximately 1181019 video games have been created as of 2019\".",
+    "id": "tech-067",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "the number of youtube channels is estimated to be 113.9 million"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה ערוצים יש ביוטיוב, לפי ההערכה?",
+    "unit": "ערוצים",
+    "answer": 113900000,
+    "explanation": "כ-114 מיליון ערוצים. ורובם, סטטיסטית, העלו סרטון אחד של חתול ונעלמו.",
+    "id": "tech-068",
+    "origin": "editorial"
   }
 ]

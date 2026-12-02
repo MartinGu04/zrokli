@@ -1641,5 +1641,44 @@
     "explanation": "כ-322 מטר – יותר מגובה מגדל אייפל, בלי לזוז מהקיר. ואתם עוד מתלוננים שהזמן עובר לאט.",
     "id": "everyday-063",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(100 + 125) ÷ 2 = 112.5 מילים בדקה",
+      "564,000 ÷ 112.5 ≈ 5,013 דקות",
+      "5,013 ÷ 60 ≈ 84"
+    ],
+    "assumptions": [
+      "״מלחמה ושלום״: 564 אלף מילים",
+      "קצב דיבור נוח: 112.5 מילים בדקה (אמצע הטווח 100–125)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "564000 words in war and peace by leo tolstoy"
+        ]
+      },
+      {
+        "title": "Words per minute — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Words_per_minute",
+        "evidence": [
+          "closer to 100–125 wpm for a comfortable pace"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה שעות ייקח לקרוא בקול את כל ״מלחמה ושלום״ של טולסטוי, בקצב דיבור נוח?",
+    "unit": "שעות",
+    "answer": 84,
+    "explanation": "כ-84 שעות – שלושה וחצי ימים בלי לישון. בערך כמו לראות שלוש עונות של סדרה. רק בלי פרסומות, ועם הרבה יותר נסיכים רוסים.",
+    "id": "everyday-064",
+    "origin": "editorial"
   }
 ]

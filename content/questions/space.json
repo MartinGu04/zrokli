@@ -2012,5 +2012,29 @@
     "explanation": "כ-8,700 שנה. הירח בורח בכ-3.8 ס״מ בשנה – לאט, אבל בעקביות. כשהוא יסיים את המגדל הראשון, אף אחד מאיתנו כבר לא יבדוק.",
     "id": "space-077",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "there are 100 billion planets located in the milky way"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה כוכבי לכת יש בגלקסיה שלנו, לפי ההערכה?",
+    "unit": "כוכבי לכת",
+    "answer": 100000000000,
+    "explanation": "כ-100 מיליארד – בערך אחד לכל כוכב. אז הסיכוי שאנחנו לבד? תחליטו אתם.",
+    "manualCheck": "Source: \"there are 100 billion planets located in the milky way\".",
+    "id": "space-078",
+    "origin": "editorial"
   }
 ]
