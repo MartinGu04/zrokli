@@ -10225,6 +10225,26 @@
    "notes": []
   }
  },
+ "everyday-132": {
+  "ok": true,
+  "hash": "84f54c68059fa9e9",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Rain",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "food-001": {
   "ok": true,
   "hash": "83c77df6df54c048",
@@ -26801,6 +26821,91 @@
   "checks": {
    "value": "ok",
    "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-173": {
+  "ok": true,
+  "hash": "e5ca170e0333642e",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Iceberg",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-174": {
+  "ok": true,
+  "hash": "39940728e0f0d682",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Rain",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-175": {
+  "ok": true,
+  "hash": "4972d7ab2cc00a97",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Snowflake",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-176": {
+  "ok": true,
+  "hash": "8235aa7050e8a5d1",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Hail",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
    "calc": "n/a",
    "year": "n/a",
    "evidence": "ok",

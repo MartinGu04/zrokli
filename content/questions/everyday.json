@@ -3849,5 +3849,28 @@
     "explanation": "בערך חמישה פילים! מתיחת המיתרים בפסנתר יכולה לעבור 20 טון. לכן יש בתוכו מסגרת ברזל כבדה – בלעדיה הוא היה מתקפל לתוך עצמו.",
     "id": "everyday-131",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Rain — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rain",
+        "evidence": [
+          "large 5 mm (0.20 in) drops impact at around 9 m/s (30 ft/s) or 32 km/h"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "באיזו מהירות, בקמ״ש, פוגעת בקרקע טיפת גשם גדולה, בקוטר 5 מ״מ?",
+    "unit": "קמ\"ש",
+    "answer": 32,
+    "explanation": "כ-32 קמ״ש – בערך כמו אופניים בירידה. טיפה זעירה של טפטוף פוגעת רק ב-7 קמ״ש בערך.",
+    "id": "everyday-132",
+    "origin": "editorial"
   }
 ]

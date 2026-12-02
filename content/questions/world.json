@@ -4633,5 +4633,113 @@
     "explanation": "כ-250 אבנים ביום, כל אחת שוקלת בממוצע כ-2.5 טון. לפי החישוב, כ-3,500 חוצבים היו מספיקים לעבודה.",
     "id": "world-172",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "335 × 97 = 32,495 קמ״ר",
+      "32,495 ÷ 22,072 ≈ 1.5"
+    ],
+    "assumptions": [
+      "הקרחון הגדול שנמדד: 335 × 97 ק״מ; שטח יבשתי של ישראל: 22,072 קמ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Iceberg — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Iceberg",
+        "evidence": [
+          "the largest iceberg on record was an antarctic tabular iceberg measuring 335 by 97 kilometres"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "שטח יבשתי 22072 קמ\"ר"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "הקרחון הגדול ביותר שנמדד אי פעם – פי כמה השטח שלו גדול משטח היבשה של ישראל?",
+    "unit": "פי",
+    "answer": 1.5,
+    "explanation": "בערך פי 1.5! קרחון של 335 על 97 קילומטרים, שצף ליד אנטארקטיקה. בטח לא ייכנס למקפיא.",
+    "id": "world-173",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Rain — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rain",
+        "evidence": [
+          "there is a 22% higher chance of rain on saturdays than on mondays"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בחוף המזרחי של ארה״ב, בכמה אחוזים גבוה יותר הסיכוי לגשם בשבת מאשר ביום שני?",
+    "unit": "אחוז",
+    "answer": 22,
+    "explanation": "בכ-22%! זה לא מזל רע – זה זיהום: הוא מצטבר במשך שבוע העבודה, ועוזר לעננים להוריד גשם. בדיוק כשיוצאים לים.",
+    "id": "world-174",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Snowflake — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Snowflake",
+        "evidence": [
+          "which were claimed to be 38 cm (15 inches) wide"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 1887,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פתיתי השלג הגדולים ביותר ברשומות גינס ירדו במונטנה ב-1887. כמה סנטימטרים רוחב, לפי הדיווח, היה כל אחד?",
+    "unit": "ס\"מ",
+    "answer": 38,
+    "explanation": "38 ס״מ – בגודל של צלחת גדולה! זו הייתה רק טענה של עד, והיא רחוקה מאוד מהגודל המתועד הרגיל, של 7.5 עד 10 ס״מ לפתית מצטבר.",
+    "id": "world-175",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Hail — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hail",
+        "evidence": [
+          "hailstones can grow to 15 cm (6 in) and weigh more than 0.5 kg"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה גרם יכולה לשקול אבן ברד אחת, במקרים הקיצוניים?",
+    "unit": "גרם",
+    "answer": 500,
+    "explanation": "יותר מחצי קילו! אבני ברד יכולות להגיע לקוטר של 15 ס״מ – בגודל של אשכולית. אבן ברד בקוטר של 2 ס״מ ומעלה כבר נחשבת כזאת שגורמת נזק.",
+    "manualCheck": "Source: \"weigh more than 0.5 kg (1.1 lb)\" = 500 g.",
+    "id": "world-176",
+    "origin": "editorial"
   }
 ]
