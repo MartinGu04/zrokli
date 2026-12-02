@@ -3909,5 +3909,88 @@
     "explanation": "כ-740 מטר – נמוכה מבורג׳ ח׳ליפה! כל האנושות, כל 8 מיליארד, נכנסת בקובייה שאפשר להקיף ברגל בפחות משעה.",
     "id": "world-146",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,200,000 ÷ 4,350 ≈ 276"
+    ],
+    "assumptions": [
+      "המסמרות שקלו יותר מ-1,200 טון",
+      "פיל בוגר ממוצע: 4,350 ק״ג"
+    ],
+    "sources": [
+      {
+        "title": "Titanic — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Titanic",
+        "evidence": [
+          "the hull was held together with over three million iron and steel rivets , which by themselves weighed over 1200 tonnes"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "2700–6000 kg adult elephant"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "המסמרות לבדן, שהחזיקו את גוף הטיטאניק, שקלו כמו כמה פילים?",
+    "unit": "פילים",
+    "answer": 276,
+    "explanation": "כ-276 פילים של מסמרות! יותר משלושה מיליון מסמרות, 1,200 טון. וכל אחת הוכנסה במקום, אחת-אחת.",
+    "id": "world-147",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Golden Gate Bridge — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Golden_Gate_Bridge",
+        "evidence": [
+          "a 36.5-inch-wide (93 cm) cross-section of the cable, containing 27572 wires"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה חוטי פלדה נפרדים יש בכבל ראשי אחד של גשר שער הזהב?",
+    "unit": "חוטים",
+    "answer": 27572,
+    "explanation": "27,572 חוטים בכבל אחד, בקוטר של כמעט מטר! כל אחד מהם דק, אבל ביחד הם מחזיקים את אחד הגשרים המפורסמים בעולם.",
+    "id": "world-148",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Statue of Liberty — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+        "evidence": [
+          "the copper need be only 0.094 inches (2.4 mm) thick"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מילימטרים עובי ״העור״ מנחושת של פסל החירות?",
+    "unit": "מ\"מ",
+    "answer": 2.4,
+    "explanation": "רק 2.4 מ״מ – בערך כמו שני מטבעות זה על זה! פסל בגובה 46 מטר, עם עור דק כמו קליפה. כל השאר – שלד פלדה שתכנן גוסטב אייפל.",
+    "id": "world-149",
+    "origin": "editorial"
   }
 ]

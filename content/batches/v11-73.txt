@@ -1,0 +1,29 @@
+# v1.1 batch 73 — rivets, wires and very thin copper
+
+@ world 2 estimate
+s absurd
+? המסמרות לבדן, שהחזיקו את גוף הטיטאניק, שקלו כמו כמה פילים?
+u פילים
+a 276
+e כ-276 פילים של מסמרות! יותר משלושה מיליון מסמרות, 1,200 טון. וכל אחת הוכנסה במקום, אחת-אחת.
+c 1,200,000 ÷ 4,350 ≈ 276
+h המסמרות שקלו יותר מ-1,200 טון
+h פיל בוגר ממוצע: 4,350 ק״ג
+w Titanic | the hull was held together with over three million iron and steel rivets , which by themselves weighed over 1200 tonnes
+w Orders_of_magnitude_(mass) | 2700–6000 kg adult elephant
+
+@ world 2 fact
+s other
+? כמה חוטי פלדה נפרדים יש בכבל ראשי אחד של גשר שער הזהב?
+u חוטים
+a 27572
+e 27,572 חוטים בכבל אחד, בקוטר של כמעט מטר! כל אחד מהם דק, אבל ביחד הם מחזיקים את אחד הגשרים המפורסמים בעולם.
+w Golden_Gate_Bridge | a 36.5-inch-wide (93 cm) cross-section of the cable, containing 27572 wires
+
+@ world 2 fact
+s other
+? כמה מילימטרים עובי ״העור״ מנחושת של פסל החירות?
+u מ"מ
+a 2.4
+e רק 2.4 מ״מ – בערך כמו שני מטבעות זה על זה! פסל בגובה 46 מטר, עם עור דק כמו קליפה. כל השאר – שלד פלדה שתכנן גוסטב אייפל.
+w Statue_of_Liberty | the copper need be only 0.094 inches (2.4 mm) thick
