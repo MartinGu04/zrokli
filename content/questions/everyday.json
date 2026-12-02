@@ -2222,5 +2222,36 @@
     "explanation": "כ-286 אלף נורות – תאורה לעיר קטנה, מטורבינה אחת. בתנאי, כמובן, שהרוח משתפת פעולה.",
     "id": "everyday-081",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,750 מ״מ ÷ 0.1 מ״מ = 17,500"
+    ],
+    "assumptions": [
+      "דף בעובי 0.1 מ״מ (בתוך הטווח 70–180 מיקרון)",
+      "גובה של 1.75 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "70 to 180 μm – thickness of paper",
+          "1.75 m – (5 feet 8 inches) – height of average us male human"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה דפי A4 צריך לערום כדי להגיע לגובה של אדם (1.75 מטר)?",
+    "unit": "דפים",
+    "answer": 17500,
+    "explanation": "כ-17,500 דפים – בערך 35 חבילות של נייר למדפסת. או, במונחי משרד: עבודה של שבוע לפני ביקורת.",
+    "id": "everyday-082",
+    "origin": "editorial"
   }
 ]

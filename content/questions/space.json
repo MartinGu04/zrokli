@@ -2651,5 +2651,67 @@
     "explanation": "פי 1.3! כלומר בטיסה מערבה, הקונקורד יכול היה ״לברוח״ מהשקיעה – ולראות את השמש עולה מהמערב. ככה עושים חופשה ארוכה.",
     "id": "space-096",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "243 × 24 = 5,832 שעות",
+      "5,832 ÷ 9.93 ≈ 587"
+    ],
+    "assumptions": [
+      "יום על נוגה (סיבוב סביב הציר): 243 ימים",
+      "יום על צדק: 9.93 שעות"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "the rotational period of planet jupiter, fastest planet to rotate",
+          "the rotational period of venus"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה ימים שלמים של צדק עוברים בזמן שעובר יום אחד על נוגה?",
+    "unit": "ימים",
+    "answer": 587,
+    "explanation": "כ-587 ימים של צדק! על נוגה יום אחד נמשך 243 ימים שלנו, ועל צדק פחות מ-10 שעות. אם הם היו מתאמים פגישה – אחד מהם היה מאחר.",
+    "id": "space-097",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "30 × 365.25 = 10,957.5 ימים",
+      "10,957.5 ÷ 87.97 ≈ 124.5"
+    ],
+    "assumptions": [
+      "שנה על כוכב חמה: 87.97 ימים (7.6 מיליון שניות)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (time) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(time)",
+        "evidence": [
+          "one year on mercury"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "בני כמה הייתם ״בשנים של כוכב חמה״, אם אתם בני 30?",
+    "unit": "שנים",
+    "answer": 124.5,
+    "explanation": "כ-124.5! שנה על כוכב חמה נמשכת רק 88 ימים. אז שם הייתם חוגגים יום הולדת ארבע פעמים בשנה – וגם מקבלים מתנות בהתאם.",
+    "id": "space-098",
+    "origin": "editorial"
   }
 ]

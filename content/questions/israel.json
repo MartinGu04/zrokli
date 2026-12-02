@@ -4062,5 +4062,162 @@
     "explanation": "לכ-36 שנים של קרמבו! מה שישראל אוכלת בשלושה עשורים וחצי, העולם שותה בקולה ביום אחד. וזה עוד בלי לספור קרח.",
     "id": "israel-139",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "298 − 187 = 111"
+    ],
+    "assumptions": [
+      "עומק מרבי של ים המלח: 298 מטר",
+      "המגדל העגול: 187 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Dead Sea — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dead_Sea",
+        "evidence": [
+          "max. depth 298 m (978 ft)"
+        ]
+      },
+      {
+        "title": "Azrieli Center — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Azrieli_Center",
+        "evidence": [
+          "height roof circular: 187 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם מורידים את מגדל עזריאלי העגול לנקודה העמוקה ביותר בים המלח, כמה מטר מים יהיו מעל הגג שלו?",
+    "unit": "מטרים",
+    "answer": 111,
+    "explanation": "כ-111 מטר מים מעל הגג! המגדל היה נעלם לגמרי – אבל לפחות היה צף על המים המלוחים, לא? (לא. הוא מבטון.)",
+    "id": "israel-140",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "46 − 25.6 ≈ 20.4"
+    ],
+    "assumptions": [
+      "הפסל עצמו (רגליים עד לפיד): 46 מטר",
+      "עומק ממוצע של הכנרת: 25.6 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Statue of Liberty — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+        "evidence": [
+          "height of copper statue (to torch): 151 feet 1 inch (46 meters)"
+        ]
+      },
+      {
+        "title": "Sea of Galilee — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sea_of_Galilee",
+        "evidence": [
+          "average depth 25.6 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם מעמידים את פסל החירות (בלי הכן) בנקודה בעומק הממוצע של הכנרת, כמה מטר ממנו יבלטו מעל המים?",
+    "unit": "מטרים",
+    "answer": 20,
+    "explanation": "כ-20 מטר – הראש, הזרוע והלפיד. כמו גלשן ענק עם שלט ״אסור לרחוץ״. הכנרת רדודה יותר ממה שנדמה.",
+    "id": "israel-141",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10,000,000 × 1.75 מטר = 17,500,000 מטר = 17,500 ק״מ",
+      "17,500 ÷ 413 ≈ 42"
+    ],
+    "assumptions": [
+      "אדם ממוצע: 1.75 מטר",
+      "גובה תחנת החלל: כ-413 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "1.75 m – (5 feet 8 inches) – height of average us male human"
+        ]
+      },
+      {
+        "title": "International Space Station — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Space_Station",
+        "evidence": [
+          "perigee altitude 413 km (256.6 mi) amsl"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם כל תושבי ישראל יעמדו אחד על הראש של השני, כמה פעמים הערימה תגיע לגובה של תחנת החלל?",
+    "unit": "פעמים",
+    "answer": 42,
+    "explanation": "כ-42 פעמים! 17,500 ק״מ של ישראלים – מגיעים לתחנת החלל ועוד הרבה מעבר. רק שהתחתון בערימה כנראה יתלונן.",
+    "id": "israel-142",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "7,140 מ״ר = 0.00714 קמ״ר",
+      "32,450 × 0.00714 ≈ 232"
+    ],
+    "assumptions": [
+      "צפיפות בני ברק: 32,450 לקמ״ר",
+      "מגרש כדורגל טיפוסי: 7,140 מ״ר"
+    ],
+    "sources": [
+      {
+        "title": "Bnei Brak — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bnei_Brak",
+        "evidence": [
+          "density 32450/km 2"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "7140 m 2 size of a typical football (soccer) field"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה אנשים גרים, בממוצע, על כל שטח של מגרש כדורגל בבני ברק?",
+    "unit": "אנשים",
+    "answer": 232,
+    "explanation": "כ-232 איש על כל מגרש כדורגל! בשתי הקבוצות על המגרש יש 22 שחקנים. בבני ברק – פי עשרה, ואין שופט.",
+    "id": "israel-143",
+    "origin": "editorial"
   }
 ]

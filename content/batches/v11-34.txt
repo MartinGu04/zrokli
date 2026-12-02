@@ -1,0 +1,86 @@
+# v1.1 batch 34 — drowning skyscrapers, planetary birthdays, human towers
+
+@ israel 2 estimate
+s absurd
+? אם מורידים את מגדל עזריאלי העגול לנקודה העמוקה ביותר בים המלח, כמה מטר מים יהיו מעל הגג שלו?
+u מטרים
+a 111
+e כ-111 מטר מים מעל הגג! המגדל היה נעלם לגמרי – אבל לפחות היה צף על המים המלוחים, לא? (לא. הוא מבטון.)
+c 298 − 187 = 111
+h עומק מרבי של ים המלח: 298 מטר
+h המגדל העגול: 187 מטר
+w Dead_Sea | max. depth 298 m (978 ft)
+w Azrieli_Center | height roof circular: 187 m
+
+@ israel 2 estimate
+s absurd
+? אם מעמידים את פסל החירות (בלי הכן) בנקודה בעומק הממוצע של הכנרת, כמה מטר ממנו יבלטו מעל המים?
+u מטרים
+a 20
+e כ-20 מטר – הראש, הזרוע והלפיד. כמו גלשן ענק עם שלט ״אסור לרחוץ״. הכנרת רדודה יותר ממה שנדמה.
+c 46 − 25.6 ≈ 20.4
+h הפסל עצמו (רגליים עד לפיד): 46 מטר
+h עומק ממוצע של הכנרת: 25.6 מטר
+w Statue_of_Liberty | height of copper statue (to torch): 151 feet 1 inch (46 meters)
+w Sea_of_Galilee | average depth 25.6 m
+
+@ space 3 estimate
+s absurd
+? כמה ימים שלמים של צדק עוברים בזמן שעובר יום אחד על נוגה?
+u ימים
+a 587
+e כ-587 ימים של צדק! על נוגה יום אחד נמשך 243 ימים שלנו, ועל צדק פחות מ-10 שעות. אם הם היו מתאמים פגישה – אחד מהם היה מאחר.
+c 243 × 24 = 5,832 שעות
+c 5,832 ÷ 9.93 ≈ 587
+h יום על נוגה (סיבוב סביב הציר): 243 ימים
+h יום על צדק: 9.93 שעות
+w Orders_of_magnitude_(time) | the rotational period of planet jupiter, fastest planet to rotate | the rotational period of venus
+
+@ space 2 estimate
+s everyday
+? בני כמה הייתם ״בשנים של כוכב חמה״, אם אתם בני 30?
+u שנים
+a 124.5
+e כ-124.5! שנה על כוכב חמה נמשכת רק 88 ימים. אז שם הייתם חוגגים יום הולדת ארבע פעמים בשנה – וגם מקבלים מתנות בהתאם.
+c 30 × 365.25 = 10,957.5 ימים
+c 10,957.5 ÷ 87.97 ≈ 124.5
+h שנה על כוכב חמה: 87.97 ימים (7.6 מיליון שניות)
+w Orders_of_magnitude_(time) | one year on mercury
+
+@ everyday 2 estimate
+s everyday
+? כמה דפי A4 צריך לערום כדי להגיע לגובה של אדם (1.75 מטר)?
+u דפים
+a 17500
+e כ-17,500 דפים – בערך 35 חבילות של נייר למדפסת. או, במונחי משרד: עבודה של שבוע לפני ביקורת.
+c 1,750 מ״מ ÷ 0.1 מ״מ = 17,500
+h דף בעובי 0.1 מ״מ (בתוך הטווח 70–180 מיקרון)
+h גובה של 1.75 מטר
+w Orders_of_magnitude_(length) | 70 to 180 μm – thickness of paper | 1.75 m – (5 feet 8 inches) – height of average us male human
+
+@ israel 3 estimate
+s absurd
+? אם כל תושבי ישראל יעמדו אחד על הראש של השני, כמה פעמים הערימה תגיע לגובה של תחנת החלל?
+u פעמים
+a 42
+e כ-42 פעמים! 17,500 ק״מ של ישראלים – מגיעים לתחנת החלל ועוד הרבה מעבר. רק שהתחתון בערימה כנראה יתלונן.
+c 10,000,000 × 1.75 מטר = 17,500,000 מטר = 17,500 ק״מ
+c 17,500 ÷ 413 ≈ 42
+h אדם ממוצע: 1.75 מטר
+h גובה תחנת החלל: כ-413 ק״מ
+w Orders_of_magnitude_(length) | 1.75 m – (5 feet 8 inches) – height of average us male human
+w International_Space_Station | perigee altitude 413 km (256.6 mi) amsl
+hw ישראל | מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים
+
+@ israel 2 estimate
+s everyday
+? כמה אנשים גרים, בממוצע, על כל שטח של מגרש כדורגל בבני ברק?
+u אנשים
+a 232
+e כ-232 איש על כל מגרש כדורגל! בשתי הקבוצות על המגרש יש 22 שחקנים. בבני ברק – פי עשרה, ואין שופט.
+c 7,140 מ״ר = 0.00714 קמ״ר
+c 32,450 × 0.00714 ≈ 232
+h צפיפות בני ברק: 32,450 לקמ״ר
+h מגרש כדורגל טיפוסי: 7,140 מ״ר
+w Bnei_Brak | density 32450/km 2
+w Orders_of_magnitude_(area) | 7140 m 2 size of a typical football (soccer) field
