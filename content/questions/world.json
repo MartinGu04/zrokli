@@ -3341,5 +3341,29 @@
     "id": "world-126",
     "origin": "editorial",
     "manualCheck": "Source row: 5.8 km elevation of Cerro Aucanquilcha, highest road in the world = 5,800 metres."
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "1.008 km – proposed height of the jeddah tower"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה מטר אמור להיות גובהו של מגדל ג׳דה, שנבנה כדי להיות הבניין הראשון שעובר קילומטר?",
+    "unit": "מטרים",
+    "answer": 1008,
+    "explanation": "1,008 מטר – יותר מקילומטר! כמו שלושה מגדלי אייפל זה על זה. והמעלית, כנראה, תצטרך שיר ארוך במיוחד.",
+    "id": "world-127",
+    "origin": "editorial",
+    "manualCheck": "Source row: 1.008 km proposed height of the Jeddah Tower = 1,008 metres."
   }
 ]

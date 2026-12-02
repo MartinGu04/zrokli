@@ -2615,5 +2615,36 @@
     "manualCheck": "Source row: \"7.1 hs (11 min 50 s): the time for a human walking at average speed of 1.4 m/s to walk 1 kilometre\" = 11.8 minutes.",
     "id": "everyday-094",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8.95 − 8.38 = 0.57 מטר = 57"
+    ],
+    "assumptions": [
+      "קפיצת השיא: 8.95 מטר",
+      "אוטובוס רוטמאסטר: 8.38 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "8.95 m – longest long jump by a human ( mike powell )",
+          "8.38 m – the length of a london bus ( aec routemaster )"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בכמה סנטימטרים ארוכה קפיצת השיא העולמי לרוחק מאוטובוס לונדוני אדום?",
+    "unit": "ס\"מ",
+    "answer": 57,
+    "explanation": "ב-57 ס״מ! מייק פאוול היה יכול לקפוץ מעל אוטובוס קומתיים לאורכו – ועוד לנחות בנוחות. הנהג בטח היה מבקש כרטיס.",
+    "id": "everyday-095",
+    "origin": "editorial"
   }
 ]

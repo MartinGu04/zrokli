@@ -4278,6 +4278,26 @@
    "notes": []
   }
  },
+ "animals-115": {
+  "ok": true,
+  "hash": "8b2a238b772abb59",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "body-001": {
   "ok": true,
   "hash": "39f4cbf59e55f0ee",
@@ -8481,6 +8501,26 @@
    "value": "ok",
    "unit": "ok",
    "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "everyday-095": {
+  "ok": true,
+  "hash": "4eb11655aa8233d9",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
    "year": "n/a",
    "evidence": "ok",
    "notes": []
@@ -17159,6 +17199,31 @@
    "notes": []
   }
  },
+ "space-109": {
+  "ok": true,
+  "hash": "fdf117ede00e53c8",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Earth's_orbit",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Voyager_1",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "tech-001": {
   "ok": true,
   "hash": "823150a47344561c",
@@ -21461,6 +21526,28 @@
    "evidence": "ok",
    "notes": [
     "unit verified manually: Source row: 5.8 km elevation of Cerro Aucanquilcha, highest road in the world = 5,800 metres."
+   ]
+  }
+ },
+ "world-127": {
+  "ok": true,
+  "hash": "158ac07e16865362",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "manual",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": [
+    "unit verified manually: Source row: 1.008 km proposed height of the Jeddah Tower = 1,008 metres."
    ]
   }
  }

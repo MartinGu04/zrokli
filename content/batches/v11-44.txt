@@ -1,0 +1,44 @@
+# v1.1 batch 44 — birthday mileage, giraffes in apartments, jumping buses
+
+@ space 2 estimate
+s absurd
+? כמה מיליארדי קילומטרים ״נסעתם״ סביב השמש עד יום ההולדת ה-30 שלכם?
+u מיליארד ק"מ
+a 28
+e כ-28 מיליארד ק״מ – יותר מהמרחק שבו נמצאת היום וויאג׳ר 1, החללית הרחוקה ביותר! רק שאתם עשיתם את זה במעגלים.
+c 29.78 ק״מ בשנייה × 31,557,600 שניות × 30 ≈ 28,200,000,000 ק״מ ≈ 28
+h מהירות כדור הארץ סביב השמש: 29.78 ק״מ בשנייה
+h וויאג׳ר 1 נמצאת כ-25.9 מיליארד ק״מ מאיתנו (2026)
+w Earth's_orbit | earth's orbital speed averages 29.78 km/s
+w Voyager_1 | at a distance of 173.02 au (25.9 billion km
+
+@ animals 1 estimate
+s absurd
+? ג׳ירפה שנכנסת לבניין מגורים – כמה קומות היא תתפוס לגובה?
+u קומות
+a 2.1
+e יותר משתי קומות! הראש בקומה השנייה, הרגליים בקומת הקרקע. ועדיין היא תבקש שיפתחו לה חלון.
+c 5.2 ÷ 2.5 ≈ 2.1
+h ג׳ירפה בגובה 5.2 מטר
+h גובה דירה (רצפה עד תקרה): 2.5 מטר, בלי עובי רצפה
+w Orders_of_magnitude_(length) | 5.2 m – height of a giraffe | 2.5 m – distance from the floor to the ceiling in an average residential house
+
+@ everyday 2 estimate
+s surprising
+? בכמה סנטימטרים ארוכה קפיצת השיא העולמי לרוחק מאוטובוס לונדוני אדום?
+u ס"מ
+a 57
+e ב-57 ס״מ! מייק פאוול היה יכול לקפוץ מעל אוטובוס קומתיים לאורכו – ועוד לנחות בנוחות. הנהג בטח היה מבקש כרטיס.
+c 8.95 − 8.38 = 0.57 מטר = 57
+h קפיצת השיא: 8.95 מטר
+h אוטובוס רוטמאסטר: 8.38 מטר
+w Orders_of_magnitude_(length) | 8.95 m – longest long jump by a human ( mike powell ) | 8.38 m – the length of a london bus ( aec routemaster )
+
+@ world 2 fact
+s other
+? כמה מטר אמור להיות גובהו של מגדל ג׳דה, שנבנה כדי להיות הבניין הראשון שעובר קילומטר?
+u מטרים
+a 1008
+e 1,008 מטר – יותר מקילומטר! כמו שלושה מגדלי אייפל זה על זה. והמעלית, כנראה, תצטרך שיר ארוך במיוחד.
+m Source row: 1.008 km proposed height of the Jeddah Tower = 1,008 metres.
+w Orders_of_magnitude_(length) | 1.008 km – proposed height of the jeddah tower

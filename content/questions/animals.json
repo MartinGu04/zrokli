@@ -3055,5 +3055,36 @@
     "explanation": "פי 1,600! בשדה של 16 טסלה, צפרדע ממש מרחפת באוויר – בלי שום טריק. הצפרדע, אגב, יצאה מזה בריאה (ומבולבלת).",
     "id": "animals-114",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "5.2 ÷ 2.5 ≈ 2.1"
+    ],
+    "assumptions": [
+      "ג׳ירפה בגובה 5.2 מטר",
+      "גובה דירה (רצפה עד תקרה): 2.5 מטר, בלי עובי רצפה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "5.2 m – height of a giraffe",
+          "2.5 m – distance from the floor to the ceiling in an average residential house"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ג׳ירפה שנכנסת לבניין מגורים – כמה קומות היא תתפוס לגובה?",
+    "unit": "קומות",
+    "answer": 2.1,
+    "explanation": "יותר משתי קומות! הראש בקומה השנייה, הרגליים בקומת הקרקע. ועדיין היא תבקש שיפתחו לה חלון.",
+    "id": "animals-115",
+    "origin": "editorial"
   }
 ]

@@ -3130,5 +3130,42 @@
     "explanation": "עד 496 קמ״ש! סופה שמסתובבת כבר לפחות מאז 1831 – ונראית מכדור הארץ בטלסקופ ביתי. מטריה לא תעזור.",
     "id": "space-108",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "29.78 ק״מ בשנייה × 31,557,600 שניות × 30 ≈ 28,200,000,000 ק״מ ≈ 28"
+    ],
+    "assumptions": [
+      "מהירות כדור הארץ סביב השמש: 29.78 ק״מ בשנייה",
+      "וויאג׳ר 1 נמצאת כ-25.9 מיליארד ק״מ מאיתנו (2026)"
+    ],
+    "sources": [
+      {
+        "title": "Earth's orbit — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Earth's_orbit",
+        "evidence": [
+          "earth's orbital speed averages 29.78 km/s"
+        ]
+      },
+      {
+        "title": "Voyager 1 — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Voyager_1",
+        "evidence": [
+          "at a distance of 173.02 au (25.9 billion km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה מיליארדי קילומטרים ״נסעתם״ סביב השמש עד יום ההולדת ה-30 שלכם?",
+    "unit": "מיליארד ק\"מ",
+    "answer": 28,
+    "explanation": "כ-28 מיליארד ק״מ – יותר מהמרחק שבו נמצאת היום וויאג׳ר 1, החללית הרחוקה ביותר! רק שאתם עשיתם את זה במעגלים.",
+    "id": "space-109",
+    "origin": "editorial"
   }
 ]
