@@ -5943,5 +5943,116 @@
     "explanation": "כ-89 מטר – כמעט בגובה פסל החירות! כל המדינה, כל הוויכוחים וכל הדעות – בקובייה אחת. מקום לאופוזיציה כנראה לא יישאר.",
     "id": "israel-189",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "21,196,000 ÷ 4,018 ≈ 5,275"
+    ],
+    "assumptions": [
+      "החומה הסינית עם כל ענפיה: 21,196 ק״מ",
+      "חומות העיר העתיקה: 4,018 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Great Wall of China — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+        "evidence": [
+          "size 21196.18 km"
+        ]
+      },
+      {
+        "title": "Walls of Jerusalem — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Walls_of_Jerusalem",
+        "evidence": [
+          "the length of the walls is 4018 meters"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה חומות של העיר העתיקה בירושלים צריך לחבר כדי להשתוות לאורך החומה הסינית?",
+    "unit": "חומות",
+    "answer": 5300,
+    "explanation": "כ-5,300 חומות ירושלים! סולימאן המפואר בנה 4 ק״מ בכמה שנים. הסינים – 21 אלף ק״מ, באלפי שנים. שני הצדדים, כנראה, התלוננו על הקבלן.",
+    "id": "israel-190",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "408 ÷ 1.8 ≈ 227"
+    ],
+    "assumptions": [
+      "הרכבת התחתית של לונדון (מסילות פעילות): 408 ק״מ",
+      "הכרמלית: 1.8 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "408 km – length of the london underground (active track)"
+        ]
+      },
+      {
+        "title": "Carmelit — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Carmelit",
+        "evidence": [
+          "line length 1.8 km (1.1 mi)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה ארוכה הרכבת התחתית של לונדון מהכרמלית בחיפה, אחת הרכבות התחתיות הקצרות בעולם?",
+    "unit": "פי",
+    "answer": 227,
+    "explanation": "פי 227! לכרמלית יש קו אחד באורך 1.8 ק״מ ושש תחנות – בעלייה. אבל לפחות אף פעם לא הולכים בה לאיבוד.",
+    "id": "israel-191",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "9,259 ÷ 1,541 ≈ 6"
+    ],
+    "assumptions": [
+      "הטרנס-סיבירית: 9,259 ק״מ",
+      "רשת רכבת ישראל: 1,541 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "9.259 mm – length of the trans-siberian railway"
+        ]
+      },
+      {
+        "title": "Israel Railways — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Israel_Railways",
+        "evidence": [
+          "length 1541 km"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה ארוכה מסילת הרכבת הטרנס-סיבירית מכל רשת המסילות של רכבת ישראל?",
+    "unit": "פי",
+    "answer": 6,
+    "explanation": "פי 6! מסילה אחת ברוסיה, ארוכה משש רשתות רכבת ישראל שלמות. ונסיעה בה לוקחת שבוע – גם בלי ״עיכוב קל״.",
+    "id": "israel-192",
+    "origin": "editorial"
   }
 ]

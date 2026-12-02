@@ -3207,5 +3207,52 @@
     "explanation": "כ-28 בקבוקים! כ-42 ליטר מים בגוף אחד – כמעט חמש שישיות. אז כשאומרים ״תשתו מים״, זה בעצם ״תמלאו את עצמכם מחדש״.",
     "id": "body-112",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "אדם: 1.3 ÷ 70 ≈ 1.86%",
+      "פיל: 5 ÷ 4,350 ≈ 0.115%",
+      "1.86 ÷ 0.115 ≈ 16"
+    ],
+    "assumptions": [
+      "מוח אדם: 1.3 ק״ג, גוף 70 ק״ג",
+      "מוח פיל: 5 ק״ג, גוף 4,350 ק״ג (ממוצעים)"
+    ],
+    "sources": [
+      {
+        "title": "Human brain — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_brain",
+        "evidence": [
+          "weighs on average about 1.2–1.4 kg"
+        ]
+      },
+      {
+        "title": "Elephant — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elephant",
+        "evidence": [
+          "the brain of an elephant weighs 4.5–5.5 kg"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (mass) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(mass)",
+        "evidence": [
+          "2700–6000 kg adult elephant",
+          "70 kg adult human"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "ביחס למשקל הגוף, פי כמה המוח שלכם גדול מהמוח של פיל?",
+    "unit": "פי",
+    "answer": 16,
+    "explanation": "פי 16 בערך! המוח של פיל כבד פי ארבעה משלכם – אבל הוא רק כעשירית אחוז מהגוף שלו. אצלכם המוח הוא כמעט 2% מהגוף. מכאן גם החשבון של חשמל.",
+    "id": "body-113",
+    "origin": "editorial"
   }
 ]
