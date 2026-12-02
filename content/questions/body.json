@@ -3149,5 +3149,34 @@
     "explanation": "כ-50 פעמים עשר קומות – וזה בלי לחשב את החום שהגוף מבזבז. בפועל פחות, אבל עדיין: המעלית לא כל כך רעה.",
     "id": "body-110",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "72 × 60 × 24 ≈ 103,700"
+    ],
+    "assumptions": [
+      "דופק ממוצע של 72 בדקה, כל היום"
+    ],
+    "sources": [
+      {
+        "title": "Heart — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Heart",
+        "evidence": [
+          "close to 72 beats per minute"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים הלב שלכם פועם ביום אחד?",
+    "unit": "פעימות",
+    "answer": 104000,
+    "explanation": "כ-104 אלף פעימות ביום – בלי שביקשתם, בלי שהודיתם. גם עכשיו, בזמן שקראתם את השאלה, עוד כמה.",
+    "id": "body-111",
+    "origin": "editorial"
   }
 ]

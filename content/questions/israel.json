@@ -5269,5 +5269,43 @@
     "explanation": "כ-25 כנרות של סלע! ההתפרצות הזאת קיררה את כל כדור הארץ, ו-1816 נקראה ״השנה בלי קיץ״. בישראל, כנראה, אף אחד לא התלונן.",
     "id": "israel-171",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8 ק״מ × 365 = 2,920 ק״מ",
+      "2,920 ÷ 478.7 ≈ 6.1"
+    ],
+    "assumptions": [
+      "10,000 צעדים ביום = כ-8 ק״מ",
+      "כביש 90: 478.7 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Pedometer — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pedometer",
+        "evidence": [
+          "a total of 10000 steps per day, equivalent to 8 kilometres"
+        ]
+      },
+      {
+        "title": "כביש 90 — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9B%D7%91%D7%99%D7%A9_90",
+        "evidence": [
+          "הכביש הארוך במדינה – 478.7 קילומטר"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים אפשר לעבור את כל כביש 90 בצעדים של שנה אחת, אם הולכים 10,000 צעדים ביום?",
+    "unit": "פעמים",
+    "answer": 6.1,
+    "explanation": "כשש פעמים ממטולה לאילת – בשנה אחת, בלי לשים לב! הרגליים שלכם מטיילות בישראל יותר ממה שאתם חושבים.",
+    "id": "israel-172",
+    "origin": "editorial"
   }
 ]

@@ -3084,5 +3084,42 @@
     "explanation": "כמו קומקום וחצי! לכן בכיתה עם חלונות סגורים נהיה חם כל כך מהר. ועוד לא דיברנו על מה שקורה בהפסקה.",
     "id": "everyday-108",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "3,800 ליטר × 365 ≈ 1,387,000 ליטר",
+      "1,387,000 ÷ 2,500,000 ≈ 0.55 = 55%"
+    ],
+    "assumptions": [
+      "טביעת מים ממוצעת: כ-3,800 ליטר ביום"
+    ],
+    "sources": [
+      {
+        "title": "Water footprint — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Water_footprint",
+        "evidence": [
+          "liters per person per day"
+        ]
+      },
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "טביעת המים השנתית של אדם ממוצע – כל המים שהושקעו באוכל ובמוצרים שלו – ממלאת איזה אחוז מבריכה אולימפית?",
+    "unit": "אחוזים",
+    "answer": 55,
+    "explanation": "יותר מחצי בריכה אולימפית בשנה – לכל אחד! ורובה בכלל לא יוצאת מהברז, אלא מסתתרת בלחם, בבשר ובקפה.",
+    "id": "everyday-109",
+    "origin": "editorial"
   }
 ]
