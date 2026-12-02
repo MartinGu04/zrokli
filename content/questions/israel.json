@@ -6128,5 +6128,36 @@
     "explanation": "כ-41 שניות! עד שהקריאה תגיע ליפו, מוכר הארטיקים כבר ימכור את האחרון בצפון. (בהנחה שמישהו בכלל ישמע אותה מעל הים.)",
     "id": "israel-194",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "126 ÷ 17.4 ≈ 7.2"
+    ],
+    "assumptions": [
+      "צ׳כיה: 126 ליטר לאדם בשנה (2024)",
+      "ישראל: 17.4 ליטר לאדם בשנה (2013)"
+    ],
+    "sources": [
+      {
+        "title": "List of countries by beer consumption per capita — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_countries_by_beer_consumption_per_capita",
+        "evidence": [
+          "czech republic 126.0 1375 2024",
+          "israel 17.4 2013"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה בירה שותה צ׳כי ממוצע בשנה, לעומת ישראלי ממוצע?",
+    "unit": "פי",
+    "answer": 7.2,
+    "explanation": "פי 7.2! 126 ליטר בשנה בצ׳כיה, מול כ-17 ליטר בישראל. צ׳כי ממוצע שותה בערך בקבוק בירה ביום – ישראלי ממוצע, בעיקר בשישי בערב.",
+    "id": "israel-195",
+    "origin": "editorial"
   }
 ]

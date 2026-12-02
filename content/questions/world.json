@@ -4258,5 +4258,36 @@
     "explanation": "יותר משלושה מיליון מסמרות! חלקן במכונות הידראוליות וחלקן ביד, אחת-אחת. ובכל זאת, קרחון אחד הספיק.",
     "id": "world-159",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "430.76 ÷ 365 ≈ 1.18"
+    ],
+    "assumptions": [
+      "פינלנד: 430.76 ק״ג חלב לאדם בשנה (2013)",
+      "ליטר חלב שוקל בערך קילו"
+    ],
+    "sources": [
+      {
+        "title": "List of countries by milk consumption per capita — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_countries_by_milk_consumption_per_capita",
+        "evidence": [
+          "finland 430.76"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2013,
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה ליטר חלב ביום, בערך, צורך פיני ממוצע – מדינת שיא צריכת החלב בעולם?",
+    "unit": "ליטר",
+    "answer": 1.18,
+    "explanation": "כ-1.18 ליטר ביום, כל יום! יותר מחבילה של שקית חלב. בישראל, לעומת זאת, בערך חצי מזה – וכנראה שרובו הולך לקפה.",
+    "id": "world-160",
+    "origin": "editorial"
   }
 ]
