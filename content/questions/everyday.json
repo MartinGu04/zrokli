@@ -3311,5 +3311,144 @@
     "explanation": "כ-5.6 שעות – ערב שלם של אור, מחטיף אחד! ונורת LED הייתה דולקת על אותו חטיף כמעט יומיים.",
     "id": "everyday-115",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "60 ואט × 8 × 365 ≈ 175 קוט״ש",
+      "175 ÷ 3.4 ≈ 51"
+    ],
+    "assumptions": [
+      "נורת להט: 60 ואט, 8 שעות בלילה",
+      "מקרר: כ-3.4 קוט״ש ביום"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "the power consumption of a typical household incandescent light bulb"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "average annual energy usage of a standard refrigerator"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "נורת להט של 60 ואט שדולקת כל לילה שמונה שעות – לכמה ימים של מקרר שווה החשמל שלה בשנה?",
+    "unit": "ימים",
+    "answer": 51,
+    "explanation": "לכ-51 ימים של מקרר! נורה אחת ״שכוחה״ במרפסת צורכת בשנה כמו המקרר בחודש וחצי. החלפה ל-LED – וזה יורד לשישה ימים.",
+    "id": "everyday-116",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "0.25 ליטר × 4,184 × 80 מעלות ≈ 83,700 ג׳אול לכוס",
+      "3,600,000 ÷ 83,700 ≈ 43"
+    ],
+    "assumptions": [
+      "כוס של 250 מ״ל, מ-20 ל-100 מעלות",
+      "קילוואט-שעה = 3.6 מיליון ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "1 kwh (kilowatt-hour)",
+          "4.184 j ≡ 1 thermochemical calorie (small calorie)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה כוסות תה אפשר להרתיח בקילוואט-שעה אחד של חשמל?",
+    "unit": "כוסות",
+    "answer": 43,
+    "explanation": "כ-43 כוסות, אם שום חום לא הולך לאיבוד. קילוואט-שעה – פחות משקל בחשבון החשמל – ואחר הצהריים של כל הכיתה מסודר.",
+    "id": "everyday-117",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "0.25 ליטר × 4,184 × 40 מעלות ≈ 41,800 ג׳אול",
+      "41,800 ÷ 1,100 ואט ≈ 38"
+    ],
+    "assumptions": [
+      "מיקרוגל: 1,100 ואט",
+      "חלב מתחמם בערך כמו מים"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "power of a microwave oven"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "4.184 j ≡ 1 thermochemical calorie (small calorie)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה שניות צריך, תיאורטית, כדי לחמם כוס חלב (250 מ״ל) במיקרוגל מ-20 ל-60 מעלות?",
+    "unit": "שניות",
+    "answer": 38,
+    "explanation": "כ-38 שניות – אם כל האנרגיה נכנסת לחלב. בפועל לוקח קצת יותר, כי חלק מהגלים מחממים את הכוס, את הצלחת ואת האוויר.",
+    "id": "everyday-118",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "4,500,000,000 ÷ 9,000 = 500,000"
+    ],
+    "assumptions": [
+      "מקרר: כ-4.5 מיליארד ג׳אול בשנה",
+      "סוללת AA: כ-9,000 ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "average annual energy usage of a standard refrigerator",
+          "energy in an alkaline aa battery"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה סוללות AA היה צריך כדי להפעיל מקרר ביתי במשך שנה שלמה?",
+    "unit": "סוללות",
+    "answer": 500000,
+    "explanation": "כחצי מיליון סוללות! מגדל של סוללות בשביל חלב קר וגבינה צהובה. בגלל זה, כנראה, המקרר מחובר לקיר.",
+    "id": "everyday-119",
+    "origin": "editorial"
   }
 ]

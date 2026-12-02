@@ -1,0 +1,50 @@
+# v1.1 batch 77 — kitchen and household energy
+
+@ everyday 2 estimate
+s everyday
+? נורת להט של 60 ואט שדולקת כל לילה שמונה שעות – לכמה ימים של מקרר שווה החשמל שלה בשנה?
+u ימים
+a 51
+e לכ-51 ימים של מקרר! נורה אחת ״שכוחה״ במרפסת צורכת בשנה כמו המקרר בחודש וחצי. החלפה ל-LED – וזה יורד לשישה ימים.
+c 60 ואט × 8 × 365 ≈ 175 קוט״ש
+c 175 ÷ 3.4 ≈ 51
+h נורת להט: 60 ואט, 8 שעות בלילה
+h מקרר: כ-3.4 קוט״ש ביום
+w Orders_of_magnitude_(power) | the power consumption of a typical household incandescent light bulb
+w Orders_of_magnitude_(energy) | average annual energy usage of a standard refrigerator
+
+@ everyday 2 estimate
+s everyday
+? כמה כוסות תה אפשר להרתיח בקילוואט-שעה אחד של חשמל?
+u כוסות
+a 43
+e כ-43 כוסות, אם שום חום לא הולך לאיבוד. קילוואט-שעה – פחות משקל בחשבון החשמל – ואחר הצהריים של כל הכיתה מסודר.
+c 0.25 ליטר × 4,184 × 80 מעלות ≈ 83,700 ג׳אול לכוס
+c 3,600,000 ÷ 83,700 ≈ 43
+h כוס של 250 מ״ל, מ-20 ל-100 מעלות
+h קילוואט-שעה = 3.6 מיליון ג׳אול
+w Orders_of_magnitude_(energy) | 1 kwh (kilowatt-hour) | 4.184 j ≡ 1 thermochemical calorie (small calorie)
+
+@ everyday 2 estimate
+s everyday
+? כמה שניות צריך, תיאורטית, כדי לחמם כוס חלב (250 מ״ל) במיקרוגל מ-20 ל-60 מעלות?
+u שניות
+a 38
+e כ-38 שניות – אם כל האנרגיה נכנסת לחלב. בפועל לוקח קצת יותר, כי חלק מהגלים מחממים את הכוס, את הצלחת ואת האוויר.
+c 0.25 ליטר × 4,184 × 40 מעלות ≈ 41,800 ג׳אול
+c 41,800 ÷ 1,100 ואט ≈ 38
+h מיקרוגל: 1,100 ואט
+h חלב מתחמם בערך כמו מים
+w Orders_of_magnitude_(power) | power of a microwave oven
+w Orders_of_magnitude_(energy) | 4.184 j ≡ 1 thermochemical calorie (small calorie)
+
+@ everyday 2 estimate
+s absurd
+? כמה סוללות AA היה צריך כדי להפעיל מקרר ביתי במשך שנה שלמה?
+u סוללות
+a 500000
+e כחצי מיליון סוללות! מגדל של סוללות בשביל חלב קר וגבינה צהובה. בגלל זה, כנראה, המקרר מחובר לקיר.
+c 4,500,000,000 ÷ 9,000 = 500,000
+h מקרר: כ-4.5 מיליארד ג׳אול בשנה
+h סוללת AA: כ-9,000 ג׳אול
+w Orders_of_magnitude_(energy) | average annual energy usage of a standard refrigerator | energy in an alkaline aa battery
