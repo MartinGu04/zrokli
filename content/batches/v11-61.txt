@@ -1,0 +1,37 @@
+# v1.1 batch 61 — EVs, batteries as elevators, classrooms as heaters
+
+@ everyday 2 estimate
+s everyday
+? נסיעה של שעה ברכב חשמלי בכביש מהיר צורכת חשמל כמו כמה ימים של מקרר ביתי?
+u ימים
+a 4.1
+e כארבעה ימים של מקרר! רכב חשמלי חסכוני מאוד – אבל שעה בכביש 6 עדיין שווה כמעט שבוע של חלב קר.
+c 14 קילוואט × 1 שעה = 14 קוט״ש
+c 14 ÷ 3.4 ≈ 4.1
+h רכב חשמלי בנסיעה בכביש מהיר: כ-14 קילוואט
+h מקרר: כ-3.4 קוט״ש ביום (1,250 בשנה)
+w Orders_of_magnitude_(power) | average power consumption of an electric car on epa 's highway test schedule
+w Orders_of_magnitude_(energy) | average annual energy usage of a standard refrigerator
+
+@ everyday 2 estimate
+s absurd
+? לאיזה גובה, תיאורטית, יכולה סוללת AA אחת להרים אדם של 82 ק״ג?
+u מטרים
+a 11.2
+e לכ-11 מטר – שלוש-ארבע קומות! סוללה קטנה מהמגירה הייתה מעלה אתכם לגג של בניין קטן. בתנאי שאין שום הפסדים, כמובן.
+c 9,000 ג׳אול ÷ 801 ג׳אול למטר ≈ 11.2
+h סוללת AA אלקליין: כ-9,000 ג׳אול
+h הרמת אדם של 81.7 ק״ג במטר: 801 ג׳אול
+w Orders_of_magnitude_(energy) | energy in an alkaline aa battery | amount of work needed to lift a man with an average weight (81.7 kg) one meter above earth
+
+@ everyday 1 estimate
+s everyday
+? כיתה של 30 תלמידים, ששקטים לגמרי, מחממת את החדר כמו כמה קומקומים רותחים?
+u קומקומים
+a 1.5
+e כמו קומקום וחצי! לכן בכיתה עם חלונות סגורים נהיה חם כל כך מהר. ועוד לא דיברנו על מה שקורה בהפסקה.
+c 30 × 100 ואט = 3,000 ואט
+c 3,000 ÷ 2,000 = 1.5
+h כל תלמיד במנוחה מפיק כ-100 ואט חום
+h קומקום: 2,000 ואט (אמצע הטווח)
+w Orders_of_magnitude_(power) | approximate basal metabolic rate of an adult human body | heat output of a domestic electric kettle

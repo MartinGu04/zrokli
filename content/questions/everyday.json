@@ -2983,5 +2983,106 @@
     "explanation": "כשבועיים! 2,000 קלוריות של אוכל – מספיק לנורה קטנה לשבועיים שלמים. אתם, לעומת זאת, צריכים להתחיל מחדש מחר בבוקר.",
     "id": "everyday-105",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "14 קילוואט × 1 שעה = 14 קוט״ש",
+      "14 ÷ 3.4 ≈ 4.1"
+    ],
+    "assumptions": [
+      "רכב חשמלי בנסיעה בכביש מהיר: כ-14 קילוואט",
+      "מקרר: כ-3.4 קוט״ש ביום (1,250 בשנה)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "average power consumption of an electric car on epa 's highway test schedule"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "average annual energy usage of a standard refrigerator"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "נסיעה של שעה ברכב חשמלי בכביש מהיר צורכת חשמל כמו כמה ימים של מקרר ביתי?",
+    "unit": "ימים",
+    "answer": 4.1,
+    "explanation": "כארבעה ימים של מקרר! רכב חשמלי חסכוני מאוד – אבל שעה בכביש 6 עדיין שווה כמעט שבוע של חלב קר.",
+    "id": "everyday-106",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "9,000 ג׳אול ÷ 801 ג׳אול למטר ≈ 11.2"
+    ],
+    "assumptions": [
+      "סוללת AA אלקליין: כ-9,000 ג׳אול",
+      "הרמת אדם של 81.7 ק״ג במטר: 801 ג׳אול"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (energy) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(energy)",
+        "evidence": [
+          "energy in an alkaline aa battery",
+          "amount of work needed to lift a man with an average weight (81.7 kg) one meter above earth"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "לאיזה גובה, תיאורטית, יכולה סוללת AA אחת להרים אדם של 82 ק״ג?",
+    "unit": "מטרים",
+    "answer": 11.2,
+    "explanation": "לכ-11 מטר – שלוש-ארבע קומות! סוללה קטנה מהמגירה הייתה מעלה אתכם לגג של בניין קטן. בתנאי שאין שום הפסדים, כמובן.",
+    "id": "everyday-107",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "30 × 100 ואט = 3,000 ואט",
+      "3,000 ÷ 2,000 = 1.5"
+    ],
+    "assumptions": [
+      "כל תלמיד במנוחה מפיק כ-100 ואט חום",
+      "קומקום: 2,000 ואט (אמצע הטווח)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (power) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(power)",
+        "evidence": [
+          "approximate basal metabolic rate of an adult human body",
+          "heat output of a domestic electric kettle"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כיתה של 30 תלמידים, ששקטים לגמרי, מחממת את החדר כמו כמה קומקומים רותחים?",
+    "unit": "קומקומים",
+    "answer": 1.5,
+    "explanation": "כמו קומקום וחצי! לכן בכיתה עם חלונות סגורים נהיה חם כל כך מהר. ועוד לא דיברנו על מה שקורה בהפסקה.",
+    "id": "everyday-108",
+    "origin": "editorial"
   }
 ]
