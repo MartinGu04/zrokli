@@ -4534,5 +4534,28 @@
     "explanation": "יותר מחמישה מיליון חלקים! ובמשך העשורים שאחרי, חלקים ממשיכים להיפלט לחופים, ומושכים את תשומת הלב של כלי התקשורת ושל הרשתות.",
     "id": "world-168",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Elevator — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elevator",
+        "evidence": [
+          "the roman colosseum , completed in 80 ad, had roughly 25 elevators that were used for raising animals up to the floor"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בקולוסיאום ברומא היו מעליות שהעלו חיות לזירה. כמה מעליות כאלה היו שם?",
+    "unit": "מעליות",
+    "answer": 25,
+    "explanation": "כ-25 מעליות! כל אחת הרימה כ-270 ק״ג – בערך שני אריות – לגובה של שבעה מטרים, בכוח של עד שמונה אנשים שסובבו אותה.",
+    "id": "world-169",
+    "origin": "editorial"
   }
 ]

@@ -1,0 +1,21 @@
+# v1.1 batch 113 — lifts and escalators
+
+@ israel 3 estimate
+s absurd
+? כל תושבי ישראל עומדים בתור למדרגה נעה אחת, ועולים בה אחד-אחד. כמה ימים, בלי הפסקה, ייקח עד שכולם יעלו?
+u ימים
+a 208
+e כ-208 ימים – יותר משבעה חודשים, 24 שעות ביממה! מדרגה נעה רגילה מעבירה כ-2,000 איש בשעה כשעומדים בטור אחד.
+c 10,000,000 ÷ 2,000 = 5,000 שעות
+c 5,000 ÷ 24 ≈ 208
+h מדרגה נעה ברוחב אדם אחד: כ-2,000 איש בשעה; בישראל: כ-10 מיליון תושבים
+w Escalator | a single-width escalator traveling at about 0.5 metres per second ( 1 + 1 ⁄ 2 ft/s) can move about 2000 people per hour
+hw ישראל | מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים
+
+@ world 2 fact
+s surprising
+? בקולוסיאום ברומא היו מעליות שהעלו חיות לזירה. כמה מעליות כאלה היו שם?
+u מעליות
+a 25
+e כ-25 מעליות! כל אחת הרימה כ-270 ק״ג – בערך שני אריות – לגובה של שבעה מטרים, בכוח של עד שמונה אנשים שסובבו אותה.
+w Elevator | the roman colosseum , completed in 80 ad, had roughly 25 elevators that were used for raising animals up to the floor
