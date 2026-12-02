@@ -5381,5 +5381,117 @@
     "explanation": "כ-15,600 קוביות! ואם תזרקו את כולן בבת אחת – הסיכוי שכולן ייפלו על שש הוא… בואו נגיד שתמשיכו לשחק.",
     "id": "israel-174",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "245 − 187 = 58"
+    ],
+    "assumptions": [
+      "אורך ההינדנבורג: 245 מטר",
+      "המגדל העגול: 187 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "245 metres – length of the lz 129 hindenburg"
+        ]
+      },
+      {
+        "title": "Azrieli Center — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Azrieli_Center",
+        "evidence": [
+          "height roof circular: 187 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בכמה מטרים הייתה ספינת האוויר הינדנבורג ארוכה יותר מגובה מגדל עזריאלי העגול?",
+    "unit": "מטרים",
+    "answer": 58,
+    "explanation": "ב-58 מטר! אם היו מעמידים אותה על הקצה ליד עזריאלי, היא הייתה מסתירה את כל שלושת המגדלים. ונראית כמו נקניקייה ענקית מעל איילון.",
+    "id": "israel-175",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "202 − 187 = 15"
+    ],
+    "assumptions": [
+      "תורן הדגל בקהיר: 202 מטר (התורן הגבוה בעולם, אוקטובר 2026)",
+      "המגדל העגול: 187 מטר"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "202 metres – height of the cairo flagpole , the tallest flagpole as of october 2026"
+        ]
+      },
+      {
+        "title": "Azrieli Center — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Azrieli_Center",
+        "evidence": [
+          "height roof circular: 187 m"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2026,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "בכמה מטרים גבוה תורן הדגל הגבוה בעולם, בקהיר, ממגדל עזריאלי העגול?",
+    "unit": "מטרים",
+    "answer": 15,
+    "explanation": "ב-15 מטר! מוט אחד עם דגל, גבוה יותר מגורד שחקים של 49 קומות. ומי שמחליף את הדגל – כנראה צריך הרבה אומץ.",
+    "id": "israel-176",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "213 ÷ 24 ≈ 8.9"
+    ],
+    "assumptions": [
+      "מטרו פריז: 213 ק״מ",
+      "הקו האדום: 24 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "213 km – length of paris metro"
+        ]
+      },
+      {
+        "title": "Red Line (Tel Aviv Light Rail) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Red_Line_(Tel_Aviv_Light_Rail)",
+        "evidence": [
+          "line length 24 km (15 mi)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה ארוכה רשת המטרו של פריז מהקו האדום של הרכבת הקלה בגוש דן?",
+    "unit": "פי",
+    "answer": 8.9,
+    "explanation": "פי 8.9! לפריז לקח יותר ממאה שנה להגיע לשם. אז יש תקווה – אולי ב-2140 גם לנו יהיה מטרו כזה.",
+    "id": "israel-177",
+    "origin": "editorial"
   }
 ]

@@ -2307,5 +2307,42 @@
     "explanation": "כ-43 הודעות ביום לכל משתמש! 30 מיליארד הודעות ביום מ-700 מיליון משתמשים. ובישראל, עם קבוצת ההורים של הגן, כנראה פי שלושה.",
     "id": "tech-088",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1.4 מטר ÷ 0.2 מטר = 7"
+    ],
+    "assumptions": [
+      "מכונית ״פיל P50״: 1.4 מטר",
+      "פיתה גדולה: כ-20 ס״מ (8 אינץ׳)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (length) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(length)",
+        "evidence": [
+          "1.4 m – length of a peel p50 , the world's smallest car"
+        ]
+      },
+      {
+        "title": "Pita — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pita",
+        "evidence": [
+          "large (eight or more inches in diameter)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "tech",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה פיתות גדולות, אחת ליד השנייה, שוות לאורך של המכונית הקטנה בעולם?",
+    "unit": "פיתות",
+    "answer": 7,
+    "explanation": "רק 7 פיתות! מכונית שלמה באורך של שבע פיתות. ונו, חניה היא כבר לא בעיה – מרימים אותה ומכניסים לסלון.",
+    "id": "tech-089",
+    "origin": "editorial"
   }
 ]
