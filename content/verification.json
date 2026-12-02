@@ -7816,6 +7816,46 @@
    "notes": []
   }
  },
+ "body-129": {
+  "ok": true,
+  "hash": "d0d54c3939b95faf",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sumo",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "body-130": {
+  "ok": true,
+  "hash": "fd10aa16c95d164e",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Sumo",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
+   "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
  "everyday-001": {
   "ok": true,
   "hash": "748f6c2591e47681",
@@ -10735,6 +10775,46 @@
    "value": "n/a",
    "unit": "n/a",
    "calc": "ok",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "everyday-139": {
+  "ok": true,
+  "hash": "63d8b833892e0d07",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Skydiving",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "n/a",
+   "calc": "n/a",
+   "year": "n/a",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "everyday-140": {
+  "ok": true,
+  "hash": "23e2d25560fdf91a",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Skydiving",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "ok",
+   "unit": "ok",
+   "calc": "n/a",
    "year": "n/a",
    "evidence": "ok",
    "notes": []
@@ -27908,6 +27988,31 @@
    "unit": "ok",
    "calc": "n/a",
    "year": "ok",
+   "evidence": "ok",
+   "notes": []
+  }
+ },
+ "world-189": {
+  "ok": true,
+  "hash": "90f5c5c1adaa686f",
+  "checkedAt": "2026-12-02",
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+    "status": 200,
+    "missing": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+    "status": 200,
+    "missing": []
+   }
+  ],
+  "checks": {
+   "value": "n/a",
+   "unit": "n/a",
+   "calc": "ok",
+   "year": "n/a",
    "evidence": "ok",
    "notes": []
   }

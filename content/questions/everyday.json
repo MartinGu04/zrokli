@@ -4044,5 +4044,52 @@
     "explanation": "כ-22.8 שעות ביממה! מכוניות עומדות כ-95% מהזמן. אז בעצם קניתם רהיט יקר שיודע לנסוע.",
     "id": "everyday-138",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Skydiving — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Skydiving",
+        "evidence": [
+          "its member survey also estimated 4777 reserve uses, about one per 726 jumps"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 2025,
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "צנחנים ספורטיביים בארה״ב: בממוצע, אחת לכמה קפיצות צריך לפתוח את מצנח החירום?",
+    "unit": "קפיצות",
+    "answer": 726,
+    "explanation": "בערך פעם ב-726 קפיצות. לכן תמיד יש מצנח שני – ומי שקופץ הרבה, כנראה ישתמש בו מתישהו.",
+    "id": "everyday-139",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Skydiving — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Skydiving",
+        "evidence": [
+          "in a stable belly-to-earth position, a skydiver reaches a terminal velocity of about 200 km/h"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "באיזו מהירות, בקמ״ש, נופל צנחן חופשי שמונח על הבטן, אחרי שהגיע למהירות הסופית?",
+    "unit": "קמ\"ש",
+    "answer": 200,
+    "explanation": "כ-200 קמ״ש! במהירות הזאת התנגדות האוויר שווה לכוח המשיכה, ולכן הוא מפסיק להאיץ. עם הראש למטה אפשר להגיע להרבה יותר.",
+    "id": "everyday-140",
+    "origin": "editorial"
   }
 ]

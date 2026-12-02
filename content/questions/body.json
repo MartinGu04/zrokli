@@ -3683,5 +3683,53 @@
     "explanation": "לכל היותר 40%! לכן מחלות חניכיים נפוצות כל כך, גם אצל מי שמצחצח כל יום. כדאי לא למהר.",
     "id": "body-128",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sumo — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sumo",
+        "evidence": [
+          "to have four separate cosmetic surgeries over a period of 12 months to add an extra 15 cm (6 in) of silicone to his scalp"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "year": 1994,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ב-1994 נקבע גובה מינימום למתאבקי סומו. נער יפני שנכשל שש פעמים במבחן השתיל סיליקון בקרקפת. כמה סנטימטרים הוא ״הוסיף״ לגובה?",
+    "unit": "ס\"מ",
+    "answer": 15,
+    "explanation": "15 ס״מ של סיליקון, בארבעה ניתוחים במשך שנה! הגובה המינימלי היה 173 ס״מ. התוצאה: בליטה גדולה על הראש – וגובה של מתאבק.",
+    "id": "body-129",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sumo — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sumo",
+        "evidence": [
+          "reaching a record 166 kilograms (366 lb) as of january 2019"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 2019,
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "כמה שקל בממוצע מתאבק סומו בליגה הבכירה, בשיא של ינואר 2019?",
+    "unit": "ק\"ג",
+    "answer": 166,
+    "explanation": "166 ק״ג בממוצע – שיא של כל הזמנים! ב-1969 הממוצע היה ״רק״ 125 ק״ג.",
+    "id": "body-130",
+    "origin": "editorial"
   }
 ]

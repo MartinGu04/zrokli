@@ -1,0 +1,44 @@
+# v1.1 batch 129 — sumo, skydiving, ancient games
+
+@ body 3 fact 1994
+s absurd
+? ב-1994 נקבע גובה מינימום למתאבקי סומו. נער יפני שנכשל שש פעמים במבחן השתיל סיליקון בקרקפת. כמה סנטימטרים הוא ״הוסיף״ לגובה?
+u ס"מ
+a 15
+e 15 ס״מ של סיליקון, בארבעה ניתוחים במשך שנה! הגובה המינימלי היה 173 ס״מ. התוצאה: בליטה גדולה על הראש – וגובה של מתאבק.
+w Sumo | to have four separate cosmetic surgeries over a period of 12 months to add an extra 15 cm (6 in) of silicone to his scalp
+
+@ body 2 fact 2019
+s surprising
+? כמה שקל בממוצע מתאבק סומו בליגה הבכירה, בשיא של ינואר 2019?
+u ק"ג
+a 166
+e 166 ק״ג בממוצע – שיא של כל הזמנים! ב-1969 הממוצע היה ״רק״ 125 ק״ג.
+w Sumo | reaching a record 166 kilograms (366 lb) as of january 2019
+
+@ everyday 3 fact 2025
+s surprising
+? צנחנים ספורטיביים בארה״ב: בממוצע, אחת לכמה קפיצות צריך לפתוח את מצנח החירום?
+u קפיצות
+a 726
+e בערך פעם ב-726 קפיצות. לכן תמיד יש מצנח שני – ומי שקופץ הרבה, כנראה ישתמש בו מתישהו.
+w Skydiving | its member survey also estimated 4777 reserve uses, about one per 726 jumps
+
+@ everyday 2 fact
+s everyday
+? באיזו מהירות, בקמ״ש, נופל צנחן חופשי שמונח על הבטן, אחרי שהגיע למהירות הסופית?
+u קמ"ש
+a 200
+e כ-200 קמ״ש! במהירות הזאת התנגדות האוויר שווה לכוח המשיכה, ולכן הוא מפסיק להאיץ. עם הראש למטה אפשר להגיע להרבה יותר.
+w Skydiving | in a stable belly-to-earth position, a skydiver reaches a terminal velocity of about 200 km/h
+
+@ world 3 estimate
+s surprising
+? כמה שנים עברו מהאולימפיאדה העתיקה הראשונה ועד האולימפיאדה המודרנית הראשונה, באתונה?
+u שנים
+a 2671
+e כ-2,671 שנה! לפי המקובל, המשחקים העתיקים התחילו ב-776 לפני הספירה. המשחקים המודרניים חזרו ב-1896.
+c 776 + 1,896 − 1 = 2,671 (אין שנת אפס)
+h המשחקים העתיקים: 776 לפנה״ס; המודרניים: 1896
+w Olympic_Games | the most widely accepted inception date for the ancient olympics is 776 bc
+w Olympic_Games | leading to the first modern games in athens in 1896
