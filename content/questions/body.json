@@ -3434,5 +3434,95 @@
     "manualCheck": "Source: \"bone has a high compressive strength of about 170 MPa (1700 kgf/cm²)\" = 1,700 kg-force per cm².",
     "id": "body-119",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sneeze — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sneeze",
+        "evidence": [
+          "a sneeze can produce 40000 droplets"
+        ]
+      },
+      {
+        "title": "Sneeze — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sneeze",
+        "evidence": [
+          "sneezes were recorded generating plumes of up to 8 meters"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה טיפות זעירות יכולות לצאת מהפה והאף בעיטוש אחד?",
+    "unit": "טיפות",
+    "answer": 40000,
+    "explanation": "עד 40,000 טיפות! רובן קטנטנות, ובניסויים ב-2020 ענן העיטוש הגיע עד שמונה מטרים. אז כן, למרפק.",
+    "id": "body-120",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(4 + 5) ÷ 2 = 4.5",
+      "17 ÷ 4.5 ≈ 3.8"
+    ],
+    "assumptions": [
+      "במעבדה: כ-17 מצמוצים בדקה; בקריאה: 4–5 בדקה"
+    ],
+    "sources": [
+      {
+        "title": "Blinking — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blinking",
+        "evidence": [
+          "averaging around 17 blinks per minute in a laboratory setting"
+        ]
+      },
+      {
+        "title": "Blinking — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blinking",
+        "evidence": [
+          "the rate of blinking decreases to about 4 to 5 times per minute"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה פחות אתם ממצמצים כשאתם מרוכזים בקריאה, לעומת מצב רגיל?",
+    "unit": "פי",
+    "answer": 3.8,
+    "explanation": "בערך פי 4 פחות: כ-17 מצמוצים בדקה במצב רגיל, ורק 4–5 בזמן קריאה. לכן אחרי שעה מול מסך העיניים מרגישות יבשות.",
+    "id": "body-121",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Sleep — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sleep",
+        "evidence": [
+          "humans seem to reach maximum sleepiness 30 hours after waking"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "אם לא הולכים לישון בכלל, כמה שעות אחרי ההתעוררות מגיעים לשיא העייפות?",
+    "unit": "שעות",
+    "answer": 30,
+    "explanation": "כ-30 שעות – לפחות לפי התחושה של הנבדקים. אם קמתם בשבע בבוקר, השיא מגיע בערך באחת בצהריים של היום שאחרי. בזמן הזה מצטבר במוח החומר אדנוזין, שמכבה בהדרגה את הערנות.",
+    "id": "body-122",
+    "origin": "editorial"
   }
 ]

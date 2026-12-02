@@ -1,0 +1,30 @@
+# v1.1 batch 112 — sneezes, blinks and sleepiness
+
+@ body 2 fact
+s everyday
+? כמה טיפות זעירות יכולות לצאת מהפה והאף בעיטוש אחד?
+u טיפות
+a 40000
+e עד 40,000 טיפות! רובן קטנטנות, ובניסויים ב-2020 ענן העיטוש הגיע עד שמונה מטרים. אז כן, למרפק.
+w Sneeze | a sneeze can produce 40000 droplets
+w Sneeze | sneezes were recorded generating plumes of up to 8 meters
+
+@ body 2 estimate
+s everyday
+? פי כמה פחות אתם ממצמצים כשאתם מרוכזים בקריאה, לעומת מצב רגיל?
+u פי
+a 3.8
+e בערך פי 4 פחות: כ-17 מצמוצים בדקה במצב רגיל, ורק 4–5 בזמן קריאה. לכן אחרי שעה מול מסך העיניים מרגישות יבשות.
+c (4 + 5) ÷ 2 = 4.5
+c 17 ÷ 4.5 ≈ 3.8
+h במעבדה: כ-17 מצמוצים בדקה; בקריאה: 4–5 בדקה
+w Blinking | averaging around 17 blinks per minute in a laboratory setting
+w Blinking | the rate of blinking decreases to about 4 to 5 times per minute
+
+@ body 3 fact
+s surprising
+? אם לא הולכים לישון בכלל, כמה שעות אחרי ההתעוררות מגיעים לשיא העייפות?
+u שעות
+a 30
+e כ-30 שעות – לפחות לפי התחושה של הנבדקים. אם קמתם בשבע בבוקר, השיא מגיע בערך באחת בצהריים של היום שאחרי. בזמן הזה מצטבר במוח החומר אדנוזין, שמכבה בהדרגה את הערנות.
+w Sleep | humans seem to reach maximum sleepiness 30 hours after waking
