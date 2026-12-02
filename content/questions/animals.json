@@ -2836,5 +2836,28 @@
     "explanation": "כ-320g! טייס קרב מתעלף בסביבות 9–12g. הפרעוש? קופץ ככה כל היום, על הכלב שלכם, בלי לחשוב פעמיים.",
     "id": "animals-107",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (frequency) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(frequency)",
+        "evidence": [
+          "18 hz average house cat's purr"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "animals",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "באיזה תדר, בהרץ, מגרגר חתול בית ממוצע?",
+    "unit": "הרץ",
+    "answer": 18,
+    "explanation": "כ-18 הרץ – כמעט הצליל הנמוך ביותר שבני אדם מסוגלים לשמוע. יש אפילו מחקרים שבודקים אם הגרגור הזה עוזר לעצמות להחלים.",
+    "id": "animals-108",
+    "origin": "editorial"
   }
 ]

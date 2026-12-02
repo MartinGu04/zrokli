@@ -1268,5 +1268,42 @@
     "id": "money-047",
     "origin": "editorial",
     "year": 1962
+  },
+  {
+    "calculation": [
+      "450,000,000 ÷ 15,140 ≈ 29,700"
+    ],
+    "assumptions": [
+      "״סלבטור מונדי״ נמכר בכ-450 מיליון דולר, כולל עמלות",
+      "בכל קופסה: 15,140 דולר מונופול"
+    ],
+    "sources": [
+      {
+        "title": "Salvator Mundi (Leonardo) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Salvator_Mundi_(Leonardo)",
+        "evidence": [
+          "it sold for $400 million plus $50312500 in fees"
+        ]
+      },
+      {
+        "title": "Monopoly (game) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Monopoly_(game)",
+        "evidence": [
+          "included a total of $15140 in the following denominations"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "money",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קופסאות מונופול צריך כדי ״לקנות״ בכסף מונופול את הציור היקר בעולם?",
+    "unit": "קופסאות",
+    "answer": 30000,
+    "explanation": "כ-30 אלף קופסאות! אם תשכנעו את הנסיך הסעודי לקבל כסף מונופול – זה המבצע של המאה.",
+    "id": "money-048",
+    "origin": "editorial"
   }
 ]

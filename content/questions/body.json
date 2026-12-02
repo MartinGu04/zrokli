@@ -2682,5 +2682,43 @@
     "explanation": "עד גיל 25 בערך! אחרי זה רוב האנשים פשוט לא שומעים אותו. בני נוער משתמשים בזה לצלצולים שהמורה לא שומעת.",
     "id": "body-096",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(100 + 400) ÷ 2 = 250 מיליארד כוכבים",
+      "250,000,000,000 ÷ 86,000,000,000 ≈ 2.9"
+    ],
+    "assumptions": [
+      "שביל החלב: 100–400 מיליארד כוכבים (אמצע הטווח)",
+      "כ-86 מיליארד תאי עצב במוח"
+    ],
+    "sources": [
+      {
+        "title": "Milky Way — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Milky_Way",
+        "evidence": [
+          "estimated to contain 100–400 billion stars"
+        ]
+      },
+      {
+        "title": "Human brain — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Human_brain",
+        "evidence": [
+          "more than 86 billion neurons"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "body",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה יש יותר כוכבים בשביל החלב מתאי עצב במוח שלכם?",
+    "unit": "פי",
+    "answer": 2.9,
+    "explanation": "פי 2.9 בערך. כלומר המוח שלכם הוא ״גלקסיה״ קטנה – רק עם שליש מהכוכבים. מצד שני, הכוכבים לא יודעים לעשות שיעורי בית.",
+    "id": "body-097",
+    "origin": "editorial"
   }
 ]

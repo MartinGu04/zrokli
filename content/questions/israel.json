@@ -3807,5 +3807,72 @@
     "explanation": "כ-360 שורות של אנשים, מיפו ועד הירקון. סוף סוף, תור לגלידה שבאמת מצדיק את ההמתנה.",
     "id": "israel-132",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "600 סיבובים בדקה × 15 דקות = 9,000"
+    ],
+    "assumptions": [
+      "מנוע בסרק: כ-600 סיבובים בדקה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (frequency) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(frequency)",
+        "evidence": [
+          "cyclic rate of a typical automobile engine at idle (equivalent to 600 rpm )"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה סיבובים עושה מנוע של מכונית שעומדת רבע שעה בפקק, בסרק?",
+    "unit": "סיבובים",
+    "answer": 9000,
+    "explanation": "כ-9,000 סיבובים – בלי לזוז מטר. מנוע אחד, איילון אחד, ובכל בוקר אותה מנגינה.",
+    "id": "israel-133",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "1,296,000 ÷ 8 = 162,000"
+    ],
+    "assumptions": [
+      "קנס של 1.296 מיליון ש״ח",
+      "קוטג׳ ב-8 ש״ח לגביע (המחיר שהצית את המחאה)"
+    ],
+    "sources": [
+      {
+        "title": "ביסלי — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%91%D7%99%D7%A1%D7%9C%D7%99",
+        "evidence": [
+          "נקנסה אסם ב-1.296 מיליון ש\"ח"
+        ]
+      },
+      {
+        "title": "מחאת הקוטג' — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%9E%D7%97%D7%90%D7%AA_%D7%94%D7%A7%D7%95%D7%98%D7%92'",
+        "evidence": [
+          "העלאת מחירי הקוטג' על ידי חברת תנובה ל-8 ש\"ח"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "year": 2011,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה גביעי קוטג׳, במחיר של מחאת 2011, אפשר לקנות בכסף של הקנס שקיבלה אסם על הביסלי?",
+    "unit": "גביעים",
+    "answer": 162000,
+    "explanation": "כ-162 אלף גביעי קוטג׳! צדק פואטי: קנס על חטיף שהתכווץ, שווה מספיק קוטג׳ לעיר קטנה.",
+    "id": "israel-134",
+    "origin": "editorial"
   }
 ]

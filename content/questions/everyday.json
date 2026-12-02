@@ -2045,5 +2045,120 @@
     "explanation": "כ-300g! לשבריר שנייה, הכדור מאיץ חזק יותר מכל אדם שיכול לשרוד. אז אל תעמדו בחומה בלי סיבה טובה.",
     "id": "everyday-075",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "היקף התוף: ‎π × 0.46 ≈ 1.445 מטר",
+      "1.445 × 1,400 סיבובים בדקה ≈ 2,023 מטר בדקה",
+      "2,023 × 10 ≈ 20,230 מטר ≈ 20"
+    ],
+    "assumptions": [
+      "תוף בקוטר 46 ס״מ, 1,400 סיבובים בדקה בסחיטה",
+      "10 דקות של סחיטה מלאה"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (acceleration) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(acceleration)",
+        "evidence": [
+          "504 g clothes on washing machine, during dry spinning (46 cm drum at 1400 rpm)"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "כמה קילומטרים ״נוסעת״ גרב בתוך מכונת כביסה במהלך סחיטה של 10 דקות?",
+    "unit": "ק\"מ",
+    "answer": 20,
+    "explanation": "כ-20 ק״מ – כמעט חצי מרתון, בלי לצאת מהאמבטיה. אין פלא שחלק מהגרביים פשוט לא חוזרות.",
+    "id": "everyday-076",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "8,000 מטר ÷ 10,000 צעדים = 0.8 מטר לצעד",
+      "1,000 ÷ 0.8 = 1,250"
+    ],
+    "assumptions": [
+      "10,000 צעדים הם כ-8 ק״מ"
+    ],
+    "sources": [
+      {
+        "title": "Pedometer — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pedometer",
+        "evidence": [
+          "a total of 10000 steps per day, equivalent to 8 kilometres"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה צעדים יש בקילומטר אחד, בהליכה רגילה?",
+    "unit": "צעדים",
+    "answer": 1250,
+    "explanation": "כ-1,250 צעדים. כלומר ״10,000 צעדים״ זה בערך 8 ק״מ – או הליכה מהבית לסופר והחוצה מהעיר.",
+    "id": "everyday-077",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Orders of magnitude (frequency) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(frequency)",
+        "evidence": [
+          "440 hz acoustic – concert pitch ( a above middle c; a 4 )"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "fact",
+    "style": "other",
+    "reviewed": "v1.1-he",
+    "question": "כמה פעמים בשנייה רוטט צליל ה״לה״ שלפיו מכוונות תזמורות בכל העולם?",
+    "unit": "פעמים",
+    "answer": 440,
+    "explanation": "440 פעמים בשנייה! כשהתזמורת ״מתכוונת״ לפני הקונצרט, כולם מנסים להגיע בדיוק לזה. ומי שלא – כולם שומעים.",
+    "id": "everyday-078",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "24 תמונות בשנייה × 7,200 שניות = 172,800"
+    ],
+    "assumptions": [
+      "24 תמונות בשנייה",
+      "סרט של שעתיים"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (frequency) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(frequency)",
+        "evidence": [
+          "24 hz common frame rate of movies"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה תמונות נפרדות יש בסרט קולנוע באורך שעתיים?",
+    "unit": "תמונות",
+    "answer": 172800,
+    "explanation": "כ-172,800 תמונות! המוח שלכם מחבר אותן לתנועה רציפה. אז בעצם, כל סרט הוא ספר תמונות ענק שמדפדפים בו מהר מאוד.",
+    "id": "everyday-079",
+    "origin": "editorial"
   }
 ]

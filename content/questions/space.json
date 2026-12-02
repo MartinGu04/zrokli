@@ -2545,5 +2545,43 @@
     "explanation": "כ-2,800 זריחות! 15.5 בכל יום. אסטרונאוטים אומרים שזה לא נמאס אף פעם. הבעיה היא רק לדעת מתי ללכת לישון.",
     "id": "space-093",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "(100 + 400) ÷ 2 = 250 מיליארד כוכבים",
+      "3,040,000,000,000 ÷ 250,000,000,000 ≈ 12"
+    ],
+    "assumptions": [
+      "כ-3.04 טריליון עצים (2015)",
+      "שביל החלב: 100–400 מיליארד כוכבים (אמצע הטווח)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (numbers) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(numbers)",
+        "evidence": [
+          "an estimate says there were 3.04 × 10 12 trees on earth in 2015"
+        ]
+      },
+      {
+        "title": "Milky Way — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Milky_Way",
+        "evidence": [
+          "estimated to contain 100–400 billion stars"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "space",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "פי כמה יש יותר עצים על כדור הארץ מכוכבים בגלקסיה שלנו?",
+    "unit": "פי",
+    "answer": 12,
+    "explanation": "פי 12 בערך! 3 טריליון עצים, מול כ-250 מיליארד כוכבים. אז מי שאומר ״יותר כוכבים מעצים״ – טועה.",
+    "id": "space-094",
+    "origin": "editorial"
   }
 ]
