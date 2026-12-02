@@ -4487,5 +4487,52 @@
     "explanation": "כ-475 עצים בכל שנייה! ובאותה שנייה נוטעים רק כ-160. כלומר, עד שסיימתם לקרוא את התשובה – נעלם חורשה קטנה.",
     "id": "world-166",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Toilet paper — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Toilet_paper",
+        "evidence": [
+          "it was recorded in 1393 that an annual supply of 720000 sheets of toilet paper"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "surprising",
+    "reviewed": "v1.1-he",
+    "question": "בשושלת מינג בסין תועדה הזמנה שנתית של נייר טואלט לחצר הקיסר. כמה גיליונות היו בה?",
+    "unit": "גיליונות",
+    "answer": 720000,
+    "explanation": "720,000 גיליונות, וכל אחד בגודל של כ-60 על 90 סנטימטר – בערך כמו מגבת. ולמשפחת הקיסר עצמה הכינו בנפרד 15,000 גיליונות מיוחדים, רכים ומבושמים.",
+    "id": "world-167",
+    "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Lego — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lego",
+        "evidence": [
+          "in 1997, more than five million lego pieces were swept into the sea when a wave hit a cargo ship off the coast of cornwall"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "fact",
+    "year": 1997,
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "ב-1997 גל ענק פגע באוניית משא מול חופי אנגליה. כמה חלקי לגו נשטפו לים?",
+    "unit": "חלקים",
+    "answer": 5000000,
+    "explanation": "יותר מחמישה מיליון חלקים! ובמשך העשורים שאחרי, חלקים ממשיכים להיפלט לחופים, ומושכים את תשומת הלב של כלי התקשורת ושל הרשתות.",
+    "id": "world-168",
+    "origin": "editorial"
   }
 ]

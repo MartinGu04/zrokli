@@ -3730,5 +3730,87 @@
     "explanation": "כ-10 טון – כמו שני פילים שנשענים עליכם לשבריר שנייה! ולמרות זאת, זה מה שמציל חיים. אז חגורה – תמיד, גם בנסיעה לסופר.",
     "id": "everyday-127",
     "origin": "editorial"
+  },
+  {
+    "sources": [
+      {
+        "title": "Rubik's Cube — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rubik's_Cube",
+        "evidence": [
+          "one could cover the earth's surface 275 times"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 3,
+    "kind": "fact",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם הייתה לכם קובייה הונגרית אחת לכל סידור אפשרי שלה, כמה פעמים הן היו מכסות את כל פני כדור הארץ?",
+    "unit": "פעמים",
+    "answer": 275,
+    "explanation": "275 פעמים! לקובייה יש יותר מ-43 קווינטיליון סידורים. ובכל זאת, אפשר לפתור כל אחד מהם בעשרים מהלכים לכל היותר.",
+    "id": "everyday-128",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "365 ÷ 23.6 ≈ 15.5 → 15"
+    ],
+    "assumptions": [
+      "צריכה ממוצעת בארה״ב: 23.6 גלילים לאדם בשנה"
+    ],
+    "sources": [
+      {
+        "title": "Toilet paper — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Toilet_paper",
+        "evidence": [
+          "an average of 23.6 rolls per capita per year is used"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "אמריקאי ממוצע גומר גליל נייר טואלט כל כמה ימים?",
+    "unit": "ימים",
+    "answer": 15,
+    "explanation": "כל 15 ימים בערך, כלומר כ-24 גלילים בשנה לאדם. בכל ארצות הברית נמכרים יותר משבעה מיליארד גלילים בשנה.",
+    "id": "everyday-129",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "שנה = 365 × 24 × 3,600 = 31,536,000 שניות",
+      "14,000,000,000 ÷ 31,536,000 ≈ 444"
+    ],
+    "assumptions": [
+      "כ-14 מיליארד עפרונות מיוצרים בשנה"
+    ],
+    "sources": [
+      {
+        "title": "Pencil — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pencil",
+        "evidence": [
+          "over 14 billion pencils are manufactured worldwide annually"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "כמה עפרונות מייצרים בעולם בכל שנייה?",
+    "unit": "עפרונות",
+    "answer": 444,
+    "explanation": "כ-444 עפרונות בשנייה – יותר מ-14 מיליארד בשנה. גם בעידן המסכים, העיפרון עוד מחזיק מעמד.",
+    "id": "everyday-130",
+    "origin": "editorial"
   }
 ]
