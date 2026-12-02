@@ -3175,5 +3175,42 @@
     "manualCheck": "Source row: \"31.5576 Ms (365.25 d): the length of the Julian year\" = 31,557,600 seconds.",
     "id": "everyday-111",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,500 מ״ק ÷ 7,140 מ״ר ≈ 0.35 מטר = 35"
+    ],
+    "assumptions": [
+      "בריכה אולימפית: 2,500 מ״ק",
+      "מגרש כדורגל: 7,140 מ״ר, אטום לגמרי"
+    ],
+    "sources": [
+      {
+        "title": "Olympic-size swimming pool — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+        "evidence": [
+          "volume 2500000 l (2500 m 3"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "7140 m 2 size of a typical football (soccer) field"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "everyday",
+    "difficulty": 1,
+    "kind": "estimate",
+    "style": "everyday",
+    "reviewed": "v1.1-he",
+    "question": "אם שופכים בריכה אולימפית שלמה על מגרש כדורגל, לאיזה גובה, בסנטימטרים, יגיעו המים?",
+    "unit": "ס\"מ",
+    "answer": 35,
+    "explanation": "כ-35 ס״מ – עד הברכיים בערך. משחק כזה היה נגמר בתיקו 0–0, וכל השחקנים היו חוזרים הביתה עם גרביים רטובות.",
+    "id": "everyday-112",
+    "origin": "editorial"
   }
 ]

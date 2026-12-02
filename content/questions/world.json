@@ -3842,5 +3842,72 @@
     "explanation": "כ-1,260 תינוקות! עד שתסיימו את הסבב, נולדה כיתה שלמה של אנשים שגם הם, יום אחד, ינחשו כמה שניצלים צריך כדי להגיע לירח.",
     "id": "world-144",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "2,400 מ״ק בשנייה × 60 = 144,000 מ״ק",
+      "144,000 ÷ 7,140 ≈ 20"
+    ],
+    "assumptions": [
+      "ספיקה ממוצעת: 2,400 מ״ק בשנייה",
+      "מגרש כדורגל: 7,140 מ״ר, עם קירות דמיוניים"
+    ],
+    "sources": [
+      {
+        "title": "Niagara Falls — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Niagara_Falls",
+        "evidence": [
+          "average flow rate 85000 cu ft/s (2400 m 3 /s)"
+        ]
+      },
+      {
+        "title": "Orders of magnitude (area) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(area)",
+        "evidence": [
+          "7140 m 2 size of a typical football (soccer) field"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם שופכים דקה אחת של מים ממפלי הניאגרה על מגרש כדורגל, לאיזה גובה, במטרים, יגיעו המים?",
+    "unit": "מטרים",
+    "answer": 20,
+    "explanation": "כ-20 מטר – בניין של שש-שבע קומות של מים! דקה אחת של ניאגרה, והמגרש הופך לאקווריום.",
+    "id": "world-145",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "‏∛400,000,000 ≈ 737"
+    ],
+    "assumptions": [
+      "נפח כל בני האדם: כ-4×10⁸ מ״ק (אמצע הטווח 3–5)"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "volume of all humans alive on the planet"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "world",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם דוחסים את כל בני האדם בעולם לקובייה אחת, מה יהיה אורך הצלע שלה, במטרים?",
+    "unit": "מטרים",
+    "answer": 740,
+    "explanation": "כ-740 מטר – נמוכה מבורג׳ ח׳ליפה! כל האנושות, כל 8 מיליארד, נכנסת בקובייה שאפשר להקיף ברגל בפחות משעה.",
+    "id": "world-146",
+    "origin": "editorial"
   }
 ]

@@ -5865,5 +5865,83 @@
     "explanation": "רק כ-0.05% – חצי פרומיל! כל האנושות שותה כוס, והכנרת בקושי מרגישה. אז הבעיה עם הכנרת היא לא כוס אחת. זה כל השאר.",
     "id": "israel-187",
     "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "כ-48,300,000,000 טון ÷ 2.17 ≈ 22,300,000,000 מ״ק",
+      "‏∛22,300,000,000 ≈ 2,815 מטר ≈ 2.8"
+    ],
+    "assumptions": [
+      "כ-48 מיליארד טון מלח (114 קמ״ק, 1.24 ק״ג לליטר, 34.2% מלח)",
+      "צפיפות מלח מוצק: 2.17 גרם לסמ״ק"
+    ],
+    "sources": [
+      {
+        "title": "Dead Sea — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dead_Sea",
+        "evidence": [
+          "with a salinity of 342 g/kg, or 34.2%",
+          "has a density of 1.24 kg/l",
+          "water volume 114 km 3"
+        ]
+      },
+      {
+        "title": "Sodium chloride — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sodium_chloride",
+        "evidence": [
+          "density 2.17 g/cm 3"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 3,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם בונים קובייה אחת מכל המלח שבים המלח, מה יהיה אורך הצלע שלה, בקילומטרים?",
+    "unit": "ק\"מ",
+    "answer": 2.8,
+    "explanation": "כ-2.8 ק״מ – בערך בגובה פסגת החרמון! קובייה לבנה ענקית באמצע הערבה. ואפשר היה לעשות עליה סקי.",
+    "id": "israel-188",
+    "origin": "editorial"
+  },
+  {
+    "calculation": [
+      "10,000,000 × 0.071 מ״ק = 710,000 מ״ק",
+      "‏∛710,000 ≈ 89"
+    ],
+    "assumptions": [
+      "נפח אדם ממוצע: 71 ליטר",
+      "10 מיליון תושבים"
+    ],
+    "sources": [
+      {
+        "title": "Orders of magnitude (volume) — Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(volume)",
+        "evidence": [
+          "average volume of an adult human"
+        ]
+      },
+      {
+        "title": "ישראל — ויקיפדיה",
+        "url": "https://he.wikipedia.org/wiki/%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+        "evidence": [
+          "מנתה ישראל נכון לסוף 2024, 10 מיליון תושבים"
+        ]
+      }
+    ],
+    "status": "published",
+    "category": "israel",
+    "difficulty": 2,
+    "kind": "estimate",
+    "style": "absurd",
+    "reviewed": "v1.1-he",
+    "question": "אם דוחסים את כל תושבי ישראל לקובייה אחת, מה יהיה גובה הקובייה, במטרים?",
+    "unit": "מטרים",
+    "answer": 89,
+    "explanation": "כ-89 מטר – כמעט בגובה פסל החירות! כל המדינה, כל הוויכוחים וכל הדעות – בקובייה אחת. מקום לאופוזיציה כנראה לא יישאר.",
+    "id": "israel-189",
+    "origin": "editorial"
   }
 ]
